@@ -1,0 +1,12 @@
+[project]
+name = "buan6399-project"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "dotenv>=0.9.9",
+    "openai>=3.42.0",
+    "pydantic>=2.14.2",
+    "pymupdf>=2.0",
+    "python-dotenv>=1.2.4",
+]
