@@ -1,0 +1,91 @@
+{
+  "pipeline_version": "milestone-b-0.5",
+  "original_batch_id": "batch_6f193002f8ba763ef627",
+  "recheck_without_api": true,
+  "llm_calls": 0,
+  "evidence_count": 27,
+  "initiative_count": 6,
+  "original_link_count": 1,
+  "link_candidates": 1,
+  "changes": [],
+  "audit": {
+    "batch_id": "batch_a499e3bb3ebe3dd3072b",
+    "findings": [
+      {
+        "code": "MULTIPLE_PRODUCTS_IN_QUOTE",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_92d2cdd6f29da870f515",
+        "message": "Both CashPro Chat and Erica appear; verify KPI attribution"
+      },
+      {
+        "code": "PRODUCT_SCOPE_UNVERIFIED",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_723ead004e466caced58",
+        "message": "Named initiative absent from quote and no verified local product heading/paragraph"
+      },
+      {
+        "code": "PRODUCT_SCOPE_UNVERIFIED",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_e1ef1a825fad0437647c",
+        "message": "Named initiative absent from quote and no verified local product heading/paragraph"
+      },
+      {
+        "code": "METRIC_NOT_IN_QUOTE",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_39e361d8896b29de4b73",
+        "message": "The exact metric value was not found in the quoted source text"
+      },
+      {
+        "code": "KPI_PERIOD_UNKNOWN",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_39e361d8896b29de4b73",
+        "message": "Quantified KPI lacks a verified measurement/reference period"
+      },
+      {
+        "code": "KPI_PERIOD_UNKNOWN",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_94cf7e042ef5a54f565a",
+        "message": "Quantified KPI lacks a verified measurement/reference period"
+      },
+      {
+        "code": "PRODUCT_SCOPE_UNVERIFIED",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_ed3b65081918307450b2",
+        "message": "Named initiative absent from quote and no verified local product heading/paragraph"
+      },
+      {
+        "code": "KPI_PERIOD_UNKNOWN",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_a1335d901f603d5252db",
+        "message": "Quantified KPI lacks a verified measurement/reference period"
+      },
+      {
+        "code": "KPI_PERIOD_UNKNOWN",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_4f7a5741065aebbfc653",
+        "message": "Quantified KPI lacks a verified measurement/reference period"
+      }
+    ],
+    "blocked_ids": [],
+    "review_ids": [
+      "ev_39e361d8896b29de4b73",
+      "ev_4f7a5741065aebbfc653",
+      "ev_723ead004e466caced58",
+      "ev_92d2cdd6f29da870f515",
+      "ev_94cf7e042ef5a54f565a",
+      "ev_a1335d901f603d5252db",
+      "ev_e1ef1a825fad0437647c",
+      "ev_ed3b65081918307450b2"
+    ]
+  },
+  "status": "PRELIMINARY_WITH_WARNINGS"
+}

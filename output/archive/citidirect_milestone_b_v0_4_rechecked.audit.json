@@ -1,0 +1,145 @@
+{
+  "pipeline_version": "milestone-b-0.4",
+  "original_batch_id": "batch_99beda099c69af4a5f3f",
+  "recheck_without_api": true,
+  "llm_calls": 0,
+  "evidence_count": 18,
+  "initiative_count": 2,
+  "original_link_count": 2,
+  "link_candidates": 2,
+  "changes": [],
+  "audit": {
+    "batch_id": "batch_9eb64a8c88adac963e2b",
+    "findings": [
+      {
+        "code": "KPI_PERIOD_UNKNOWN",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_7e54a662f82bbdc641bd",
+        "message": "Quantified KPI lacks a verified measurement/reference period"
+      },
+      {
+        "code": "KPI_PERIOD_UNKNOWN",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_f8fe058eaf1523bc81a0",
+        "message": "Quantified KPI lacks a verified measurement/reference period"
+      },
+      {
+        "code": "PRODUCT_SCOPE_UNVERIFIED",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_81ae818460670021a786",
+        "message": "Named initiative absent from quote and no unambiguous same-paragraph anchor"
+      },
+      {
+        "code": "PRODUCT_SCOPE_UNVERIFIED",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_500640079147f1cd70c5",
+        "message": "Named initiative absent from quote and no unambiguous same-paragraph anchor"
+      },
+      {
+        "code": "PRODUCT_SCOPE_UNVERIFIED",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_a3ed41f0e81fe28c6a29",
+        "message": "Named initiative absent from quote and no unambiguous same-paragraph anchor"
+      },
+      {
+        "code": "PRODUCT_SCOPE_UNVERIFIED",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_89aa5d24fb0edb749198",
+        "message": "Named initiative absent from quote and no unambiguous same-paragraph anchor"
+      },
+      {
+        "code": "PRODUCT_SCOPE_UNVERIFIED",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_ce10034dafd0da9ef3e0",
+        "message": "Named initiative absent from quote and no unambiguous same-paragraph anchor"
+      },
+      {
+        "code": "PRODUCT_SCOPE_UNVERIFIED",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_01fdd84e5c5d72391a4f",
+        "message": "Named initiative absent from quote and no unambiguous same-paragraph anchor"
+      },
+      {
+        "code": "PRODUCT_SCOPE_UNVERIFIED",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_a6bc78af746f9ede3d5c",
+        "message": "Named initiative absent from quote and no unambiguous same-paragraph anchor"
+      },
+      {
+        "code": "QUALITATIVE_OUTCOME_UNQUANTIFIED",
+        "severity": "INFO",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_a6bc78af746f9ede3d5c",
+        "message": "Directional outcome statement does not report a measurable numerical result"
+      },
+      {
+        "code": "KPI_PERIOD_UNKNOWN",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_5e6b15002b3125d64e76",
+        "message": "Quantified KPI lacks a verified measurement/reference period"
+      },
+      {
+        "code": "PRODUCT_SCOPE_UNVERIFIED",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_830e68132281d01d53bd",
+        "message": "Named initiative absent from quote and no unambiguous same-paragraph anchor"
+      },
+      {
+        "code": "PRODUCT_SCOPE_UNVERIFIED",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_89b5056850946b96d17c",
+        "message": "Named initiative absent from quote and no unambiguous same-paragraph anchor"
+      },
+      {
+        "code": "QUALITATIVE_OUTCOME_UNQUANTIFIED",
+        "severity": "INFO",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_89b5056850946b96d17c",
+        "message": "Directional outcome statement does not report a measurable numerical result"
+      },
+      {
+        "code": "PRODUCT_SCOPE_UNVERIFIED",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_b35ffac082d7f1e0e352",
+        "message": "Named initiative absent from quote and no unambiguous same-paragraph anchor"
+      },
+      {
+        "code": "KPI_PERIOD_UNKNOWN",
+        "severity": "REVIEW",
+        "target_type": "EVIDENCE",
+        "target_id": "ev_b35ffac082d7f1e0e352",
+        "message": "Quantified KPI lacks a verified measurement/reference period"
+      }
+    ],
+    "blocked_ids": [],
+    "review_ids": [
+      "ev_01fdd84e5c5d72391a4f",
+      "ev_500640079147f1cd70c5",
+      "ev_5e6b15002b3125d64e76",
+      "ev_7e54a662f82bbdc641bd",
+      "ev_81ae818460670021a786",
+      "ev_830e68132281d01d53bd",
+      "ev_89aa5d24fb0edb749198",
+      "ev_89b5056850946b96d17c",
+      "ev_a3ed41f0e81fe28c6a29",
+      "ev_a6bc78af746f9ede3d5c",
+      "ev_b35ffac082d7f1e0e352",
+      "ev_ce10034dafd0da9ef3e0",
+      "ev_f8fe058eaf1523bc81a0"
+    ]
+  },
+  "status": "PRELIMINARY_WITH_WARNINGS"
+}

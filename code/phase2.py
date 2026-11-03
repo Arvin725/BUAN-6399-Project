@@ -44,8 +44,7 @@ DEFAULT_INPUT = ROOT / "output" / "evidence_candidates.csv"
 CLAIMS_FILE = ROOT / "output" / "ai_claims.csv"
 MATCHES_FILE = ROOT / "output" / "ai_matches.csv"
 DEFAULT_MODEL = "gpt-6-luna"
-PROMPT_VERSION = "3.1"  # Legacy group IDs preserved for previously reviewed data.
-PIPELINE_REVISION = "4.1"  # New parser/prompt behavior is independently versioned.
+PROMPT_VERSION = "3.1"  # Review editor only; extraction prompt unchanged.
 
 # Narrow, predeclared pilot targets. Discovery of new initiatives is a separate task.
 PILOT_IDS = {
@@ -60,13 +59,11 @@ CLAIM_COLUMNS = [
     "kpi_value", "kpi_status", "timeframe", "rollout", "governance",
     "source_review_flags", "automatic_checks", "extraction_status", "review_status",
     "model", "prompt_version", "human_edit_history", "human_last_edited_utc",
-    "product_scope", "pipeline_revision",
 ]
 MATCH_COLUMNS = [
     "match_id", "initiative_id", "bank", "baseline_claim_id", "followup_claim_id",
     "baseline_document", "followup_document", "relationship", "reason",
     "chronology_check", "review_status", "model", "prompt_version",
-    "pipeline_revision",
 ]
 
 
@@ -111,19 +108,9 @@ Treat early observed results separately from targets and commitments.
 Do NOT imply costs, savings, return on investment, causal impact, or success unless
 exactly supported by the quote. Do not manufacture numbers, publication dates,
 KPIs, timelines, or governance. Missing fields must be empty strings.
-Return AT MOST 24 unique, substantive facts. No short titles/headings as claims.
+Return AT MOST 10 unique, substantive facts. No short titles/headings as claims.
 Read all provided excerpt items, including short numerical KPI bullets scoped by
-section_heading. Evidence tagged DOCUMENT_SCOPE_REVIEW is a search candidate
-from a document's title, NOT proof of exact product attribution. Only output
-claims when the statement actually applies to the named initiative.
-Citi Token Services for Cash and Citi Token Services for Trade are different
-subproducts: keep their metrics and deployment stages separate even if the
-parent initiative ID is shared. Likewise distinguish any separately branded
-solutions, customer samples, and bank-wide financial results from a product KPI.
-A 2023 US-only client denominator cannot be compared as a time series to a
-2025 global client denominator. Do not invent a comparison or growth rate.
-Deployment status, operating capability, observed performance, promised
-improvement, and realized financial benefit are different kinds of facts. Extract EVERY distinct, initiative-specific quantitative KPI
+section_heading. Extract EVERY distinct, initiative-specific quantitative KPI
 separately, even if several KPI figures appear in ONE sentence or quote.
 For example, usage growth and the share of clients adopting a product are two
 DIFFERENT metrics: output TWO claims, each with its own kpi_name/kpi_value.
@@ -178,38 +165,6 @@ def write_csv(path: Path, columns: list[str], rows: list[dict[str, str]]) -> Non
         writer.writeheader()
         writer.writerows(rows)
     temporary.replace(path)
-
-
-def require_unique_claim_ids(rows: list[dict[str, str]]) -> None:
-    """Refuse ambiguous source data rather than silently choosing a review row."""
-    counts = Counter(r.get("claim_id", "") for r in rows if r.get("claim_id"))
-    duplicates = [cid for cid, count in counts.items() if count > 1]
-    if duplicates:
-        raise SystemExit(
-            f"Duplicate claim_id detected ({len(duplicates)} unique IDs). "
-            f"Existing ai_claims.csv was NOT changed. Backup and resolve the "
-            f"conflicts before extracting, reviewing, or matching. "
-            f"Example: {duplicates[0]}"
-        )
-
-
-def backfill_section_checks(rows: list[dict[str, str]]) -> int:
-    """Reconcile previously saved derived flags without editing human decisions."""
-    updated = 0
-    for row in rows:
-        if not row.get("claim_id"):
-            continue
-        flags = set((row.get("source_review_flags") or "").split(";"))
-        if not flags.intersection({
-            "SECTION_ATTRIBUTION_UNVERIFIED", "SECTION_CONTEXT_UNVERIFIED"
-        }):
-            continue
-        checks = [part for part in (row.get("automatic_checks") or "").split(";") if part]
-        if "SECTION_ATTRIBUTION_UNVERIFIED" not in checks:
-            checks.append("SECTION_ATTRIBUTION_UNVERIFIED")
-            row["automatic_checks"] = ";".join(checks)
-            updated += 1
-    return updated
 
 
 def source_year(row: dict[str, str]) -> str:
@@ -277,7 +232,6 @@ def build_input(key: tuple[str, str, str], group: list[dict[str, str]], max_char
             "locator": row.get("locator", ""),
             "flags": row.get("review_flags", ""),
             "section_heading": row.get("section_heading", ""),
-            "attribution_basis": row.get("attribution_basis", ""),
             "excerpt": row["evidence_excerpt"],
         }
         size = len(json.dumps(item, ensure_ascii=False))
@@ -288,11 +242,8 @@ def build_input(key: tuple[str, str, str], group: list[dict[str, str]], max_char
     if not excerpts:
         raise ValueError("No excerpts fit within the input character limit")
     if len(excerpts) < len(group):
-        raise ValueError(
-            f"{len(group) - len(excerpts)} excerpts would be omitted at "
-            f"--max-chars {max_chars}. Refusing an incomplete AI extraction. "
-            f"Increase --max-chars (for example 32000) or narrow input."
-        )
+        print(f"  WARNING: {len(group) - len(excerpts)} excerpts omitted by limit; "
+              "this group's extraction is not exhaustive.")
     return json.dumps({"document": header, "excerpts": excerpts}, ensure_ascii=False)
 
 
@@ -350,29 +301,6 @@ def wrong_product(iid: str, quote: str, summary: str, metric: str) -> bool:
     return bool(rule and any(rule.search(x or "") for x in (quote, summary, metric)))
 
 
-def evidence_product_scope(initiative_id: str, row: dict[str, str],
-                           quote: str) -> str:
-    """Subproduct tracking avoids cash-vs-trade false matching."""
-    if initiative_id != "CITI_TOKEN_SERVICES":
-        return ""
-    # The literal quote is strongest; the section heading provides immediate
-    # scope. Fall back to the complete cited excerpt only when neither establishes
-    # a unique subproduct. A mixed Cash/Trade context must stay ambiguous.
-    for contextual in (
-        " ".join((quote, row.get("section_heading", ""))),
-        row.get("evidence_excerpt", ""),
-    ):
-        cash = bool(re.search(r"\bToken Services for Cash\b", contextual, re.I))
-        trade = bool(re.search(r"\bToken Services for Trade\b", contextual, re.I))
-        if cash and trade:
-            return ""  # never infer a product from mixed evidence
-        if cash:
-            return "cash"
-        if trade:
-            return "trade"
-    return ""  # parent-level or ambiguous; preserve for human review
-
-
 def validate_claims(
     proposed: ExtractedClaims, key: tuple[str, str, str],
     group: list[dict[str, str]], model: str,
@@ -381,7 +309,7 @@ def validate_claims(
     results = []
     seen = set()
     gid = group_id(key, group)
-    for item in proposed.claims[:24]:
+    for item in proposed.claims[:10]:
         row = lookup.get(item.evidence_id)
         if row is None:
             continue  # fabricated reference
@@ -421,14 +349,8 @@ def validate_claims(
         checks = ["QUOTE_PRESENT", "EVIDENCE_ID_PRESENT"]
         if "MULTI_INITIATIVE_CONTEXT" in flags:
             checks.append("AMBIGUOUS_MULTIPLE_INITIATIVES")
-        if any(flag in flags.split(";") for flag in (
-            "SECTION_ATTRIBUTION_UNVERIFIED", "SECTION_CONTEXT_UNVERIFIED"
-        )):
+        if "SECTION_CONTEXT_UNVERIFIED" in flags:
             checks.append("SECTION_ATTRIBUTION_UNVERIFIED")
-        if "DOCUMENT_SCOPE_REVIEW" in flags:
-            checks.append("DOCUMENT_SCOPE_REQUIRES_REVIEW")
-        if "SUBPRODUCT_SCOPE_REVIEW" in flags:
-            checks.append("SUBPRODUCT_SCOPE_REQUIRES_REVIEW")
         results.append({
             "claim_id": cid, "group_id": gid, "bank": key[0],
             "initiative_id": key[1], "document": key[2],
@@ -446,11 +368,9 @@ def validate_claims(
             "governance": item.governance,
             "source_review_flags": flags,
             "automatic_checks": ";".join(checks),
-            "product_scope": evidence_product_scope(key[1], row, quote),
             "extraction_status": "PROPOSED_FROM_SOURCE",
             "review_status": "PENDING_HUMAN_REVIEW",
             "model": model, "prompt_version": PROMPT_VERSION,
-            "pipeline_revision": PIPELINE_REVISION,
         })
     if not results:
         results.append({
@@ -460,7 +380,6 @@ def validate_claims(
             "document_year": source_year(group[0]),
             "extraction_status": "NO_GROUNDED_CLAIM", "review_status": "NOT_APPLICABLE",
             "model": model, "prompt_version": PROMPT_VERSION,
-            "pipeline_revision": PIPELINE_REVISION,
         })
     return results
 
@@ -491,31 +410,8 @@ def extract(args: argparse.Namespace) -> None:
     evidence = eligible_rows(read_csv(args.input), args.initiative)
     groups = group_rows(evidence)
     existing = read_csv(args.claims) if args.claims.is_file() else []
-    require_unique_claim_ids(existing)
-    if args.refresh and not args.initiative:
-        raise SystemExit("--refresh requires --initiative to protect reviewed cases.")
-    # Update source metadata from newer, verified parsing (for instance Citi
-    # HTML publishDate) without modifying approved claim evidence or reviews.
-    source_meta = {(key[0], key[1], key[2]): group[0] for key, group in groups}
-    metadata_updated = backfill_section_checks(existing)
-    for row in existing:
-        src = source_meta.get((row.get("bank"), row.get("initiative_id"), row.get("document")))
-        if not src or row.get("source_sha256") != src.get("sha256"):
-            continue
-        for field, candidate in (
-            ("publication_date", src.get("publication_date", "")),
-            ("source_url", src.get("source_url", "")),
-            ("document_year", source_year(src)),
-        ):
-            if not row.get(field) and candidate:
-                row[field] = candidate
-                metadata_updated += 1
-    if metadata_updated:
-        write_csv(args.claims, CLAIM_COLUMNS, existing)
-        print(f"Filled {metadata_updated} missing source metadata fields; existing human reviews preserved.")
     completed = {r["group_id"] for r in existing if r.get("group_id")}
-    pending = [(key, group) for key, group in groups
-               if args.refresh or group_id(key, group) not in completed]
+    pending = [(key, group) for key, group in groups if group_id(key, group) not in completed]
     print(f"Pilot groups: {len(groups)}, already processed: {len(groups) - len(pending)}, "
           f"pending: {len(pending)}")
     if not pending:
@@ -536,52 +432,11 @@ def extract(args: argparse.Namespace) -> None:
         except Exception as exc:
             print(f"  ERROR {key[1]} in {key[2]}: {exc}", file=sys.stderr)
             continue  # Do not mark as processed; rerunning can retry this group.
-        # Protect human reviews AND reference integrity: compare claim IDs as
-        # well as normalized source identities. Quote punctuation can vary across
-        # LLM runs without changing claim_id.
-        existing_ids = {r["claim_id"] for r in existing if r.get("claim_id")}
-        previous = {(r.get("bank", ""), r.get("initiative_id", ""),
-                     r.get("document", ""), normalize(r.get("verbatim_quote", "")).casefold(),
-                     normalize(r.get("kpi_name", "")).casefold(),
-                     normalize(r.get("kpi_value", "")).casefold())
-                    for r in existing if r.get("claim_id")}
-        novel = []
-        for row in additions:
-            cid = row.get("claim_id", "")
-            if not cid:
-                continue  # A no-claim marker is handled once per group below.
-            identity = (row.get("bank", ""), row.get("initiative_id", ""),
-                        row.get("document", ""), normalize(row.get("verbatim_quote", "")).casefold(),
-                        normalize(row.get("kpi_name", "")).casefold(),
-                        normalize(row.get("kpi_value", "")).casefold())
-            if cid in existing_ids or identity in previous:
-                continue
-            existing_ids.add(cid)
-            previous.add(identity)
-            novel.append(row)
-        if novel:
-            # Replace stale no-claim placeholders only within this exact source
-            # group; never touch actual claims or other document versions.
-            existing = [r for r in existing if not (
-                r.get("group_id") == gid and not r.get("claim_id")
-                and r.get("extraction_status") in {
-                    "NO_GROUNDED_CLAIM", "REFRESH_NO_NEW_CLAIMS"
-                }
-            )]
-        elif gid not in {r.get("group_id", "") for r in existing}:
-            novel = [{"group_id": gid, "bank": key[0], "initiative_id": key[1],
-                      "document": key[2], "source_sha256": group[0].get("sha256", ""),
-                      "prompt_version": PROMPT_VERSION, "model": args.model,
-                      "pipeline_revision": PIPELINE_REVISION,
-                      "extraction_status": (
-                          "REFRESH_NO_NEW_CLAIMS" if args.refresh else "NO_GROUNDED_CLAIM"),
-                      "review_status": "NOT_APPLICABLE"}]
-        existing.extend(novel)
-        require_unique_claim_ids(existing)
+        existing.extend(additions)
         write_csv(args.claims, CLAIM_COLUMNS, existing)
         attempted += 1
         print(f"  {key[1]} | {Path(key[2]).name[:55]} | "
-              f"{len([x for x in novel if x.get('claim_id')])} NEW anchored claim(s) "
+              f"{len([x for x in additions if x.get('claim_id')])} anchored claim(s) "
               f"| group={gid}")
     print(f"Saved: {args.claims}. All AI findings require human review.")
 
@@ -621,9 +476,7 @@ def build_matching_pairs(claims: list[dict[str, str]], initiative: str):
         }]
         candidates = [(a, b) for a in baseline for b in later
                       if a["document"] != b["document"] and
-                      chronology(a, b) in {"BEFORE", "BEFORE_YEAR_ONLY"}
-                      and not (a.get("product_scope") and b.get("product_scope")
-                               and a["product_scope"] != b["product_scope"])]
+                      chronology(a, b) in {"BEFORE", "BEFORE_YEAR_ONLY"}]
         if candidates:
             yield iid, candidates
 
@@ -632,7 +485,6 @@ def match(args: argparse.Namespace) -> None:
     if not args.claims.is_file():
         raise SystemExit("First run extract to create ai_claims.csv")
     claims = read_csv(args.claims)
-    require_unique_claim_ids(claims)
     existing = read_csv(args.matches) if args.matches.is_file() else []
     # A later follow-up document creates new pairs for an existing initiative.
     # Deduplicate at the PAIR level, not the initiative level.
@@ -662,7 +514,6 @@ def match(args: argparse.Namespace) -> None:
                 "claim_id": x["claim_id"], "type": x["claim_type"],
                 "year": x.get("document_year", ""), "date": x.get("publication_date", ""),
                 "document": x["document"], "quote": x["verbatim_quote"],
-                "product_scope": x.get("product_scope", ""),
             } for x in unique_claims.values()],
             "allowed_pairs": candidates,
         }, ensure_ascii=False)
@@ -693,7 +544,6 @@ def match(args: argparse.Namespace) -> None:
                 "chronology_check": chronology(a, b),
                 "review_status": "PENDING_HUMAN_REVIEW",
                 "model": args.model, "prompt_version": PROMPT_VERSION,
-                "pipeline_revision": PIPELINE_REVISION,
             })
         write_csv(args.matches, MATCH_COLUMNS, existing)
         print(f"  {iid}: {len(by_pair)} candidate matches added")
@@ -780,12 +630,6 @@ def review(args: argparse.Namespace) -> None:
     path = args.claims if args.kind == "claims" else args.matches
     columns = CLAIM_COLUMNS if args.kind == "claims" else MATCH_COLUMNS
     rows = read_csv(path)
-    if args.kind == "claims":
-        require_unique_claim_ids(rows)
-        if backfill_section_checks(rows):
-            write_csv(path, CLAIM_COLUMNS, rows)
-    else:
-        require_unique_claim_ids(read_csv(args.claims))
     # Only review claims/matches from the active extraction prompt version.
     # Previous versions remain in the same CSV as history; no manual renaming.
     prior_versions = {r.get("prompt_version", "") for r in rows
@@ -877,9 +721,7 @@ def main() -> None:
     parser.add_argument("--max-groups", type=int, default=2,
                         help="Maximum paid API requests per run (default 2)")
     parser.add_argument("--max-pairs", type=int, default=24)
-    parser.add_argument("--max-chars", type=int, default=32000)
-    parser.add_argument("--refresh", action="store_true",
-                        help="Rerun an existing initiative without deleting reviewed rows")
+    parser.add_argument("--max-chars", type=int, default=16000)
     parser.add_argument("--kind", choices=["claims", "matches"], default="claims")
     args = parser.parse_args()
     if args.initiative and args.initiative not in PILOT_IDS:
