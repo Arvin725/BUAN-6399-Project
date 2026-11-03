@@ -9,4 +9,5 @@ dependencies = [
     "pydantic>=2.14.2",
     "pymupdf>=2.0",
     "python-dotenv>=1.2.4",
+    "streamlit>=1.66.1",
 ]
