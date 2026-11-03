@@ -18,7 +18,7 @@ from email.parser import BytesParser
 from pathlib import Path
 from typing import Callable
 
-import fitz
+import pymupdf as fitz
 from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 
@@ -58,11 +58,35 @@ def file_fingerprint(files: list[tuple[str, bytes]]) -> str:
     return digest.hexdigest()
 
 
-def _html_text(raw: bytes) -> str:
+def _html_text(raw: bytes, *, clean_accessibility: bool = False) -> str:
+    """Versioned behavior: legacy default preserves previously hashed evidence.
+
+    New Research Pipeline opts into numeric accessibility duplicate removal. Other
+    consumers, including older benchmark provenance checks, retain the old text.
+    """
     soup = BeautifulSoup(raw, 'html.parser')
     for node in list(soup(['script', 'style', 'noscript', 'svg', 'template',
                            'nav', 'footer', 'header', 'aside', 'form'])):
         node.decompose()
+    # Some bank press releases ship the spoken equivalent of a displayed number
+    # immediately before its visual representation. Both must not be extracted:
+    # e.g. <span class="sr-only">announcement seventy percent</span>
+    #      <span aria-hidden="true">70%</span>.
+    # Remove ONLY the numeric spoken duplicate, never generic accessible text.
+    if clean_accessibility:
+        for node in list(soup.find_all(class_=lambda value: value and any(
+                cls in {'sr-only', 'visually-hidden'} for cls in str(value).split()))):
+            following = node.find_next_sibling()
+            if following is None or str(following.get('aria-hidden', '')).lower() != 'true':
+                continue
+            spoken = node.get_text(' ', strip=True)
+            visible = following.get_text(' ', strip=True)
+            if (re.search(r'\d', visible) and re.search(
+                    r'\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|'
+                    r'twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|'
+                    r'hundred|thousand|million|percent|hours?|days?|weeks?)\b|\d',
+                    spoken, re.I)):
+                node.decompose()
     body = next((node for node in (soup.find('article'), soup.find('main'), soup.body, soup)
                  if node is not None and _squash(node.get_text(' ', strip=True))), soup)
     # Preserve headings and table rows, not merely keyword-matching paragraphs.
@@ -102,7 +126,8 @@ def _mhtml_main_html(raw: bytes) -> bytes:
     return max(options, key=lambda pair: pair[0])[1]
 
 
-def _to_sections(filename: str, raw: bytes, doc_index: int) -> tuple[list[Section], int]:
+def _to_sections(filename: str, raw: bytes, doc_index: int, *,
+                 clean_accessibility: bool = False) -> tuple[list[Section], int]:
     suffix = Path(filename).suffix.casefold()
     if suffix not in SUPPORTED:
         raise DocumentAIError(f'{filename}：不支援的格式。請上傳 PDF、HTML、MHTML 或 TXT。')
@@ -138,7 +163,7 @@ def _to_sections(filename: str, raw: bytes, doc_index: int) -> tuple[list[Sectio
         except UnicodeDecodeError:
             text = raw.decode('utf-8', errors='replace')
     else:
-        text = _html_text(raw)
+        text = _html_text(raw, clean_accessibility=clean_accessibility)
     text = text.strip()
     if not text:
         raise DocumentAIError(f'{filename}：找不到可分析的文字內容。')
