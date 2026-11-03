@@ -8,6 +8,7 @@ Usage from BUAN6399_Project root:
     uv run python code/phase2.py match --initiative BAC_CASHPRO_CHAT
     uv run python code/phase2.py review --kind claims
     uv run python code/phase2.py review --kind matches
+    # Review claims also supports [e] to edit fields without another API call.
 
 To call OpenAI, place OPENAI_API_KEY in the project-root .env file (or set it
 as a system environment variable). The .env file is loaded automatically;
@@ -25,6 +26,7 @@ import os
 import re
 import sys
 import unicodedata
+from datetime import datetime, timezone
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -42,7 +44,7 @@ DEFAULT_INPUT = ROOT / "output" / "evidence_candidates.csv"
 CLAIMS_FILE = ROOT / "output" / "ai_claims.csv"
 MATCHES_FILE = ROOT / "output" / "ai_matches.csv"
 DEFAULT_MODEL = "gpt-6-luna"
-PROMPT_VERSION = "3.1"  # Review-only maintenance; extraction prompt unchanged.
+PROMPT_VERSION = "3.1"  # Review editor only; extraction prompt unchanged.
 
 # Narrow, predeclared pilot targets. Discovery of new initiatives is a separate task.
 PILOT_IDS = {
@@ -56,7 +58,7 @@ CLAIM_COLUMNS = [
     "page", "claim_type", "summary", "verbatim_quote", "goal", "kpi_name",
     "kpi_value", "kpi_status", "timeframe", "rollout", "governance",
     "source_review_flags", "automatic_checks", "extraction_status", "review_status",
-    "model", "prompt_version",
+    "model", "prompt_version", "human_edit_history", "human_last_edited_utc",
 ]
 MATCH_COLUMNS = [
     "match_id", "initiative_id", "bank", "baseline_claim_id", "followup_claim_id",
@@ -548,6 +550,82 @@ def match(args: argparse.Namespace) -> None:
     print(f"Saved: {args.matches}. Matching does not establish success or causality.")
 
 
+EDITABLE_CLAIM_FIELDS = (
+    "claim_type", "summary", "goal", "kpi_name", "kpi_value",
+    "kpi_status", "timeframe", "rollout", "governance",
+)
+CLAIM_TYPE_OPTIONS = {
+    "commitment", "deployment", "adoption", "operational_impact",
+    "financial_impact", "other",
+}
+KPI_STATUS_OPTIONS = {"target", "observed", "not_applicable"}
+
+
+def edit_claim(row: dict[str, str], rows: list[dict[str, str]],
+               path: Path) -> None:
+    """Edit a pending AI claim in place, preserving immutable source evidence and an audit trail."""
+    print("\nEditable fields: " + ", ".join(EDITABLE_CLAIM_FIELDS))
+    print("Type a field name to edit; 'done' returns to approval. Source fields are immutable.")
+    while True:
+        field = input("Field [done]: ").strip()
+        if field.lower() in {"done", "d", ""}:
+            return
+        if field not in EDITABLE_CLAIM_FIELDS:
+            print("Invalid field. Available: " + ", ".join(EDITABLE_CLAIM_FIELDS))
+            continue
+        before = row.get(field, "")
+        print(f"Current {field}: {before or '[empty]'}")
+        if field == "claim_type":
+            print("Allowed: " + ", ".join(sorted(CLAIM_TYPE_OPTIONS)))
+        elif field == "kpi_status":
+            print("Allowed: " + ", ".join(sorted(KPI_STATUS_OPTIONS)))
+        value = input("New value [type - to clear, blank to cancel]: ").strip()
+        if not value:
+            continue
+        if value == "-":
+            value = ""
+        if field == "claim_type" and value not in CLAIM_TYPE_OPTIONS:
+            print("Invalid claim_type. Change not saved.")
+            continue
+        if field == "kpi_status" and value not in KPI_STATUS_OPTIONS:
+            print("Invalid kpi_status. Change not saved.")
+            continue
+        if field in {"summary", "claim_type", "kpi_status"} and not value:
+            print("This field cannot be empty. Change not saved.")
+            continue
+        if field == "kpi_value":
+            # Numeric values cannot be introduced without literal support in the original quote.
+            tokens = re.findall(r"\d+(?:[.,]\d+)*", value)
+            quote = normalize(row.get("verbatim_quote", ""))
+            if any(token not in quote for token in tokens):
+                print("New numeric KPI is not present in the source quote. Change not saved.")
+                continue
+        if value == before:
+            print("No change.")
+            continue
+        print(f"Proposed {field}: {value or '[empty]'}")
+        decision = input("Save this change? [y/N]: ").strip().lower()
+        if decision != "y":
+            print("Change discarded.")
+            continue
+        timestamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        try:
+            history = json.loads(row.get("human_edit_history", "") or "[]")
+            if not isinstance(history, list):
+                raise ValueError("Expected edit list")
+        except (ValueError, TypeError):
+            print("Existing human edit history is malformed. Refusing to overwrite audit trail.")
+            return
+        history.append({"timestamp_utc": timestamp, "field": field,
+                        "old_value": before, "new_value": value})
+        # Write the entire row atomically, preserving claim_id and immutable citations.
+        row[field] = value
+        row["human_edit_history"] = json.dumps(history, ensure_ascii=False)
+        row["human_last_edited_utc"] = timestamp
+        write_csv(path, CLAIM_COLUMNS, rows)
+        print(f"Saved {field}. Claim ID and source quote remain unchanged.")
+
+
 def review(args: argparse.Namespace) -> None:
     path = args.claims if args.kind == "claims" else args.matches
     columns = CLAIM_COLUMNS if args.kind == "claims" else MATCH_COLUMNS
@@ -587,13 +665,24 @@ def review(args: argparse.Namespace) -> None:
             print(f"relationship: {row['relationship']}")
             print(f"reason: {row['reason']}")
             print(f"chronology: {row['chronology_check']}")
-        answer = input("Approve [a], reject [r], skip [s], quit [q]: ").strip().lower()
+        while True:
+            prompt = ("Approve [a], reject [r], edit [e], skip [s], quit [q]: "
+                      if args.kind == "claims" else
+                      "Approve [a], reject [r], skip [s], quit [q]: ")
+            answer = input(prompt).strip().lower()
+            if answer == "e" and args.kind == "claims":
+                edit_claim(row, rows, path)
+                print("Updated claim_type: " + row.get("claim_type", ""))
+                print("Updated summary: " + row.get("summary", ""))
+                continue
+            if answer in {"a", "r", "s", "q"}:
+                break
+            print("Enter one of the displayed choices.")
         if answer == "q":
             break
-        if answer not in {"a", "r"}:
-            continue
-        row["review_status"] = "APPROVED" if answer == "a" else "REJECTED"
-        write_csv(path, columns, rows)
+        if answer in {"a", "r"}:
+            row["review_status"] = "APPROVED" if answer == "a" else "REJECTED"
+            write_csv(path, columns, rows)
     print(f"Review decisions saved to: {path}")
 
 
