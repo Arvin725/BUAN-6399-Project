@@ -114,6 +114,27 @@ class CrossDocumentTests(unittest.TestCase):
         self.assertEqual(len(candidates), 1)
         self.assertIn('2022-10-24', candidates[0]['earlier_date'])
 
+    def test_company_legal_suffix_variant_matches_with_same_product(self):
+        import json
+        from app_service import connect
+        older = self.run_job([('2022_fargo.txt', EARLIER)])
+        later = self.run_job([('2025_annual.txt', LATER)])
+        with connect(self.db) as con:
+            row = con.execute('SELECT batch_json FROM app_batches WHERE job_id=?', (older,)).fetchone()
+            payload = json.loads(row['batch_json'])
+            payload['initiatives'][0]['bank_name'] = 'Wells Fargo & Company'
+            con.execute('UPDATE app_batches SET batch_json=? WHERE job_id=?',
+                        (json.dumps(payload), older))
+        matches = historical_candidates(later, self.db)
+        self.assertEqual(len(matches), 1)
+        self.assertEqual(matches[0]['earlier_job'], older)
+
+    def test_do_not_equate_related_but_distinct_bank_brands(self):
+        from app_service import _bank_identity
+        self.assertEqual(_bank_identity('Wells Fargo & Company'), _bank_identity('Wells Fargo'))
+        self.assertNotEqual(_bank_identity('Wells Fargo Advisors'), _bank_identity('Wells Fargo'))
+        self.assertNotEqual(_bank_identity('Wells Fargo Bank'), _bank_identity('Wells Fargo'))
+
     def test_same_bank_does_not_mean_same_initiative(self):
         unrelated = LATER.replace(b'Fargo AI Virtual Assistant', b'Atlas AI Assistant').replace(
             b'Our virtual assistant Fargo,', b'Our virtual assistant Atlas,')

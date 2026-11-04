@@ -1,0 +1,185 @@
+{
+  "protocol_version": "2.1",
+  "dataset_name": "BankAI source-checked pilot v0.1",
+  "dataset_status": "SOURCE_CHECKED_PILOT_NOT_GOLD",
+  "exhaustive_annotation": false,
+  "notes": "Passages independently checked in original disclosures, but not exhaustive, not double-coded or adjudicated. Never report overall Precision, Recall or F1 from these cases.",
+  "documents": [
+    {
+      "sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "relative_path": "Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+      "coverage": "SELECTED_PASSAGES_ONLY"
+    },
+    {
+      "sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "relative_path": "Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+      "coverage": "SELECTED_PASSAGES_ONLY"
+    },
+    {
+      "sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "relative_path": "Bank_of_America/BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients _ Newsroom _ Bank of America.mhtml",
+      "coverage": "SELECTED_PASSAGES_ONLY"
+    },
+    {
+      "sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+      "relative_path": "Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+      "coverage": "SELECTED_PASSAGES_ONLY"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "WF22_LAUNCH",
+      "document_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "page": 1,
+      "quote_anchor": "Fargo, a new virtual assistant set to roll out to customers in the coming months",
+      "decision": "REQUIRED",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "rationale": "Forward-looking planned Fargo launch; not completed deployment at the date of announcement.",
+      "initiative": "Fargo",
+      "accepted_types": [
+        "COMMITMENT"
+      ]
+    },
+    {
+      "case_id": "WF22_ACCOUNT",
+      "document_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "page": 1,
+      "quote_anchor": "At launch, Fargo will provide customers with a simple, intuitive means of servicing their accounts.",
+      "decision": "REQUIRED",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "rationale": "Planned capability for Fargo; must not infer on-time delivery from aggregate usage.",
+      "initiative": "Fargo",
+      "accepted_types": [
+        "COMMITMENT"
+      ]
+    },
+    {
+      "case_id": "WF22_HANDOFF",
+      "document_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "page": 1,
+      "quote_anchor": "If Fargo cannot address an inquiry, it will seamlessly connect customers to a live agent.",
+      "decision": "REQUIRED",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "rationale": "Planned live-agent handoff is separate from product-level launch and general usage.",
+      "initiative": "Fargo",
+      "accepted_types": [
+        "COMMITMENT"
+      ]
+    },
+    {
+      "case_id": "WF22_SPANISH",
+      "document_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "page": 1,
+      "quote_anchor": "Next year, Fargo will offer Spanish language capabilities.",
+      "decision": "REQUIRED",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "rationale": "Specific planned language feature; later overall usage is not delivery evidence for this feature.",
+      "initiative": "Fargo",
+      "accepted_types": [
+        "COMMITMENT"
+      ]
+    },
+    {
+      "case_id": "WF25_USAGE",
+      "document_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "page": 8,
+      "quote_anchor": "our virtual assistant Fargo, which handled nearly 600 million autonomous customer interactions in 2025",
+      "decision": "REQUIRED",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "rationale": "Observed Fargo interactions in 2025; product-specific usage, NOT ROI or proof of individual promised features.",
+      "initiative": "Fargo",
+      "accepted_types": [
+        "ADOPTION",
+        "OPERATIONAL_OUTCOME"
+      ],
+      "required_metric_token": "600"
+    },
+    {
+      "case_id": "WF25_ZELLE_NOT_FARGO",
+      "document_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "page": 8,
+      "quote_anchor": "We continue to have success in building Zelle payment volumes, with volume from our customers exceeding $336 billion",
+      "decision": "FORBIDDEN_ATTRIBUTION",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "rationale": "Zelle transaction volume is not the Fargo virtual-assistant metric.",
+      "forbidden_initiative": "Fargo"
+    },
+    {
+      "case_id": "BOFA25_CHAT_21",
+      "document_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "page": 1,
+      "quote_anchor": "Client use of CashPro Chat has increased 21% year-over-year",
+      "decision": "REQUIRED",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "rationale": "CashPro Chat use, not CashPro Search; percent is YoY.",
+      "initiative": "CashPro Chat",
+      "accepted_types": [
+        "ADOPTION",
+        "OPERATIONAL_OUTCOME"
+      ],
+      "required_metric_token": "21"
+    },
+    {
+      "case_id": "BOFA25_CHAT_70",
+      "document_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "page": 1,
+      "quote_anchor": "nearly 70% of corporate clients using this tool to access account information",
+      "decision": "REQUIRED",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "rationale": "Adoption among corporate clients, not all bank customers.",
+      "initiative": "CashPro Chat",
+      "accepted_types": [
+        "ADOPTION"
+      ],
+      "required_metric_token": "70"
+    },
+    {
+      "case_id": "BOFA25_CREDIT_FEATURE",
+      "document_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "page": 1,
+      "quote_anchor": "Upcoming enhancements include support for credit inquiries through CashPro Chat",
+      "decision": "REQUIRED",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "rationale": "Future credit inquiry feature; not a completed capability.",
+      "initiative": "CashPro Chat",
+      "accepted_types": [
+        "COMMITMENT"
+      ]
+    },
+    {
+      "case_id": "BOFA25_SEARCH_NOT_CHAT",
+      "document_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "page": 1,
+      "quote_anchor": "CashPro Search, launched in February 2023 , has surpassed 18 million searches",
+      "decision": "FORBIDDEN_ATTRIBUTION",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "rationale": "CashPro Search is distinct from CashPro Chat despite shared platform prefix.",
+      "forbidden_initiative": "CashPro Chat"
+    },
+    {
+      "case_id": "BOFA23_CHAT_41",
+      "document_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+      "page": 1,
+      "quote_anchor": "chat volume increased by 41% compared to the 2023 weekly average",
+      "decision": "REQUIRED",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "rationale": "2023 Chat usage change relative to a weekly baseline, not directly comparable to 2025 YoY 21%.",
+      "initiative": "CashPro Chat",
+      "accepted_types": [
+        "ADOPTION",
+        "OPERATIONAL_OUTCOME"
+      ],
+      "required_metric_token": "41"
+    },
+    {
+      "case_id": "BOFA23_PLATFORM_NOT_CHAT",
+      "document_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+      "page": 1,
+      "quote_anchor": "CashPro is used by more than 40,000 corporate and commercial clients",
+      "decision": "FORBIDDEN_ATTRIBUTION",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "rationale": "CashPro platform adoption cannot be assigned to CashPro Chat.",
+      "forbidden_initiative": "CashPro Chat"
+    }
+  ]
+}

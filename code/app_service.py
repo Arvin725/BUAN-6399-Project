@@ -27,9 +27,12 @@ from typing import Any, Callable
 
 from research_pipeline import (
     ALLOWED_EXT, DEFAULT_MODEL, MAX_FILES, OpenAIExtractor,
-    ResearchError, build_batch, entity_key, prepare, publication_date as source_publication_date,
+    ResearchError, build_batch, entity_key, group_sections, prepare, publication_date as source_publication_date,
 )
 from research_schema import ResearchBatch, audit_batch
+from research_quality import screen_extraction_gaps
+from research_semantics import evaluate_relation, short_comparison_label
+from commitment_presenter import feature_title
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DB = ROOT / "output" / "research.sqlite3"
@@ -82,6 +85,46 @@ CREATE TABLE IF NOT EXISTS app_reviews (
   FOREIGN KEY(job_id) REFERENCES app_jobs(job_id)
 );
 CREATE INDEX IF NOT EXISTS app_reviews_target ON app_reviews(job_id, target_type, target_id, reviewed_at);
+CREATE TABLE IF NOT EXISTS app_repair_jobs (
+  repair_id TEXT PRIMARY KEY,
+  job_id TEXT NOT NULL,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL,
+  status TEXT NOT NULL,
+  sections_json TEXT NOT NULL,
+  model TEXT NOT NULL,
+  base_revision INTEGER NOT NULL,
+  max_calls INTEGER NOT NULL,
+  api_attempts INTEGER NOT NULL DEFAULT 0,
+  completed_sections INTEGER NOT NULL DEFAULT 0,
+  new_evidence INTEGER NOT NULL DEFAULT 0,
+  revision INTEGER,
+  error_message TEXT,
+  FOREIGN KEY(job_id) REFERENCES app_jobs(job_id)
+);
+CREATE INDEX IF NOT EXISTS app_repair_jobs_created ON app_repair_jobs(job_id, created_at DESC);
+CREATE UNIQUE INDEX IF NOT EXISTS app_repair_one_active ON app_repair_jobs(job_id)
+  WHERE status IN ('QUEUED', 'RUNNING');
+CREATE TABLE IF NOT EXISTS app_repair_chunks (
+  repair_id TEXT NOT NULL,
+  section_id TEXT NOT NULL,
+  input_sha256 TEXT NOT NULL,
+  response_json TEXT NOT NULL,
+  PRIMARY KEY(repair_id, section_id),
+  FOREIGN KEY(repair_id) REFERENCES app_repair_jobs(repair_id)
+);
+CREATE TABLE IF NOT EXISTS app_batch_revisions (
+  job_id TEXT NOT NULL,
+  revision INTEGER NOT NULL,
+  repair_id TEXT NOT NULL UNIQUE,
+  batch_json TEXT NOT NULL,
+  audit_json TEXT NOT NULL,
+  diagnostics_json TEXT NOT NULL,
+  replies_json TEXT NOT NULL,
+  created_at TEXT NOT NULL,
+  PRIMARY KEY(job_id, revision),
+  FOREIGN KEY(job_id) REFERENCES app_jobs(job_id)
+);
 """
 
 
@@ -396,16 +439,379 @@ def start_worker(job_id: str, db: Path = DEFAULT_DB) -> int:
 def result(job_id: str, db: Path = DEFAULT_DB) -> tuple[ResearchBatch, dict[str, Any], dict[str, Any]]:
     initialize(db)
     with connect(db) as con:
-        row = con.execute("SELECT batch_json,audit_json,diagnostics_json FROM app_batches WHERE job_id=?",
-                          (job_id,)).fetchone()
+        row = con.execute(
+            "SELECT batch_json,audit_json,diagnostics_json,revision "
+            "FROM app_batch_revisions WHERE job_id=? ORDER BY revision DESC LIMIT 1", (job_id,)
+        ).fetchone()
+        if row is None:
+            row = con.execute("SELECT batch_json,audit_json,diagnostics_json,0 AS revision "
+                              "FROM app_batches WHERE job_id=?", (job_id,)).fetchone()
     if not row:
         raise AppError("No completed research batch for this job")
     batch = ResearchBatch.model_validate_json(row["batch_json"])
-    # Recalculate audit; never trust a JSON flag over current schema validation.
+    # Recalculate audit; never trust a stored JSON flag over current schema validation.
     audit = audit_batch(batch).model_dump(mode="json")
     diagnostics = json.loads(row["diagnostics_json"])
+    diagnostics["research_revision"] = row["revision"]
     return batch, audit, diagnostics
 
+
+
+# Targeted recall repair is opt-in. Never modify the original app_batches row or
+# any app_chunks response: both remain audit evidence of the first paid analysis.
+REPAIR_LIMIT = 5
+REPAIR_ACTIVE = frozenset({"QUEUED", "RUNNING"})
+
+
+def _load_original_inputs(job_id: str, db: Path):
+    job = job_info(job_id, db)
+    if job["status"] not in {"PRELIMINARY", "BLOCKED"}:
+        raise AppError("Original document analysis has not finished")
+    files = []
+    for item in job["files"]:
+        path = Path(item["path"])
+        if not path.is_file():
+            raise AppError(f"Original uploaded document missing: {item['name']}")
+        data = path.read_bytes()
+        if hashlib.sha256(data).hexdigest() != item["sha256"]:
+            raise AppError("Original document hash changed. Refusing to repair")
+        files.append((item["name"], data))
+    prepared = prepare(files)
+    # The installed parser might have improved publication-date detection since
+    # the original paid run. Preserve its saved metadata for checkpoint hashes;
+    # do NOT manufacture a different historical model input or new date.
+    with connect(db) as con:
+        original = con.execute("SELECT batch_json FROM app_batches WHERE job_id=?", (job_id,)).fetchone()
+    if original is None:
+        raise AppError("Original research snapshot missing")
+    saved = ResearchBatch.model_validate_json(original["batch_json"])
+    prepared_ids = [(s.section_id, s.document_id, s.source_locator, s.text)
+                    for s in prepared.sections]
+    saved_ids = [(s.section_id, s.document_id, s.source_locator, s.text)
+                 for s in saved.source_sections]
+    if prepared_ids != saved_ids:
+        raise AppError("Source parsing changed since original analysis; refusing unsafe repair")
+    prepared.documents = saved.documents
+    prepared.sections = saved.source_sections
+    prepared.call_groups = group_sections(prepared.sections)
+    with connect(db) as con:
+        rows = con.execute("SELECT chunk_number, input_sha256, response_json FROM app_chunks "
+                           "WHERE job_id=?", (job_id,)).fetchall()
+    cached = {row["chunk_number"]: row for row in rows}
+    if len(cached) != len(prepared.call_groups):
+        raise AppError("Missing original chunk checkpoints; cannot safely merge a repair")
+    replies = []
+    for idx, group in enumerate(prepared.call_groups, 1):
+        payload = _payload(group, prepared, idx)
+        signature = hashlib.sha256(json.dumps(payload, ensure_ascii=False, sort_keys=True)
+                                   .encode("utf-8")).hexdigest()
+        if idx not in cached or cached[idx]["input_sha256"] != signature:
+            raise AppError("Original chunk layout changed; unsafe to merge with cached analysis")
+        replies.append(json.loads(cached[idx]["response_json"]))
+    return job, prepared, replies
+
+
+def repair_candidates(job_id: str, db: Path = DEFAULT_DB) -> list[dict[str, Any]]:
+    batch, _, _ = result(job_id, db)
+    return screen_extraction_gaps(batch)["potential_gaps"]
+
+
+def _revision_number(job_id: str, db: Path) -> int:
+    with connect(db) as con:
+        return int(con.execute(
+            "SELECT COALESCE(MAX(revision),0) FROM app_batch_revisions WHERE job_id=?",
+            (job_id,),
+        ).fetchone()[0])
+
+
+def submit_repair(job_id: str, section_ids: list[str], *, db: Path = DEFAULT_DB) -> str:
+    """Authorize precisely one LLM attempt per selected source section.
+
+    Candidates are generated from saved source text, never arbitrary user input.
+    Worker is launched separately and only after an explicit UI confirmation.
+    """
+    if not section_ids or len(section_ids) > REPAIR_LIMIT or len(section_ids) != len(set(section_ids)):
+        raise AppError(f"Select 1–{REPAIR_LIMIT} distinct candidate sections")
+    initialize(db)
+    # Validate hashes and checkpoint compatibility BEFORE any API authorization.
+    job, prepared, _ = _load_original_inputs(job_id, db)
+    allowed = {x["section_id"] for x in repair_candidates(job_id, db)}
+    if not set(section_ids).issubset(allowed):
+        raise AppError("Selected sections are no longer flagged; refresh the research view")
+    if not set(section_ids).issubset({s.section_id for s in prepared.sections}):
+        raise AppError("Selected source sections were not found in the immutable input")
+    now, repair_id = utc_now(), "repair_" + uuid.uuid4().hex[:22]
+    with connect(db) as con:
+        active = con.execute("SELECT repair_id FROM app_repair_jobs WHERE job_id=? "
+                             "AND status IN ('QUEUED','RUNNING') LIMIT 1", (job_id,)).fetchone()
+        if active:
+            raise AppError("A targeted repair is already queued or running for this analysis")
+        base_revision = int(con.execute(
+            "SELECT COALESCE(MAX(revision),0) FROM app_batch_revisions WHERE job_id=?",
+            (job_id,),
+        ).fetchone()[0])
+        con.execute(
+            "INSERT INTO app_repair_jobs (repair_id,job_id,created_at,updated_at,status,sections_json,"
+            "model,base_revision,max_calls) VALUES (?,?,?,?,?,?,?,?,?)",
+            (repair_id, job_id, now, now, "QUEUED", json.dumps(section_ids, ensure_ascii=False),
+             job["model"], base_revision, len(section_ids)),
+        )
+    return repair_id
+
+
+def repair_info(repair_id: str, db: Path = DEFAULT_DB) -> dict[str, Any]:
+    initialize(db)
+    with connect(db) as con:
+        row = con.execute("SELECT * FROM app_repair_jobs WHERE repair_id=?", (repair_id,)).fetchone()
+    if not row:
+        raise AppError("Targeted repair not found")
+    info = dict(row)
+    info["section_ids"] = json.loads(info.pop("sections_json"))
+    with connect(db) as con:
+        info["cached_sections"] = int(con.execute(
+            "SELECT COUNT(*) FROM app_repair_chunks WHERE repair_id=?", (repair_id,)
+        ).fetchone()[0])
+    return info
+
+
+def list_repairs(job_id: str, db: Path = DEFAULT_DB) -> list[dict[str, Any]]:
+    initialize(db)
+    with connect(db) as con:
+        rows = con.execute("SELECT repair_id FROM app_repair_jobs WHERE job_id=? "
+                           "ORDER BY created_at DESC,rowid DESC", (job_id,)).fetchall()
+    return [repair_info(row["repair_id"], db) for row in rows]
+
+
+def _repair_state(db: Path, repair_id: str, status: str, **updates: Any) -> None:
+    if set(updates) - {"completed_sections", "new_evidence", "revision", "error_message"}:
+        raise AppError("Invalid repair state field")
+    values = {"status": status, "updated_at": utc_now(), **updates}
+    with connect(db) as con:
+        con.execute("UPDATE app_repair_jobs SET " + ",".join(f"{key}=?" for key in values)
+                    + " WHERE repair_id=?", (*values.values(), repair_id))
+
+
+def process_repair(repair_id: str, *, db: Path = DEFAULT_DB,
+                   extractor_factory: Callable[[str], Any] | None = None) -> dict[str, Any]:
+    """Merge only independently validated new facts into a new immutable revision.
+
+    A failed repair retains its checkpoint and original research. One authorized
+    API attempt per section, including failures. No silent model retries.
+    """
+    initialize(db)
+    with connect(db) as con:
+        claimed = con.execute(
+            "UPDATE app_repair_jobs SET status='RUNNING',updated_at=?,error_message=NULL "
+            "WHERE repair_id=? AND status IN ('QUEUED','FAILED')", (utc_now(), repair_id),
+        ).rowcount
+    if not claimed:
+        raise AppError("Repair already running or finished")
+    try:
+        request = repair_info(repair_id, db)
+        job_id = request["job_id"]
+        if _revision_number(job_id, db) != request["base_revision"]:
+            raise AppError("Research changed after repair was scheduled; cancel and review again")
+        job, prepared, replies = _load_original_inputs(job_id, db)
+        batch_before, _, _ = result(job_id, db)
+        by_section = {s.section_id: s for s in prepared.sections}
+        section_to_chunk = {s.section_id: ix for ix, group in enumerate(prepared.call_groups)
+                            for s in group}
+        doc_dates = {d.document_id: d.publication_date.isoformat() if d.publication_date else None
+                     for d in prepared.documents}
+        selected = request["section_ids"]
+        with connect(db) as con:
+            rows = con.execute("SELECT section_id,input_sha256,response_json FROM app_repair_chunks "
+                               "WHERE repair_id=?", (repair_id,)).fetchall()
+        cache = {x["section_id"]: x for x in rows}
+        factory = extractor_factory or (lambda model: OpenAIExtractor(model=model))
+        extractor = None
+        fresh = []
+        for section_id in selected:
+            sec = by_section[section_id]
+            payload = {
+                "instruction": "Targeted re-extraction of ONE previously under-covered source section. "
+                    "Extract only explicitly grounded substantive facts. Do not infer an outcome, "
+                    "resolve a product by guesswork, or override previous evidence.",
+                "sources": [{"section_id": sec.section_id, "locator": sec.source_locator,
+                             "publication_date": doc_dates.get(sec.document_id), "text": sec.text}],
+                "focus": [x["excerpt"] for x in repair_candidates(job_id, db)
+                          if x["section_id"] == section_id][:4],
+            }
+            signature = hashlib.sha256(json.dumps(payload, ensure_ascii=False, sort_keys=True)
+                                       .encode("utf-8")).hexdigest()
+            previous = cache.get(section_id)
+            if previous:
+                if previous["input_sha256"] != signature:
+                    raise AppError("Saved repair checkpoint does not match current candidate scan")
+                answer = json.loads(previous["response_json"])
+            else:
+                with connect(db) as con:
+                    allowed = con.execute("UPDATE app_repair_jobs SET api_attempts=api_attempts+1 "
+                                          "WHERE repair_id=? AND api_attempts < max_calls",
+                                          (repair_id,)).rowcount
+                if not allowed:
+                    raise AppError("API attempt budget exhausted; retry requires new authorization")
+                if extractor is None:
+                    extractor = factory(request["model"])
+                answer = extractor.extract(payload)
+                if not isinstance(answer, dict) or not isinstance(answer.get("initiatives"), list) or not isinstance(answer.get("evidence"), list):
+                    raise AppError(f"Invalid LLM response for {section_id}")
+                with connect(db) as con:
+                    con.execute("INSERT INTO app_repair_chunks(repair_id,section_id,input_sha256,response_json) "
+                                "VALUES(?,?,?,?)",
+                                (repair_id, section_id, signature, json.dumps(answer, ensure_ascii=False)))
+            fresh.append((section_id, answer))
+            _repair_state(db, repair_id, "RUNNING", completed_sections=len(fresh))
+        # Apply independent repairs to the original responses; do not edit them.
+        # Previously approved evidence and coding keep their original IDs.
+        accepted = {(obj.get("section_id"), obj.get("quote"), obj.get("type"))
+                    for response in replies for obj in response.get("evidence", [])
+                    if isinstance(obj, dict)}
+        for section_id, patch in fresh:
+            ix = section_to_chunk[section_id]
+            merged = dict(replies[ix])
+            merged["initiatives"] = [*merged.get("initiatives", []), *patch["initiatives"]]
+            new_evidence = []
+            for obj in patch["evidence"]:
+                if not isinstance(obj, dict) or obj.get("section_id") != section_id:
+                    continue
+                key = (obj.get("section_id"), obj.get("quote"), obj.get("type"))
+                if key not in accepted:
+                    new_evidence.append(obj)
+                    accepted.add(key)
+            merged["evidence"] = [*merged.get("evidence", []), *new_evidence]
+            replies[ix] = merged
+        # Support multiple repair rounds: persist the *cumulative* responses
+        # alongside every revision, never just the most recent patch.
+        if request["base_revision"]:
+            with connect(db) as con:
+                prior = con.execute("SELECT replies_json FROM app_batch_revisions "
+                                    "WHERE job_id=? AND revision=?",
+                                    (job_id, request["base_revision"])).fetchone()
+            if prior is None:
+                raise AppError("Previous repair revision missing")
+            previous_replies = json.loads(prior["replies_json"])
+            if len(previous_replies) != len(replies):
+                raise AppError("Previous repair responses do not match original job")
+            # Reapply the new patch to previous complete response snapshot, not
+            # to a bare original batch (which would lose earlier repairs).
+            for ix, current in enumerate(replies):
+                existing = previous_replies[ix]
+                past_keys = {(o.get("section_id"),o.get("quote"),o.get("type"))
+                             for o in existing.get("evidence", []) if isinstance(o, dict)}
+                additional = [o for o in current.get("evidence", []) if isinstance(o, dict)
+                              and (o.get("section_id"),o.get("quote"),o.get("type")) not in past_keys]
+                old_inits = list(existing.get("initiatives", []))
+                prior_names = {(str(o.get("name")),str(o.get("bank"))) for o in old_inits if isinstance(o,dict)}
+                inits = [o for o in current.get("initiatives", []) if isinstance(o,dict)
+                         and (str(o.get("name")),str(o.get("bank"))) not in prior_names]
+                previous_replies[ix] = {**existing,
+                                        "evidence": [*existing.get("evidence", []), *additional],
+                                        "initiatives": [*old_inits, *inits]}
+            replies = previous_replies
+        updated_batch, diagnostics = build_batch(prepared, replies, job["model"])
+        previous_ids = {e.evidence_id for e in batch_before.evidence}
+        updated_ids = {e.evidence_id for e in updated_batch.evidence}
+        if not previous_ids.issubset(updated_ids):
+            raise AppError("Repair would remove existing evidence; original is preserved")
+        old_codes = {c.coding_id for c in batch_before.coding}
+        if not old_codes.issubset({c.coding_id for c in updated_batch.coding}):
+            raise AppError("Repair would remove existing research coding; original is preserved")
+        added = len(updated_ids - previous_ids)
+        if added == 0:
+            _repair_state(db, repair_id, "NO_NEW_EVIDENCE", new_evidence=0)
+            return {"repair_id": repair_id, "status": "NO_NEW_EVIDENCE", "new_evidence": 0}
+        audit = audit_batch(updated_batch)
+        revision = request["base_revision"] + 1
+        diagnostics = {**diagnostics, "repair_id": repair_id, "research_revision": revision,
+                       "targeted_repair": True, "new_evidence": added,
+                       "full_document_scan_attempted": True,
+                       "coverage_warning": any(d.parser_status.value != "COMPLETE"
+                                               for d in updated_batch.documents)}
+        with connect(db) as con:
+            latest = con.execute("SELECT COALESCE(MAX(revision),0) FROM app_batch_revisions "
+                                 "WHERE job_id=?", (job_id,)).fetchone()[0]
+            if int(latest) != request["base_revision"]:
+                raise AppError("Concurrent research revision detected; refusing to overwrite")
+            con.execute("INSERT INTO app_batch_revisions "
+                        "(job_id,revision,repair_id,batch_json,audit_json,diagnostics_json,replies_json,created_at) "
+                        "VALUES (?,?,?,?,?,?,?,?)",
+                        (job_id,revision,repair_id,updated_batch.model_dump_json(),audit.model_dump_json(),
+                         json.dumps(diagnostics, ensure_ascii=False, default=str),
+                         json.dumps(replies, ensure_ascii=False),utc_now()))
+            con.execute("UPDATE app_repair_jobs SET status='COMPLETE',revision=?,new_evidence=?,"
+                        "completed_sections=?,updated_at=? WHERE repair_id=?",
+                        (revision,added,len(selected),utc_now(),repair_id))
+        return {"repair_id": repair_id, "status": "COMPLETE", "revision": revision,
+                "new_evidence": added}
+    except Exception as exc:
+        _repair_state(db, repair_id, "FAILED", error_message=str(exc)[:1500])
+        raise
+
+
+def start_repair_worker(repair_id: str, db: Path = DEFAULT_DB) -> int:
+    """Launch isolated repair subprocess; the existing UI session stays responsive."""
+    args = [sys.executable, str(Path(__file__).resolve()), "repair", "--repair-id", repair_id,
+            "--db", str(Path(db).resolve())]
+    options = {"cwd": str(ROOT), "stdin": subprocess.DEVNULL,
+               "stdout": subprocess.DEVNULL, "stderr": subprocess.DEVNULL,
+               "close_fds": True}
+    if os.name == "nt":
+        options["creationflags"] = subprocess.CREATE_NEW_PROCESS_GROUP  # type: ignore[attr-defined]
+    else:
+        options["start_new_session"] = True
+    return subprocess.Popen(args, **options).pid
+
+
+def authorize_repair_retry(repair_id: str, additional_calls: int = 1, *, db: Path = DEFAULT_DB) -> int:
+    """Explicitly add a small paid API budget after an interrupted attempt."""
+    if not isinstance(additional_calls, int) or not 1 <= additional_calls <= 5:
+        raise AppError("Additional authorization must be between 1 and 5 calls")
+    item = repair_info(repair_id, db)
+    if item["status"] != "FAILED" or item["api_attempts"] < item["max_calls"]:
+        raise AppError("Additional API authorization is not currently required")
+    if item["max_calls"] + additional_calls > 15:
+        raise AppError("Repair authorization maximum is 15 attempts; start a fresh review")
+    with connect(db) as con:
+        done = con.execute("UPDATE app_repair_jobs SET max_calls=max_calls+?,status='QUEUED',"
+                           "error_message=NULL,updated_at=? WHERE repair_id=? AND status='FAILED' "
+                           "AND max_calls=? AND api_attempts=?",
+                           (additional_calls, utc_now(), repair_id, item["max_calls"], item["api_attempts"])).rowcount
+    if not done:
+        raise AppError("Repair state changed; refresh before retrying")
+    return item["max_calls"] + additional_calls
+
+
+def retry_repair(repair_id: str, *, db: Path = DEFAULT_DB) -> None:
+    """Retry only when authorized attempts remain; never authorize silently."""
+    item = repair_info(repair_id, db)
+    complete_cache = item["cached_sections"] == len(item["section_ids"])
+    if item["status"] != "FAILED" or (
+        item["api_attempts"] >= item["max_calls"] and not complete_cache
+    ):
+        raise AppError("Repair retry requires a failed state and sufficient authorization")
+    # A failed repair may contain successful source checkpoints, which are reused.
+    with connect(db) as con:
+        con.execute("UPDATE app_repair_jobs SET status='QUEUED',error_message=NULL,updated_at=? "
+                    "WHERE repair_id=? AND status='FAILED'", (utc_now(), repair_id))
+
+
+def recover_stale_repair(repair_id: str, *, db: Path = DEFAULT_DB,
+                         stale_minutes: int = 10) -> bool:
+    """Manual recovery of an interrupted background process; keep checkpoints."""
+    item = repair_info(repair_id, db)
+    if item["status"] != "RUNNING":
+        return False
+    updated = datetime.fromisoformat(item["updated_at"])
+    if updated >= datetime.now(timezone.utc) - timedelta(minutes=stale_minutes):
+        return False
+    with connect(db) as con:
+        done = con.execute("UPDATE app_repair_jobs SET status='FAILED',updated_at=?,"
+                           "error_message=? WHERE repair_id=? AND status='RUNNING' "
+                           "AND updated_at=?",
+                           (utc_now(),"Repair worker appears interrupted; checkpoints preserved.",
+                            repair_id,item["updated_at"])).rowcount
+    return bool(done)
 
 def add_review(
     job_id: str, *, target_type: str, target_id: str, decision: str,
@@ -464,6 +870,18 @@ def _initiatives_for(batch: ResearchBatch) -> dict[str, Any]:
 # matched based on bank alone.
 _PRODUCT_DESCRIPTORS = {"ai", "genai", "generative", "virtual", "assistant", "assistants",
                         "chatbot", "chat", "tool", "tools", "service", "services"}
+
+
+def _bank_identity(name: str) -> str:
+    """Normalize explicit legal *Company* suffix, never use loose substring matches.
+
+    This intentionally narrow equivalence supports an issuer styled both
+    'Wells Fargo' and 'Wells Fargo & Company'. Subsidiary brands and distinct
+    banks must not match merely because their names share a prefix.
+    """
+    clean = re.sub(r"\s+", " ", str(name or "").strip()).casefold()
+    clean = re.sub(r"(?:\s*&\s*company|\s+and\s+company)$", "", clean).strip()
+    return entity_key(clean) if len(entity_key(clean)) >= 6 else ""
 
 
 def _product_identity(initiative: Any) -> set[str]:
@@ -540,7 +958,7 @@ def historical_candidates(job_id: str, db: Path = DEFAULT_DB, limit: int = 100) 
         batches.append((other['job_id'], prior))
 
     matched: list[dict[str, Any]] = []
-    seen: set[str] = set()
+    seen: set[tuple[str, str, str, str, str]] = set()
     # Compare across distinct documents within the current batch as well as
     # with stored batches. Never pair two snippets from the same source file.
     for other_job, other_batch in batches:
@@ -574,7 +992,7 @@ def historical_candidates(job_id: str, db: Path = DEFAULT_DB, limit: int = 100) 
                     continue
                 if d1.file_sha256 == d2.file_sha256 or first.evidence_id == second.evidence_id:
                     continue
-                if entity_key(i1.bank_name) != entity_key(i2.bank_name):
+                if not _bank_identity(i1.bank_name) or _bank_identity(i1.bank_name) != _bank_identity(i2.bank_name):
                     continue
                 if not _product_identity(i1).intersection(_product_identity(i2)):
                     continue
@@ -617,15 +1035,47 @@ def historical_candidates(job_id: str, db: Path = DEFAULT_DB, limit: int = 100) 
                                'OPERATIONAL_OUTCOME', 'FINANCIAL_OUTCOME'}
                 if earlier.evidence_type.value not in first_kinds or later.evidence_type.value not in later_kinds:
                     continue
-                key = (earlier_job, earlier.evidence_id, later_job, later.evidence_id)
-                if key in seen:
+                earlier_init = (i1 if earlier is first else i2)
+                earlier_doc = (d1 if earlier is first else d2)
+                later_doc = (d2 if earlier is first else d1)
+                # A product's generic usage DOES NOT prove individual promises
+                # about language, call transfers or other product capabilities.
+                match = evaluate_relation(
+                    earlier.evidence_type.value, earlier.verbatim_quote,
+                    later.evidence_type.value, later.verbatim_quote,
+                    earlier_init.canonical_name, later_metric=later.metric_value,
+                )
+                if match is None:
                     continue
-                seen.add(key)
+                # Repeated imports/analysis runs must not create duplicated options.
+                # Preserve distinct substantive quotes, but collapse byte-identical
+                # source claims across jobs by immutable document SHA and quote.
+                semantic_key = (
+                    earlier_doc.file_sha256, hashlib.sha256(earlier.verbatim_quote.encode()).hexdigest(),
+                    later_doc.file_sha256, hashlib.sha256(later.verbatim_quote.encode()).hexdigest(),
+                    match.category,
+                )
+                if semantic_key in seen:
+                    continue
+                seen.add(semantic_key)
+                key = (earlier_job, earlier.evidence_id, later_job, later.evidence_id)
                 candidate_id = 'cross_' + hashlib.sha256('\x00'.join(key).encode()).hexdigest()[:24]
                 same_job = earlier_job == later_job
                 temporal_uncertain = earlier_basis not in {'PUBLICATION_DATE','SOURCE_DATELINE'} or later_basis not in {'PUBLICATION_DATE','SOURCE_DATELINE'}
+                display_label = short_comparison_label(
+                    earlier_init.canonical_name, earlier.verbatim_quote,
+                    later.verbatim_quote, match.category, later.metric_value)
+                if match.category == 'FEATURE_SPECIFIC_FOLLOWUP':
+                    # A named product can have several distinct features in the
+                    # same year. Differentiate them using source-grounded labels.
+                    feature, _origin = feature_title(earlier.verbatim_quote, earlier.display_summary)
+                    display_label += '｜' + feature[:75]
                 matched.append({
                     'candidate_id': candidate_id,
+                    'relation_type': match.category,
+                    'display_label': display_label,
+                    'earlier_document': earlier_doc.filename,
+                    'later_document': later_doc.filename,
                     'earlier_type': earlier.evidence_type.value,
                     'later_type': later.evidence_type.value,
                     'bank': i1.bank_name,
@@ -637,9 +1087,8 @@ def historical_candidates(job_id: str, db: Path = DEFAULT_DB, limit: int = 100) 
                     'status': 'CANDIDATE_NEEDS_REVIEW',
                     'same_upload': same_job,
                     'temporal_basis': 'YEAR_LEVEL' if temporal_uncertain else 'DOCUMENT_DATE',
-                    'basis': ('Same bank and explicitly named initiative; distinct source documents; '
-                              'the later observation year follows the earlier disclosure year.' if temporal_uncertain else
-                              'Same bank and explicitly named initiative; distinct official documents in chronological order.'),
+                    'basis': match.explanation + (' Temporal ordering uses an observed year, not the exact publication date.'
+                                                  if temporal_uncertain else ' Sources have ordered document dates.'),
                     'limitation': ('Preliminary follow-up evidence, not proof of completion on the promised schedule, '
                                    'success, financial return or causality. Exact publication date unverified where noted.'),
                 })
@@ -740,14 +1189,23 @@ def dataset_csv(rows: list[dict[str, Any]]) -> str:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="BUAN6399 durable AI analysis worker")
-    parser.add_argument("command", choices=["work", "status"])
-    parser.add_argument("--job", required=True)
+    parser.add_argument("command", choices=["work", "status", "repair"])
+    parser.add_argument("--job")
+    parser.add_argument("--repair-id")
     parser.add_argument("--db", type=Path, default=DEFAULT_DB)
     args = parser.parse_args()
     try:
-        if args.command == "work":
+        if args.command == "repair":
+            if not args.repair_id:
+                raise AppError("--repair-id required")
+            info = process_repair(args.repair_id, db=args.db)
+        elif args.command == "work":
+            if not args.job:
+                raise AppError("--job required")
             info = process_job(args.job, db=args.db)
         else:
+            if not args.job:
+                raise AppError("--job required")
             info = job_info(args.job, db=args.db)
         print(json.dumps(info, ensure_ascii=False, indent=2, default=str))
         return 0

@@ -14,6 +14,7 @@ from app_service import _product_is_named
 
 from commitment_presenter import (
     audit_level, enum_value, render_summary, scope_classification, short_source,
+    feature_title, initiative_description,
 )
 
 OUTCOMES = {"DEPLOYMENT", "CAPABILITY", "ADOPTION", "OPERATIONAL_OUTCOME", "FINANCIAL_OUTCOME"}
@@ -118,7 +119,9 @@ def build_executive_insights(batch: Any, audit: dict, links: list[dict]) -> dict
         def evidence_record(ev):
             doc = docs.get(ev.document_id)
             summary, summarized = render_summary(ev)
+            title, title_origin = feature_title(ev.verbatim_quote, summary if summarized else None)
             return {
+                'feature_title': title, 'feature_origin': title_origin,
                 'id': ev.evidence_id, 'type': enum_value(ev.evidence_type),
                 'type_label': OUTCOME_LABEL.get(enum_value(ev.evidence_type), '承諾'),
                 'date': _date(ev, doc), 'summary': summary,
@@ -131,7 +134,11 @@ def build_executive_insights(batch: Any, audit: dict, links: list[dict]) -> dict
                 'metric_period': ev.metric_period, 'metric_unit': ev.metric_unit,
                 'metric_population': ev.metric_population,
             }
+        product_description, description_source_supported = initiative_description(
+            init.canonical_name, [ev.verbatim_quote for ev in evidence])
         items.append({
+            'description': product_description,
+            'description_source_supported': description_source_supported,
             'id': init_id, 'title': init.canonical_name, 'bank': init.bank_name or '銀行未確認',
             'identity': _identity(init), 'scope': scope,
             'commitments': [evidence_record(ev) for ev in promises],

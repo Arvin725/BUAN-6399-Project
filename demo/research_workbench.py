@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""BankAI Research v0.6 — initiative-first executive Streamlit workbench.
+"""BankAI Research Milestone 1 — source-grounded executive Streamlit workbench.
 
 Run: uv run streamlit run demo/research_workbench.py --theme.base light
 Only reads live SQLite research jobs, never precomputed output/*.json.
@@ -25,16 +25,21 @@ from app_service import (  # noqa: E402
     AppError, DEFAULT_DB, approved_dataset, authorize_next_stage, dataset_csv,
     historical_candidates, initialize, job_info, list_jobs, result,
     start_worker, submit_job, recover_stale_job,
+    submit_repair, repair_info, list_repairs, start_repair_worker,
+    retry_repair, authorize_repair_retry, recover_stale_repair, REPAIR_LIMIT,
 )
-from research_pipeline import DEFAULT_MODEL, ResearchError, prepare  # noqa: E402
+from research_pipeline import DEFAULT_MODEL, ResearchError, prepare, publication_date as source_publication_date  # noqa: E402
 from display_summaries import (  # noqa: E402
     DisplaySummaryError, attach_display_summaries, summarize_existing_job,
 )
 from executive_insights import build_executive_insights, brief_sentence  # noqa: E402
+from research_quality import screen_extraction_gaps  # noqa: E402
 from commitment_presenter import (  # noqa: E402
     TYPE_LABELS, audit_level, build_commitment_cards, build_other_progress,
+    group_commitments_by_initiative,
     coding_labels, related_historical_links, render_summary, short_source,
     scope_classification, executive_promise,
+    feature_title, initiative_description,
 )
 
 load_dotenv(ROOT / ".env", override=False)
@@ -326,13 +331,15 @@ def show_commitment_details(card: dict, sections: dict, documents: dict, links: 
     ev = card['evidence']
     code = card['coding']
     st.divider()
-    st.subheader(f"承諾詳情｜{card['initiative']}")
+    st.subheader(f"承諾詳情｜{card['feature_title']}")
     st.caption(f"{card['bank']} · {card['date']} · {quality_label(card['quality'])}")
     with st.container(border=True):
         st.markdown("**承諾目標**")
-        st.write(card['executive_summary'])
-        st.caption("AI 初步摘要；原始文件是核對依據。" if card['executive_is_ai']
-                   else "依原文訊號整理的概覽；舊版紀錄尚無專業中文摘要，請展開原始引文確認具體內容。")
+        st.write(card['feature_title'])
+        st.caption('AI 初步摘要，須以原文核對。' if card['feature_origin'] == 'AI_DISPLAY_SUMMARY'
+                   else ('依原文關鍵詞產生的導覽標題，並非人工驗證結論。'
+                         if card['feature_origin'] == 'SOURCE_PATTERN'
+                         else '原文短摘，尚未取得可靠中文摘要；請查看完整來源。'))
         st.markdown("**研究編碼（初步）**")
         attributes=coding_labels(code)
         for group in (attributes[:3], attributes[3:]):
@@ -385,71 +392,88 @@ def show_commitment_details(card: dict, sections: dict, documents: dict, links: 
         st.info("目前沒有擷取到可歸屬此計畫的後續進度。這不代表計畫未履行或失敗。")
 
 
+def display_document_date(doc, source_sections) -> str:
+    """Recover an official article dateline for display without editing SQLite.
+
+    The inference is clearly marked as source-derived, not an approved research
+    publication date. A 2025 reporting year is not silently used as a date.
+    """
+    if doc.publication_date:
+        return str(doc.publication_date)
+    for sec in source_sections:
+        if sec.document_id != doc.document_id:
+            continue
+        if str(doc.file_type).casefold() not in {'pdf', 'txt'}:
+            break
+        found = source_publication_date(b'', '.' + str(doc.file_type).casefold(), sec.text)
+        if found:
+            return f"{found.isoformat()}（來源日期，待人工確認）"
+        break
+    return "待確認"
+
+
 def render_findings(batch, audit, sections, documents, initiatives, jid: str, links: list[dict]) -> None:
-    """Executive landing: quick orientation → commitments → optional source details."""
-    cards=build_commitment_cards(batch,audit)
-    other=build_other_progress(batch,audit)
-    ai_cards=[c for c in cards if c['scope_key']=='AI']
-    digital_cards=[c for c in cards if c['scope_key']=='DIGITAL']
-    uncertain_cards=[c for c in cards if c['scope_key']=='UNDETERMINED']
-    st.markdown("### 承諾與執行概況")
-    st.caption("先確認銀行提出了哪些具體承諾，再深入查看後續進展與原始文件。所有判斷均為初步分析。")
-    a,b,c=st.columns(3)
-    a.metric("AI 相關候選承諾",len(ai_cards))
-    b.metric("數位轉型候選承諾",len(digital_cards))
-    c.metric("待確認研究範圍",len(uncertain_cards))
-    if not cards:
-        st.info("未在已完成的分析內容中找到明確承諾。可能是文件只揭露已發生的成果，也可能是解析／擷取未涵蓋相關頁面。")
-    else:
-        st.markdown("#### 已識別的承諾")
-        # Prioritize AI claims, while retaining broader sponsor digital-transformation scope.
-        ordered=ai_cards+digital_cards+uncertain_cards
-        for n,card in enumerate(ordered,1):
-            related=related_historical_links(card,links)
-            with st.container(border=True):
-                left,right=st.columns([5,1.4],gap="large",vertical_alignment="center")
-                with left:
-                    st.markdown(f"**{n:02d}　{esc(card['initiative'])}**")
-                    st.caption(f"{card['bank']} · {card['scope']} · {card['date']}")
-                    st.write(card['executive_summary'])
-                    if not card['executive_is_ai']:
-                        st.caption("簡化概覽（非 AI 重新摘要）；完整目標請查看承諾詳情。")
-                    if card['coding'] is not None:
-                        pairs=coding_labels(card['coding'])
-                        st.caption("　·　".join(f"{lab}：{val}" for lab,val in pairs[:3]))
-                    if card['quality']!='SOURCE_SUPPORTED':
-                        st.warning(quality_label(card['quality']))
-                    if related:
-                        st.caption(f"已找到 {len(related)} 組後續候選證據（尚非確認完成）")
-                    elif card['followups']:
-                        st.caption(f"另有 {len(card['followups'])} 筆同計畫進度；尚無已確認的承諾—成果對應")
-                    else:
-                        st.caption("目前沒有可確認的後續成果；這不代表計畫失敗")
-                with right:
-                    is_open=st.session_state.get(f"chosen_{jid}")==card['id']
-                    if st.button("收合" if is_open else "查看詳情",
-                                 key=f"commitment_{jid}_{card['id']}",
-                                 type="primary" if is_open else "secondary",width="stretch"):
-                        st.session_state[f"chosen_{jid}"]=None if is_open else card['id']
-                        st.rerun()
-                if st.session_state.get(f"chosen_{jid}")==card['id']:
-                    show_commitment_details(card,sections,documents,links)
+    """One initiative per card, with individual promises shown only on request.
+
+    Grouping changes the *presentation* only; all original Evidence and coding
+    remain in SQLite, distinct commitments are never silently merged.
+    """
+    cards = build_commitment_cards(batch, audit)
+    groups = group_commitments_by_initiative(cards)
+    other = build_other_progress(batch, audit)
+    st.markdown("### 計畫與承諾詳情")
+    st.caption("同一項計畫只顯示一張卡片。展開後可選擇不同承諾、查看編碼與原始證據。")
+    if not groups:
+        st.info("目前尚未擷取到具體承諾。這不代表文件沒有相關計畫；請檢查其他進度和文件完整性。")
+    for index, group in enumerate(groups, 1):
+        promises = group['commitments']
+        with st.container(border=True):
+            a, b = st.columns([5, 1.5], gap="large", vertical_alignment="center")
+            with a:
+                st.markdown(f"#### {index:02d}　{esc(group['initiative'])}")
+                st.caption(f"{group['bank']} · {group['scope']} · {len(promises)} 項不同承諾敘述")
+                st.write(group['description'])
+                st.markdown("**已公開的功能承諾**")
+                for number, card in enumerate(promises[:6], 1):
+                    st.write(f"{number}. {card['feature_title']}")
+                if len(promises) > 6:
+                    st.caption(f"還有 {len(promises)-6} 筆承諾可在詳情中查看。")
+                if any(c['feature_origin'] == 'SOURCE_EXCERPT' for c in promises):
+                    st.caption("部分舊紀錄缺少可核對的中文摘要，暫以原文短摘標示；不會虛構功能名稱。")
+                linked_count = sum(len(related_historical_links(card, links)) for card in promises)
+                if linked_count:
+                    st.caption(f"有 {linked_count} 筆待審核的歷史候選關聯；不等於承諾已完成。")
+                else:
+                    st.caption("目前沒有形成可核對的跨文件承諾—成果關聯；請檢查是否有漏擷取。")
+                if group['duplicates_hidden']:
+                    st.caption(f"另有 {group['duplicates_hidden']} 筆原文完全相同的擷取紀錄已在畫面合併，原始資料沒有刪除。")
+            with b:
+                open_key = f"selected_group_{jid}"
+                is_open = st.session_state.get(open_key) == group['id']
+                if st.button("收合" if is_open else "查看承諾", key=f"initiative_{jid}_{index}",
+                             type="secondary", width="stretch"):
+                    st.session_state[open_key] = None if is_open else group['id']
+                    st.rerun()
+            if st.session_state.get(f"selected_group_{jid}") == group['id'] and promises:
+                options = list(range(len(promises)))
+                choice = st.selectbox(
+                    "選擇要檢視的承諾敘述", options,
+                    format_func=lambda idx: f"{idx+1:02d} · {promises[idx]['feature_title']}",
+                    key=f"promise_selector_{jid}_{index}")
+                selected = promises[choice]
+                show_commitment_details(selected, sections, documents, links)
     if other:
-        with st.expander(f"其他公開進度與 KPI · {len(other)} 筆（未對應本批明確承諾）"):
-            st.caption("僅呈現擷取事實；不能據此推斷特定 AI 計畫已成功。")
+        with st.expander(f"其他公開進度與 KPI · {len(other)} 筆（不代表承諾已達成）"):
             for item in other[:30]:
                 with st.container(border=True):
                     st.markdown(f"**{esc(item['initiative'])}** · {item['kind']}")
-                    text=item['summary']
-                    st.write(text if item['ai_summary'] else f"原始文字節錄：{text}")
+                    st.write(item['summary'] if item['ai_summary'] else
+                             f"原始引文短摘：{item['summary']}")
                     st.caption(f"{item['date']} · {quality_label(item['quality'])}")
                     with st.expander("查看來源"):
-                        ev=item['evidence']
+                        ev = item['evidence']
                         st.info(ev.verbatim_quote)
                         st.caption(f"{item['document'].filename if item['document'] else '來源未確認'} · {ev.source_locator}")
-    with st.expander("查看所有辨識到的產品／計畫名稱（技術清單）"):
-        st.write("、".join(x.canonical_name for x in batch.initiatives) or "無")
-        st.caption("辨識到產品名稱不等於它是 AI 計畫、也不等於存在可供研究的承諾。")
 
 
 def render_executive_insights(batch, audit, links: list[dict]) -> None:
@@ -479,14 +503,17 @@ def render_executive_insights(batch, audit, links: list[dict]) -> None:
             name = item['title']
             st.markdown(f"#### {name}")
             st.caption(f"{item['bank']} · {labels[item['scope']]}")
+            st.write(item['description'])
             promises = item['commitments']
             outcomes = item['progress']
             if promises:
                 st.markdown("**公開承諾**")
-                for record in promises[:3]:
-                    st.write(record['headline'])
-                if len(promises) > 3:
-                    st.caption(f"另外 {len(promises)-3} 筆承諾可在詳細區查看。")
+                for index, record in enumerate(promises[:6], 1):
+                    st.write(f"{index}. {record['feature_title']}")
+                if len(promises) > 6:
+                    st.caption(f"另有 {len(promises)-6} 項承諾可以在詳情中查看。")
+                if any(r['feature_origin'] == 'SOURCE_EXCERPT' for r in promises):
+                    st.caption("部分內容仍以原文短摘呈現，因舊研究紀錄沒有可驗證的中文摘要。")
             else:
                 st.caption("目前沒有從這批文件擷取到該計畫的原始承諾；以下僅是後續公開資訊。")
             if outcomes:
@@ -507,8 +534,10 @@ def render_executive_insights(batch, audit, links: list[dict]) -> None:
                     if records:
                         st.markdown(f"**{title}**")
                     for record in records:
-                        st.markdown("**"+record['type_label']+"**")
-                        st.write(record['headline'])
+                        st.markdown("**"+record['feature_title']+"**" if title == '承諾' else
+                                    "**"+record['type_label']+"**")
+                        if title != '承諾':
+                            st.write(record['headline'])
                         if not record['is_chinese_summary']:
                             st.caption("舊研究紀錄尚無完整中文語意摘要；以下原始引文是權威依據。")
                         st.caption(f"{record['source_file']} · {record['source_locator']}")
@@ -598,13 +627,20 @@ def history_view(job_id: str) -> None:
             st.write(f"已擷取原始承諾：{kinds.get('COMMITMENT', 0)} 筆；後續部署／採用／成果："
                      f"{sum(kinds.get(x, 0) for x in ('DEPLOYMENT','ADOPTION','OPERATIONAL_OUTCOME','FINANCIAL_OUTCOME'))} 筆。")
             for doc in batch.documents:
-                st.caption(f"{doc.filename}｜發布日：{doc.publication_date or '待確認'}｜解析：{doc.parser_status.value}")
+                st.caption(f"{doc.filename}｜發布日：{display_document_date(doc, batch.source_sections)}｜解析：{doc.parser_status.value}")
             st.caption("比對依賴已儲存的 AI 擷取證據。若相關原文沒有被擷取，僅更新比對規則不會自行補出證據；"
                        "需在研究證據頁確認是否漏抓，必要時才重新分析。")
         return
-    titles={x["candidate_id"]:f"{x['initiative']}｜{x['earlier_date']} → {x['later_date']}" for x in links}
-    chosen=st.selectbox("選擇一組歷史關聯",list(titles),format_func=lambda k:titles[k])
+    # Keep candidate IDs as option values. Labels are grounded in *what*
+    # is compared, rather than repeating the product and dates for every row.
+    titles = {x['candidate_id']: (
+        f"{x.get('display_label') or x['initiative']}｜{x['earlier_date']} → {x['later_date']}")
+        for x in links}
+    chosen=st.selectbox("選擇一組歷史關聯",list(titles),format_func=lambda k:titles[k],
+                        key=f"history_pair_{job_id}")
     hit=next(x for x in links if x["candidate_id"]==chosen)
+    st.markdown(f"**比較內容：{hit.get('display_label', hit['initiative'])}**")
+    st.caption(f"{hit.get('earlier_document','較早文件')} → {hit.get('later_document','後續文件')}")
     a,b=st.columns(2,gap="large")
     with a:
         st.markdown("**較早文件**")
@@ -622,6 +658,90 @@ def history_view(job_id: str) -> None:
     if hit.get("limitation"):
         st.caption(hit["limitation"])
 
+
+
+def render_targeted_repair(job_id: str, recall_screen: dict) -> None:
+    """Optional recovery of missed evidence; keep this out of executive summary."""
+    repairs = list_repairs(job_id)
+    latest = repairs[0] if repairs else None
+    if latest:
+        current = latest["status"]
+        if current in {"QUEUED", "RUNNING"}:
+            st.info(f"針對性補抓進行中：已完成 {latest['completed_sections']} / "
+                    f"{len(latest['section_ids'])} 個段落。原始研究不會被覆蓋。")
+            if st.button("重新整理補抓進度", key=f"refresh_repair_{job_id}"):
+                st.rerun()
+            with st.expander("補抓程序似乎中斷？"):
+                st.caption("只有程序超過 10 分鐘未更新時，才將它標記為可重試。")
+                if st.button("檢查是否需要恢復", key=f"repair_stale_{job_id}"):
+                    if recover_stale_repair(latest["repair_id"]):
+                        st.rerun()
+                    else:
+                        st.info("目前未達恢復條件。")
+            return
+        if current == "COMPLETE":
+            st.success(f"補抓已完成：新增 {latest['new_evidence']} 筆初步證據。"
+                       "已建立新研究版本；原始結果與 API 回覆均保留。")
+        elif current == "NO_NEW_EVIDENCE":
+            st.info("補抓已完成，但沒有找到符合既有驗證規則的新證據；"
+                    "不會把這視為計畫沒有成果。")
+        elif current == "FAILED":
+            st.error("上一輪補抓中斷：" + str(latest.get("error_message") or "未知錯誤"))
+            if (latest["api_attempts"] < latest["max_calls"] or
+                    latest.get("cached_sections") == len(latest["section_ids"])):
+                if st.button("沿用已保存段落重試", key=f"repair_retry_{job_id}"):
+                    try:
+                        retry_repair(latest["repair_id"])
+                        start_repair_worker(latest["repair_id"])
+                        st.rerun()
+                    except (AppError, OSError) as exc:
+                        st.error(str(exc))
+            else:
+                with st.expander("這次補抓額度已用完（需再次授權）"):
+                    st.caption("額外呼叫會產生 API 費用，已成功的段落不會重跑。")
+                    agree = st.checkbox("我同意追加 1 次 API 呼叫額度",
+                                        key=f"repair_retry_agree_{job_id}")
+                    if st.button("授權並重試", key=f"repair_authorize_{job_id}",
+                                 disabled=not agree):
+                        try:
+                            authorize_repair_retry(latest["repair_id"], 1)
+                            start_repair_worker(latest["repair_id"])
+                            st.rerun()
+                        except (AppError, OSError) as exc:
+                            st.error(str(exc))
+    cues = recall_screen.get("potential_gaps", [])
+    if not cues:
+        st.caption("目前沒有新的優先補抓線索；不代表文件完全沒有漏抓。")
+        return
+    # A section is one atomic, source-grounded request; multiple cues inside
+    # a single section must never silently create multiple paid calls.
+    items = {}
+    for cue in cues:
+        items.setdefault(cue["section_id"], cue)
+    options = list(items)
+    with st.expander("選擇性補抓疑似遺漏段落（需授權 API 費用）", expanded=False):
+        st.caption("原始文件不會重新分析；最多選 5 個來源區段，每個區段預計 1 次 API 呼叫。"
+                   "補抓結果仍須通過來源與歸屬驗證，不會自動變成正式研究結論。")
+        selected = st.multiselect(
+            "選擇需要補抓的內容", options,
+            default=[],
+            format_func=lambda sid: (
+                f"{items[sid]['initiative'] or '未命名 AI 計畫'} · "
+                f"{items[sid]['source_locator']} · {items[sid]['excerpt'][:90]}"
+            ), max_selections=REPAIR_LIMIT, key=f"repair_select_{job_id}",
+        )
+        if selected:
+            st.caption(f"本次預計至多 {len(selected)} 次 API 呼叫，僅處理所選來源區段。")
+        consent = st.checkbox("我同意本次補抓產生額外 API 費用",
+                              key=f"repair_consent_{job_id}")
+        if st.button("開始選擇性補抓", type="primary", key=f"repair_run_{job_id}",
+                     disabled=not selected or not consent):
+            try:
+                new_id = submit_repair(job_id, selected)
+                start_repair_worker(new_id)
+                st.rerun()
+            except (AppError, OSError, ValueError) as exc:
+                st.error("無法啟動選擇性補抓：" + str(exc))
 
 def show_result(jid: str) -> None:
     try:
@@ -641,11 +761,12 @@ def show_result(jid: str) -> None:
                    'OPERATIONAL_OUTCOME','FINANCIAL_OUTCOME'}
                and not ev.display_summary]
     if remaining:
-        with st.expander("把舊分析整理成中文重點（非必要）"):
-            st.caption("目前的部分紀錄只有英文原始引文。可以用一次額外的 AI 呼叫"
-                       "整理最多 30 筆承諾與成果；中文摘要會保存在 SQLite，不必重新分析整份 PDF。"
-                       "這會產生額外 API 費用，且摘要仍是初步結果。")
-            if st.button("產生中文重點（同意一次額外 API 呼叫）",key=f"translate_{jid}"):
+        st.warning("這份舊紀錄尚缺可直接閱讀的中文分析摘要；目前的通用句子不是研究結論。"
+                   "可以只整理現有擷取結果，無需重新分析原始 PDF。")
+        with st.expander("整理舊紀錄成中文重點（需要你同意額外 API 費用）", expanded=True):
+            st.caption("只針對已擷取的最多 30 筆承諾與成果，進行一次 AI 摘要呼叫並儲存在 SQLite。"
+                       "**這不會找回原本漏抓的資訊，也不會把摘要升級成已驗證研究。**")
+            if st.button("同意一次 API 呼叫，產生中文研究摘要",key=f"translate_{jid}"):
                 with st.spinner("正在整理中文重點..."):
                     try:
                         amount=summarize_existing_job(jid,batch,job_info(jid)['model'])
@@ -653,11 +774,19 @@ def show_result(jid: str) -> None:
                         st.rerun()
                     except DisplaySummaryError as exc:
                         st.error(str(exc))
+    # Read-only recall screening also works on previously saved v0.6 batches.
+    # It never mutates their original evidence or makes an API request.
+    from research_quality import screen_extraction_gaps
+    recall_screen = screen_extraction_gaps(batch)
     has_blocks=bool(audit.get("blocked_ids"))
     if has_blocks:
         st.error("初步結果存在重要品質問題；請勿用作已驗證的研究結論。")
     else:
         st.info("AI 初步分析完成。來源查核與計畫歸屬均以程式規則檢查；不等於人工核准。")
+    named_cues = [c for c in recall_screen["potential_gaps"] if c["initiative"]]
+    if named_cues:
+        st.warning(f"完整性檢查發現 {len(named_cues)} 段可能尚未擷取的計畫相關敘述。"
+                   "請到「品質與匯出」查看原始位置；這些線索尚不是研究結論。")
     documents={d.document_id:d for d in batch.documents}
     initiatives={i.initiative_id:i for i in batch.initiatives}
     sections={s.section_id:s for s in batch.source_sections}
@@ -677,8 +806,22 @@ def show_result(jid: str) -> None:
         history_view(jid)
     with tabs[4]:
         st.markdown("**資料品質與限制**")
+        if recall_screen["potential_gaps"]:
+            with st.expander(f"可能遺漏的原始段落 · {recall_screen['shown']} 筆待查核線索", expanded=False):
+                st.caption("獨立掃描原始文件，找出可能未被 AI 擷取的關鍵敘述。"
+                           "這些不是確認的研究證據，也不會自動列入結論；"
+                           "同時不代表已找出所有漏抓項目。")
+                for cue in recall_screen["potential_gaps"]:
+                    with st.container(border=True):
+                        st.markdown("**" + esc(cue["initiative"] or "未辨識計畫") + "**")
+                        st.caption(f"{cue['document']} · {cue['source_locator']} · {cue['signal']}")
+                        st.write(cue["excerpt"])
+                if recall_screen["capped"]:
+                    st.caption("僅顯示優先線索；其他潛在段落未全部列出。")
+
+        render_targeted_repair(jid, recall_screen)
         for doc in batch.documents:
-            line=f"{doc.filename}｜發布日期：{doc.publication_date or '待確認'}｜解析：{doc.parser_status.value}"
+            line=f"{doc.filename}｜發布日期：{display_document_date(doc, batch.source_sections)}｜解析：{doc.parser_status.value}"
             if doc.parser_status.value != "COMPLETE" or not doc.publication_date:
                 st.warning(line)
             else:
