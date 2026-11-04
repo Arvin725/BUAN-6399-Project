@@ -109,6 +109,8 @@ class ExecutiveInsightsTests(unittest.TestCase):
             'export_report': lambda *args: '# Preliminary',
             'job_info': lambda jid: {'model': 'fake', 'completed_chunks': 2, 'total_chunks': 2},
             'quality_label': lambda value: value,
+            'render_targeted_repair': lambda *args: fake.calls.append(('tab', ('repair-panel',), {})),
+            'display_document_date': lambda doc, sections: str(doc.publication_date or '待確認'),
         }
         exec(compile(subset, 'real-ui', 'exec'), ctx)
         ctx['show_result'](job)

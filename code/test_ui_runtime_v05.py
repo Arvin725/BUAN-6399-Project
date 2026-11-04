@@ -15,7 +15,7 @@ from app_service import process_job, result, submit_job
 from commitment_presenter import (
     audit_level, build_commitment_cards, build_other_progress, coding_labels,
     executive_promise, related_historical_links, render_summary,
-    scope_classification, short_source,
+    scope_classification, short_source, group_commitments_by_initiative,
 )
 from test_commitment_presenter import make_fake, PROMISE, PROGRESS
 
@@ -45,6 +45,8 @@ class FakeStreamlit:
                 len(specs) if isinstance(specs, (tuple, list)) else specs)]
         if name in ('container', 'expander'):
             return lambda *args, **kwargs: Widget(self)
+        if name == 'selectbox':
+            return lambda label, options, **kwargs: list(options)[0]
         if name == 'button':
             return lambda *args, **kwargs: False
         if name == 'rerun':
@@ -70,6 +72,7 @@ def ui_functions(fake):
         'related_historical_links': related_historical_links,
         'build_commitment_cards': build_commitment_cards,
         'build_other_progress': build_other_progress,
+        'group_commitments_by_initiative': group_commitments_by_initiative,
         'TYPE_LABEL': {'ADOPTION': '採用與使用'},
         'render_summary': render_summary,
         'short_source': short_source,
@@ -113,7 +116,7 @@ class ExecutiveRuntimeTests(unittest.TestCase):
         batch, audit = self.make_batch()
         card = build_commitment_cards(batch, audit)[0]
         fake = FakeStreamlit()
-        fake.session_state['chosen_sample'] = card['id']
+        fake.session_state['selected_group_sample'] = f"{card['bank']}:{card['initiative_id']}"
         ctx = ui_functions(fake)
         docs = {x.document_id: x for x in batch.documents}
         sections = {x.section_id: x for x in batch.source_sections}
@@ -122,6 +125,22 @@ class ExecutiveRuntimeTests(unittest.TestCase):
         output = '\n'.join(str(args[0]) for _, args, _ in fake.calls if args)
         self.assertIn('承諾詳情', output)
         self.assertIn('Fargo', output)
+
+    def test_same_initiative_presents_one_group_but_keeps_distinct_promises(self):
+        from copy import deepcopy
+        batch, audit = self.make_batch()
+        original = build_commitment_cards(batch, audit)[0]
+        other = deepcopy(original)
+        other['id'] = 'different_evidence'
+        other['evidence'].evidence_id = 'different_evidence'
+        other['evidence'].verbatim_quote = 'Fargo will introduce personalized financial insights at launch.'
+        same = deepcopy(original)
+        same['id'] = 'same_quote_evidence'
+        same['evidence'].evidence_id = 'same_quote_evidence'
+        groups = group_commitments_by_initiative([original, other, same])
+        self.assertEqual(len(groups), 1)
+        self.assertEqual(len(groups[0]['commitments']), 2)
+        self.assertEqual(groups[0]['duplicates_hidden'], 1)
 
     def test_digital_scope_is_not_auto_labeled_ai(self):
         self.assertEqual(scope_classification('Blockchain payments', 'We will pilot blockchain payments.')[1],

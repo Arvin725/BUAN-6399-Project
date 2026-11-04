@@ -30,6 +30,7 @@ from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 
 from document_ai import DocumentAIError, _mhtml_main_html, _to_sections, MAX_FILE_BYTES
+from research_quality import screen_extraction_gaps
 from research_schema import (
     AttributionStatus, CommitmentCoding, Comparable, Document, Evidence,
     EvidenceLink, EvidenceStatus, EvidenceType, IdentityStatus, Initiative,
@@ -689,6 +690,7 @@ def build_batch(prepared: Prepared, replies: list[dict[str, Any]], model: str) -
           'llm_calls':len(prepared.call_groups),'evidence_count':len(batch.evidence),
           'initiative_count':len(batch.initiatives),'link_candidates':len(links),
           'issues':issues,'audit':audit.model_dump(mode='json'),
+          'recall_screen':screen_extraction_gaps(batch),
           'status':'BLOCKED' if audit.blocked_ids else ('PRELIMINARY_WITH_WARNINGS' if issues or audit.review_ids else 'PRELIMINARY')}
     return batch,diag
 
