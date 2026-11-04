@@ -1,0 +1,99 @@
+{
+  "evaluation_protocol": "2.1",
+  "reference_status": "SOURCE_CHECKED_PILOT_NOT_GOLD",
+  "batches": 2,
+  "unique_model_records": 47,
+  "case_results": [
+    {
+      "case_id": "WF22_LAUNCH",
+      "result": "MATCHED",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "candidate_ids": [
+        "ev_ab83c18fe18e55eab66e"
+      ]
+    },
+    {
+      "case_id": "WF22_ACCOUNT",
+      "result": "MATCHED",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "candidate_ids": [
+        "ev_b4b7b98dacdcd5e9ec8b"
+      ]
+    },
+    {
+      "case_id": "WF22_HANDOFF",
+      "result": "MATCHED",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "candidate_ids": [
+        "ev_6b12dae6e1ed57c12cf5"
+      ]
+    },
+    {
+      "case_id": "WF22_SPANISH",
+      "result": "MATCHED",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "candidate_ids": [
+        "ev_01c564875e2770c11324",
+        "ev_7b40ef0677b5a891ed03"
+      ]
+    },
+    {
+      "case_id": "WF25_USAGE",
+      "result": "MATCHED",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "candidate_ids": [
+        "ev_19ca4d3d01d0c6d173c0"
+      ]
+    },
+    {
+      "case_id": "WF25_ZELLE_NOT_FARGO",
+      "result": "NO_FORBIDDEN_ATTRIBUTION_FOUND",
+      "annotation_status": "SOURCE_CHECKED_PILOT",
+      "candidate_ids": []
+    },
+    {
+      "case_id": "BOFA25_CHAT_21",
+      "result": "NOT_ATTEMPTED",
+      "annotation_status": "SOURCE_CHECKED_PILOT"
+    },
+    {
+      "case_id": "BOFA25_CHAT_70",
+      "result": "NOT_ATTEMPTED",
+      "annotation_status": "SOURCE_CHECKED_PILOT"
+    },
+    {
+      "case_id": "BOFA25_CREDIT_FEATURE",
+      "result": "NOT_ATTEMPTED",
+      "annotation_status": "SOURCE_CHECKED_PILOT"
+    },
+    {
+      "case_id": "BOFA25_SEARCH_NOT_CHAT",
+      "result": "NOT_ATTEMPTED",
+      "annotation_status": "SOURCE_CHECKED_PILOT"
+    },
+    {
+      "case_id": "BOFA23_CHAT_41",
+      "result": "NOT_ATTEMPTED",
+      "annotation_status": "SOURCE_CHECKED_PILOT"
+    },
+    {
+      "case_id": "BOFA23_PLATFORM_NOT_CHAT",
+      "result": "NOT_ATTEMPTED",
+      "annotation_status": "SOURCE_CHECKED_PILOT"
+    }
+  ],
+  "result_counts": {
+    "MATCHED": 5,
+    "NOT_ATTEMPTED": 6,
+    "NO_FORBIDDEN_ATTRIBUTION_FOUND": 1
+  },
+  "targeted_case_hit_rate": 1.0,
+  "exact_anchor_hit_rate": 1.0,
+  "targeted_required_cases": 5,
+  "forbidden_attribution_cases_checked": 1,
+  "forbidden_attribution_violations": 0,
+  "precision": null,
+  "recall": null,
+  "f1": null,
+  "warning": "Selected source-checked cases are NOT an independently adjudicated exhaustive gold dataset. Source-variant hits are partial matches requiring human interpretation. Hit rates are NOT recall; Precision/Recall/F1 must not be claimed."
+}
