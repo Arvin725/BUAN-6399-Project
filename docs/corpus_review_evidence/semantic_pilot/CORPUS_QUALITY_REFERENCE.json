@@ -1,0 +1,616 @@
+{
+  "status": "DEVELOPER_REFERENCE_NOT_MODEL_INPUT_OR_INDEPENDENT_GOLD",
+  "base_sha": "55167e9343bd09d6ccd18936b5f0fc6b8f982066efd9a238c8b0a8ee479ecd75",
+  "plan": [
+    {
+      "bank": "Bank_of_America",
+      "cards": 305,
+      "uncertain": 43,
+      "excluded": 84,
+      "baseline_read_batches": 8,
+      "triage_batches": 4,
+      "identity_payload_chars": 289789
+    },
+    {
+      "bank": "Citi",
+      "cards": 175,
+      "uncertain": 25,
+      "excluded": 135,
+      "baseline_read_batches": 5,
+      "triage_batches": 6,
+      "identity_payload_chars": 171174
+    },
+    {
+      "bank": "US_Bancorp",
+      "cards": 127,
+      "uncertain": 11,
+      "excluded": 51,
+      "baseline_read_batches": 2,
+      "triage_batches": 3,
+      "identity_payload_chars": 125942
+    },
+    {
+      "bank": "Wells_Fargo",
+      "cards": 115,
+      "uncertain": 1,
+      "excluded": 66,
+      "baseline_read_batches": 1,
+      "triage_batches": 3,
+      "identity_payload_chars": 104763
+    }
+  ],
+  "prior_edges": 13,
+  "references": [
+    {
+      "bank": "Wells_Fargo",
+      "slot": 2,
+      "old_scope": "AI",
+      "fact_id": "r2f_df042765d609f800d29c",
+      "reference_judgment": "Spanish-language planned feature; compare slot 7, not aggregate usage.",
+      "sources": [
+        {
+          "id": "span_06425f75a7c4ab05c54e40f5404026ed88cd442afd5e4eafcf87a3f3b033d80d",
+          "document_id": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+          "block_id": "r2b_cfd0ba441c119cafea288390",
+          "block_sha": "4553c377487b642d5c6bf7447439373d80345eaee1e84983d9b0fcc2bda8b90d",
+          "start": 11,
+          "end": 58,
+          "locator": "第 1 頁 · block 12",
+          "quote": "Fargo will offer Spanish language capabilities.",
+          "source_path": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf"
+        },
+        {
+          "id": "span_5805bf9868620e69b4057527b0fa4348e77fdfe58ee2bba07d712dbcdc0ca1c8",
+          "document_id": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+          "block_id": "r2b_cfd0ba441c119cafea288390",
+          "block_sha": "4553c377487b642d5c6bf7447439373d80345eaee1e84983d9b0fcc2bda8b90d",
+          "start": 0,
+          "end": 58,
+          "locator": "第 1 頁 · block 12",
+          "quote": "Next year, Fargo will offer Spanish language capabilities.",
+          "source_path": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf"
+        },
+        {
+          "id": "span_be4b7c0b2231099ecaa351a88c44829113c869ea540d959f1d915b25db9ecf62",
+          "document_id": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+          "block_id": "r2b_bd1e92c95c60a3ab11f69b9d",
+          "block_sha": "bfface08c26ce7b87b328281c42dfc9c116b88b44e84fe93d60c6221f8c8ade9",
+          "start": 88,
+          "end": 130,
+          "locator": "第 1 頁 · block 3",
+          "quote": "Fargo, a new virtual assistant set to roll",
+          "source_path": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf"
+        },
+        {
+          "id": "span_c402641b5d168b1eaddf62e09fea12a383180370a6bf99870305964a6c92a55f",
+          "document_id": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+          "block_id": "r2b_20b52c7d64bcb28eca914594",
+          "block_sha": "a6ac546fa860ab5868551ef940aa4ef2d1ea0436d485cf48bebc8e6b7860f9a2",
+          "start": 0,
+          "end": 16,
+          "locator": "第 1 頁 · block 4",
+          "quote": "out to customers",
+          "source_path": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "Wells_Fargo",
+      "slot": 7,
+      "old_scope": "AI",
+      "fact_id": "r2f_6305fd8a6251e994ac6e",
+      "reference_judgment": "Spanish-language realized feature; earlier dated announcement is distinct evidence.",
+      "sources": [
+        {
+          "id": "span_1e6dd0de20c32927f49c025402b3f101c5f5092431762acc060e1b50112b7be3",
+          "document_id": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "block_id": "r2b_ace2c5022b944b22a49ef7d3",
+          "block_sha": "932d83605365c8efce1f570e244782d3dfce3f51072e1e3f2319060439eb7acf",
+          "start": 23,
+          "end": 59,
+          "locator": "第 7 頁 · block 6",
+          "quote": "our new AI-powered virtual assistant",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf"
+        },
+        {
+          "id": "span_c08254b8c8fa7146f8b63e2630e86f1e311f13def184e7832e1bf51b53acc1e9",
+          "document_id": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "block_id": "r2b_ace2c5022b944b22a49ef7d3",
+          "block_sha": "932d83605365c8efce1f570e244782d3dfce3f51072e1e3f2319060439eb7acf",
+          "start": 110,
+          "end": 194,
+          "locator": "第 7 頁 · block 6",
+          "quote": "we expanded its capabilities to allow customers to communicate with Fargo in Spanish",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "Wells_Fargo",
+      "slot": 111,
+      "old_scope": "AI",
+      "fact_id": "gap_fact_79ef6aa6d3506676807214bfaf613fcf",
+      "reference_judgment": "Actual autonomous interactions; not automatically a comparable metric series.",
+      "sources": [
+        {
+          "id": "span_0789958f63b99c18636210f54f9968e0658777dc845ce24437e83d56124ab045",
+          "document_id": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_fb6759eb64f7f038a22fce70",
+          "block_sha": "7d3519d19d06d87115db9f1ea959e50a2c9fc8550388b57d66f95149ccb3ae7c",
+          "start": 0,
+          "end": 409,
+          "locator": "第 8 頁 · block 15",
+          "quote": "We have been using AI across our business for years. AI models are embedded in our risk and marketing analytics, our relationship \nmanagement systems providing client insights, and our virtual assistant Fargo, which handled nearly 600 million autonomous \ncustomer interactions in 2025, enhancing personalization and efficiency. But opportunities to use AI today go far beyond what we \nhave done historically. ",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_606a965d2ff1017c97a8c837fb9efaf8cdf84ac9975fc059aea80a3107aa308d",
+          "document_id": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_fb6759eb64f7f038a22fce70",
+          "block_sha": "7d3519d19d06d87115db9f1ea959e50a2c9fc8550388b57d66f95149ccb3ae7c",
+          "start": 53,
+          "end": 284,
+          "locator": "第 8 頁 · block 15",
+          "quote": "AI models are embedded in our risk and marketing analytics, our relationship \nmanagement systems providing client insights, and our virtual assistant Fargo, which handled nearly 600 million autonomous \ncustomer interactions in 2025",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_d05e411ec2b0204519b25d8a8532725dfbdb985571fbbb29a9d62a8759bb68b2",
+          "document_id": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_fb6759eb64f7f038a22fce70",
+          "block_sha": "7d3519d19d06d87115db9f1ea959e50a2c9fc8550388b57d66f95149ccb3ae7c",
+          "start": 216,
+          "end": 284,
+          "locator": "第 8 頁 · block 15",
+          "quote": "handled nearly 600 million autonomous \ncustomer interactions in 2025",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "US_Bancorp",
+      "slot": 112,
+      "old_scope": "AI",
+      "fact_id": "gap_fact_66d348d3b66ad5a326f55864c27b37b7",
+      "reference_judgment": "Specific code-review benefit, not customer support benefit.",
+      "sources": [
+        {
+          "id": "span_279dcc92570fedb54bab2ee236f9b61d8f6ce91f6d871200d900c1ddc06178fc",
+          "document_id": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_d14213c37d6df607175dd3f8",
+          "block_sha": "ac1c17993806d464393ec7364d8571a5d59da2946e4f66b7d039f8087e672f7b",
+          "start": 90,
+          "end": 209,
+          "locator": "第 13 頁 · block 3",
+          "quote": "Our GenAI-powered code-review \nassistant reduces review time by 75%, so our engineers can  \nfocus on higher-value work.",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_38d4d4575d67b19a9d94717b7d51b3b7185b487e7498a6a80788aa5b1a33d93a",
+          "document_id": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_d14213c37d6df607175dd3f8",
+          "block_sha": "ac1c17993806d464393ec7364d8571a5d59da2946e4f66b7d039f8087e672f7b",
+          "start": 2,
+          "end": 89,
+          "locator": "第 13 頁 · block 3",
+          "quote": "Our engineers use AI tools to write and review code faster  \nand to automate processes.",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_d2d4847531a683ade574bea6f33d10a58f79f8ef01fd9871cba080265cc8f238",
+          "document_id": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_d14213c37d6df607175dd3f8",
+          "block_sha": "ac1c17993806d464393ec7364d8571a5d59da2946e4f66b7d039f8087e672f7b",
+          "start": 0,
+          "end": 209,
+          "locator": "第 13 頁 · block 3",
+          "quote": "• Our engineers use AI tools to write and review code faster  \nand to automate processes. Our GenAI-powered code-review \nassistant reduces review time by 75%, so our engineers can  \nfocus on higher-value work.",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "US_Bancorp",
+      "slot": 126,
+      "old_scope": "AI",
+      "fact_id": "gap_fact_7f352baf0bea1973bf487e4da2acfeaf",
+      "reference_judgment": "Customer Smart Assistant monthly usage; separate from contact center agent tool.",
+      "sources": [
+        {
+          "id": "span_5ddeb0d80a58442f9c538116fd6e19d2494a047749bfa10c0dc7fcfc2a805de7",
+          "document_id": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_290b55454f42d2c44eda1c43",
+          "block_sha": "2889c11f183b048d51cf25b256703a4cea585820053cfc8255a5992d11223f24",
+          "start": 0,
+          "end": 284,
+          "locator": "第 13 頁 · block 4",
+          "quote": "• Our bilingual U.S. Bank Smart Assistant® is used 2.5 million times \nmonthly through our website and mobile app and leverages  \nadvanced machine learning and conversational AI for seamless  \nclient experiences, including checking balances, tracking credit \nscores, and locking cards.",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_767fe8c484b1f900ea099c5a5b35850e68ea252e1152940d6b8907532305fed4",
+          "document_id": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_290b55454f42d2c44eda1c43",
+          "block_sha": "2889c11f183b048d51cf25b256703a4cea585820053cfc8255a5992d11223f24",
+          "start": 2,
+          "end": 284,
+          "locator": "第 13 頁 · block 4",
+          "quote": "Our bilingual U.S. Bank Smart Assistant® is used 2.5 million times \nmonthly through our website and mobile app and leverages  \nadvanced machine learning and conversational AI for seamless  \nclient experiences, including checking balances, tracking credit \nscores, and locking cards.",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_efecf1f5c210366f6256a1caa772a86470a011c66b7f7f4f61807f3ed45fe069",
+          "document_id": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_290b55454f42d2c44eda1c43",
+          "block_sha": "2889c11f183b048d51cf25b256703a4cea585820053cfc8255a5992d11223f24",
+          "start": 2,
+          "end": 176,
+          "locator": "第 13 頁 · block 4",
+          "quote": "Our bilingual U.S. Bank Smart Assistant® is used 2.5 million times \nmonthly through our website and mobile app and leverages  \nadvanced machine learning and conversational AI",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "US_Bancorp",
+      "slot": 127,
+      "old_scope": "AI",
+      "fact_id": "gap_fact_0f5686d13d0c56e8a505941a87ec56af",
+      "reference_judgment": "Employee contact center tool; cannot use Smart Assistant customer metric as its result.",
+      "sources": [
+        {
+          "id": "span_b52a5202c52a59fbf931f8563755cbcb50d0ea3bda62be5ab09ba8bd21f9ecb2",
+          "document_id": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_e64cb4ec982d1e99f7239ba7",
+          "block_sha": "b31c43b7546bf90867cc2643240032400658ec3ed66c7aa3f8ef387feeed1672",
+          "start": 0,
+          "end": 120,
+          "locator": "第 13 頁 · block 5",
+          "quote": "• A GenAI-powered assistant helps our contact center agents  \nprovide better and faster assistance when a client calls. ",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_ff2799910a624158a69b9c22b28a465c90ab3946278bafd625699e466d2d6240",
+          "document_id": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_e64cb4ec982d1e99f7239ba7",
+          "block_sha": "b31c43b7546bf90867cc2643240032400658ec3ed66c7aa3f8ef387feeed1672",
+          "start": 2,
+          "end": 119,
+          "locator": "第 13 頁 · block 5",
+          "quote": "A GenAI-powered assistant helps our contact center agents  \nprovide better and faster assistance when a client calls.",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "Citi",
+      "slot": 29,
+      "old_scope": "AI",
+      "fact_id": "r2f_bc76a5f293612b80bee0",
+      "reference_judgment": "Employee proprietary AI tool availability; compare scope with slot 95, not automatic growth.",
+      "sources": [
+        {
+          "id": "span_5fc2488ae0a155dc2f776e7a48b1b0980d895c1178c833174a7f03d78a690bed",
+          "document_id": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_674c9d1d6eb63d2b6b62a2cc",
+          "block_sha": "a90de3c501974bd3ff1be93cda704fd223bb4532f4673ef1f5369758c0a87ec3",
+          "start": 136,
+          "end": 221,
+          "locator": "第 6 頁 · block 11",
+          "quote": "put proprietary AI tools directly in the hands of the vast majority of \nour employees",
+          "source_path": "data/Citi/Citi_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_e73f0bf6813bae71d029dcd5a41111aa9902c881d7ff641c615c6f3867661679",
+          "document_id": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_b4cecf72dd80a6781277cfa3",
+          "block_sha": "b1c51bc2e374f40de122dd98d08386df718e837991d7e013c942b3c66a0da1c6",
+          "start": 26,
+          "end": 144,
+          "locator": "第 11 頁 · block 1",
+          "quote": "Empowered more than 182,000 employees with proprietary AI tools to increase \nproductivity and improve decision-making.",
+          "source_path": "data/Citi/Citi_2025_Annual_Report.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "Citi",
+      "slot": 95,
+      "old_scope": "AI",
+      "fact_id": "r2f_dfa767b84973122ef53c",
+      "reference_judgment": "Earlier GenAI tool rollout; verify tool and population continuity.",
+      "sources": [
+        {
+          "id": "span_1ca1b75fa08ee9af812e4f0ab275dd527a3fe6779146be83a1391c78db2830ab",
+          "document_id": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_bab6fe70b4b2816b78a344ff",
+          "block_sha": "29deb50c9587fab95884e045a6fd0ae52ff3290e9610be78e8b52361368f0375",
+          "start": 0,
+          "end": 128,
+          "locator": "第 6 頁 · block 5",
+          "quote": "•\t \u0007Rolled out generative AI tools for \nmore than 140,000 employees to \nincrease productivity and improve \nhow we serve clients.",
+          "source_path": "data/Citi/Citi_2024_Annual_Report.pdf"
+        },
+        {
+          "id": "span_5b7d7070a1510889862ac34ec354b388c22c92368f848ba288898d3a13300d51",
+          "document_id": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_bab6fe70b4b2816b78a344ff",
+          "block_sha": "29deb50c9587fab95884e045a6fd0ae52ff3290e9610be78e8b52361368f0375",
+          "start": 4,
+          "end": 127,
+          "locator": "第 6 頁 · block 5",
+          "quote": "Rolled out generative AI tools for \nmore than 140,000 employees to \nincrease productivity and improve \nhow we serve clients",
+          "source_path": "data/Citi/Citi_2024_Annual_Report.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "Citi",
+      "slot": 160,
+      "old_scope": "AI",
+      "fact_id": "gap_fact_17cd103fb42d688f4f119557a4b2880c",
+      "reference_judgment": "Potential duplicate or different description of 140,000 rollout; not a new independent count without evidence.",
+      "sources": [
+        {
+          "id": "span_2c4704870500327f6d3513c8c3a8e54c3122b46238bc4c178c379206f6db14ff",
+          "document_id": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_2f7f8bdab6eb2134980dcfe9",
+          "block_sha": "c0fbc9a9d4e64b4294786d95d28099431fcdb91aaca0daa9dc32883168cf53ec",
+          "start": 0,
+          "end": 71,
+          "locator": "第 4 頁 · block 34",
+          "quote": "We believe generative AI can drive a fundamental shift \nin how we work.",
+          "source_path": "data/Citi/Citi_2024_Annual_Report.pdf"
+        },
+        {
+          "id": "span_8454bb5c6a77e4e1dfae0a686c95f4cf25f95d01dbcee7d3254c78a0be973e0c",
+          "document_id": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_2f7f8bdab6eb2134980dcfe9",
+          "block_sha": "c0fbc9a9d4e64b4294786d95d28099431fcdb91aaca0daa9dc32883168cf53ec",
+          "start": 148,
+          "end": 245,
+          "locator": "第 4 頁 · block 34",
+          "quote": "launched two AI \nplatforms that are boosting efficiency for more than 140,000 \nof our colleagues.",
+          "source_path": "data/Citi/Citi_2024_Annual_Report.pdf"
+        },
+        {
+          "id": "span_a17bb88bb881e4d638f7d3cd0d4f8e24dc7a5294b979602f7dc6c7add1064e49",
+          "document_id": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_2f7f8bdab6eb2134980dcfe9",
+          "block_sha": "c0fbc9a9d4e64b4294786d95d28099431fcdb91aaca0daa9dc32883168cf53ec",
+          "start": 0,
+          "end": 515,
+          "locator": "第 4 頁 · block 34",
+          "quote": "We believe generative AI can drive a fundamental shift \nin how we work. We have equipped our developers with \nsophisticated tools to write code and launched two AI \nplatforms that are boosting efficiency for more than 140,000 \nof our colleagues. We are also integrating AI directly into \nour business operations to help us make smarter decisions, \ndeliver insights even faster and improve client experiences. \nWe are determined to build one of the industry’s first AI-\nready workforces, and we are well on our way. ",
+          "source_path": "data/Citi/Citi_2024_Annual_Report.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "Citi",
+      "slot": 46,
+      "old_scope": "DIGITAL",
+      "fact_id": "r2f_ba0ce5a603daf7a5bf22",
+      "reference_judgment": "Application retirement metric alone is not proof of an AI result or regulatory-report-specific outcome.",
+      "sources": [
+        {
+          "id": "span_4566f2d64e7a55c8c2d01c213f7f48c860e109afb4ea2be96d1f29cc257008be",
+          "document_id": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_35e8a355fe1f6dc64838c9e2",
+          "block_sha": "ef203b4abb73ba0b8f9eabbede8da3733626a88b5fbe2ef992b15fa3b568810f",
+          "start": 164,
+          "end": 275,
+          "locator": "第 22 頁 · block 2",
+          "quote": "Citi is modernizing and \nsimplifying the Company in order to lead in a dynamic, \ncompetitive and digital world.",
+          "source_path": "data/Citi/Citi_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_b10732fbdf3bda96fe5bda56cf80855ce6a099bebf6de0b5885464aa5eb5a0f5",
+          "document_id": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_d87540e3b578d855a11c71f0",
+          "block_sha": "3f526d4028372d74bc1d8fe5982919bc733088b08a528c2ece3f795eb72ac667",
+          "start": 517,
+          "end": 661,
+          "locator": "第 22 頁 · block 8",
+          "quote": "continued to optimize, modernize and simplify Citi by \nretiring or replacing 548 applications during 2025 \n(representing 9% of all applications)",
+          "source_path": "data/Citi/Citi_2025_Annual_Report.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "Bank_of_America",
+      "slot": 187,
+      "old_scope": "AI",
+      "fact_id": "r2f_de5abd000621b2bcfc37",
+      "reference_judgment": "Direct AI support for Erica customer product; event year 2018.",
+      "sources": [
+        {
+          "id": "span_2126d37a51d12f6cb5bf3b4c152a31c1ef4497bc5db7b852bd1d0f56b7dd33ef",
+          "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_ba6340ddeccd70186d3c70aa",
+          "block_sha": "2a27460d2da9d1c6064b7e4e38d69edd598d91787a0b77fbc4094cab79952b91",
+          "start": 151,
+          "end": 191,
+          "locator": "第 10 頁 · block 7",
+          "quote": "We deployed an AI agent (Erica®) in 2018",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "Bank_of_America",
+      "slot": 201,
+      "old_scope": "DIGITAL",
+      "fact_id": "r2f_1dc40d144a4dd89aecbc",
+      "reference_judgment": "Customer Erica annual interaction metric belongs to AI product if same scope confirmed; distinct from cumulative.",
+      "sources": [
+        {
+          "id": "span_64096e929eba27f2c0b4efda20e87cd18ba4262ce593c259cd9867f034c5cca0",
+          "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_7d8acb469a29d5e0d1c33ddd",
+          "block_sha": "80d8b1d4afa8544188b0035a5fa4ee54f08933b2c776127e8335f7dfeab254ec",
+          "start": 310,
+          "end": 394,
+          "locator": "第 22 頁 · block 13",
+          "quote": "interacting with our virtual financial assistant Erica® \nmore than 693 million times",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_8590283f22f18ff4e3b046e710d9ddf117c718c0d1caccb4b9bc4c79d8ed140f",
+          "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_7d8acb469a29d5e0d1c33ddd",
+          "block_sha": "80d8b1d4afa8544188b0035a5fa4ee54f08933b2c776127e8335f7dfeab254ec",
+          "start": 213,
+          "end": 394,
+          "locator": "第 22 頁 · block 13",
+          "quote": "In 2025, more than \n\n49 million consumer and small business clients used our digital \nplatforms, interacting with our virtual financial assistant Erica® \nmore than 693 million times",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "Bank_of_America",
+      "slot": 226,
+      "old_scope": "AI",
+      "fact_id": "r2f_05ba422951f55490b681",
+      "reference_judgment": "Cumulative metric; not interchangeable with annual 693M.",
+      "sources": [
+        {
+          "id": "span_4b7d3e3c19f6f3dc6fa4afe23ce5bbd6e921a254e17cd32d595b39324411325d",
+          "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_868cd1204f195cec19d61b5c",
+          "block_sha": "e91573d29a1d4d43d3ceade41f083e395b9573e3d1f3b0ef4bc46aa3f651f5f0",
+          "start": 0,
+          "end": 80,
+          "locator": "第 38 頁 · block 3",
+          "quote": "Launched in 2018, Erica has had more than 3.2 billion \ninteractions since launch",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_706d93cf6645688c9f0963cac855024c55a95138583012eefbd679d77ea64cc8",
+          "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_868cd1204f195cec19d61b5c",
+          "block_sha": "e91573d29a1d4d43d3ceade41f083e395b9573e3d1f3b0ef4bc46aa3f651f5f0",
+          "start": 0,
+          "end": 360,
+          "locator": "第 38 頁 · block 3",
+          "quote": "Launched in 2018, Erica has had more than 3.2 billion \ninteractions since launch, and today, Erica helps more than \n\n20 million clients manage their financial lives. For instance, \nmore than 40% of CashPro® Chat inquiries are handled directly \nthrough Erica and approximately 23 million ask MERRILL® and \nask PRIVATE BANK® interactions occur annually on Erica.",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_a4cfa6c96ac9010b89fc5ce915a202dc2fc32cef1a3cd24eaff9b9359ecd2f57",
+          "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_b3f0daeb7899a0d42ca7ae60",
+          "block_sha": "9f18d7d42497b1e5c2526daee56708ea0be36646728016dbffb344cfefb81434",
+          "start": 0,
+          "end": 242,
+          "locator": "第 38 頁 · block 2",
+          "quote": "We are a long-time leader in AI, including through the \ndeployment of Erica® — the world’s first widely adopted \nAI-driven virtual financial assistant — demonstrating our \ncommitment to using AI responsibly to meet client and \nemployee needs.",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "Bank_of_America",
+      "slot": 227,
+      "old_scope": "UNVERIFIED",
+      "fact_id": "r2f_071dcb738e0c68008c00",
+      "reference_judgment": "Employee use case distinct from customer product.",
+      "sources": [
+        {
+          "id": "span_578c07971c7e492147973e7e5429d1bd4b1bd2bc6adadd77a4d5e6bbfa73c09a",
+          "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_5ae2b130a25f1337f1529d5f",
+          "block_sha": "5972f1ff2c3042a0a2b0f4e32d5528951322b212c321a958822ac5bee4ebf3a0",
+          "start": 137,
+          "end": 283,
+          "locator": "第 38 頁 · block 4",
+          "quote": "Its functionality has broadened from \ntechnology to human resources and other requests, such \nas where employees can review their health benefits.",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_a4cfa6c96ac9010b89fc5ce915a202dc2fc32cef1a3cd24eaff9b9359ecd2f57",
+          "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_b3f0daeb7899a0d42ca7ae60",
+          "block_sha": "9f18d7d42497b1e5c2526daee56708ea0be36646728016dbffb344cfefb81434",
+          "start": 0,
+          "end": 242,
+          "locator": "第 38 頁 · block 2",
+          "quote": "We are a long-time leader in AI, including through the \ndeployment of Erica® — the world’s first widely adopted \nAI-driven virtual financial assistant — demonstrating our \ncommitment to using AI responsibly to meet client and \nemployee needs.",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_b11afc8b500797c8b8059e85661af375172ff5eecfa63ca3e6f5a90eea14b477",
+          "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_5ae2b130a25f1337f1529d5f",
+          "block_sha": "5972f1ff2c3042a0a2b0f4e32d5528951322b212c321a958822ac5bee4ebf3a0",
+          "start": 0,
+          "end": 492,
+          "locator": "第 38 頁 · block 4",
+          "quote": "Since 2020, Erica for Employees has provided our teammates \nwith technology support and reduced IT service desk calls \nby more than 55%. Its functionality has broadened from \ntechnology to human resources and other requests, such \nas where employees can review their health benefits. Erica \ntechnology also helps resolve a wide range of business \nand client inquiries and is a tool for wealth management \nteammates to source and curate information and deliver \nexceptional client experiences.",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "Bank_of_America",
+      "slot": 228,
+      "old_scope": "UNVERIFIED",
+      "fact_id": "r2f_294ec6c5817fb314ff0e",
+      "reference_judgment": "Employee IT desk metric not customer Erica outcome.",
+      "sources": [
+        {
+          "id": "span_26719a5990920ae6deb9e6b0240791eae0d9250c04205a063e3c5dbf6b281331",
+          "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_5ae2b130a25f1337f1529d5f",
+          "block_sha": "5972f1ff2c3042a0a2b0f4e32d5528951322b212c321a958822ac5bee4ebf3a0",
+          "start": 88,
+          "end": 135,
+          "locator": "第 38 頁 · block 4",
+          "quote": "reduced IT service desk calls \nby more than 55%",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_a4cfa6c96ac9010b89fc5ce915a202dc2fc32cef1a3cd24eaff9b9359ecd2f57",
+          "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_b3f0daeb7899a0d42ca7ae60",
+          "block_sha": "9f18d7d42497b1e5c2526daee56708ea0be36646728016dbffb344cfefb81434",
+          "start": 0,
+          "end": 242,
+          "locator": "第 38 頁 · block 2",
+          "quote": "We are a long-time leader in AI, including through the \ndeployment of Erica® — the world’s first widely adopted \nAI-driven virtual financial assistant — demonstrating our \ncommitment to using AI responsibly to meet client and \nemployee needs.",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf"
+        },
+        {
+          "id": "span_b11afc8b500797c8b8059e85661af375172ff5eecfa63ca3e6f5a90eea14b477",
+          "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_5ae2b130a25f1337f1529d5f",
+          "block_sha": "5972f1ff2c3042a0a2b0f4e32d5528951322b212c321a958822ac5bee4ebf3a0",
+          "start": 0,
+          "end": 492,
+          "locator": "第 38 頁 · block 4",
+          "quote": "Since 2020, Erica for Employees has provided our teammates \nwith technology support and reduced IT service desk calls \nby more than 55%. Its functionality has broadened from \ntechnology to human resources and other requests, such \nas where employees can review their health benefits. Erica \ntechnology also helps resolve a wide range of business \nand client inquiries and is a tool for wealth management \nteammates to source and curate information and deliver \nexceptional client experiences.",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf"
+        }
+      ]
+    },
+    {
+      "bank": "Bank_of_America",
+      "fact_id": "r2f_31804606ab634996a1c2",
+      "reference_judgment": "2024 report cumulative 2.5B+ interactions since launch; verify complete footnote/context and population before any series comparison.",
+      "sources": [
+        {
+          "id": "span_404eddc07cfec7968a85eb150c719e2a2600f2faaab53a1fcc0cc3f9460ca207",
+          "document_id": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "block_id": "r2b_028333fea38ba12afb98c38c",
+          "block_sha": "2e27ddab661b4eaa31c4f79a6e466ef89b55d5a5b5768837e6b6001b62f8cb4f",
+          "start": 0,
+          "end": 49,
+          "locator": "第 20 頁 · block 27",
+          "quote": "2.5B+ Erica® interactions \nsince launch in 20184 ",
+          "source_path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf"
+        }
+      ]
+    }
+  ]
+}

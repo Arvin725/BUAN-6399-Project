@@ -1,0 +1,2353 @@
+{
+  "version": "corpus-integration-review-1",
+  "snapshot_sha256": "b8fa86935e620fd0d9ef55efd2400563c0a5f9b39e97c9f7a6f93d482161bb92",
+  "review_status": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT",
+  "groups": [
+    {
+      "group_id": "int_760e0885e3e806ec55f4",
+      "issuer_id": "Bank_of_America",
+      "label_en": "Erica",
+      "label_zh": "Erica 虛擬助理",
+      "scope": "AI",
+      "aliases": [
+        "Erica"
+      ],
+      "candidate_ids": [
+        "r2i_4b3ff8da9ea5cb886a64",
+        "r2i_4d446d33608b2c2d59b6",
+        "r2i_b23b79c985f1a5fea4c4",
+        "r2i_a79b0dbcc7a9252baea8",
+        "r2i_0aee44f0289cdae108cf",
+        "r2i_c50b21e4d9da002f072d",
+        "r2i_fa2fcebfa5fdec9d2475",
+        "r2i_63f9141cb8f8b9ee4d39",
+        "r2i_9512a67a2edd48facc29",
+        "r2i_1229a1fc9a966b75a5c3",
+        "r2i_71bf540f4f6f51b507fd",
+        "r2i_0426d954ea7bdfd3d5e0",
+        "r2i_bb99d5c43b89653cdedf",
+        "r2i_22a064e4380a4f9ddef4",
+        "r2i_82632d64486325ed858b",
+        "r2i_9e50ef801574cf5d86ab"
+      ],
+      "support": [
+        {
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_ae4a6ce084be7ef1b7622ef9",
+          "locator": "第 39 頁 · block 9",
+          "block_sha256": "1f2a2915c50c0f6927be06af7ac1af1e80b3a8cf036fcec08f8ae6f92d97094e",
+          "start": 0,
+          "end": 6,
+          "quote": "Erica®"
+        },
+        {
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "block_id": "r2b_d18f2bc97f4a7f543f5d21f1",
+          "locator": "第 41 頁 · block 14",
+          "block_sha256": "fceef3144125236fe19bf2d6aa6b89b07060e7f110a3012e9a387f4efc316d30",
+          "start": 0,
+          "end": 467,
+          "quote": "Since launching ﬁve years ago, Erica continues to evolve into our clients’ personal \nﬁnancial concierge and mission control. Built in-house using artiﬁcial intelligence \nand natural language processing, Erica provides guided servicing and proactive \ninsights to help clients monitor and manage their full ﬁnancial picture with ease and \nconvenience. Clients use Erica to check their balance, make payments, understand \ncash ﬂow, view and redeem rewards and much more."
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_070ea9c6db10ec935594",
+      "issuer_id": "Bank_of_America",
+      "label_en": "Erica for Employees",
+      "label_zh": "員工版 Erica",
+      "scope": "AI",
+      "aliases": [
+        "Erica for Employees"
+      ],
+      "candidate_ids": [
+        "r2i_7fd1e18c2a3d80e5b4d4",
+        "r2i_18a5b4ffba50db5ba872",
+        "r2i_47612b228cc697717b23",
+        "r2i_36af42c2875bab9974dd"
+      ],
+      "support": [
+        {
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_5ae2b130a25f1337f1529d5f",
+          "locator": "第 38 頁 · block 4",
+          "block_sha256": "5972f1ff2c3042a0a2b0f4e32d5528951322b212c321a958822ac5bee4ebf3a0",
+          "start": 0,
+          "end": 492,
+          "quote": "Since 2020, Erica for Employees has provided our teammates \nwith technology support and reduced IT service desk calls \nby more than 55%. Its functionality has broadened from \ntechnology to human resources and other requests, such \nas where employees can review their health benefits. Erica \ntechnology also helps resolve a wide range of business \nand client inquiries and is a tool for wealth management \nteammates to source and curate information and deliver \nexceptional client experiences."
+        }
+      ],
+      "reason": "Employee-facing Erica is distinct from consumer Erica; AI identity follows explicitly named Erica technology, not consumer adoption."
+    },
+    {
+      "group_id": "int_1f495b9739e9403568f4",
+      "issuer_id": "Bank_of_America",
+      "label_en": "CashPro",
+      "label_zh": "CashPro 平台",
+      "scope": "DIGITAL",
+      "aliases": [
+        "CashPro",
+        "CashPro® platform"
+      ],
+      "candidate_ids": [
+        "r2i_cafe2bb0050e36317f64",
+        "r2i_7c6ae5f50a980d85ac47",
+        "r2i_36e5fa529628b250068d"
+      ],
+      "support": [
+        {
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "block_id": "r2b_fd837c6dc0d137ecf24ecd7c",
+          "locator": "第 37 頁 · block 7",
+          "block_sha256": "d7289013e1e146f2d98afa3989c814c162fa64e4ed09e17a247faea0e47296f4",
+          "start": 0,
+          "end": 17,
+          "quote": "CashPro® & BA360 "
+        },
+        {
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_08786bec0291a4535b66b43b",
+          "locator": "第 21 頁 · block 5",
+          "block_sha256": "f205df826fe04bed3d2d162228c4ca2f19df573ea8b4aed6ebe9e8527a77c3dc",
+          "start": 0,
+          "end": 404,
+          "quote": "GLOBAL COMMERCIAL \nBANKING\nServes middle-market \ncompanies with revenues \nof $50 million to \n$2 billion across all major \nindustries, delivering the full \nbreadth of the company’s \ncapabilities — treasury, \nlending, leasing, advisory \nservices, debt and equity \nunderwriting, employee \nbanking and investments, \nworkplace benefits and \ndigital solutions, including \nthe award‑winning \n\nCashPro® platform."
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_4350ac22d61c77cd7db2",
+      "issuer_id": "Bank_of_America",
+      "label_en": "CashPro App",
+      "label_zh": "CashPro App",
+      "scope": "DIGITAL",
+      "aliases": [
+        "CashPro App"
+      ],
+      "candidate_ids": [
+        "r2i_d5266fbfb86a8342cbf5",
+        "r2i_c664bc18964ee5746182",
+        "r2i_136b432d711137304cec",
+        "r2i_8a5bfed49b79ab437d42",
+        "r2i_9931dfe763f9d6bac4c4",
+        "r2i_d085aa3c467639d7a616",
+        "r2i_a3f168ca5275fc599972",
+        "r2i_1d7210051c9b9d34018c"
+      ],
+      "support": [
+        {
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "block_id": "r2b_5847fcd58f24d906e180d137",
+          "locator": "第 15 頁 · block 19",
+          "block_sha256": "40266f28668693bee07b1858a1d653ff60b4f3ef630ac7c148ba2e5d94ee042c",
+          "start": 0,
+          "end": 21,
+          "quote": "CashPro® App in 2024 "
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_6d31860b6508cca6c4dc",
+      "issuer_id": "Bank_of_America",
+      "label_en": "CashPro Chat",
+      "label_zh": "CashPro Chat 客服助理",
+      "scope": "AI",
+      "aliases": [
+        "CashPro Chat"
+      ],
+      "candidate_ids": [
+        "r2i_553f27fe4e339681d746",
+        "r2i_c85898fa072e6039d7c5",
+        "r2i_ee2667b3aa4872a9afeb"
+      ],
+      "support": [
+        {
+          "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+          "block_id": "r2b_21baf9b62c5f563999a644dd",
+          "locator": "HTML block 39 · h3",
+          "block_sha256": "ddbe0c6d1c03c9d45cae99ae094424b6c50512649d0c8007d31329d9f32dd75b",
+          "start": 0,
+          "end": 47,
+          "quote": "CashPro Chat enabled by Bank of America’s Erica"
+        },
+        {
+          "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+          "block_id": "r2b_b2e79d1a9e9f75b02c35ba98",
+          "locator": "HTML block 31 · p",
+          "block_sha256": "4fd9bdb16002f1d82481f5f4a18a68fb087c515c0e6e46cab0e8f071b86a5624",
+          "start": 0,
+          "end": 608,
+          "quote": "CashPro Chat now includes the same proprietary artificial intelligence (AI) and machine learning capabilities behind Erica – the company’s popular virtual financial assistant that’s been used by more than 38 million individuals to access account information, transfer funds, send money to friends and family, and more. Business clients can now experience the power of this advanced virtual assistant to quickly view transactions, find information about their accounts and navigate CashPro functionality. As needed, the virtual advisor will route more complex requests to specialized service teams to resolve."
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_10a8a817e37744cafeef",
+      "issuer_id": "Bank_of_America",
+      "label_en": "CashPro Search",
+      "label_zh": "CashPro Search 交易搜尋",
+      "scope": "AI",
+      "aliases": [
+        "CashPro Search"
+      ],
+      "candidate_ids": [
+        "r2i_4481f199ee4b4b02ab10",
+        "r2i_e49b76e0d8d5fa17ebd3"
+      ],
+      "support": [
+        {
+          "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+          "block_id": "r2b_4196591e5e94fcd51cff6500",
+          "locator": "HTML block 36 · h2",
+          "block_sha256": "7e544756c99885c05af43578515dae91e3798303c950a2ec9d27c2b9ea24ecf9",
+          "start": 0,
+          "end": 46,
+          "quote": "CashPro Search: Visibility Across Transactions"
+        },
+        {
+          "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+          "block_id": "r2b_de7fb2ab916701688e422da8",
+          "locator": "HTML block 28 · p",
+          "block_sha256": "0bb503a8cdcd47f0e2f353bf762d20bc2fd7c26f2ec9e10797ac3e557756d7c7",
+          "start": 0,
+          "end": 105,
+          "quote": "BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients"
+        }
+      ],
+      "reason": "2025 official release identifies AI-driven CashPro Chat and transaction search. Search and Chat remain separate; shared AI technology does not merge adoption or functions."
+    },
+    {
+      "group_id": "int_81d7b0dfc8c85534022b",
+      "issuer_id": "Bank_of_America",
+      "label_en": "CashPro Forecasting",
+      "label_zh": "CashPro Forecasting 現金預測",
+      "scope": "AI",
+      "aliases": [
+        "CashPro Forecasting"
+      ],
+      "candidate_ids": [
+        "r2i_bcbf8448ec8bf705f530"
+      ],
+      "support": [
+        {
+          "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+          "block_id": "r2b_e7dd39808460abd47aa2eb8f",
+          "locator": "HTML block 41 · h3",
+          "block_sha256": "fa399474e21b586597f9eda161ae472360a33a5be4cab1f98cc7f27ffeab8be9",
+          "start": 0,
+          "end": 19,
+          "quote": "CashPro forecasting"
+        },
+        {
+          "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+          "block_id": "r2b_40bc51ccb576e88bce10017a",
+          "locator": "HTML block 42 · li",
+          "block_sha256": "4cdaedb0089765710e26d61c90bd2c85178fbd4670189f289eea84b4d60cc406",
+          "start": 0,
+          "end": 341,
+          "quote": "In January 2022, Bank of America launched a cash-forecasting solution that uses machine learning technology. The solution has seen rapid adoption. From first half 2022 to first half 2023, new client enrollments have soared 141%; the number of active users has increased by 105%, and total sign-ins amongst those users have increased by 375%."
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_99425b807b6a73aedce5",
+      "issuer_id": "Bank_of_America",
+      "label_en": "CashPro Insights",
+      "label_zh": "CashPro Insights",
+      "scope": "DIGITAL",
+      "aliases": [
+        "CashPro Insights"
+      ],
+      "candidate_ids": [
+        "r2i_9a87064a1b7ed502767b",
+        "r2i_2a202502a571d01e99ce",
+        "r2i_e34e9c2bc5de640aa923"
+      ],
+      "support": [
+        {
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "block_id": "r2b_ef8c9cb6177c160b384c5ac5",
+          "locator": "第 15 頁 · block 20",
+          "block_sha256": "48a26d080711880f7e47cf14d2f5f4dd904f9e5cd97b0e787ce8ca038060ee44",
+          "start": 0,
+          "end": 403,
+          "quote": "Investments in our award-winning digital platform CashPro® \nfurther simplify client management of treasury and credit \noperations. We introduced several key enhancements in 2024, \nincluding the launch of CashPro Insights, a digital tool that \nanalyzes information flowing through the platform and presents \nclients with personalized insights that empower them to make \nmore informed business decisions. "
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_fbc0a65e4972f5a4db63",
+      "issuer_id": "Bank_of_America",
+      "label_en": "CashPro Capital Markets Insights",
+      "label_zh": "CashPro 資本市場洞察",
+      "scope": "DIGITAL",
+      "aliases": [
+        "CashPro Capital Markets Insights"
+      ],
+      "candidate_ids": [
+        "r2i_548fbed3a48b55e4c8b9"
+      ],
+      "support": [
+        {
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "block_id": "r2b_bf8e43fb3ba4e63667711ecd",
+          "locator": "第 16 頁 · block 22",
+          "block_sha256": "ea706cb4f31ba52351c55504bac1e56680cebef36c2f858f8c420ed19b540e19",
+          "start": 0,
+          "end": 477,
+          "quote": "In partnership with Global Payments Solutions, we also helped \nour corporate clients manage their working capital needs using \nCashPro®, the company’s award-winning digital platform. At \nyear-end, 86% of our clients were digitally active,1 making this \na key resource. Underscoring this commitment, in 2024, we \nintroduced CashPro® Capital Markets Insights, providing issuer \nclients information on investment-grade secondary bond pricing \nto improve treasury decision-making. "
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_77765ae0fd07a26efc08",
+      "issuer_id": "Bank_of_America",
+      "label_en": "Bank of America mobile app",
+      "label_zh": "美國銀行行動 App",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Bank of America mobile app"
+      ],
+      "candidate_ids": [
+        "r2i_22dd5515eb5151378885",
+        "r2i_21142c72b3c749bbc3c0",
+        "r2i_3f271dff1e5eddfbdae9"
+      ],
+      "support": [
+        {
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "block_id": "r2b_728803ef44de118ef4e94ab0",
+          "locator": "第 41 頁 · block 9",
+          "block_sha256": "5ce05fda08d400c2239a8fcb4ede0c09400ef215edfa3764a0548a59e51dede5",
+          "start": 0,
+          "end": 70,
+          "quote": "Bank of America mobile app — Delivering one digital \nclient experience"
+        },
+        {
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_ba6340ddeccd70186d3c70aa",
+          "locator": "第 10 頁 · block 7",
+          "block_sha256": "2a27460d2da9d1c6064b7e4e38d69edd598d91787a0b77fbc4094cab79952b91",
+          "start": 0,
+          "end": 393,
+          "quote": "I often get questions about AI from shareholders, teammates \n\nand others. AI is not a new concept at Bank of America, neither \n\nis “agentic” activity. We deployed an AI agent (Erica®) in 2018; \n\n20 million people used it in the fourth quarter of 2025 nearly \n\n200 million times. The same technology permits our strong alerts \npractices with our mobile app, with billions sent in the last year."
+        }
+      ],
+      "reason": "Consumer bank mobile app; no transfer of Erica or CashPro evidence."
+    },
+    {
+      "group_id": "int_9e3fae8c57420c484871",
+      "issuer_id": "Bank_of_America",
+      "label_en": "Bank of America Life Plan",
+      "label_zh": "Life Plan 理財規劃",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Bank of America Life Plan",
+        "Life Plan®"
+      ],
+      "candidate_ids": [
+        "r2i_79ed77afcf5152ecf3af"
+      ],
+      "support": [
+        {
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "block_id": "r2b_5ef97517f15f4082486dc3c7",
+          "locator": "第 37 頁 · block 2",
+          "block_sha256": "a635110444874db9e28bcb932bed68f3faf9396662cf02ce6113cb2e21b712b3",
+          "start": 0,
+          "end": 180,
+          "quote": "Bank of America Life Plan® \nhelps clients set and track \nﬁnancial goals, integrating \nbanking, savings, lending \nand investing solutions with \npersonalized insights and \nguidance. "
+        },
+        {
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "block_id": "r2b_349c107b6affe0b0b3515b82",
+          "locator": "第 37 頁 · block 1",
+          "block_sha256": "106761c1ff7b200140010d87694201c4ea20e1a32368b021d713a380d69ef73b",
+          "start": 0,
+          "end": 10,
+          "quote": "Life Plan "
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_278d44949a6e72ee3f46",
+      "issuer_id": "Bank_of_America",
+      "label_en": "Business Advantage 360",
+      "label_zh": "Business Advantage 360",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Business Advantage 360",
+        "Business Advantage 360 digital platform"
+      ],
+      "candidate_ids": [
+        "r2i_28f9fb0f78504af829ca"
+      ],
+      "support": [
+        {
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "block_id": "r2b_f1b246067b0355f05ae02386",
+          "locator": "第 23 頁 · block 11",
+          "block_sha256": "351a73b9d9d2abc7a8f17ee2e23b2bb0c856fbebe59f036a28ca07acc4856f67",
+          "start": 0,
+          "end": 375,
+          "quote": "Serving small businesses as they grow\nWe are the nation’s largest small business lender, with nearly  \n$25 billion in loans and 3.4 million relationships. We expanded our \nsolutions in 2023 to meet the needs of Business Banking clients who \ncan more easily use our Small Business Administration loans, Practice \nSolutions products and Business Advantage 360 digital platform."
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_25d291acfafffd02234b",
+      "issuer_id": "Bank_of_America",
+      "label_en": "Deal Central",
+      "label_zh": "Deal Central",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Deal Central",
+        "Deal Central platform"
+      ],
+      "candidate_ids": [
+        "r2i_c85f5f1809728a6c32a4",
+        "r2i_cc9867a4405d4a1d421b"
+      ],
+      "support": [
+        {
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "block_id": "r2b_9b9bbc2144cdd25d758f56a9",
+          "locator": "第 16 頁 · block 24",
+          "block_sha256": "5b0551502e9b8eaad0d265c1f13fbc56ad842b90f22091af4ab04f38d112f2ee",
+          "start": 0,
+          "end": 26,
+          "quote": "our Deal Central platform "
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_b8914e6d14b81d0f6cea",
+      "issuer_id": "Bank_of_America",
+      "label_en": "Merrill Edge Self-Directed",
+      "label_zh": "Merrill Edge 自助投資",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Merrill Edge® Self-Directed"
+      ],
+      "candidate_ids": [
+        "r2i_556e89817f44e24dd180",
+        "r2i_9238426855bf03b20928"
+      ],
+      "support": [
+        {
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "block_id": "r2b_ab779a36fdd0cf7439530884",
+          "locator": "第 21 頁 · block 2",
+          "block_sha256": "8d9febfab27c0bbb7eba93d3ed377803ba45764e3652e62f7ba0acc2fab05e35",
+          "start": 0,
+          "end": 109,
+          "quote": "• Merrill Edge Self-Directed named \none of the Best Online Stock \nBrokers for Beginners by \nNerdWallet (2023)"
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_7ed35c677589cfefc1bb",
+      "issuer_id": "Bank_of_America",
+      "label_en": "Zelle",
+      "label_zh": "Zelle 支付",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Zelle"
+      ],
+      "candidate_ids": [
+        "r2i_0cf53ecd11178859c11f",
+        "r2i_8495772b193a199a5e44",
+        "r2i_bf532ed1b4ac0fe4c473",
+        "r2i_2f9b8fa7506520c40e4f"
+      ],
+      "support": [
+        {
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "block_id": "r2b_2f7ee83d096c0f682343adaa",
+          "locator": "第 37 頁 · block 5",
+          "block_sha256": "dc666074d2f8be242de71d58637aa541d70bdd9ff81f8d23d4ddfe90681388a8",
+          "start": 0,
+          "end": 18,
+          "quote": "Payments & Zelle® "
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_4002fbbc40808e073fd8",
+      "issuer_id": "Citi",
+      "label_en": "Citi Token Services",
+      "label_zh": "Citi Token Services 平台",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Citi Token Services"
+      ],
+      "candidate_ids": [
+        "r2i_169b7075df2e5d7abc41",
+        "r2i_217810003b0bb89afaf3",
+        "r2i_47fd8129d75ede49dda0",
+        "r2i_c77ae3a59baee646411d",
+        "r2i_f2d712f57f7776a815c4",
+        "r2i_b78433bfc3cd00055878",
+        "r2i_bf82dbd7beff862fb665",
+        "r2i_7dd7c6d9a3e964126c3f",
+        "r2i_05c26cbdb0adbf4a04af",
+        "r2i_dc0c7149797fcedfe13e"
+      ],
+      "support": [
+        {
+          "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+          "block_id": "r2b_fd263b02777ba1255437b1eb",
+          "locator": "HTML block 17 · p",
+          "block_sha256": "975abc89a5b6259b7391e5371c74778a2480ed9955b36603c888ffb12d495ff0",
+          "start": 0,
+          "end": 28,
+          "quote": "Citi Token Services for Cash"
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_94c236943cc409cda92b",
+      "issuer_id": "Citi",
+      "label_en": "Citi Token Services for Cash",
+      "label_zh": "Citi Token Services 現金服務",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Citi Token Services for Cash"
+      ],
+      "candidate_ids": [
+        "r2i_b04642c8f2b5819a3e00",
+        "r2i_530fa195f989db2abfc4",
+        "r2i_842bf7792bce7657231d",
+        "r2i_e501156ed71e0e493e97",
+        "r2i_32930797f3b7ea3d9d2f",
+        "r2i_e5467c8476675dddb5b4",
+        "r2i_ac89048bea223bc21da7",
+        "r2i_3350815f2e028ccb1f03",
+        "r2i_ae2b6e834c38c5480e5f",
+        "r2i_f87b1c82910dd256084b"
+      ],
+      "support": [
+        {
+          "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+          "block_id": "r2b_fd263b02777ba1255437b1eb",
+          "locator": "HTML block 17 · p",
+          "block_sha256": "975abc89a5b6259b7391e5371c74778a2480ed9955b36603c888ffb12d495ff0",
+          "start": 0,
+          "end": 28,
+          "quote": "Citi Token Services for Cash"
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_a199469767cd4602450f",
+      "issuer_id": "Citi",
+      "label_en": "Citi Token Services for Trade",
+      "label_zh": "Citi Token Services 貿易服務",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Citi Token Services for Trade"
+      ],
+      "candidate_ids": [
+        "r2i_defbba007fe899a645a5",
+        "r2i_10491b279a2c200c3cca",
+        "r2i_83d69d515ff058952ecf",
+        "r2i_b99225db45af4bde8692",
+        "r2i_9b62d49c521671fc0737",
+        "r2i_331173e7e6002ff9ff86",
+        "r2i_3f00afd13072eceb2756",
+        "r2i_7525e6740a579c7f347d",
+        "r2i_813d32a9ae55abc097cf",
+        "r2i_29d5f03d9685a0453047"
+      ],
+      "support": [
+        {
+          "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+          "block_id": "r2b_7d685c96c9873e219580a4a4",
+          "locator": "HTML block 22 · p",
+          "block_sha256": "dca927d333a9890473cf072c9ea5293e463e5e4cc8242953164e8fd61559f848",
+          "start": 0,
+          "end": 29,
+          "quote": "Citi Token Services for Trade"
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_d51fa4a6a4749b37dfa5",
+      "issuer_id": "Citi",
+      "label_en": "CitiDirect Commercial Banking",
+      "label_zh": "CitiDirect 企業銀行平台",
+      "scope": "AI",
+      "aliases": [
+        "CitiDirect Commercial Banking",
+        "CitiDirect Commercial Banking platform"
+      ],
+      "candidate_ids": [
+        "r2i_aad2cbcfa3ab685772b0",
+        "r2i_3a6cf87e52c517c2033d",
+        "r2i_c4d90fc68a4f06e7856e",
+        "r2i_a9cdfb69d33b48bcf90a",
+        "r2i_8fbf5eec6b72d9adbbc4",
+        "r2i_eebc40728cbe3fb516b4"
+      ],
+      "support": [
+        {
+          "file_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+          "block_id": "r2b_f28dbabd824324208adf4503",
+          "locator": "HTML block 33 · p",
+          "block_sha256": "019517d92a6dcba898fe66072b453e11bf04892b90e09ac145cbf6c449d63d8a",
+          "start": 0,
+          "end": 51,
+          "quote": "More information: CitiDirect ® Commercial Banking ."
+        },
+        {
+          "file_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+          "block_id": "r2b_07176afc37733622795c8a58",
+          "locator": "HTML block 13 · h1",
+          "block_sha256": "8e49f609d1a7df4aced06a84ab62180182dfc2dd9e5a4a16de5c6f44103a99fd",
+          "start": 0,
+          "end": 90,
+          "quote": "Citi Continues Global Roll Out and Enhancements to CitiDirect® Commercial Banking Platform"
+        },
+        {
+          "file_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+          "block_id": "r2b_135b23fdaf2a710b08bca88d",
+          "locator": "HTML block 19 · p",
+          "block_sha256": "aaeba38dfe1026cc1ae602ccb7a19e6419c6b71e6007617ed604c91ecd67e148",
+          "start": 0,
+          "end": 318,
+          "quote": "NEW YORK — Citi’s single-entry point digital client platform, CitiDirect ® Commercial Banking, continues to be rolled out globally, and now has additional enhanced functionality, leveraging the power of Artificial Intelligence (AI) to achieve client experience efficiencies as well as streamlined digital enhancements."
+        }
+      ],
+      "reason": "2025 release explicitly identifies AI-enhanced functionality. Earlier digital-only rollout remains digital at origin; no retroactive AI commitment coding."
+    },
+    {
+      "group_id": "int_9804a71b4c63f7963c6b",
+      "issuer_id": "Citi",
+      "label_en": "Citi Shop",
+      "label_zh": "Citi Shop",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Citi Shop",
+        "Citi Shop browser"
+      ],
+      "candidate_ids": [
+        "r2i_896aba9f6387b3fb204b"
+      ],
+      "support": [
+        {
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_6e918bc7d0035e9d9edf4fe8",
+          "locator": "第 4 頁 · block 32",
+          "block_sha256": "c55538c6e5c5ba2cfd7bfbe160f74bd1dcdf8f5c0f605b9c3753d623b1100f19",
+          "start": 0,
+          "end": 742,
+          "quote": "U.S. Personal Banking continued to experience strong \nmomentum, with the demand for borrowing driving strong \nrevenue growth across both cards businesses. For the \nfull year, revenues rose 6%. We launched several exciting \nproducts in Branded Cards, including the enhanced Citi \nStrata Premier Card and Citi Shop browser. We also extended \nand expanded our iconic co-branded partnership with \nAmerican Airlines for another decade. In Retail Services, we \nsuccessfully launched a private label Dillard’s credit card \nand a co-branded Dillard’s Mastercard. Additionally, we \nconverted four million customers to our Simplified Banking \nplatform in the U.S., demonstrating our commitment to \nproviding more seamless experiences for our customers."
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_e6785aaef6e98ae06f37",
+      "issuer_id": "Citi",
+      "label_en": "Citi Velocity",
+      "label_zh": "Citi Velocity",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Citi Velocity"
+      ],
+      "candidate_ids": [
+        "r2i_e66918dbd9d36b4bc70a"
+      ],
+      "support": [
+        {
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_0f1cfff847a2d0f30e1dc9a7",
+          "locator": "第 5 頁 · block 8",
+          "block_sha256": "e733d8a4ef7e7a9970949220275e266d40e8cc71e4da6241c11550b9a6be7a0f",
+          "start": 0,
+          "end": 136,
+          "quote": "•\t \u0007Ranked #1 in Institutional Investor poll of \nbuyside clients for web-based analytics of our \nmarket-leading platform, Citi Velocity."
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_53f086f2cd83d803fd06",
+      "issuer_id": "Citi",
+      "label_en": "Citi Integrator",
+      "label_zh": "Citi Integrator",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Citi Integrator"
+      ],
+      "candidate_ids": [
+        "r2i_f90cbf0eb06ac7360db1"
+      ],
+      "support": [
+        {
+          "file_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+          "block_id": "r2b_c0b506d113fc28cdcdcb9717",
+          "locator": "HTML block 29 · li",
+          "block_sha256": "8b700cbd4db9dab0082526476c18c0a13a8384b4c0db63a1832d5abc8d2826b5",
+          "start": 0,
+          "end": 216,
+          "quote": "Seamless Enterprise Resource Planning (ERP) integration : Citi Integrator has reduced ERP implementation time from seven weeks to under a day, enabling clients to integrate their systems rapidly and more efficiently."
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_152f4580247606f60cd2",
+      "issuer_id": "Citi",
+      "label_en": "Loan IQ",
+      "label_zh": "Loan IQ",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Loan IQ"
+      ],
+      "candidate_ids": [
+        "r2i_20e3656dbb89a3780839"
+      ],
+      "support": [
+        {
+          "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_5c769c744c5766647437e85b",
+          "locator": "第 11 頁 · block 3",
+          "block_sha256": "52c893dbad63f25815a75fde991b1d240bab9201057ec2c1e55bd32272ac4000",
+          "start": 0,
+          "end": 162,
+          "quote": "Modernized wholesale lending\nTransitioned to a unified platform, Loan IQ, that automates processes and brings speed \nand consistency to loan servicing at scale.  "
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_b3f05cc9d74347fe6429",
+      "issuer_id": "Citi",
+      "label_en": "Regulated Liability Network",
+      "label_zh": "Regulated Liability Network",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Regulated Liability Network"
+      ],
+      "candidate_ids": [
+        "r2i_7d49b62d0c8502c504ec"
+      ],
+      "support": [
+        {
+          "file_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+          "block_id": "r2b_0d5848f7db61866368f02ecd",
+          "locator": "HTML block 17 · p",
+          "block_sha256": "4573ca83fa205a91a0e5464fb58337d4f43ce8de1cd0cfe1fba0eb1fae511443",
+          "start": 0,
+          "end": 581,
+          "quote": "Shahmir Khaliq, Global Head of Services, said, “Digital asset technologies have the potential to upgrade the regulated financial system by applying new technologies to existing legal instruments and well-established regulatory frameworks. The development of Citi Token Services is part of our journey to deliver real-time, always-on, next generation transaction banking services to our institutional clients. This development goes hand-in-hand with our industry leading work on the Regulated Liability Network to create interoperable digital asset solutions on a multi-bank basis.”"
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_e605985afbc274a0f695",
+      "issuer_id": "Citi",
+      "label_en": "Digital Servicing Hub",
+      "label_zh": "Digital Servicing Hub",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Digital Servicing Hub"
+      ],
+      "candidate_ids": [
+        "r2i_7de7230c8286fa750a3d"
+      ],
+      "support": [
+        {
+          "file_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+          "block_id": "r2b_1f30e4a1fc2c011f40c71808",
+          "locator": "HTML block 30 · li",
+          "block_sha256": "501e2059d786031e8c6991ae728c819bb808103ecd116e9dcce7e50d98dff97c",
+          "start": 0,
+          "end": 160,
+          "quote": "Enhanced client service : A new ‘Digital Servicing Hub’ centralizes client queries, updates and document submission, improving communication and response times."
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_503a9f44be7fa16b7990",
+      "issuer_id": "Citi",
+      "label_en": "CitiService Agent Assist",
+      "label_zh": "CitiService 客服助理",
+      "scope": "AI",
+      "aliases": [
+        "CitiService Agent Assist"
+      ],
+      "candidate_ids": [
+        "r2i_f47ec2fba480e0c2c8e4"
+      ],
+      "support": [
+        {
+          "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_c5cc8382b504c92dcb3d6d09",
+          "locator": "第 8 頁 · block 3",
+          "block_sha256": "6ba1ccc9670b2561f7010f72f2802b76b8b946a00576ca4f86d5032670d9fa35",
+          "start": 0,
+          "end": 109,
+          "quote": "Deployed AI-enabled CitiService Agent Assist to deliver faster, more accurate \nresponses to client inquiries."
+        }
+      ],
+      "reason": "FY2025 annual report explicitly discusses this tool in its AI implementation examples; not conflated with Wealth tools."
+    },
+    {
+      "group_id": "int_51daf928a3620b1bd8ff",
+      "issuer_id": "Wells_Fargo",
+      "label_en": "Fargo",
+      "label_zh": "Fargo 虛擬助理",
+      "scope": "AI",
+      "aliases": [
+        "Fargo",
+        "FargoTM"
+      ],
+      "candidate_ids": [
+        "r2i_9fdaeca82685c69f38a5",
+        "r2i_4d8cda81d719d32ea9bf",
+        "r2i_d05c59c33334783e19e0",
+        "r2i_333efbc2152c7c575ca8",
+        "r2i_d4aef57bc7b0dbc599ea",
+        "r2i_b9f2f7eb1befa4974a9a",
+        "r2i_ef5d5fc0653934152b68",
+        "r2i_b67010cacec59c0b3afa",
+        "r2i_269d73c9f7e081f7c33e",
+        "r2i_9ba0a4f3f827db74d289",
+        "r2i_d870ec3c49fbcf1783c4"
+      ],
+      "support": [
+        {
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "block_id": "r2b_ed41994e1e65f9559fe8d9cc",
+          "locator": "第 204 頁 · block 22",
+          "block_sha256": "07aa932e3e75688b20a524ff99ebd821b7977b6e800404cfc9353e5116d669dd",
+          "start": 0,
+          "end": 12,
+          "quote": "Wells Fargo "
+        },
+        {
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "block_id": "r2b_ace2c5022b944b22a49ef7d3",
+          "locator": "第 7 頁 · block 6",
+          "block_sha256": "932d83605365c8efce1f570e244782d3dfce3f51072e1e3f2319060439eb7acf",
+          "start": 0,
+          "end": 262,
+          "quote": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year, and in the third quarter \nwe expanded its capabilities to allow customers to communicate with Fargo in Spanish. Consumers \ninteracted over 21 million times last year with Fargo. "
+        },
+        {
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "block_id": "r2b_00011759a62c6e5f599a16ed",
+          "locator": "第 7 頁 · block 31",
+          "block_sha256": "c3ba548924aef1acc68677db77ecd34c55b9598b58f39c883734116899443fef",
+          "start": 0,
+          "end": 592,
+          "quote": "•  We rolled out our new consumer mobile app with a simpler, \nmore intuitive user experience which has improved customer \nsatisfaction. We also completed the development of Fargo, \nour new AI-powered virtual assistant, which provides a more \npersonalized, convenient, and simple consumer banking \nexperience. Fargo is currently live for eligible employees and is \nset to begin rolling out to customers during the first half of \nthis year. Providing such digitized services directly to our \ncustomers reduces operational complexity in our service \ncenters and increases customer satisfaction. "
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_c0471a2f4f6705f5d81a",
+      "issuer_id": "Wells_Fargo",
+      "label_en": "Vantage",
+      "label_zh": "Vantage 企業銀行平台",
+      "scope": "AI",
+      "aliases": [
+        "Vantage",
+        "VantageSM"
+      ],
+      "candidate_ids": [
+        "r2i_36cd28c681e6559b8d2d"
+      ],
+      "support": [
+        {
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "block_id": "r2b_60d7179153052d6daebb8378",
+          "locator": "第 8 頁 · block 7",
+          "block_sha256": "e8d98e192172d8a1d04b5f441623577e96d151c85b26216d1807f7f93415e147",
+          "start": 0,
+          "end": 255,
+          "quote": "•  In December we announced Vantage, an enhanced digital \nexperience for our commercial and corporate clients. Vantage \nuses artificial intelligence and machine learning to provide a \ntailored and intuitive platform based on our clients’ specific \nneeds. "
+        },
+        {
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "block_id": "r2b_59f4a35e56ef2e8d777f8899",
+          "locator": "第 8 頁 · block 9",
+          "block_sha256": "063106c02b0e078c673cafd692e72d4829414d52e1564b83b1d0b69638ef3d8c",
+          "start": 0,
+          "end": 192,
+          "quote": "• \nWorking to launch VantageSM, our new digital channel for Commercial Banking and CIB clients to perform real-\ntime payments, automated clearing house, lending servicing, and FX transactions "
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_9bd2bcf3fe800d1cafa0",
+      "issuer_id": "Wells_Fargo",
+      "label_en": "Wells Fargo consumer mobile app",
+      "label_zh": "富國銀行消費者行動 App",
+      "scope": "DIGITAL",
+      "aliases": [
+        "new consumer mobile app"
+      ],
+      "candidate_ids": [
+        "r2i_6565163e1b2fa269a010",
+        "r2i_65698ba2b1580cc8843c"
+      ],
+      "support": [
+        {
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "block_id": "r2b_00011759a62c6e5f599a16ed",
+          "locator": "第 7 頁 · block 31",
+          "block_sha256": "c3ba548924aef1acc68677db77ecd34c55b9598b58f39c883734116899443fef",
+          "start": 0,
+          "end": 592,
+          "quote": "•  We rolled out our new consumer mobile app with a simpler, \nmore intuitive user experience which has improved customer \nsatisfaction. We also completed the development of Fargo, \nour new AI-powered virtual assistant, which provides a more \npersonalized, convenient, and simple consumer banking \nexperience. Fargo is currently live for eligible employees and is \nset to begin rolling out to customers during the first half of \nthis year. Providing such digitized services directly to our \ncustomers reduces operational complexity in our service \ncenters and increases customer satisfaction. "
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_0e5f68b35519a5b25a90",
+      "issuer_id": "Wells_Fargo",
+      "label_en": "Flex Loan",
+      "label_zh": "Flex Loan",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Flex Loan"
+      ],
+      "candidate_ids": [
+        "r2i_cfd168027ac13d2f3f8a",
+        "r2i_c8b920ebbaff6ac59559",
+        "r2i_f146c7d1bbc5372622f6"
+      ],
+      "support": [
+        {
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "block_id": "r2b_887c7251272dea500abc2eaf",
+          "locator": "第 7 頁 · block 20",
+          "block_sha256": "683367fe3a0f433ec12691cb4d94f77827be8cac42249f2b1145290cc563edd9",
+          "start": 0,
+          "end": 269,
+          "quote": "In the fourth quarter of 2022, we launched Flex Loan, a digital-only small dollar loan that provides eligible \ncustomers convenient and affordable access to funds. Customer response continues to exceed our \nexpectations, and we originated over 350,000 loans last year. "
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_9ba686d389c2eedcef5b",
+      "issuer_id": "Wells_Fargo",
+      "label_en": "Stock Fractions",
+      "label_zh": "Stock Fractions",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Stock Fractions"
+      ],
+      "candidate_ids": [
+        "r2i_e6941c5c0c4c53239e68"
+      ],
+      "support": [
+        {
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "block_id": "r2b_e88d9f4126eeab85490385c3",
+          "locator": "第 8 頁 · block 3",
+          "block_sha256": "c7d48c450764251f87dc8b8f1c98ce6b6e5775ad30e25b9e224354658818afda",
+          "start": 0,
+          "end": 481,
+          "quote": "As we expand the ranks of our financial advisors, we continue to invest in the business. In 2023, we expanded client \naccess to high-yield products. We modernized our advisor platform, making it easier for our financial advisors to \nserve their clients. And we continue to focus on digital enhancements. One example is Stock Fractions, giving \nWellsTrade® clients the ability to buy fractions of a company’s stock to help build a diversified portfolio, regardless \nof stock price. "
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_07dc99a3c7d302e807ba",
+      "issuer_id": "Wells_Fargo",
+      "label_en": "Paze",
+      "label_zh": "Paze 支付",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Paze"
+      ],
+      "candidate_ids": [
+        "r2i_c5e9469c0c68ce221ec5"
+      ],
+      "support": [
+        {
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_fcbba01db5f7a050eea94cf9",
+          "locator": "第 8 頁 · block 10",
+          "block_sha256": "f0fbd5acb369a57cfbbb65a950dff142fabaa7613ba71b18937167df66886ea8",
+          "start": 0,
+          "end": 339,
+          "quote": "We are working closely with Early Warning Services (EWS) to support the rollout and expansion of Paze, an online checkout solution. \nPaze simplifies online shopping by allowing customers to use their eligible Wells Fargo credit and debit cards without entering card \ndetails, enhancing security and convenience at participating merchants. "
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_d43503e6ecfbd5bde682",
+      "issuer_id": "Wells_Fargo",
+      "label_en": "Zelle",
+      "label_zh": "Zelle 支付",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Zelle"
+      ],
+      "candidate_ids": [
+        "r2i_1b05b95aea2cf3e52208",
+        "r2i_ab525ecf75ae0701f8dd"
+      ],
+      "support": [
+        {
+          "file_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+          "block_id": "r2b_48233558dbdbb532bd664987",
+          "locator": "第 6 頁 · block 9",
+          "block_sha256": "2043571101413d336aaf0c43dad4b557b3e9e6141c815593ff6e75e17b8ad281",
+          "start": 0,
+          "end": 127,
+          "quote": "Our customers are also increasingly using Zelle, and we had over 1 billion Zelle transactions in 2024, up 22% from a year ago. "
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_2d16241a170b795ab8df",
+      "issuer_id": "US_Bancorp",
+      "label_en": "Elavon Payment Gateway",
+      "label_zh": "Elavon 支付閘道",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Elavon Payment Gateway"
+      ],
+      "candidate_ids": [
+        "r2i_d006f9be533c623375b0",
+        "r2i_fdde944221cf30270ba6",
+        "r2i_249b8d7694d5ebe064c1",
+        "r2i_9ebafca9e4c50f6153b2",
+        "r2i_d47e53030f316d7aedff"
+      ],
+      "support": [
+        {
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_5873b79ab5c9ac71af4404d2",
+          "locator": "第 13 頁 · block 10",
+          "block_sha256": "7230dabb16204f76c646f08da5c35a33b63c339d170aaac2adb84095c11f099c",
+          "start": 0,
+          "end": 1059,
+          "quote": "Furthering our efforts to enhance product \nconnectivity, Elavon launched its first unified \ncloud-based payments platform in the fourth \nquarter of 2024. Elavon® Payment Gateway is a \nsingle, omni-commerce gateway solution serving \nour clients globally. Designed to simplify and \nenhance the payment experiences for businesses \nof all sizes, Elavon® Payment Gateway enables \nmerchants to accept payments in-store, online \nand via mobile devices, all within a scalable, single, \nglobal platform. The platform offers scalability \nthrough online checkout experiences, software \ndevelopment kits, plugins to e-commerce software \nsolutions and in-person payments powered by \nthe latest in Android Smart Terminal Device \ntechnology. Another key benefit for businesses  \nand their customers is the simplicity of use with \ndigital wallet integration, regional payment \nmethods and pay by link functionality for easy,  \nfast checkout payments without complex \nintegrations. Elavon Payment Gateway will  \nbe available in North America and Europe on  \na phased-in basis."
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_6ce33d7bc0af903cbd8d",
+      "issuer_id": "US_Bancorp",
+      "label_en": "Avvance",
+      "label_zh": "Avvance 嵌入式融資",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Avvance"
+      ],
+      "candidate_ids": [
+        "r2i_534a171902d1e8ab6904"
+      ],
+      "support": [
+        {
+          "file_sha256": "140fd506ec4371859e9b5bc2705e2311265307bed9c9d8fbeeac68410eb062ea",
+          "block_id": "r2b_12a15f7ae70f98561725f711",
+          "locator": "HTML block 31 · p",
+          "block_sha256": "78c5451903f66d2deadf44d0876752af9fbb0c56e093e1ff9392e235aab56463",
+          "start": 0,
+          "end": 52,
+          "quote": "To learn more about Avvance, visit www.avvance.com ."
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_86b8d95812ff6bdf8ef1",
+      "issuer_id": "US_Bancorp",
+      "label_en": "Pivot Portfolio Optimization",
+      "label_zh": "Pivot 投資組合最佳化",
+      "scope": "DIGITAL",
+      "aliases": [
+        "Pivot Portfolio Optimization"
+      ],
+      "candidate_ids": [
+        "r2i_c68938bcf364f6942299"
+      ],
+      "support": [
+        {
+          "file_sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+          "block_id": "r2b_842d36003b4d666ac928e9ed",
+          "locator": "第 18 頁 · block 4",
+          "block_sha256": "a5aed2803fd101bf598e84e2dd0a248c4a2d1c6f10236a2d847d8eb99ccc3982",
+          "start": 0,
+          "end": 732,
+          "quote": "Collateralized loan obligation (CLO) clients now have access to \ncomprehensive insights for faster and more effective trading with \nour new portfolio optimization capabilities. Using a set of criteria \nselected by the client, Pivot Portfolio Optimization sorts through \ntens of thousands of potential portfolio combinations to identify a \ncombination of investments that best advance the client’s stated \nobjective – typically, maximizing the weighted average spread of the \nCLO. U.S. Bank focused research and development on two priorities: \ncalculation speed and seamless execution, and U.S. Bank currently \nhas one patent granted and another pending covering Pivot Portfolio \nOptimization capabilities on these critical features."
+        }
+      ],
+      "reason": "Named product, same issuer. Exact name variants only; sibling products remain separate."
+    },
+    {
+      "group_id": "int_e6f13350e7f75b6dbc68",
+      "issuer_id": "Bank_of_America",
+      "label_en": "Introduce digital account-opening features",
+      "label_zh": "Private Bank 數位開戶功能",
+      "scope": "DIGITAL",
+      "aliases": [],
+      "candidate_ids": [
+        "r2i_1d911999b8ed8fb19983"
+      ],
+      "support": [
+        {
+          "anchor_id": "r2a_b6094634e31271b73483",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "block_id": "r2b_934697e037add8d9d6bf8bdb",
+          "locator": "第 24 頁 · block 6",
+          "block_sha256": "7b2c08a80dd40cd74789f14f1efc85c5d3b237e80b52ca8ec8aa15e438eb76e4",
+          "start": 434,
+          "end": 508,
+          "quote": "working to introduce new features \nto help clients digitally open accounts"
+        },
+        {
+          "anchor_id": "baseline_43fb6b6d0899689f9da93b01",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "block_id": "r2b_934697e037add8d9d6bf8bdb",
+          "locator": "第 24 頁 · block 6",
+          "block_sha256": "7b2c08a80dd40cd74789f14f1efc85c5d3b237e80b52ca8ec8aa15e438eb76e4",
+          "start": 0,
+          "end": 708,
+          "quote": "Driving innovation \nWe continuously strive to serve our \nclients with greater speed, security and \nconvenience. In 2022, we launched new \nonline and mobile features, such as \nexpanded e-signature capabilities and \ndigital wire transfers, to help clients more \neasily transact and access a growing \nnumber of products and services online. \nToday, we’re proud to have a record 86% \nof clients digitally active at year-end 2022 \nand are working to introduce new features \nto help clients digitally open accounts \nand more seamlessly move money. We \nalso continue to invest in technology to \nmodernize our service platform as part \nof our commitment to deliver a fully \nintegrated and tailored client experience."
+        }
+      ],
+      "reason": "Previously examined specific commitment; separate use case. No automatic keyword association or cross-scope merging."
+    },
+    {
+      "group_id": "int_664406bb065788e8deff",
+      "issuer_id": "US_Bancorp",
+      "label_en": "AI use in call-center operations",
+      "label_zh": "AI 輔助客服營運",
+      "scope": "AI",
+      "aliases": [],
+      "candidate_ids": [
+        "r2i_0799ec56d570ae025a91"
+      ],
+      "support": [
+        {
+          "anchor_id": "r2a_55bf9b0ba5b5ba026b05",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 913,
+          "end": 984,
+          "quote": "using artificial intelligence in operations to reduce call center times"
+        },
+        {
+          "anchor_id": "baseline_12f70e593a6f765054a30c6e",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 0,
+          "end": 1174,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. "
+        }
+      ],
+      "reason": "Previously examined specific commitment; separate use case. No automatic keyword association or cross-scope merging."
+    },
+    {
+      "group_id": "int_adbc1d340fe373b84e35",
+      "issuer_id": "US_Bancorp",
+      "label_en": "AI-supported software development and testing",
+      "label_zh": "AI 輔助軟體開發與測試",
+      "scope": "AI",
+      "aliases": [],
+      "candidate_ids": [
+        "r2i_6d0dcc2904d244bd175a"
+      ],
+      "support": [
+        {
+          "anchor_id": "r2a_a46982613ce9835c7f24",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 987,
+          "end": 1060,
+          "quote": "increase developer productivity with faster code development and \ntesting"
+        },
+        {
+          "anchor_id": "baseline_12f70e593a6f765054a30c6e",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 0,
+          "end": 1174,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. "
+        }
+      ],
+      "reason": "Previously examined specific commitment; separate use case. No automatic keyword association or cross-scope merging."
+    },
+    {
+      "group_id": "int_6fb57804b12c77d79afd",
+      "issuer_id": "US_Bancorp",
+      "label_en": "AI-supported marketing personalization",
+      "label_zh": "AI 輔助行銷個人化",
+      "scope": "AI",
+      "aliases": [],
+      "candidate_ids": [
+        "r2i_b6aaa121bed8b2edffe9"
+      ],
+      "support": [
+        {
+          "anchor_id": "r2a_9df92d9f1d52d183e7bf",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 1062,
+          "end": 1119,
+          "quote": "improve marketing performance with scaled personalization"
+        },
+        {
+          "anchor_id": "baseline_12f70e593a6f765054a30c6e",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 0,
+          "end": 1174,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. "
+        }
+      ],
+      "reason": "Previously examined specific commitment; separate use case. No automatic keyword association or cross-scope merging."
+    },
+    {
+      "group_id": "int_5fe74539c5f5728d05a7",
+      "issuer_id": "US_Bancorp",
+      "label_en": "AI-supported fraud identification",
+      "label_zh": "AI 輔助詐欺辨識",
+      "scope": "AI",
+      "aliases": [],
+      "candidate_ids": [
+        "r2i_a6b2342e978b22403aa9"
+      ],
+      "support": [
+        {
+          "anchor_id": "r2a_1603b10afed1f2f22492",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 1125,
+          "end": 1172,
+          "quote": "reduce fraud with enhanced fraud identification"
+        },
+        {
+          "anchor_id": "baseline_12f70e593a6f765054a30c6e",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 0,
+          "end": 1174,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. "
+        }
+      ],
+      "reason": "Previously examined specific commitment; separate use case. No automatic keyword association or cross-scope merging."
+    },
+    {
+      "group_id": "int_f6d5b88492b6cf71394d",
+      "issuer_id": "Wells_Fargo",
+      "label_en": "Commercial Banking blockchain payment pilot",
+      "label_zh": "企業銀行區塊鏈支付試行",
+      "scope": "DIGITAL",
+      "aliases": [],
+      "candidate_ids": [
+        "r2i_38625a36c99bc2e4c756"
+      ],
+      "support": [
+        {
+          "anchor_id": "r2a_5c7ec70aec7cc733198b",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_feabd59f122ad4b16aee6bfd",
+          "locator": "第 6 頁 · block 5",
+          "block_sha256": "7840b3d77c9f21bbec8590e5d3e8d46789a04c2b262614ee0facdda15aae9d35",
+          "start": 200,
+          "end": 250,
+          "quote": "pilot blockchain-based payment solutions this year"
+        },
+        {
+          "anchor_id": "baseline_12ad34b023a268c1a0fb8106",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_feabd59f122ad4b16aee6bfd",
+          "locator": "第 6 頁 · block 5",
+          "block_sha256": "7840b3d77c9f21bbec8590e5d3e8d46789a04c2b262614ee0facdda15aae9d35",
+          "start": 0,
+          "end": 315,
+          "quote": "We are also investing in building new digital tools for faster loan approvals and payments and are upgrading our lending systems, \ndigital client experiences, and payment infrastructure. We will also pilot blockchain-based payment solutions this year in \nCommercial Banking to streamline cross-border transactions. "
+        }
+      ],
+      "reason": "Previously examined specific commitment; separate use case. No automatic keyword association or cross-scope merging."
+    },
+    {
+      "group_id": "int_4268e9e9fc6e7e284482",
+      "issuer_id": "Wells_Fargo",
+      "label_en": "Develop reserve-backed interoperable stablecoin with EWS",
+      "label_zh": "與 EWS 開發有儲備支持的互通穩定幣",
+      "scope": "DIGITAL",
+      "aliases": [],
+      "candidate_ids": [
+        "r2i_59374890152720b13fb4"
+      ],
+      "support": [
+        {
+          "anchor_id": "r2a_dbaacb2e9e18243228c2",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_83f955127330d07757febc6d",
+          "locator": "第 8 頁 · block 12",
+          "block_sha256": "2dc26a635eb8465687d1bcdc6604af0dca95c1b3fa01dbba8835731d7266a948",
+          "start": 167,
+          "end": 211,
+          "quote": "actively involved in developing a stablecoin"
+        },
+        {
+          "anchor_id": "baseline_93c0ab8f636f446f93d2526c",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_83f955127330d07757febc6d",
+          "locator": "第 8 頁 · block 12",
+          "block_sha256": "2dc26a635eb8465687d1bcdc6604af0dca95c1b3fa01dbba8835731d7266a948",
+          "start": 0,
+          "end": 415,
+          "quote": "We are also working inside Wells Fargo and with others in the industry on stablecoins and tokenization. Through our collaboration \nwith Early Warning Services, we are actively involved in developing a stablecoin aimed at facilitating efficient, low-cost payments for \nretail and cross-border transactions. This stablecoin, backed by reserves and designed for interoperability, will leverage \nblockchain technology. "
+        }
+      ],
+      "reason": "Previously examined specific commitment; separate use case. No automatic keyword association or cross-scope merging."
+    },
+    {
+      "group_id": "int_560f3f3549aecc0f0d21",
+      "issuer_id": "Wells_Fargo",
+      "label_en": "Expand users of internal GenAI platform",
+      "label_zh": "擴大內部生成式 AI 平台使用者",
+      "scope": "AI",
+      "aliases": [],
+      "candidate_ids": [
+        "r2i_be874ead9d3e4313a564"
+      ],
+      "support": [
+        {
+          "anchor_id": "r2a_6ea8997ecf48b1e0b0f9",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_dd73e9c82f2b7718c02a2904",
+          "locator": "第 9 頁 · block 7",
+          "block_sha256": "25864d57d3ad5bc0233d0dc24c39d1386a8ca2480a884657e589cea826fd9210",
+          "start": 385,
+          "end": 434,
+          "quote": "we will continue adding users throughout the year"
+        },
+        {
+          "anchor_id": "baseline_6e77ded5473ee2dd407fe022",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_dd73e9c82f2b7718c02a2904",
+          "locator": "第 9 頁 · block 7",
+          "block_sha256": "25864d57d3ad5bc0233d0dc24c39d1386a8ca2480a884657e589cea826fd9210",
+          "start": 0,
+          "end": 436,
+          "quote": "We have developed an internal platform which gives employees access to tools from other technology providers and multiple \nmodels or Large Language Models. This platform provides access to both public and private data, in a secure and controlled \nenvironment, where employees can build and eventually deploy custom GenAI solutions and agents. We currently have about \n25,000 users and we will continue adding users throughout the year. "
+        }
+      ],
+      "reason": "Previously examined specific commitment; separate use case. No automatic keyword association or cross-scope merging."
+    },
+    {
+      "group_id": "int_4880422a85db10a8f9a0",
+      "issuer_id": "Citi",
+      "label_en": "Strengthen regulatory reporting and data remediation",
+      "label_zh": "強化監管報告與資料改善",
+      "scope": "DIGITAL",
+      "aliases": [],
+      "candidate_ids": [
+        "r2i_ed35351d415ebeef7498"
+      ],
+      "support": [
+        {
+          "anchor_id": "r2a_d6965194a80e4f6c03dc",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "block_id": "r2b_25241cc52fa04c1191e7850f",
+          "locator": "第 5 頁 · block 65",
+          "block_sha256": "d868717d33e1fbca4a61764862d17daeca5142613192969489fa25e5663bfe28",
+          "start": 31,
+          "end": 113,
+          "quote": "accelerating our work to strengthen \nour regulatory reporting and data remediation"
+        },
+        {
+          "anchor_id": "baseline_55b661e5e97b681093b61d14",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "block_id": "r2b_25241cc52fa04c1191e7850f",
+          "locator": "第 5 頁 · block 65",
+          "block_sha256": "d868717d33e1fbca4a61764862d17daeca5142613192969489fa25e5663bfe28",
+          "start": 0,
+          "end": 424,
+          "quote": "This year’s priorities include accelerating our work to strengthen \nour regulatory reporting and data remediation. Those efforts will \nbuild on the progress we have made this year. Our controls are \nmore robust, exemplified by our new wholesale credit risk target \noperating model. By automating processes, they’re getting \nbetter and faster: booking or amending loans in North America \nnow takes half the time it once did. "
+        }
+      ],
+      "reason": "Previously examined specific commitment; separate use case. No automatic keyword association or cross-scope merging."
+    },
+    {
+      "group_id": "int_eae1d2aa41a111ccbf91",
+      "issuer_id": "US_Bancorp",
+      "label_en": "Continue AI and automation productivity programme into 2026",
+      "label_zh": "AI 與自動化生產力計畫延續至 2026 年",
+      "scope": "AI",
+      "aliases": [],
+      "candidate_ids": [
+        "r2i_93d00e79854ed25db803"
+      ],
+      "support": [
+        {
+          "anchor_id": "r2a_7393091f50e0dae39491",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_f13a0582ee860827fce4bc15",
+          "locator": "第 5 頁 · block 7",
+          "block_sha256": "3e5905c161c0be4fe0d2ae579ad77981b1d2138907bc20394d79c449cfd76dd5",
+          "start": 811,
+          "end": 835,
+          "quote": "will \ncontinue into 2026"
+        },
+        {
+          "anchor_id": "baseline_47618fbf6c5865bd31de7e38",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_f13a0582ee860827fce4bc15",
+          "locator": "第 5 頁 · block 7",
+          "block_sha256": "3e5905c161c0be4fe0d2ae579ad77981b1d2138907bc20394d79c449cfd76dd5",
+          "start": 0,
+          "end": 836,
+          "quote": "During the past six years, we undertook an \nambitious effort to elevate our digital capabilities \nfrom customer experiences to production \nsystems across custody, loan underwriting, \nforeign exchange, mortgage, card, merchant \ngateways, broker dealer and more. These legacy \ninvestments – augmented by our cloud migration \nand rapid deployment of artificial intelligence (AI) \ncapabilities – helped us achieve meaningful cost \nsavings within our core operations and essentially \nmaintain flat expenses, even as we invested more \nthan $2.5 billion in 2025 to drive organic growth. \nEarly in 2025, we organized our efforts around \nfour signature productivity programs: AI and \nautomation, location optimization, real estate \nrationalization, and organizational simplicity. \nThese programs have further runway and will \ncontinue into 2026."
+        }
+      ],
+      "reason": "Previously examined specific commitment; separate use case. No automatic keyword association or cross-scope merging."
+    },
+    {
+      "group_id": "int_a48efeb6011dd3a22237",
+      "issuer_id": "Wells_Fargo",
+      "label_en": "Bring digital onboarding into branches",
+      "label_zh": "將數位客戶申辦體驗導入分行",
+      "scope": "DIGITAL",
+      "aliases": [],
+      "candidate_ids": [
+        "r2i_4d7227246f98c865795c"
+      ],
+      "support": [
+        {
+          "anchor_id": "r2a_745b1277871419e7ee0d",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "block_id": "r2b_b1a2c03532988653595a45c3",
+          "locator": "第 7 頁 · block 12",
+          "block_sha256": "0df9e2357d5251796f39cfd98ac51f0850da8cedf813a11ba4f2d3c83763bc83",
+          "start": 3,
+          "end": 68,
+          "quote": "We are bringing our digital onboarding experience to our branches"
+        },
+        {
+          "anchor_id": "baseline_9a9d9ff0b57bfa5538d5ea13",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "block_id": "r2b_b1a2c03532988653595a45c3",
+          "locator": "第 7 頁 · block 12",
+          "block_sha256": "0df9e2357d5251796f39cfd98ac51f0850da8cedf813a11ba4f2d3c83763bc83",
+          "start": 0,
+          "end": 126,
+          "quote": "• \nWe are bringing our digital onboarding experience to our branches, creating a fast and easy \nexperience for our customers. "
+        }
+      ],
+      "reason": "Previously examined specific commitment; separate use case. No automatic keyword association or cross-scope merging."
+    },
+    {
+      "group_id": "int_7bcbe939b4a53c548851",
+      "issuer_id": "Wells_Fargo",
+      "label_en": "Digitize business lending origination and servicing",
+      "label_zh": "企業貸款申辦與服務數位化",
+      "scope": "DIGITAL",
+      "aliases": [],
+      "candidate_ids": [
+        "r2i_8727db71c51159a92f5e"
+      ],
+      "support": [
+        {
+          "anchor_id": "r2a_49873c2664f6ea9ef13d",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "block_id": "r2b_774408a94f119c9d279d3edb",
+          "locator": "第 8 頁 · block 7",
+          "block_sha256": "a4577589354160558e4e761ad83721c40152a7bd0e86a8281ded22dd0a72881a",
+          "start": 0,
+          "end": 131,
+          "quote": "• \nContinued work to digitize lending origination and servicing platforms for Small Business, Commercial Banking, \nand CIB clients "
+        },
+        {
+          "anchor_id": "baseline_3bfcefc16bcca39cc6c00cb9",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "block_id": "r2b_774408a94f119c9d279d3edb",
+          "locator": "第 8 頁 · block 7",
+          "block_sha256": "a4577589354160558e4e761ad83721c40152a7bd0e86a8281ded22dd0a72881a",
+          "start": 0,
+          "end": 131,
+          "quote": "• \nContinued work to digitize lending origination and servicing platforms for Small Business, Commercial Banking, \nand CIB clients "
+        }
+      ],
+      "reason": "Previously examined specific commitment; separate use case. No automatic keyword association or cross-scope merging."
+    },
+    {
+      "group_id": "int_6a23fbb0c94981c014b6",
+      "issuer_id": "Bank_of_America",
+      "label_en": "AI-assisted software programming",
+      "label_zh": "AI 輔助程式開發",
+      "scope": "AI",
+      "aliases": [],
+      "candidate_ids": [],
+      "support": [
+        {
+          "anchor_id": "r2a_ca862126fc446beec0e5",
+          "block_id": "r2b_ec4bbca111869b81605ef232",
+          "block_sha256": "a8667b00301d82e9a9db4b783a9a05c4e9ad1d386b5d108399184a3e3f3eb0d2",
+          "end": 775,
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "locator": "第 8 頁 · block 7",
+          "quote": "We are piloting the use of AI in \ncomputer programming, to improve how we do our own coding",
+          "start": 684
+        }
+      ],
+      "reason": "Specific source-supported use case, not a bank-wide technology category. Explicit fact memberships only."
+    },
+    {
+      "group_id": "int_6465e2c1c4056f5a572f",
+      "issuer_id": "Citi",
+      "label_en": "Employee generative AI tools",
+      "label_zh": "員工生成式 AI 工具",
+      "scope": "AI",
+      "aliases": [],
+      "candidate_ids": [
+        "r2i_eb7b6d7c216177473ac9"
+      ],
+      "support": [
+        {
+          "anchor_id": "r2a_5b1aec5d5149abb65f03",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_bab6fe70b4b2816b78a344ff",
+          "locator": "第 6 頁 · block 5",
+          "block_sha256": "29deb50c9587fab95884e045a6fd0ae52ff3290e9610be78e8b52361368f0375",
+          "start": 4,
+          "end": 127,
+          "quote": "Rolled out generative AI tools for \nmore than 140,000 employees to \nincrease productivity and improve \nhow we serve clients"
+        },
+        {
+          "anchor_id": "r2a_dad783c8b65ca49027ca",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_9747e641388b3ffe59a4b466",
+          "locator": "第 63 頁 · block 10",
+          "block_sha256": "ce81b762e551dfe1798df25f82465b178ee1cad39943b768dce273b40857b499",
+          "start": 220,
+          "end": 295,
+          "quote": "Generative AI tools are \navailable to employees within parts of the Company"
+        },
+        {
+          "anchor_id": "r2a_afd1ff4726f28839426a",
+          "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_674c9d1d6eb63d2b6b62a2cc",
+          "locator": "第 6 頁 · block 11",
+          "block_sha256": "a90de3c501974bd3ff1be93cda704fd223bb4532f4673ef1f5369758c0a87ec3",
+          "start": 136,
+          "end": 221,
+          "quote": "put proprietary AI tools directly in the hands of the vast majority of \nour employees"
+        },
+        {
+          "anchor_id": "r2a_299c36968ada95060a1e",
+          "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_b4cecf72dd80a6781277cfa3",
+          "locator": "第 11 頁 · block 1",
+          "block_sha256": "b1c51bc2e374f40de122dd98d08386df718e837991d7e013c942b3c66a0da1c6",
+          "start": 26,
+          "end": 144,
+          "quote": "Empowered more than 182,000 employees with proprietary AI tools to increase \nproductivity and improve decision-making."
+        }
+      ],
+      "reason": "Specific source-supported use case, not a bank-wide technology category. Explicit fact memberships only."
+    },
+    {
+      "group_id": "int_28a3119c3d5855de17bd",
+      "issuer_id": "Citi",
+      "label_en": "AI-assisted software development",
+      "label_zh": "AI 輔助軟體開發",
+      "scope": "AI",
+      "aliases": [],
+      "candidate_ids": [
+        "r2i_4a523b703d36224e54ca"
+      ],
+      "support": [
+        {
+          "anchor_id": "r2a_17e672c1161b5427733b",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_2f7f8bdab6eb2134980dcfe9",
+          "locator": "第 4 頁 · block 34",
+          "block_sha256": "c0fbc9a9d4e64b4294786d95d28099431fcdb91aaca0daa9dc32883168cf53ec",
+          "start": 80,
+          "end": 143,
+          "quote": "equipped our developers with \nsophisticated tools to write code"
+        },
+        {
+          "anchor_id": "r2a_fe26f1c5d1615b8b9058",
+          "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_bbc50eb2344f548034e6f30d",
+          "locator": "第 11 頁 · block 2",
+          "block_sha256": "5eb84def7d3c13ecea6ce75fb0ddedaa0bdcac3b6fa21ab6d37b543ff595d6a4",
+          "start": 33,
+          "end": 95,
+          "quote": "Provided 30,000 developers with AI tools that improved quality"
+        },
+        {
+          "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_bbc50eb2344f548034e6f30d",
+          "locator": "第 11 頁 · block 2",
+          "block_sha256": "5eb84def7d3c13ecea6ce75fb0ddedaa0bdcac3b6fa21ab6d37b543ff595d6a4",
+          "start": 0,
+          "end": 159,
+          "quote": "Accelerated software development\nProvided 30,000 developers with AI tools that improved quality and generated \napproximately 100,000 hours of weekly capacity. "
+        }
+      ],
+      "reason": "Specific source-supported use case, not a bank-wide technology category. Explicit fact memberships only."
+    },
+    {
+      "group_id": "int_ba83e82ee79a8b8791d6",
+      "issuer_id": "Citi",
+      "label_en": "AI trade confirmations",
+      "label_zh": "AI 交易確認自動化",
+      "scope": "AI",
+      "aliases": [],
+      "candidate_ids": [],
+      "support": [
+        {
+          "anchor_id": "r2a_b3c22c60a97fe91630b9",
+          "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_d8cc799e6e1be623e6cfabf1",
+          "locator": "第 6 頁 · block 12",
+          "block_sha256": "7f4bdf71345d11b3c014e52ef07813aa84d31ca7c9fcb5add65d21f158fb4a11",
+          "start": 309,
+          "end": 361,
+          "quote": "Markets \nis using AI to automate trade confirmations"
+        }
+      ],
+      "reason": "Specific source-supported use case, not a bank-wide technology category. Explicit fact memberships only."
+    },
+    {
+      "group_id": "int_60ece542f1450557c44e",
+      "issuer_id": "Citi",
+      "label_en": "AI wholesale lending underwriting",
+      "label_zh": "AI 企業貸款審查",
+      "scope": "AI",
+      "aliases": [],
+      "candidate_ids": [],
+      "support": [
+        {
+          "anchor_id": "r2a_febec992da846e82725c",
+          "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_d8cc799e6e1be623e6cfabf1",
+          "locator": "第 6 頁 · block 12",
+          "block_sha256": "7f4bdf71345d11b3c014e52ef07813aa84d31ca7c9fcb5add65d21f158fb4a11",
+          "start": 971,
+          "end": 1087,
+          "quote": "in wholesale lending, AI is \nstreamlining underwriting and credit review, reducing risk while \nspeeding up decisions"
+        }
+      ],
+      "reason": "Specific source-supported use case, not a bank-wide technology category. Explicit fact memberships only."
+    },
+    {
+      "group_id": "int_7564ef07523bf0fbc83e",
+      "issuer_id": "Bank_of_America",
+      "label_en": "AI document extraction for estate servicing",
+      "label_zh": "AI 遺產服務文件處理",
+      "scope": "AI",
+      "aliases": [],
+      "candidate_ids": [],
+      "support": [
+        {
+          "anchor_id": "r2a_3acebd8f664b1f14093f",
+          "block_id": "r2b_b237f9e01609e12b419d6195",
+          "block_sha256": "49b25a7bf44107ded177a9663369d3da9cc7312a6b8916d0c2d87a4d4e58ff45",
+          "end": 157,
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "locator": "第 38 頁 · block 12",
+          "quote": "•\t Removing manual data entry: Global Operations uses AI to \nextract and structure data from documents and convert into \nusable formats for estate servicing.",
+          "start": 0
+        }
+      ],
+      "reason": "Specific source-supported use case, not a bank-wide technology category. Explicit fact memberships only."
+    },
+    {
+      "group_id": "int_5c1a40245252b6f27fd6",
+      "issuer_id": "Bank_of_America",
+      "label_en": "AI legal research support",
+      "label_zh": "AI 法務研究支援",
+      "scope": "AI",
+      "aliases": [],
+      "candidate_ids": [],
+      "support": [
+        {
+          "anchor_id": "r2a_50e29cd28b7043ca8963",
+          "block_id": "r2b_492155df200653ae8cf90142",
+          "block_sha256": "bda53fa79b942bdafd5e4ed95faaa3a84c69d7c228c30a4d92347b7468e441ba",
+          "end": 129,
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "locator": "第 38 頁 · block 13",
+          "quote": "•\t Supporting legal research: Legal teammates use AI to \nsupport research, analysis and preparation of contracts \n\nand documents.",
+          "start": 0
+        }
+      ],
+      "reason": "Specific source-supported use case, not a bank-wide technology category. Explicit fact memberships only."
+    },
+    {
+      "group_id": "int_47924566b026f92de22e",
+      "issuer_id": "US_Bancorp",
+      "label_en": "AI Center of Excellence",
+      "label_zh": "AI 卓越中心",
+      "scope": "AI",
+      "aliases": [],
+      "candidate_ids": [],
+      "support": [
+        {
+          "anchor_id": "r2a_c6bda9b3c341c2b0e013",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "end": 393,
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "locator": "第 17 頁 · block 5",
+          "quote": "In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE)",
+          "start": 292
+        },
+        {
+          "anchor_id": "r2a_ae71f2aa7f316ea599e4",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "end": 465,
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "locator": "第 17 頁 · block 5",
+          "quote": "which oversees all aspects  \nof AI strategy and execution at the bank.",
+          "start": 395
+        }
+      ],
+      "reason": "Specific source-supported use case, not a bank-wide technology category. Explicit fact memberships only."
+    }
+  ],
+  "manual_memberships": [
+    {
+      "fact_id": "r2f_c091778b4df112eedf64",
+      "group_id": "int_6a23fbb0c94981c014b6",
+      "reason": "Specific use-case attribution based on its own cited source passage."
+    },
+    {
+      "fact_id": "r2f_dfa767b84973122ef53c",
+      "group_id": "int_6465e2c1c4056f5a572f",
+      "reason": "Specific use-case attribution based on its own cited source passage."
+    },
+    {
+      "fact_id": "r2f_14482cf79b91a513d8ec",
+      "group_id": "int_6465e2c1c4056f5a572f",
+      "reason": "Specific use-case attribution based on its own cited source passage."
+    },
+    {
+      "fact_id": "r2f_bc76a5f293612b80bee0",
+      "group_id": "int_6465e2c1c4056f5a572f",
+      "reason": "Specific use-case attribution based on its own cited source passage."
+    },
+    {
+      "fact_id": "r2f_7f330b264a0c61178358",
+      "group_id": "int_28a3119c3d5855de17bd",
+      "reason": "Specific use-case attribution based on its own cited source passage."
+    },
+    {
+      "fact_id": "r2f_53dce0f1722d9f1812bf",
+      "group_id": "int_28a3119c3d5855de17bd",
+      "reason": "Specific use-case attribution based on its own cited source passage."
+    },
+    {
+      "fact_id": "r2f_e0ff25f2972a6b54ca7b",
+      "group_id": "int_ba83e82ee79a8b8791d6",
+      "reason": "Specific use-case attribution based on its own cited source passage."
+    },
+    {
+      "fact_id": "r2f_e995f84fd256b350931f",
+      "group_id": "int_60ece542f1450557c44e",
+      "reason": "Specific use-case attribution based on its own cited source passage."
+    },
+    {
+      "fact_id": "r2f_1351d617e65aaff62ab1",
+      "group_id": "int_7564ef07523bf0fbc83e",
+      "reason": "Specific use-case attribution based on its own cited source passage."
+    },
+    {
+      "fact_id": "r2f_246f7d189c9ee98924f8",
+      "group_id": "int_5c1a40245252b6f27fd6",
+      "reason": "Specific use-case attribution based on its own cited source passage."
+    },
+    {
+      "fact_id": "r2f_5f781d641d33321e0c95",
+      "group_id": "int_47924566b026f92de22e",
+      "reason": "Specific use-case attribution based on its own cited source passage."
+    },
+    {
+      "fact_id": "r2f_90c9b7b805dcb16f46f6",
+      "group_id": "int_47924566b026f92de22e",
+      "reason": "Specific use-case attribution based on its own cited source passage."
+    },
+    {
+      "fact_id": "r2f_503c650de92cd6206a13",
+      "group_id": "int_51daf928a3620b1bd8ff",
+      "reason": "Fargo source explicitly attributes the account-servicing features to Fargo."
+    },
+    {
+      "fact_id": "r2f_df042765d609f800d29c",
+      "group_id": "int_51daf928a3620b1bd8ff",
+      "reason": "Explicit Fargo Spanish-language commitment."
+    },
+    {
+      "fact_id": "r2f_4c3321e4915cc592c052",
+      "group_id": "int_51daf928a3620b1bd8ff",
+      "reason": "Source block explicitly identifies Fargo as the rollout subject."
+    },
+    {
+      "fact_id": "r2f_fc5eb456b9dd78868436",
+      "group_id": "int_51daf928a3620b1bd8ff",
+      "reason": "Source clause explicitly names Fargo as developed AI assistant."
+    },
+    {
+      "fact_id": "r2f_314a1be78cd3bc3d5166",
+      "group_id": "int_51daf928a3620b1bd8ff",
+      "reason": "FargoTM is explicitly named AI assistant."
+    },
+    {
+      "fact_id": "r2f_6305fd8a6251e994ac6e",
+      "group_id": "int_51daf928a3620b1bd8ff",
+      "reason": "Explicit Fargo Spanish-language expansion."
+    },
+    {
+      "fact_id": "r2f_0dd9c8f1abe305643c56",
+      "group_id": "int_51daf928a3620b1bd8ff",
+      "reason": "Explicit Fargo interaction metric."
+    },
+    {
+      "fact_id": "r2f_4e84526c63a056103bd0",
+      "group_id": "int_10a8a817e37744cafeef",
+      "reason": "Source clause explicitly says the CashPro Search feature launched in May; CashPro Chat is separately mentioned."
+    },
+    {
+      "fact_id": "r2f_8ba20756376e8866f336",
+      "group_id": "int_6d31860b6508cca6c4dc",
+      "reason": "Sentence explicitly attributes Erica AI technology integration to CashPro Chat, not consumer Erica deployment."
+    },
+    {
+      "fact_id": "r2f_b3c139eb79a9fbe77339",
+      "group_id": "int_81d7b0dfc8c85534022b",
+      "reason": "The release describes a machine-learning cash forecasting solution in the same upcoming-enhancements context."
+    },
+    {
+      "fact_id": "r2f_9ea92674a000781f7db6",
+      "group_id": "int_adbc1d340fe373b84e35",
+      "reason": "FY2025 report explicitly names engineers using AI to write and review code."
+    },
+    {
+      "fact_id": "r2f_369004b05e8ca4d4e543",
+      "group_id": "int_51daf928a3620b1bd8ff",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_7189d71fdb80fd7d50c0",
+      "group_id": "int_10a8a817e37744cafeef",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_f703d562de5b1bc59ee4",
+      "group_id": "int_81d7b0dfc8c85534022b",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_a4d15ab02a7063baaa23",
+      "group_id": "int_81d7b0dfc8c85534022b",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_774f2cf76a9be61049b0",
+      "group_id": "int_81d7b0dfc8c85534022b",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_ce0960f7afa1338c5d54",
+      "group_id": "int_6d31860b6508cca6c4dc",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_55a2d665cace4d597429",
+      "group_id": "int_6d31860b6508cca6c4dc",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_00db744fa11ee20fc99d",
+      "group_id": "int_6d31860b6508cca6c4dc",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_294ec6c5817fb314ff0e",
+      "group_id": "int_070ea9c6db10ec935594",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_071dcb738e0c68008c00",
+      "group_id": "int_070ea9c6db10ec935594",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_7e54a1b546f69726393d",
+      "group_id": "int_4350ac22d61c77cd7db2",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_fecfa4208322a5ea57de",
+      "group_id": "int_4350ac22d61c77cd7db2",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_60af4aa2a9122d8b8800",
+      "group_id": "int_4350ac22d61c77cd7db2",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_8c9e914e218b7912ecd5",
+      "group_id": "int_4002fbbc40808e073fd8",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_b2dea5d4a2fec8374744",
+      "group_id": "int_4002fbbc40808e073fd8",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_3f69b8ad8c0350dbeeba",
+      "group_id": "int_a199469767cd4602450f",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_711da99496a124760d8d",
+      "group_id": "int_7ed35c677589cfefc1bb",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_076b3f44fca508d0b213",
+      "group_id": "int_7ed35c677589cfefc1bb",
+      "reason": "Specific product is the subject of the containing source passage; retain original evidence and scope."
+    },
+    {
+      "fact_id": "r2f_d9c5bd425c47ca572eb9",
+      "group_id": "int_760e0885e3e806ec55f4",
+      "reason": "Original cited passage and its source context identify this specific product/use case. Same consumer assistant and cumulative interaction series; not incremental annual volume or causal benefit."
+    },
+    {
+      "fact_id": "r2f_c9ee6d1d086f4445ba76",
+      "group_id": "int_760e0885e3e806ec55f4",
+      "reason": "Later cited passage and its source context identify this same specific product/use case. Same consumer assistant and cumulative interaction series; not incremental annual volume or causal benefit."
+    },
+    {
+      "fact_id": "r2f_31804606ab634996a1c2",
+      "group_id": "int_760e0885e3e806ec55f4",
+      "reason": "Later cited passage and its source context identify this same specific product/use case. Same consumer assistant and cumulative interaction series; not incremental annual volume or causal benefit."
+    },
+    {
+      "fact_id": "r2f_05ba422951f55490b681",
+      "group_id": "int_760e0885e3e806ec55f4",
+      "reason": "Later cited passage and its source context identify this same specific product/use case. Same consumer assistant and cumulative interaction series; not incremental annual volume or causal benefit."
+    },
+    {
+      "fact_id": "r2f_a3c1cd0b33a2b18245de",
+      "group_id": "int_10a8a817e37744cafeef",
+      "reason": "Later cited passage and its source context identify this same specific product/use case. Same transaction-search product; later search volume is not evidence specific to investigation functionality. Releases differ on launch month; no exact launch month inferred."
+    },
+    {
+      "fact_id": "r2f_29ce35068751a12b9e6d",
+      "group_id": "int_4350ac22d61c77cd7db2",
+      "reason": "Original cited passage and its source context identify this specific product/use case. Quarterly CashPro App payment-approval value is comparable by metric; no attribution to separate features."
+    },
+    {
+      "fact_id": "r2f_786c440211769523bdb4",
+      "group_id": "int_4350ac22d61c77cd7db2",
+      "reason": "Later cited passage and its source context identify this same specific product/use case. Quarterly CashPro App payment-approval value is comparable by metric; no attribution to separate features."
+    },
+    {
+      "fact_id": "r2f_3f81afc3fd0c2f68a94a",
+      "group_id": "int_d51fa4a6a4749b37dfa5",
+      "reason": "Original cited passage and its source context identify this specific product/use case. Same commercial banking platform and audience."
+    },
+    {
+      "fact_id": "r2f_81587f528e0c3aaf5f93",
+      "group_id": "int_d51fa4a6a4749b37dfa5",
+      "reason": "Later cited passage and its source context identify this same specific product/use case. Same commercial banking platform and audience."
+    },
+    {
+      "fact_id": "r2f_5fef04795a9a6e7ec1c2",
+      "group_id": "int_d51fa4a6a4749b37dfa5",
+      "reason": "Later cited passage and its source context identify this same specific product/use case. Same named commercial banking platform; does not establish each market’s completion."
+    },
+    {
+      "fact_id": "r2f_9530cb21a954b4aa2f82",
+      "group_id": "int_94c236943cc409cda92b",
+      "reason": "Original cited passage and its source context identify this specific product/use case. Cash management pilot and later commercial Cash product are same use case, not Trade.",
+      "resolves_original_group": "int_4002fbbc40808e073fd8"
+    },
+    {
+      "fact_id": "r2f_20144feae3c4d471a26c",
+      "group_id": "int_94c236943cc409cda92b",
+      "reason": "Later cited passage and its source context identify this same specific product/use case. Cash management pilot and later commercial Cash product are same use case, not Trade."
+    },
+    {
+      "fact_id": "r2f_f627cbac0b0aabaa0c23",
+      "group_id": "int_664406bb065788e8deff",
+      "reason": "Original cited passage and its source context identify this specific product/use case. Same contact-center use case; no handling-time reduction metric."
+    },
+    {
+      "fact_id": "r2f_f459dc6304cdf7515c25",
+      "group_id": "int_adbc1d340fe373b84e35",
+      "reason": "Original cited passage and its source context identify this specific product/use case. Code review is a subtask of developer productivity; do not generalize to all development/testing."
+    },
+    {
+      "fact_id": "r2f_5c327aee2855bcf37d4f",
+      "group_id": "int_7ed35c677589cfefc1bb",
+      "reason": "Original cited passage and its source context identify this specific product/use case. Same Zelle annual transaction count; no AI claim."
+    },
+    {
+      "fact_id": "r2f_6d5b16d45a6133f3d11f",
+      "group_id": "int_7ed35c677589cfefc1bb",
+      "reason": "Later cited passage and its source context identify this same specific product/use case. Same Zelle annual transaction count; no AI claim."
+    }
+  ],
+  "reviewed_pairs": [
+    {
+      "group_id": "int_51daf928a3620b1bd8ff",
+      "earlier_fact_id": "r2f_4c3321e4915cc592c052",
+      "later_fact_id": "r2f_314a1be78cd3bc3d5166",
+      "later_anchor": {
+        "block_id": "r2b_ace2c5022b944b22a49ef7d3",
+        "block_sha256": "932d83605365c8efce1f570e244782d3dfce3f51072e1e3f2319060439eb7acf",
+        "end": 82,
+        "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+        "locator": "第 7 頁 · block 6",
+        "quote": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year",
+        "start": 0
+      },
+      "relationship": "DEPLOYMENT_PROGRESS",
+      "later_event_basis": "FY2023 report describes April introduction in 2023.",
+      "reason": "Consumer rollout announced in prior annual report; later report confirms launch.",
+      "summary_zh": "2023 年 4 月推出客戶版 Fargo。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_51daf928a3620b1bd8ff",
+      "earlier_fact_id": "r2f_4c3321e4915cc592c052",
+      "later_fact_id": "r2f_0dd9c8f1abe305643c56",
+      "later_anchor": {
+        "block_id": "r2b_ace2c5022b944b22a49ef7d3",
+        "block_sha256": "932d83605365c8efce1f570e244782d3dfce3f51072e1e3f2319060439eb7acf",
+        "end": 260,
+        "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+        "locator": "第 7 頁 · block 6",
+        "quote": "Consumers \ninteracted over 21 million times last year with Fargo",
+        "start": 196
+      },
+      "relationship": "OBSERVED_USAGE",
+      "later_event_basis": "FY2023 report describes 2023 interactions.",
+      "reason": "Consumer launch followed by reported interactions; not financial value.",
+      "summary_zh": "2023 年客戶互動超過 2,100 萬次。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_51daf928a3620b1bd8ff",
+      "earlier_fact_id": "r2f_df042765d609f800d29c",
+      "later_fact_id": "r2f_6305fd8a6251e994ac6e",
+      "later_anchor": {
+        "block_id": "r2b_ace2c5022b944b22a49ef7d3",
+        "block_sha256": "932d83605365c8efce1f570e244782d3dfce3f51072e1e3f2319060439eb7acf",
+        "end": 194,
+        "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+        "locator": "第 7 頁 · block 6",
+        "quote": "we expanded its capabilities to allow customers to communicate with Fargo in Spanish",
+        "start": 110
+      },
+      "relationship": "FEATURE_PROGRESS",
+      "later_event_basis": "FY2023 report describes the Spanish capability expansion.",
+      "reason": "The announced Spanish language feature is the same specific feature later reported.",
+      "summary_zh": "已推出原先承諾的西班牙語功能。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_51daf928a3620b1bd8ff",
+      "earlier_fact_id": "r2f_314a1be78cd3bc3d5166",
+      "later_fact_id": null,
+      "later_anchor": {
+        "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+        "block_id": "r2b_fb6759eb64f7f038a22fce70",
+        "locator": "第 8 頁 · block 15",
+        "block_sha256": "7d3519d19d06d87115db9f1ea959e50a2c9fc8550388b57d66f95149ccb3ae7c",
+        "start": 181,
+        "end": 284,
+        "quote": "our virtual assistant Fargo, which handled nearly 600 million autonomous \ncustomer interactions in 2025"
+      },
+      "relationship": "OBSERVED_USAGE",
+      "later_event_basis": "FY2025 explicitly reports interactions in 2025.",
+      "reason": "Customer assistant launch followed by autonomous customer interactions, a different metric from all interactions.",
+      "summary_zh": "2025 年處理近 6 億次自主客戶互動。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_760e0885e3e806ec55f4",
+      "earlier_fact_id": "r2f_d9c5bd425c47ca572eb9",
+      "later_fact_id": "r2f_c9ee6d1d086f4445ba76",
+      "later_anchor": {
+        "block_id": "r2b_81310036cae9877756621ee1",
+        "block_sha256": "776532fe004bd8f70b38dbe66123e105a2dccb1f6494cea07c2af939222f71d2",
+        "end": 383,
+        "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+        "locator": "第 8 頁 · block 6",
+        "quote": "nearing 1.9 billion \ninteractions with more than 40 million of our clients",
+        "start": 309
+      },
+      "relationship": "REPORTED_METRIC_SERIES",
+      "later_event_basis": "FY2023 report gives cumulative interactions since launch.",
+      "reason": "Same consumer assistant and cumulative interaction series; not incremental annual volume or causal benefit.",
+      "summary_zh": "累計互動接近 19 億次，使用客戶超過 4,000 萬。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_760e0885e3e806ec55f4",
+      "earlier_fact_id": "r2f_c9ee6d1d086f4445ba76",
+      "later_fact_id": "r2f_31804606ab634996a1c2",
+      "later_anchor": {
+        "block_id": "r2b_028333fea38ba12afb98c38c",
+        "block_sha256": "2e27ddab661b4eaa31c4f79a6e466ef89b55d5a5b5768837e6b6001b62f8cb4f",
+        "end": 49,
+        "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+        "locator": "第 20 頁 · block 27",
+        "quote": "2.5B+ Erica® interactions \nsince launch in 20184 ",
+        "start": 0
+      },
+      "relationship": "REPORTED_METRIC_SERIES",
+      "later_event_basis": "FY2024 report gives cumulative interactions since launch.",
+      "reason": "Same consumer assistant and cumulative interaction series; not incremental annual volume or causal benefit.",
+      "summary_zh": "累計互動超過 25 億次。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_760e0885e3e806ec55f4",
+      "earlier_fact_id": "r2f_31804606ab634996a1c2",
+      "later_fact_id": "r2f_05ba422951f55490b681",
+      "later_anchor": {
+        "block_id": "r2b_868cd1204f195cec19d61b5c",
+        "block_sha256": "e91573d29a1d4d43d3ceade41f083e395b9573e3d1f3b0ef4bc46aa3f651f5f0",
+        "end": 80,
+        "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+        "locator": "第 38 頁 · block 3",
+        "quote": "Launched in 2018, Erica has had more than 3.2 billion \ninteractions since launch",
+        "start": 0
+      },
+      "relationship": "REPORTED_METRIC_SERIES",
+      "later_event_basis": "FY2025 report gives cumulative interactions since launch.",
+      "reason": "Same consumer assistant and cumulative interaction series; not incremental annual volume or causal benefit.",
+      "summary_zh": "累計互動超過 32 億次。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_10a8a817e37744cafeef",
+      "earlier_fact_id": "r2f_4e84526c63a056103bd0",
+      "later_fact_id": "r2f_a3c1cd0b33a2b18245de",
+      "later_anchor": {
+        "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+        "block_id": "r2b_4ff26db0fb38e6ecad088b0e",
+        "locator": "HTML block 30 · p",
+        "block_sha256": "7f624ae3c73bdacba9bf13a76e5766c6c969ae63418aa562e6c882cba38ac4d8",
+        "start": 536,
+        "end": 601,
+        "quote": "nearly 2.4 million searches in Q three twenty twenty five Q3 2025"
+      },
+      "relationship": "OBSERVED_USAGE",
+      "later_event_basis": "2025 release specifies Q3 2025 searches.",
+      "reason": "Same transaction-search product; later search volume is not evidence specific to investigation functionality. Releases differ on launch month; no exact launch month inferred.",
+      "summary_zh": "2025 年第三季搜尋近 240 萬次。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_4350ac22d61c77cd7db2",
+      "earlier_fact_id": "r2f_29ce35068751a12b9e6d",
+      "later_fact_id": "r2f_786c440211769523bdb4",
+      "later_anchor": {
+        "block_id": "r2b_e085e767b9921870aff75bc5",
+        "block_sha256": "b7c2c6f3626d2cee2786a707a5514f6d84e41c7c03e5307a8fd723fc9d76da35",
+        "end": 617,
+        "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+        "locator": "第 9 頁 · block 8",
+        "quote": "CashPro app  \nengagement in the fourth quarter of 2023 saw active users \nincreasing 21% and sign-ins increasing 24%, in turn driving a  \n35% increase in quarterly CashPro app payment approvals for a \nrecord value of $245 billion.",
+        "start": 388
+      },
+      "relationship": "REPORTED_METRIC_SERIES",
+      "later_event_basis": "FY2023 report explicitly gives fourth-quarter approvals.",
+      "reason": "Quarterly CashPro App payment-approval value is comparable by metric; no attribution to separate features.",
+      "summary_zh": "2023 年第四季付款核准金額達 2,450 億美元。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_d51fa4a6a4749b37dfa5",
+      "earlier_fact_id": "r2f_3f81afc3fd0c2f68a94a",
+      "later_fact_id": "r2f_81587f528e0c3aaf5f93",
+      "later_anchor": {
+        "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+        "block_id": "r2b_0818131fab08227369f50666",
+        "locator": "第 5 頁 · block 11",
+        "block_sha256": "66eb3032b322171f068f5dc66fc5c41fa228a6aa991af2f9a72ef3364c790c88",
+        "start": 63,
+        "end": 165,
+        "quote": "continued the rollout of the \nCitiDirect Commercial Banking platform to \nelevate the client experience"
+      },
+      "relationship": "DEPLOYMENT_PROGRESS",
+      "later_event_basis": "FY2024 report describes continued rollout.",
+      "reason": "Same commercial banking platform and audience.",
+      "summary_zh": "持續推出企業銀行平台。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_d51fa4a6a4749b37dfa5",
+      "earlier_fact_id": "r2f_81587f528e0c3aaf5f93",
+      "later_fact_id": "r2f_5fef04795a9a6e7ec1c2",
+      "later_anchor": {
+        "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+        "block_id": "r2b_399516a0d9efaf2e61b25757",
+        "locator": "第 9 頁 · block 2",
+        "block_sha256": "01d8ff8b45d70e0b61eb7e8011b94a13ad4a740de13392e2d3af706fab6e96da",
+        "start": 0,
+        "end": 137,
+        "quote": "Advanced our digital commercial banking platform, expanding lending \ncapabilities and rolling out CitiDirect Commercial Banking globally."
+      },
+      "relationship": "DEPLOYMENT_PROGRESS",
+      "later_event_basis": "FY2025 report describes global rollout.",
+      "reason": "Same named commercial banking platform; does not establish each market’s completion.",
+      "summary_zh": "2025 年持續在全球推出企業銀行平台。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_94c236943cc409cda92b",
+      "earlier_fact_id": "r2f_9530cb21a954b4aa2f82",
+      "later_fact_id": "r2f_20144feae3c4d471a26c",
+      "later_anchor": {
+        "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+        "block_id": "r2b_0758975db6d9df519c63ec23",
+        "locator": "HTML block 15 · p",
+        "block_sha256": "9eb0a674b60fa178300460c411e70341fdec5a7a6b840c0f0df44077f58f9d99",
+        "start": 38,
+        "end": 201,
+        "quote": "Citi Token Services for Cash has moved from a pilot program to a live commercial solution, facilitating multimillion dollar transactions for institutional clients."
+      },
+      "relationship": "DEPLOYMENT_PROGRESS",
+      "later_event_basis": "Later release explicitly says pilot moved to live commercial solution.",
+      "reason": "Cash management pilot and later commercial Cash product are same use case, not Trade.",
+      "summary_zh": "現金管理試點已轉為正式商用服務。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_28a3119c3d5855de17bd",
+      "earlier_fact_id": "r2f_7f330b264a0c61178358",
+      "later_fact_id": "r2f_53dce0f1722d9f1812bf",
+      "later_anchor": {
+        "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+        "block_id": "r2b_bbc50eb2344f548034e6f30d",
+        "locator": "第 11 頁 · block 2",
+        "block_sha256": "5eb84def7d3c13ecea6ce75fb0ddedaa0bdcac3b6fa21ab6d37b543ff595d6a4",
+        "start": 33,
+        "end": 95,
+        "quote": "Provided 30,000 developers with AI tools that improved quality"
+      },
+      "relationship": "OBSERVED_USAGE",
+      "later_event_basis": "FY2025 reports 30,000 developers provided AI tools.",
+      "reason": "Same broad developer AI use case; not established same tool or quantitative quality gain.",
+      "summary_zh": "30,000 名開發人員獲得 AI 工具。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_664406bb065788e8deff",
+      "earlier_fact_id": "r2f_f627cbac0b0aabaa0c23",
+      "later_fact_id": null,
+      "later_anchor": {
+        "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+        "block_id": "r2b_e64cb4ec982d1e99f7239ba7",
+        "locator": "第 13 頁 · block 5",
+        "block_sha256": "b31c43b7546bf90867cc2643240032400658ec3ed66c7aa3f8ef387feeed1672",
+        "start": 2,
+        "end": 119,
+        "quote": "A GenAI-powered assistant helps our contact center agents  \nprovide better and faster assistance when a client calls."
+      },
+      "relationship": "PARTIAL_REPORTED_BENEFIT",
+      "later_event_basis": "FY2025 report describes actual GenAI assistant use.",
+      "reason": "Same contact-center use case; no handling-time reduction metric.",
+      "summary_zh": "客服中心已使用 GenAI 助手；未公布處理時間縮短幅度。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_adbc1d340fe373b84e35",
+      "earlier_fact_id": "r2f_f459dc6304cdf7515c25",
+      "later_fact_id": null,
+      "later_anchor": {
+        "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+        "block_id": "r2b_d14213c37d6df607175dd3f8",
+        "locator": "第 13 頁 · block 3",
+        "block_sha256": "ac1c17993806d464393ec7364d8571a5d59da2946e4f66b7d039f8087e672f7b",
+        "start": 90,
+        "end": 157,
+        "quote": "Our GenAI-powered code-review \nassistant reduces review time by 75%"
+      },
+      "relationship": "PARTIAL_REPORTED_BENEFIT",
+      "later_event_basis": "FY2025 report reports reduction in code-review time.",
+      "reason": "Code review is a subtask of developer productivity; do not generalize to all development/testing.",
+      "summary_zh": "GenAI 程式碼審查助手將審查時間縮短 75%。",
+      "formal_pair": false
+    },
+    {
+      "group_id": "int_7ed35c677589cfefc1bb",
+      "earlier_fact_id": "r2f_5c327aee2855bcf37d4f",
+      "later_fact_id": "r2f_6d5b16d45a6133f3d11f",
+      "later_anchor": {
+        "block_id": "r2b_c66abefaf1eb5901ce23d395",
+        "block_sha256": "0bd1b524ce7df37ccc5da6f01fb9bb6202acc915c97a6bbca49304bf2a451d11",
+        "end": 230,
+        "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+        "locator": "第 5 頁 · block 4",
+        "quote": "we set a record with Zelle® as users sent and received 1.6 billion \ntransactions worth $470 billion",
+        "start": 131
+      },
+      "relationship": "REPORTED_METRIC_SERIES",
+      "later_event_basis": "FY2024 report gives 1.6 billion Zelle transactions.",
+      "reason": "Same Zelle annual transaction count; no AI claim.",
+      "summary_zh": "2024 年 Zelle 交易達 16 億筆。",
+      "formal_pair": false
+    }
+  ]
+}

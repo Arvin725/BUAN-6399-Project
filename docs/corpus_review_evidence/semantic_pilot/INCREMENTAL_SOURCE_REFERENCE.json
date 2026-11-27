@@ -1,0 +1,24 @@
+{
+  "status": "DEVELOPER_REFERENCE_NOT_MODEL_INPUT_NOT_ACQUIRED_OR_APPROVED",
+  "source_url": "https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-Reaches-Major-Digital-Milestones/default.aspx",
+  "title": "Wells Fargo Reaches Major Digital Milestones",
+  "publication_date": "2026-03-26",
+  "source_state": "Official web page read; original file download unavailable in assistant environment. Operator must supply full browser-saved PDF. No source bytes archived yet.",
+  "reference_checks": [
+    {
+      "expected": "Fargo is a concrete AI customer-facing assistant; new disclosure reports over 1 billion interactions since launch. Preserve cumulative basis and source date; do not conflate with the 2025 annual autonomous interaction count."
+    },
+    {
+      "expected": "More than 3 million Spanish-speaking customers and more than 160 million interactions are distinct metrics; compare with 2022 Spanish-language commitment, with scope and dates checked. The population-specific new evidence is more informative than whole-product usage."
+    },
+    {
+      "expected": "33 million mobile active users and app store rating/review counts describe the mobile platform, not Fargo-specific AI outcomes."
+    },
+    {
+      "expected": "Boilerplate company description, general strategy and other organizations are not independent AI initiatives."
+    },
+    {
+      "expected": "Do not use this file in model prompts or create a source from paraphrased website text. Check actual uploaded bytes and every relevant quote after the run."
+    }
+  ]
+}

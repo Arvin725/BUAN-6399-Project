@@ -1,0 +1,45 @@
+{
+  "kind": "developer_reference_not_model_input",
+  "leads": [
+    {
+      "document": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+      "document_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "page": 8,
+      "block_id": "r2b_fb6759eb64f7f038a22fce70",
+      "block_sha": "7d3519d19d06d87115db9f1ea959e50a2c9fc8550388b57d66f95149ccb3ae7c",
+      "start": 181,
+      "end": 284,
+      "quote": "our virtual assistant Fargo, which handled nearly 600 million autonomous \ncustomer interactions in 2025",
+      "context": "We have been using AI across our business for years. AI models are embedded in our risk and marketing analytics, our relationship \nmanagement systems providing client insights, and our virtual assistant Fargo, which handled nearly 600 million autonomous \ncustomer interactions in 2025, enhancing personalization and efficiency. But opportunities to use AI today go far beyond what we \nhave done historically. ",
+      "covered": [
+        {
+          "fact_id": "r2f_41d15e4bb3a5bb614e95",
+          "start": 53,
+          "end": 175,
+          "quote": "AI models are embedded in our risk and marketing analytics, our relationship \nmanagement systems providing client insights"
+        }
+      ],
+      "note": "AI assistant actual 2025 use; not necessarily comparable to all 2023 interactions."
+    },
+    {
+      "document": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+      "document_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "page": 7,
+      "block_id": "r2b_887c7251272dea500abc2eaf",
+      "block_sha": "683367fe3a0f433ec12691cb4d94f77827be8cac42249f2b1145290cc563edd9",
+      "start": 225,
+      "end": 267,
+      "quote": "we originated over 350,000 loans last year",
+      "context": "In the fourth quarter of 2022, we launched Flex Loan, a digital-only small dollar loan that provides eligible \ncustomers convenient and affordable access to funds. Customer response continues to exceed our \nexpectations, and we originated over 350,000 loans last year. ",
+      "covered": [
+        {
+          "fact_id": "r2f_09ad2fa4dd580ab7ea3b",
+          "start": 31,
+          "end": 86,
+          "quote": "we launched Flex Loan, a digital-only small dollar loan"
+        }
+      ],
+      "note": "Flex Loan actual originations in context of the 2023 report; digital, not established AI."
+    }
+  ]
+}

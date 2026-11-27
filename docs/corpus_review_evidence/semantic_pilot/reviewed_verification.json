@@ -1,0 +1,239 @@
+{
+  "zip_sha256": "abf1464e17dae74d03b578e006fcac351af4caef29b4cde437b5a7ef4fe09af5",
+  "request_id": "9b43dfdfb7218deaeeb42c0d02e34cdb3f8c907edb6236d02bf013f1f45f63c8",
+  "response_id": "resp_069bbfeb8e0d379f016b086896081887d191963022dd3352e4",
+  "actor": "Developer source review of third paid proposal; not autonomous output or independent Gold",
+  "reviewed_response": {
+    "request_id": "9b43dfdfb7218deaeeb42c0d02e34cdb3f8c907edb6236d02bf013f1f45f63c8",
+    "decisions": [
+      {
+        "fact_id": "r2f_70484648bfec452bb2f5",
+        "action": "SPLIT",
+        "reason": "The release separately states that Avvance launched and describes its functionality at launch; these are distinct deployment and capability details, both attributable to the named digital product.",
+        "parts": [
+          {
+            "reason": "The release explicitly announces Avvance's launch as an embedded, multi-channel point-of-sale lending solution.",
+            "evidence": [
+              {
+                "ref": "R4e8ca19a966da578fa55f20d651f13c5",
+                "quote": "Minneapolis (October 24, 2023) – U.S. Bank , an industry leader in payment services, announces today the launch of Avvance, an embedded, multi-channel point of sale lending solution. Avvance empowers businesses with the ability to offer consumer financing during checkout with a quick application and instant decisioning."
+              }
+            ],
+            "action": "NEW_DETAIL",
+            "initiative": {
+              "name": "Avvance",
+              "reason": "The release names Avvance and identifies it as an embedded, multi-channel point-of-sale lending solution.",
+              "evidence": [
+                {
+                  "ref": "R4e8ca19a966da578fa55f20d651f13c5",
+                  "quote": "Minneapolis (October 24, 2023) – U.S. Bank , an industry leader in payment services, announces today the launch of Avvance, an embedded, multi-channel point of sale lending solution. Avvance empowers businesses with the ability to offer consumer financing during checkout with a quick application and instant decisioning."
+                }
+              ],
+              "scope": "DIGITAL"
+            },
+            "feature": null,
+            "detail": {
+              "kind": "DEPLOYMENT",
+              "modality": "OBSERVED",
+              "statement": "U.S. Bank launched Avvance, an embedded, multi-channel point-of-sale lending solution.",
+              "event_start": "2023-10-24",
+              "event_end": "2023-10-24",
+              "measurement_start": null,
+              "measurement_end": null,
+              "observation_start": null,
+              "observation_end": null,
+              "measurement_basis": null,
+              "measurement_origin": null,
+              "measurement_grain": null,
+              "population": null,
+              "metric": null,
+              "metric_definition": null,
+              "unit": null,
+              "value": null,
+              "classification_correction": null
+            },
+            "claim": [
+              {
+                "ref": "R4e8ca19a966da578fa55f20d651f13c5",
+                "quote": "announces today the launch of Avvance, an embedded, multi-channel point of sale lending solution."
+              }
+            ]
+          },
+          {
+            "reason": "The release also describes Avvance as enabling businesses to offer consumer financing during checkout, including quick applications and instant decisioning.",
+            "evidence": [
+              {
+                "ref": "R4e8ca19a966da578fa55f20d651f13c5",
+                "quote": "Minneapolis (October 24, 2023) – U.S. Bank , an industry leader in payment services, announces today the launch of Avvance, an embedded, multi-channel point of sale lending solution. Avvance empowers businesses with the ability to offer consumer financing during checkout with a quick application and instant decisioning."
+              }
+            ],
+            "action": "NEW_DETAIL",
+            "initiative": {
+              "existing_id": "local:r2f_70484648bfec452bb2f5#1"
+            },
+            "feature": null,
+            "detail": {
+              "kind": "CAPABILITY",
+              "modality": "OBSERVED",
+              "statement": "Avvance enables businesses to offer consumer financing at checkout with a quick application and instant decisioning.",
+              "event_start": null,
+              "event_end": null,
+              "measurement_start": null,
+              "measurement_end": null,
+              "observation_start": null,
+              "observation_end": null,
+              "measurement_basis": null,
+              "measurement_origin": null,
+              "measurement_grain": null,
+              "population": null,
+              "metric": null,
+              "metric_definition": null,
+              "unit": null,
+              "value": null,
+              "classification_correction": "Original fact is DEPLOYMENT; this separate sentence describes available checkout financing capability, not a second launch."
+            },
+            "claim": [
+              {
+                "ref": "R4e8ca19a966da578fa55f20d651f13c5",
+                "quote": "Avvance empowers businesses with the ability to offer consumer financing during checkout with a quick application and instant decisioning."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fact_id": "r2f_90cd066b0eb0b8975a56",
+        "action": "NEW_DETAIL",
+        "reason": "The same paragraph describes one partner developer portal integration offering, not multiple independently deployed features.",
+        "evidence": [
+          {
+            "ref": "R238bb663f20cbca20881c2e5c2e3a967",
+            "quote": "Built for partnerships, the program’s new developer portal experience enables institutions to embed point-of-sale financing directly into their\nplatforms. New API-driven integration options allow partners to customize the experience to their business customers’ needs. The new\ndeveloper portal offers options for integrated partners ranging from low code to full headless integration options."
+          }
+        ],
+        "initiative": {
+          "existing_id": "local:r2f_70484648bfec452bb2f5#1"
+        },
+        "feature": {
+          "name": "Developer portal integration",
+          "reason": "Partner institutions embed financing through customizable integrations.",
+          "evidence": [
+            {
+              "ref": "R238bb663f20cbca20881c2e5c2e3a967",
+              "quote": "Built for partnerships, the program’s new developer portal experience enables institutions to embed point-of-sale financing directly into their\nplatforms. New API-driven integration options allow partners to customize the experience to their business customers’ needs. The new\ndeveloper portal offers options for integrated partners ranging from low code to full headless integration options."
+            }
+          ]
+        },
+        "detail": {
+          "kind": "CAPABILITY",
+          "modality": "OBSERVED",
+          "statement": "Avvance developer portal enables partners to embed and customize point-of-sale financing, with low-code through full headless API integration options.",
+          "population": "Partner institutions"
+        }
+      },
+      {
+        "fact_id": "r2f_65797406604898424acd",
+        "action": "SAME_EVENT",
+        "reason": "Same 2025-10-21 disclosure, same partner API customization capability; modular API wording corroborates the developer integration rather than establishing a new feature or event.",
+        "evidence": [
+          {
+            "ref": "R6dceb6c0f9bb4b734f867a46fa86de94",
+            "quote": "robust modular APIs"
+          },
+          {
+            "ref": "Ra30cf1e72ba2cee37ae3203871fb52e2",
+            "quote": "Leverage U.S. Bank's trusted brand and comprehensive infrastructure – from merchant relationships to online banking, disputes and\nreporting.\nDesign financing your way with robust modular APIs and try-before-you-buy options – no upfront development investment is needed.\nPartner with dedicated solution engineers and strategic advisors committed to your implementation success."
+          }
+        ],
+        "existing_detail_id": "local:r2f_90cd066b0eb0b8975a56"
+      },
+      {
+        "fact_id": "r2f_49a451b9fea2d160608c",
+        "action": "NEW_DETAIL",
+        "reason": "The original phrase identifies merchant portal access; the surrounding sentence explains its functionality, not an independently dated deployment.",
+        "evidence": [
+          {
+            "ref": "R430d531678ec8409e54c8bf99257ce9b",
+            "quote": "dedicated merchant portal"
+          },
+          {
+            "ref": "R45d60fd590a172a001a3b5f89eef6444",
+            "quote": "Designed to facilitate integration, Avvance maximizes flexibility to access a dedicated merchant portal with all the Avvance functionalities,\nincluding marketing materials, invoicing, pricing management and transaction tracking. U.S. Bank manages the consumer loan application\nprocess. For more details, visit the Avvance developer portal site."
+          }
+        ],
+        "initiative": {
+          "existing_id": "local:r2f_70484648bfec452bb2f5#1"
+        },
+        "feature": {
+          "name": "Merchant portal",
+          "reason": "Distinct merchant-facing portal, not the partner developer portal.",
+          "evidence": [
+            {
+              "ref": "R430d531678ec8409e54c8bf99257ce9b",
+              "quote": "dedicated merchant portal"
+            },
+            {
+              "ref": "R45d60fd590a172a001a3b5f89eef6444",
+              "quote": "Designed to facilitate integration, Avvance maximizes flexibility to access a dedicated merchant portal with all the Avvance functionalities,\nincluding marketing materials, invoicing, pricing management and transaction tracking. U.S. Bank manages the consumer loan application\nprocess. For more details, visit the Avvance developer portal site."
+            }
+          ]
+        },
+        "detail": {
+          "kind": "CAPABILITY",
+          "modality": "OBSERVED",
+          "statement": "Avvance offers a dedicated merchant portal with marketing materials, invoicing, pricing management and transaction tracking.",
+          "population": "Merchants",
+          "classification_correction": "Original DEPLOYMENT label is not supported by a distinct launch event for the portal; source describes availability and capability."
+        }
+      },
+      {
+        "fact_id": "r2f_9ea92674a000781f7db6",
+        "action": "NEW_DETAIL",
+        "reason": "The original sentence reports actual engineer use; no measured adoption count, and no independently defined process automation project. Preserve both uses together without inventing a metric.",
+        "evidence": [
+          {
+            "ref": "Rd765fe133c8c15e300e3aec86afc3714",
+            "quote": "Our engineers use AI tools to write and review code faster  \nand to automate processes."
+          },
+          {
+            "ref": "R9882e5420e69398de280f91366e98b94",
+            "quote": "AI: Increasing productivity,  \nimproving client experiences  "
+          }
+        ],
+        "initiative": {
+          "name": "AI-assisted software development",
+          "reason": "Engineering AI usage is explicitly described.",
+          "evidence": [
+            {
+              "ref": "Rd765fe133c8c15e300e3aec86afc3714",
+              "quote": "Our engineers use AI tools to write and review code faster  \nand to automate processes."
+            },
+            {
+              "ref": "R9882e5420e69398de280f91366e98b94",
+              "quote": "AI: Increasing productivity,  \nimproving client experiences  "
+            }
+          ],
+          "scope": "AI"
+        },
+        "feature": null,
+        "detail": {
+          "kind": "ADOPTION",
+          "modality": "OBSERVED",
+          "statement": "U.S. Bank engineers use AI tools to write and review code faster and automate processes.",
+          "population": "U.S. Bank engineers"
+        }
+      },
+      {
+        "fact_id": "r2f_13cd2a4c4d5af3c34a66",
+        "action": "OUT_OF_SCOPE",
+        "reason": "General risk and expense associated with emerging technology; no concrete initiative or specific future commitment identified.",
+        "evidence": [
+          {
+            "ref": "R18f52f0521b44b2f41b147a8117b2a4b",
+            "quote": "The adoption and rapid growth of new technologies, \nincluding generative AI, cryptocurrencies, stablecoins, \nother digital assets, blockchain and other distributed ledger \ntechnologies, have required, and will continue to require, \nthe Company to incur substantial expense to adapt its \nsystems, products and services"
+          }
+        ]
+      }
+    ]
+  }
+}

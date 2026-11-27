@@ -1,0 +1,393 @@
+{
+  "version": "source-tracking-review-1",
+  "status": "EXPLICIT_SOURCE_REVIEW_NOT_FORMAL_RESEARCH",
+  "audit_sha256": "b31e8ecac15ffa24c0d69cd0b09b1c5ff9dcac906ae36243fdb52dcb787887ca",
+  "endpoints": {
+    "detail_0d69e0ecada483b8acc1558242bf9422": {
+      "id": "detail_0d69e0ecada483b8acc1558242bf9422",
+      "initiative_id": "initiative_47d308a9c8e645ea6f07a1c751d735ba",
+      "kind": "ADOPTION",
+      "modality": "OBSERVED",
+      "statement": "Consumers interacted with Fargo over 21 million times in 2023.",
+      "timing": {
+        "event_start": null,
+        "event_end": null,
+        "measurement_start": null,
+        "measurement_end": null,
+        "observation_start": null,
+        "observation_end": null
+      },
+      "measure": {
+        "measurement_basis": null,
+        "measurement_grain": null,
+        "measurement_origin": null,
+        "metric": null,
+        "metric_definition": null,
+        "unit": null,
+        "value": null,
+        "population": null
+      },
+      "evidence": [
+        {
+          "anchor_id": "span_57b06405cf448ac5f83e1b542d48be86d0be59aefd58d2deef6d2e3d427b6b81",
+          "document_id": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "locator": "第 7 頁 · block 6",
+          "quote": "Consumers \ninteracted over 21 million times last year with Fargo",
+          "context": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year, and in the third quarter \nwe expanded its capabilities to allow customers to communicate with Fargo in Spanish. Consumers \ninteracted over 21 million times last year with Fargo. ",
+          "report_fiscal_year": 2023,
+          "source_publication_window": null
+        }
+      ]
+    },
+    "detail_1b5c61005e2c2b0225f18edf9f8788c3": {
+      "id": "detail_1b5c61005e2c2b0225f18edf9f8788c3",
+      "initiative_id": "initiative_47d308a9c8e645ea6f07a1c751d735ba",
+      "kind": "COMMITMENT",
+      "modality": "PROSPECTIVE",
+      "statement": "Fargo was set to begin rolling out to customers during the first half of the year.",
+      "timing": {
+        "event_start": null,
+        "event_end": null,
+        "measurement_start": null,
+        "measurement_end": null,
+        "observation_start": null,
+        "observation_end": null
+      },
+      "measure": {
+        "measurement_basis": null,
+        "measurement_grain": null,
+        "measurement_origin": null,
+        "metric": null,
+        "metric_definition": null,
+        "unit": null,
+        "value": null,
+        "population": null
+      },
+      "evidence": [
+        {
+          "anchor_id": "span_fd9770bbb22761ef92104a321d0c5da8c58a0acea1d1272e9b0a47037cc8203f",
+          "document_id": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "locator": "第 7 頁 · block 31",
+          "quote": "set to begin rolling out to customers during the first half of \nthis year",
+          "context": "•  We rolled out our new consumer mobile app with a simpler, \nmore intuitive user experience which has improved customer \nsatisfaction. We also completed the development of Fargo, \nour new AI-powered virtual assistant, which provides a more \npersonalized, convenient, and simple consumer banking \nexperience. Fargo is currently live for eligible employees and is \nset to begin rolling out to customers during the first half of \nthis year. Providing such digitized services directly to our \ncustomers reduces operational complexity in our service \ncenters and increases customer satisfaction. ",
+          "report_fiscal_year": 2022,
+          "source_publication_window": null
+        }
+      ]
+    },
+    "detail_20924a6262e15374784449b19b137f3d": {
+      "id": "detail_20924a6262e15374784449b19b137f3d",
+      "initiative_id": "initiative_31ed017fa9a01a62afb466c7d4eef236",
+      "kind": "ADOPTION",
+      "modality": "OBSERVED",
+      "statement": "20 million people used Erica in the fourth quarter of 2025 nearly 200 million times.",
+      "timing": {
+        "event_start": null,
+        "event_end": null,
+        "measurement_start": null,
+        "measurement_end": null,
+        "observation_start": null,
+        "observation_end": null
+      },
+      "measure": {
+        "measurement_basis": null,
+        "measurement_grain": null,
+        "measurement_origin": null,
+        "metric": null,
+        "metric_definition": null,
+        "unit": null,
+        "value": null,
+        "population": null
+      },
+      "evidence": [
+        {
+          "anchor_id": "span_eda63baeaaecde530aa9e3844011ef9e660297c18d0cbd90901843c2c81091b6",
+          "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "locator": "第 10 頁 · block 7",
+          "quote": "20 million people used it in the fourth quarter of 2025 nearly \n\n200 million times.",
+          "context": "I often get questions about AI from shareholders, teammates \n\nand others. AI is not a new concept at Bank of America, neither \n\nis “agentic” activity. We deployed an AI agent (Erica®) in 2018; \n\n20 million people used it in the fourth quarter of 2025 nearly \n\n200 million times. The same technology permits our strong alerts \npractices with our mobile app, with billions sent in the last year.",
+          "report_fiscal_year": 2025,
+          "source_publication_window": null
+        }
+      ]
+    },
+    "detail_2a14204480f3da15584539a599705ffe": {
+      "id": "detail_2a14204480f3da15584539a599705ffe",
+      "initiative_id": "initiative_47d308a9c8e645ea6f07a1c751d735ba",
+      "kind": "CAPABILITY",
+      "modality": "OBSERVED",
+      "statement": "Fargo's capabilities were expanded to allow customers to communicate with it in Spanish.",
+      "timing": {
+        "event_start": null,
+        "event_end": null,
+        "measurement_start": null,
+        "measurement_end": null,
+        "observation_start": null,
+        "observation_end": null
+      },
+      "measure": {
+        "measurement_basis": null,
+        "measurement_grain": null,
+        "measurement_origin": null,
+        "metric": null,
+        "metric_definition": null,
+        "unit": null,
+        "value": null,
+        "population": null
+      },
+      "evidence": [
+        {
+          "anchor_id": "span_c08254b8c8fa7146f8b63e2630e86f1e311f13def184e7832e1bf51b53acc1e9",
+          "document_id": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "locator": "第 7 頁 · block 6",
+          "quote": "we expanded its capabilities to allow customers to communicate with Fargo in Spanish",
+          "context": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year, and in the third quarter \nwe expanded its capabilities to allow customers to communicate with Fargo in Spanish. Consumers \ninteracted over 21 million times last year with Fargo. ",
+          "report_fiscal_year": 2023,
+          "source_publication_window": null
+        }
+      ]
+    },
+    "detail_303f4b77c82cc3c63307c97fec30116a": {
+      "id": "detail_303f4b77c82cc3c63307c97fec30116a",
+      "initiative_id": "initiative_31ed017fa9a01a62afb466c7d4eef236",
+      "kind": "ADOPTION",
+      "modality": "OBSERVED",
+      "statement": "Erica was interacted with more than 693 million times in 2025.",
+      "timing": {
+        "event_start": null,
+        "event_end": null,
+        "measurement_start": null,
+        "measurement_end": null,
+        "observation_start": null,
+        "observation_end": null
+      },
+      "measure": {
+        "measurement_basis": null,
+        "measurement_grain": null,
+        "measurement_origin": null,
+        "metric": null,
+        "metric_definition": null,
+        "unit": null,
+        "value": null,
+        "population": null
+      },
+      "evidence": [
+        {
+          "anchor_id": "span_64096e929eba27f2c0b4efda20e87cd18ba4262ce593c259cd9867f034c5cca0",
+          "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "locator": "第 22 頁 · block 13",
+          "quote": "interacting with our virtual financial assistant Erica® \nmore than 693 million times",
+          "context": "Elevating the client experience through digital\nOur award-winning digital capabilities — including our innovative \nartificial intelligence-powered tools — are designed to make \nbanking easier and more convenient. In 2025, more than \n\n49 million consumer and small business clients used our digital \nplatforms, interacting with our virtual financial assistant Erica® \nmore than 693 million times and transacting nearly 1.8 billion \npayments through Zelle®. ",
+          "report_fiscal_year": 2025,
+          "source_publication_window": null
+        }
+      ]
+    },
+    "detail_36db4765675fdf1cd181304a410b676d": {
+      "id": "detail_36db4765675fdf1cd181304a410b676d",
+      "initiative_id": "initiative_47d308a9c8e645ea6f07a1c751d735ba",
+      "kind": "DEPLOYMENT",
+      "modality": "OBSERVED",
+      "statement": "Wells Fargo introduced Fargo in April 2023.",
+      "timing": {
+        "event_start": null,
+        "event_end": null,
+        "measurement_start": null,
+        "measurement_end": null,
+        "observation_start": null,
+        "observation_end": null
+      },
+      "measure": {
+        "measurement_basis": null,
+        "measurement_grain": null,
+        "measurement_origin": null,
+        "metric": null,
+        "metric_definition": null,
+        "unit": null,
+        "value": null,
+        "population": null
+      },
+      "evidence": [
+        {
+          "anchor_id": "span_695a8f09b5105ebd17a0dc7092fcf8159ba59604b0bf953a237483137008e9ce",
+          "document_id": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "locator": "第 7 頁 · block 6",
+          "quote": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year",
+          "context": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year, and in the third quarter \nwe expanded its capabilities to allow customers to communicate with Fargo in Spanish. Consumers \ninteracted over 21 million times last year with Fargo. ",
+          "report_fiscal_year": 2023,
+          "source_publication_window": null
+        }
+      ]
+    },
+    "detail_a18e188d29ea366e43e0c35efead2688": {
+      "id": "detail_a18e188d29ea366e43e0c35efead2688",
+      "initiative_id": "initiative_47d308a9c8e645ea6f07a1c751d735ba",
+      "kind": "ADOPTION",
+      "modality": "OBSERVED",
+      "statement": "Fargo handled nearly 600 million autonomous customer interactions in 2025.",
+      "timing": {
+        "event_start": null,
+        "event_end": null,
+        "measurement_start": null,
+        "measurement_end": null,
+        "observation_start": null,
+        "observation_end": null
+      },
+      "measure": {
+        "measurement_basis": null,
+        "measurement_grain": null,
+        "measurement_origin": null,
+        "metric": null,
+        "metric_definition": null,
+        "unit": null,
+        "value": null,
+        "population": null
+      },
+      "evidence": [
+        {
+          "anchor_id": "span_d05e411ec2b0204519b25d8a8532725dfbdb985571fbbb29a9d62a8759bb68b2",
+          "document_id": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "locator": "第 8 頁 · block 15",
+          "quote": "handled nearly 600 million autonomous \ncustomer interactions in 2025",
+          "context": "We have been using AI across our business for years. AI models are embedded in our risk and marketing analytics, our relationship \nmanagement systems providing client insights, and our virtual assistant Fargo, which handled nearly 600 million autonomous \ncustomer interactions in 2025, enhancing personalization and efficiency. But opportunities to use AI today go far beyond what we \nhave done historically. ",
+          "report_fiscal_year": 2025,
+          "source_publication_window": null
+        }
+      ]
+    },
+    "detail_b3e6ce5768f89872845c1be91c66b766": {
+      "id": "detail_b3e6ce5768f89872845c1be91c66b766",
+      "initiative_id": "initiative_31ed017fa9a01a62afb466c7d4eef236",
+      "kind": "ADOPTION",
+      "modality": "OBSERVED",
+      "statement": "673M Erica interactions in 2023.",
+      "timing": {
+        "event_start": null,
+        "event_end": null,
+        "measurement_start": null,
+        "measurement_end": null,
+        "observation_start": null,
+        "observation_end": null
+      },
+      "measure": {
+        "measurement_basis": null,
+        "measurement_grain": null,
+        "measurement_origin": null,
+        "metric": null,
+        "metric_definition": null,
+        "unit": null,
+        "value": null,
+        "population": null
+      },
+      "evidence": [
+        {
+          "anchor_id": "span_1a28075be615ccf53c6d1d4286067bb6387b54c2a1e2e21b306d52e2a7a1105c",
+          "document_id": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "locator": "第 41 頁 · block 3",
+          "quote": "673M Erica interactions in 20232",
+          "context": "673M Erica interactions in 20232",
+          "report_fiscal_year": 2023,
+          "source_publication_window": null
+        }
+      ]
+    }
+  },
+  "enrichments": [
+    {
+      "detail_id": "detail_36db4765675fdf1cd181304a410b676d",
+      "set": {
+        "event_start": "2023-04-01",
+        "event_end": "2023-04-30"
+      },
+      "reason": "FY2023 annual report PDF p7 states introduction in April of last year in the letter discussing 2023. Month bounds, not an exact event day."
+    },
+    {
+      "detail_id": "detail_2a14204480f3da15584539a599705ffe",
+      "set": {
+        "event_start": "2023-07-01",
+        "event_end": "2023-09-30"
+      },
+      "reason": "Same FY2023 report p7 explicitly places the expansion in the third quarter of that year. Quarter bounds, not an exact event day."
+    },
+    {
+      "detail_id": "detail_0d69e0ecada483b8acc1558242bf9422",
+      "set": {
+        "measurement_start": "2023-01-01",
+        "measurement_end": "2023-12-31",
+        "measurement_basis": "PERIOD",
+        "measurement_grain": "YEAR",
+        "metric": "Fargo consumer interactions",
+        "unit": "interactions",
+        "value": ">21000000",
+        "population": "Consumers"
+      },
+      "reason": "FY2023 annual report PDF p7 states consumers interacted over 21 million times last year, in the paragraph discussing 2023. No assertion that every interaction was autonomous."
+    },
+    {
+      "detail_id": "detail_a18e188d29ea366e43e0c35efead2688",
+      "set": {
+        "measurement_start": "2025-01-01",
+        "measurement_end": "2025-12-31",
+        "measurement_basis": "PERIOD",
+        "measurement_grain": "YEAR",
+        "metric": "Fargo autonomous customer interactions",
+        "unit": "interactions",
+        "value": "nearly 600000000",
+        "population": "Customers"
+      },
+      "reason": "FY2025 annual report PDF p8 explicitly describes nearly 600 million autonomous customer interactions in 2025. Distinct definition from unspecified consumer interactions; no growth calculation."
+    },
+    {
+      "detail_id": "detail_b3e6ce5768f89872845c1be91c66b766",
+      "set": {
+        "measurement_start": "2023-01-01",
+        "measurement_end": "2023-12-31",
+        "measurement_basis": "PERIOD",
+        "measurement_grain": "YEAR",
+        "metric": "Erica interactions",
+        "unit": "interactions",
+        "value": "673000000"
+      },
+      "reason": "FY2023 annual report PDF p41 graphic explicitly labels 673M interactions in 2023; superscript 2 is a footnote marker, not part of year. Footnote describes mobile and online activity across client-facing platforms powered by Erica. Do not infer equivalence with the 2025 retail-banking disclosure."
+    },
+    {
+      "detail_id": "detail_303f4b77c82cc3c63307c97fec30116a",
+      "set": {
+        "measurement_start": "2025-01-01",
+        "measurement_end": "2025-12-31",
+        "measurement_basis": "PERIOD",
+        "measurement_grain": "YEAR",
+        "metric": "Erica interactions",
+        "unit": "interactions",
+        "value": ">693000000",
+        "population": "Consumer and small business clients"
+      },
+      "reason": "FY2025 annual report PDF p22 expressly gives more than 693 million interactions in 2025 in the context of consumer and small business digital customers. Do not infer identical platform scope to FY2023."
+    },
+    {
+      "detail_id": "detail_20924a6262e15374784449b19b137f3d",
+      "set": {
+        "measurement_start": "2025-10-01",
+        "measurement_end": "2025-12-31"
+      },
+      "reason": "FY2025 annual report PDF p10 expressly identifies fourth quarter of 2025. The detail contains both users and interactions; preserve both rather than choosing one metric or value."
+    }
+  ],
+  "links": [
+    {
+      "earlier_id": "detail_1b5c61005e2c2b0225f18edf9f8788c3",
+      "later_id": "detail_36db4765675fdf1cd181304a410b676d",
+      "kind": "DEPLOYMENT_PROGRESS",
+      "time_basis": "ANNUAL_STATUS_SEQUENCE",
+      "reason": "FY2022 annual report states Fargo is set to begin rolling out to customers; FY2023 annual report reports introduction in April 2023. The later report independently confirms a consumer-facing launch, not completion of all customer rollout or exact timing relative to publication.",
+      "scope_reason": "Both sources refer to the same Fargo consumer-banking assistant. The FY2022 letter is under consumer/small business banking and names rollout to customers; the FY2023 letter places introduction in Consumer, Small and Business Banking and reports consumer interactions in the same paragraph.",
+      "population_reason": "Customer-facing rollout in the earlier claim and consumer banking introduction in the later claim; no assertion about complete coverage or numerical comparability."
+    }
+  ],
+  "qualification_notes": [
+    "Only these seven source-bound enrichments and one qualitative deployment link are reviewed. No automatic rules or new model calls.",
+    "FY2022 and FY2023 report-year order is not a verified origin publication date; no claim of timely completion or complete rollout.",
+    "Do not compare Fargo annual unspecified interactions with autonomous interactions, or Erica annual figures with potentially different platform populations.",
+    "The seven prospective product details are not seven eligible independent formal commitments; formal sample remains unchanged."
+  ]
+}

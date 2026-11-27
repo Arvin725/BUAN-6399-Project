@@ -1,0 +1,27 @@
+{
+  "files_scan_dispatched": 25,
+  "annual_reports_scan_dispatched": 16,
+  "annual_and_corpus_groups": 1217,
+  "annual_and_corpus_accounted": 1097,
+  "annual_and_corpus_unresolved": 120,
+  "new_provider_attempts": 81,
+  "total_provider_attempts": 1770,
+  "new_provider_tokens": 1327363,
+  "new_wall_seconds": 245.6837122000007,
+  "candidate_facts": 1021,
+  "commitment_facts": 78,
+  "coded_candidate_records": 58,
+  "stated_fields": 95,
+  "unassessable_fields": 253,
+  "source_anchors": 1520,
+  "initiative_candidates": 252,
+  "triage_counts": {
+    "RETAIN_FOR_DETAILED_REVIEW": 23,
+    "SCOPE_OR_INTENT_PENDING": 32,
+    "DUPLICATION_OR_CONTINUITY_CHECK": 13,
+    "RECLASSIFICATION_SUGGESTED": 10
+  },
+  "formal_approvals": 0,
+  "formal_sample": 0,
+  "note": "1217 groups excludes original two news-release jobs; 120 unresolved is group-level response accounting, not recall. AI triage is non-independent and not approval."
+}

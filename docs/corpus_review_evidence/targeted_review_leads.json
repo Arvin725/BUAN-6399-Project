@@ -1,0 +1,74 @@
+{
+  "snapshot_sha256": "b8fa86935e620fd0d9ef55efd2400563c0a5f9b39e97c9f7a6f93d482161bb92",
+  "status": "PENDING_TARGETED_REVIEW",
+  "records": [
+    {
+      "fact_id": "r2f_df042765d609f800d29c",
+      "kind": "CAPABILITY",
+      "anchors": [
+        {
+          "anchor_id": "r2a_1f44e6b684d671fdc547",
+          "file_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+          "block_id": "r2b_cfd0ba441c119cafea288390",
+          "locator": "第 1 頁 · block 12",
+          "block_sha256": "4553c377487b642d5c6bf7447439373d80345eaee1e84983d9b0fcc2bda8b90d",
+          "start": 0,
+          "end": 58,
+          "quote": "Next year, Fargo will offer Spanish language capabilities."
+        }
+      ]
+    },
+    {
+      "fact_id": "r2f_6305fd8a6251e994ac6e",
+      "kind": "CAPABILITY",
+      "anchors": [
+        {
+          "anchor_id": "r2a_0cac12e833ae31b66ea5",
+          "block_id": "r2b_ace2c5022b944b22a49ef7d3",
+          "block_sha256": "932d83605365c8efce1f570e244782d3dfce3f51072e1e3f2319060439eb7acf",
+          "end": 194,
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "locator": "第 7 頁 · block 6",
+          "quote": "we expanded its capabilities to allow customers to communicate with Fargo in Spanish",
+          "start": 110
+        }
+      ]
+    },
+    {
+      "fact_id": "r2f_507b2da444ab598fd7cc",
+      "kind": "ADVERSE_EVENT",
+      "anchors": [
+        {
+          "anchor_id": "r2a_eda57f441bf0453210c1",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_fd2496d9b3e32b53819be01c",
+          "locator": "第 4 頁 · block 36",
+          "block_sha256": "5954802310a2b32e3de42933f3c451f0644a3c09dad42987ec84e8ef7f77029c",
+          "start": 180,
+          "end": 291,
+          "quote": "we did not make enough progress in our data quality \nmanagement and in other areas such as regulatory reporting"
+        }
+      ]
+    },
+    {
+      "fact_id": "r2f_27469f0e4bbce5d5330a",
+      "kind": "DEPLOYMENT",
+      "anchors": [
+        {
+          "anchor_id": "r2a_66efa8711d2c2678f0bc",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_4c406211b5f1fdadbd9d855e",
+          "locator": "第 18 頁 · block 15",
+          "block_sha256": "2dfc9eba21a737d8e2c3491f18743824ac7b16ac1536c70a589d043b1af76a97",
+          "start": 91,
+          "end": 163,
+          "quote": "Launched a new regulatory reporting platform with \nadvanced capabilities"
+        }
+      ]
+    }
+  ],
+  "review_notes": [
+    "Fargo Spanish capability is explicit prospective wording in earlier 2022 product release but is currently classified CAPABILITY rather than COMMITMENT. Evaluate as separate scope and possible missed commitment; do not create an extra row automatically. Later 2023 annual report Spanish expansion is a candidate follow-up; official text qualification unresolved.",
+    "Citi regulatory reporting platform launch and insufficient data-quality/regulatory reporting progress are distinct deployment and adverse observations. Establish exact programme scope, original promise and event timing before attribution. Do not count either as confirmed outcome."
+  ]
+}

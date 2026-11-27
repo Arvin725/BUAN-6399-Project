@@ -1,0 +1,575 @@
+{
+  "status": "DEVELOPER_SOURCE_REVIEW_NOT_RUNTIME_RULE_OR_APPROVAL",
+  "cases": [
+    {
+      "candidate_id": 370,
+      "source_review": "DETAIL_FOLLOWUP_EXISTING",
+      "reason_zh": "2022-10-24 新聞稿明確規劃次年提供西語；2023 年報 PDF 第7頁明確表示第三季擴充西語能力。已有直接後續；不補造確切日期。",
+      "left": {
+        "id": "detail_34ea619f9ea08dd4b46489b1d5776635",
+        "initiative_id": "initiative_47d308a9c8e645ea6f07a1c751d735ba",
+        "kind": "CAPABILITY",
+        "modality": "PROSPECTIVE",
+        "statement": "Fargo will offer Spanish-language capabilities the following year.",
+        "timing": {
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null
+        },
+        "measure": {
+          "measurement_basis": null,
+          "measurement_grain": null,
+          "measurement_origin": null,
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "population": null
+        },
+        "evidence": [
+          {
+            "anchor_id": "span_5805bf9868620e69b4057527b0fa4348e77fdfe58ee2bba07d712dbcdc0ca1c8",
+            "document_id": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+            "locator": "第 1 頁 · block 12",
+            "quote": "Next year, Fargo will offer Spanish language capabilities.",
+            "context": "Next year, Fargo will offer Spanish language capabilities. It will also take a more proactive role in guiding customers toward financial wellness by",
+            "report_fiscal_year": null,
+            "source_publication_window": [
+              "2022-10-24",
+              "2022-10-24"
+            ]
+          }
+        ]
+      },
+      "right": {
+        "id": "detail_2a14204480f3da15584539a599705ffe",
+        "initiative_id": "initiative_47d308a9c8e645ea6f07a1c751d735ba",
+        "kind": "CAPABILITY",
+        "modality": "OBSERVED",
+        "statement": "Fargo's capabilities were expanded to allow customers to communicate with it in Spanish.",
+        "timing": {
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null
+        },
+        "measure": {
+          "measurement_basis": null,
+          "measurement_grain": null,
+          "measurement_origin": null,
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "population": null
+        },
+        "evidence": [
+          {
+            "anchor_id": "span_c08254b8c8fa7146f8b63e2630e86f1e311f13def184e7832e1bf51b53acc1e9",
+            "document_id": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+            "locator": "第 7 頁 · block 6",
+            "quote": "we expanded its capabilities to allow customers to communicate with Fargo in Spanish",
+            "context": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year, and in the third quarter \nwe expanded its capabilities to allow customers to communicate with Fargo in Spanish. Consumers \ninteracted over 21 million times last year with Fargo. ",
+            "report_fiscal_year": 2023,
+            "source_publication_window": null
+          }
+        ]
+      },
+      "model": {
+        "slot": 1,
+        "relation": "FOLLOWUP_DISCLOSURE",
+        "left_concrete": "YES",
+        "right_concrete": "YES",
+        "left_quote": "Next year, Fargo will offer Spanish language capabilities.",
+        "right_quote": "we expanded its capabilities to allow customers to communicate with Fargo in Spanish",
+        "reason": "The later report confirms the planned Spanish-language capability was implemented for the same virtual assistant and customer population."
+      },
+      "paid_provenance": {
+        "request": "requests/23.json",
+        "request_sha256": "cef17f74aa99cce10991b014b81370990c61e3caf3d253f7fa41f2c2eb2a2722",
+        "provider_response_id": "resp_082d5a73bcdf0ab4016b08a87004f087d1ab69a1e5c48c7b1d",
+        "slot": 1
+      },
+      "current_relation": "DETAIL_FOLLOWUP"
+    },
+    {
+      "candidate_id": 390,
+      "source_review": "NOT_DIRECT",
+      "reason_zh": "全體用戶 21M 互動量不直接支持西語功能實現；同頁另一句才是正確後續。",
+      "left": {
+        "id": "detail_34ea619f9ea08dd4b46489b1d5776635",
+        "initiative_id": "initiative_47d308a9c8e645ea6f07a1c751d735ba",
+        "kind": "CAPABILITY",
+        "modality": "PROSPECTIVE",
+        "statement": "Fargo will offer Spanish-language capabilities the following year.",
+        "timing": {
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null
+        },
+        "measure": {
+          "measurement_basis": null,
+          "measurement_grain": null,
+          "measurement_origin": null,
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "population": null
+        },
+        "evidence": [
+          {
+            "anchor_id": "span_5805bf9868620e69b4057527b0fa4348e77fdfe58ee2bba07d712dbcdc0ca1c8",
+            "document_id": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+            "locator": "第 1 頁 · block 12",
+            "quote": "Next year, Fargo will offer Spanish language capabilities.",
+            "context": "Next year, Fargo will offer Spanish language capabilities. It will also take a more proactive role in guiding customers toward financial wellness by",
+            "report_fiscal_year": null,
+            "source_publication_window": [
+              "2022-10-24",
+              "2022-10-24"
+            ]
+          }
+        ]
+      },
+      "right": {
+        "id": "detail_0d69e0ecada483b8acc1558242bf9422",
+        "initiative_id": "initiative_47d308a9c8e645ea6f07a1c751d735ba",
+        "kind": "ADOPTION",
+        "modality": "OBSERVED",
+        "statement": "Consumers interacted with Fargo over 21 million times in 2023.",
+        "timing": {
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null
+        },
+        "measure": {
+          "measurement_basis": null,
+          "measurement_grain": null,
+          "measurement_origin": null,
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "population": null
+        },
+        "evidence": [
+          {
+            "anchor_id": "span_57b06405cf448ac5f83e1b542d48be86d0be59aefd58d2deef6d2e3d427b6b81",
+            "document_id": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+            "locator": "第 7 頁 · block 6",
+            "quote": "Consumers \ninteracted over 21 million times last year with Fargo",
+            "context": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year, and in the third quarter \nwe expanded its capabilities to allow customers to communicate with Fargo in Spanish. Consumers \ninteracted over 21 million times last year with Fargo. ",
+            "report_fiscal_year": 2023,
+            "source_publication_window": null
+          }
+        ]
+      },
+      "model": {
+        "slot": 3,
+        "relation": "FOLLOWUP_DISCLOSURE",
+        "left_concrete": "YES",
+        "right_concrete": "YES",
+        "left_quote": "Next year, Fargo will offer Spanish language capabilities.",
+        "right_quote": "Consumers interacted over 21 million times last year with Fargo",
+        "reason": "Both concern the concrete Fargo assistant. The later report also says in its excerpt that Fargo’s capabilities were expanded to Spanish; the interaction count is a separate adoption metric, not a comparable measure of the planned feature."
+      },
+      "paid_provenance": {
+        "request": "requests/24.json",
+        "request_sha256": "c396e62c13e61240bfce8a12bc6d9e817c7e328734a9d52e61ebb620d828af31",
+        "provider_response_id": "resp_0c37c89352c06258016b08a8818d8887d1b1744fe172d8902f",
+        "slot": 3
+      },
+      "current_relation": null
+    },
+    {
+      "candidate_id": 391,
+      "source_review": "NOT_DIRECT",
+      "reason_zh": "整體助理於4月推出不是西語功能推出；不得轉借上下文的另一事件。",
+      "left": {
+        "id": "detail_34ea619f9ea08dd4b46489b1d5776635",
+        "initiative_id": "initiative_47d308a9c8e645ea6f07a1c751d735ba",
+        "kind": "CAPABILITY",
+        "modality": "PROSPECTIVE",
+        "statement": "Fargo will offer Spanish-language capabilities the following year.",
+        "timing": {
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null
+        },
+        "measure": {
+          "measurement_basis": null,
+          "measurement_grain": null,
+          "measurement_origin": null,
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "population": null
+        },
+        "evidence": [
+          {
+            "anchor_id": "span_5805bf9868620e69b4057527b0fa4348e77fdfe58ee2bba07d712dbcdc0ca1c8",
+            "document_id": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+            "locator": "第 1 頁 · block 12",
+            "quote": "Next year, Fargo will offer Spanish language capabilities.",
+            "context": "Next year, Fargo will offer Spanish language capabilities. It will also take a more proactive role in guiding customers toward financial wellness by",
+            "report_fiscal_year": null,
+            "source_publication_window": [
+              "2022-10-24",
+              "2022-10-24"
+            ]
+          }
+        ]
+      },
+      "right": {
+        "id": "detail_36db4765675fdf1cd181304a410b676d",
+        "initiative_id": "initiative_47d308a9c8e645ea6f07a1c751d735ba",
+        "kind": "DEPLOYMENT",
+        "modality": "OBSERVED",
+        "statement": "Wells Fargo introduced Fargo in April 2023.",
+        "timing": {
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null
+        },
+        "measure": {
+          "measurement_basis": null,
+          "measurement_grain": null,
+          "measurement_origin": null,
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "population": null
+        },
+        "evidence": [
+          {
+            "anchor_id": "span_695a8f09b5105ebd17a0dc7092fcf8159ba59604b0bf953a237483137008e9ce",
+            "document_id": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+            "locator": "第 7 頁 · block 6",
+            "quote": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year",
+            "context": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year, and in the third quarter \nwe expanded its capabilities to allow customers to communicate with Fargo in Spanish. Consumers \ninteracted over 21 million times last year with Fargo. ",
+            "report_fiscal_year": 2023,
+            "source_publication_window": null
+          }
+        ]
+      },
+      "model": {
+        "slot": 4,
+        "relation": "FOLLOWUP_DISCLOSURE",
+        "left_concrete": "YES",
+        "right_concrete": "YES",
+        "left_quote": "Next year, Fargo will offer Spanish language capabilities.",
+        "right_quote": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year",
+        "reason": "The later report describes Fargo’s launch and, in the excerpt, its subsequent Spanish expansion, realizing the planned capability. The launch date and feature realization are distinct events."
+      },
+      "paid_provenance": {
+        "request": "requests/24.json",
+        "request_sha256": "c396e62c13e61240bfce8a12bc6d9e817c7e328734a9d52e61ebb620d828af31",
+        "provider_response_id": "resp_0c37c89352c06258016b08a8818d8887d1b1744fe172d8902f",
+        "slot": 4
+      },
+      "current_relation": null
+    },
+    {
+      "candidate_id": 19,
+      "source_review": "DETAIL_FOLLOWUP_EXISTING",
+      "reason_zh": "2022 年報逾10億及2023年報接近19億，皆累計互動里程碑；保留既有直接後續，精確截止日與增長率未驗。",
+      "left": {
+        "id": "detail_07b89bde9d21d8ffd597d2c0c28bc7df",
+        "initiative_id": "initiative_31ed017fa9a01a62afb466c7d4eef236",
+        "kind": "ADOPTION",
+        "modality": "OBSERVED",
+        "statement": "Erica recently passed a billion interactions since its introduction.",
+        "timing": {
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null
+        },
+        "measure": {
+          "measurement_basis": null,
+          "measurement_grain": null,
+          "measurement_origin": null,
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "population": null
+        },
+        "evidence": [
+          {
+            "anchor_id": "span_cb55ff173eee62dc59c33b15f52f6b84df40b25a972b5d2c63478e7d7cd9ee89",
+            "document_id": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+            "locator": "第 9 頁 · block 19",
+            "quote": "recently passed a billion interactions since its introduction.",
+            "context": "Erica®, our artiﬁcial intelligence (AI)-based virtual ﬁnancial assistant, \nalso continues to attract increased client engagement as it has \nproven to be a critical channel to help us deliver important information \nto clients and address their questions and concerns in real-time. Erica \nhandled roughly 145 million interactions in the fourth quarter and \nrecently passed a billion interactions since its introduction.",
+            "report_fiscal_year": 2022,
+            "source_publication_window": null
+          }
+        ]
+      },
+      "right": {
+        "id": "detail_bec48b58b08c6e881c9e8cd07059dc79",
+        "initiative_id": "initiative_31ed017fa9a01a62afb466c7d4eef236",
+        "kind": "ADOPTION",
+        "modality": "OBSERVED",
+        "statement": "Erica is nearing 1.9 billion interactions with more than 40 million of our clients.",
+        "timing": {
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null
+        },
+        "measure": {
+          "measurement_basis": null,
+          "measurement_grain": null,
+          "measurement_origin": null,
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "population": null
+        },
+        "evidence": [
+          {
+            "anchor_id": "span_03ef8589a35ee0587dc42b7a66648237908ffce1d1e2ada96307286e1a34f2cb",
+            "document_id": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+            "locator": "第 8 頁 · block 6",
+            "quote": "nearing 1.9 billion \ninteractions with more than 40 million of our clients",
+            "context": "Erica® is our virtual ﬁnancial assistant based on artiﬁcial \nintelligence (AI) adapted to our industry. Erica continues to drive \nincreased client engagement, in part because it gives us the ability \nto deliver important information and answer questions in real \ntime. Since launching ﬁve years ago, Erica is nearing 1.9 billion \ninteractions with more than 40 million of our clients. It took four \nyears to reach the ﬁrst billion interactions and only a bit over a \nyear to approach our second billion. Client engagement with Erica \nis accelerating, nearly doubling in just the past year.",
+            "report_fiscal_year": 2023,
+            "source_publication_window": null
+          }
+        ]
+      },
+      "model": {
+        "slot": 1,
+        "relation": "FOLLOWUP_DISCLOSURE",
+        "left_concrete": "YES",
+        "right_concrete": "YES",
+        "left_quote": "recently passed a billion interactions since its introduction.",
+        "right_quote": "nearing 1.9 billion interactions with more than 40 million of our clients",
+        "reason": "Both report cumulative client use of Erica; the later report gives a later cumulative count. The measures are compatible as cumulative interactions, but do not imply a specific growth rate."
+      },
+      "paid_provenance": {
+        "request": "requests/02.json",
+        "request_sha256": "b65c7dcde36fcfe49f3ff8ad8f72d9bdd2e56afde808f13cfa8c880c2b087b04",
+        "provider_response_id": "resp_0529c59e9b9b750b016b08a6b0192c87d1a9cd2b1199a862ad",
+        "slot": 1
+      },
+      "current_relation": "DETAIL_FOLLOWUP"
+    },
+    {
+      "candidate_id": 29,
+      "source_review": "PROGRAM_HISTORY_EXISTING",
+      "reason_zh": "2023 年單年673M與2025年報逾3.2B自推出累計量不是同口徑，保留歷史相關，不計成相同量度的增長。",
+      "left": {
+        "id": "detail_b3e6ce5768f89872845c1be91c66b766",
+        "initiative_id": "initiative_31ed017fa9a01a62afb466c7d4eef236",
+        "kind": "ADOPTION",
+        "modality": "OBSERVED",
+        "statement": "673M Erica interactions in 2023.",
+        "timing": {
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null
+        },
+        "measure": {
+          "measurement_basis": null,
+          "measurement_grain": null,
+          "measurement_origin": null,
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "population": null
+        },
+        "evidence": [
+          {
+            "anchor_id": "span_1a28075be615ccf53c6d1d4286067bb6387b54c2a1e2e21b306d52e2a7a1105c",
+            "document_id": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+            "locator": "第 41 頁 · block 3",
+            "quote": "673M Erica interactions in 20232",
+            "context": "673M Erica interactions in 20232",
+            "report_fiscal_year": 2023,
+            "source_publication_window": null
+          }
+        ]
+      },
+      "right": {
+        "id": "detail_3dced9b54a8dae0d40ecd503ba5cf5f4",
+        "initiative_id": "initiative_31ed017fa9a01a62afb466c7d4eef236",
+        "kind": "ADOPTION",
+        "modality": "OBSERVED",
+        "statement": "Erica has had more than 3.2 billion interactions since launch.",
+        "timing": {
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null
+        },
+        "measure": {
+          "measurement_basis": null,
+          "measurement_grain": null,
+          "measurement_origin": null,
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "population": null
+        },
+        "evidence": [
+          {
+            "anchor_id": "span_4b7d3e3c19f6f3dc6fa4afe23ce5bbd6e921a254e17cd32d595b39324411325d",
+            "document_id": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+            "locator": "第 38 頁 · block 3",
+            "quote": "Launched in 2018, Erica has had more than 3.2 billion \ninteractions since launch",
+            "context": "Launched in 2018, Erica has had more than 3.2 billion \ninteractions since launch, and today, Erica helps more than \n\n20 million clients manage their financial lives. For instance, \nmore than 40% of CashPro® Chat inquiries are handled directly \nthrough Erica and approximately 23 million ask MERRILL® and \nask PRIVATE BANK® interactions occur annually on Erica.",
+            "report_fiscal_year": 2025,
+            "source_publication_window": null
+          }
+        ]
+      },
+      "model": {
+        "slot": 11,
+        "relation": "FOLLOWUP_DISCLOSURE",
+        "left_concrete": "YES",
+        "right_concrete": "YES",
+        "left_quote": "673M Erica interactions in 20232",
+        "right_quote": "Launched in 2018, Erica has had more than 3.2 billion \ninteractions since launch",
+        "reason": "Both report Erica interactions; the later excerpt reports cumulative interactions since launch, whereas the earlier one reports a single year's interactions. This supports later cumulative usage, not a like-for-like count comparison."
+      },
+      "paid_provenance": {
+        "request": "requests/02.json",
+        "request_sha256": "b65c7dcde36fcfe49f3ff8ad8f72d9bdd2e56afde808f13cfa8c880c2b087b04",
+        "provider_response_id": "resp_0529c59e9b9b750b016b08a6b0192c87d1a9cd2b1199a862ad",
+        "slot": 11
+      },
+      "current_relation": "PROGRAM_HISTORY"
+    },
+    {
+      "candidate_id": 62,
+      "source_review": "PROGRAM_PROGRESS_EXISTING",
+      "reason_zh": "CashPro Chat 自動FAQ/導覽功能及後續使用量年增21%為同計畫進展，不能證明特定FAQ功能成果或自2023起增長。",
+      "left": {
+        "id": "detail_f9c8621b43b9300841e62728473b6e26",
+        "initiative_id": "initiative_044e9864eb191ffeac69cab285597d7e",
+        "kind": "CAPABILITY",
+        "modality": "OBSERVED",
+        "statement": "Erica proprietary technology was introduced to CashPro Chat to provide automated and intelligent FAQ and navigation support.",
+        "timing": {
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null
+        },
+        "measure": {
+          "measurement_basis": null,
+          "measurement_grain": null,
+          "measurement_origin": null,
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "population": null
+        },
+        "evidence": [
+          {
+            "anchor_id": "span_014900ecac9cd585fab8b6e816b2261db982d9ac3de2e6a488ad7653a882fa7d",
+            "document_id": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+            "locator": "第 29 頁 · block 4",
+            "quote": "We introduced Erica® proprietary technology \nto CashPro Chat for automated and intelligent support for \nfrequently asked questions and navigational support",
+            "context": "In 2023, we also continued to improve and enhance our capital \nmanagement platform, CashPro, which helps businesses manage \npayments, receipts, liquidity, investments, foreign exchange and \ntrade all in one place. We introduced Erica® proprietary technology \nto CashPro Chat for automated and intelligent support for \nfrequently asked questions and navigational support, and added \npersonalized features and easier access to the CashPro App. ",
+            "report_fiscal_year": 2023,
+            "source_publication_window": null
+          }
+        ]
+      },
+      "right": {
+        "id": "detail_0c10da34dc7ee78e26bed5cbcc4d6996",
+        "initiative_id": "initiative_044e9864eb191ffeac69cab285597d7e",
+        "kind": "ADOPTION",
+        "modality": "OBSERVED",
+        "statement": "Client use of CashPro Chat increased 21% year-over-year.",
+        "timing": {
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null
+        },
+        "measure": {
+          "measurement_basis": null,
+          "measurement_grain": null,
+          "measurement_origin": null,
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "population": null
+        },
+        "evidence": [
+          {
+            "anchor_id": "span_e7f82003dd17a545b830a241b777e19c97716635cf04f5277f5a5966367c23b1",
+            "document_id": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+            "locator": "HTML block 30 · p",
+            "quote": "Client use of CashPro Chat has increased announcement twenty one percent 21% year-over-year",
+            "context": "CashPro is the banking platform used by thousands of companies around the globe to manage and monitor their payments, deposits, loans and trade transactions. Client use of CashPro Chat has increased announcement twenty one percent 21% year-over-year, with nearly announcement seventy percent 70% of corporate clients using this tool to access account information, for transaction tracking and service resolution. Additionally, CashPro Search, launched in February twenty twenty three 2023 , has surpassed 18 million searches, including nearly 2.4 million searches in Q three twenty twenty five Q3 2025 , a quarterly record.",
+            "report_fiscal_year": null,
+            "source_publication_window": [
+              "2025-10-27",
+              "2025-10-27"
+            ]
+          }
+        ]
+      },
+      "model": {
+        "slot": 8,
+        "relation": "FOLLOWUP_DISCLOSURE",
+        "left_concrete": "YES",
+        "right_concrete": "YES",
+        "left_quote": "We introduced Erica® proprietary technology to CashPro Chat for automated and intelligent support for frequently asked questions and navigational support",
+        "right_quote": "Client use of CashPro Chat has increased announcement twenty one percent 21% year-over-year",
+        "reason": "Both concern Erica-enabled CashPro Chat for business clients. The later report provides actual usage information; its year-over-year metric does not quantify change since the 2023 introduction."
+      },
+      "paid_provenance": {
+        "request": "requests/04.json",
+        "request_sha256": "10e00229dc5cc53c915cb31ef588ee150532bfb80e5da52c3b04cf47119091fa",
+        "provider_response_id": "resp_02bf88cbae0a796d016b08a6db75d487d1ad17730255e4bbe9",
+        "slot": 8
+      },
+      "current_relation": "PROGRAM_PROGRESS"
+    }
+  ]
+}

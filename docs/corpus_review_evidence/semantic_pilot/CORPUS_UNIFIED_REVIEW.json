@@ -1,0 +1,293 @@
+{
+  "note": "Developer source-based comparison, not independent Gold, not model input, not an approved product record.",
+  "bofa_sha256": "91a1a96a9a2164f5790a5b1beba1bba292d540a4b27577a56c99c5f9f9c69e39",
+  "bofa_new_calls": 108,
+  "bofa_seconds": 2107.341000000044,
+  "bofa_usage": {
+    "input_tokens": 1216707,
+    "output_tokens": 326191,
+    "total_tokens": 1542898
+  },
+  "bofa_cost_estimate": 0.28476619999999997,
+  "cumulative_usage": {
+    "input_tokens": 3320672,
+    "output_tokens": 855152,
+    "total_tokens": 4175824
+  },
+  "cumulative_cost_estimate": 0.7596432,
+  "source_cases": [
+    {
+      "case": "Annual usage mislabeled digital",
+      "reference_judgment": "The source supports annual usage of the same named customer assistant whose AI identity is explicitly evidenced in another passage. Scope must be resolved across documents; not an annual-to-cumulative numerical comparison.",
+      "records": [
+        {
+          "fact_id": "r2f_1dc40d144a4dd89aecbc",
+          "status": "KEEP",
+          "anchor_id": "span_64096e929eba27f2c0b4efda20e87cd18ba4262ce593c259cd9867f034c5cca0",
+          "quote": "interacting with our virtual financial assistant Erica® \nmore than 693 million times",
+          "locator": "第 22 頁 · block 13",
+          "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+          "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "prior_disposition": {
+            "basis_anchors": [
+              "span_64096e929eba27f2c0b4efda20e87cd18ba4262ce593c259cd9867f034c5cca0"
+            ],
+            "basis_context_anchors": [
+              "span_8525b4ab9516db692877c9ec18d302a2cd33d64f6ec01bcfc3209971fe10e9c9"
+            ],
+            "basis_normalizations": [
+              {
+                "anchors": [
+                  "span_64096e929eba27f2c0b4efda20e87cd18ba4262ce593c259cd9867f034c5cca0"
+                ],
+                "kind": "whitespace",
+                "quote": "interacting with our virtual financial assistant Erica® more than 693 million times",
+                "ref": 1
+              }
+            ],
+            "claims": 1,
+            "contract": "source-bound-1",
+            "fact_id": "r2f_1dc40d144a4dd89aecbc",
+            "normalizations": [
+              {
+                "anchors": [
+                  "span_64096e929eba27f2c0b4efda20e87cd18ba4262ce593c259cd9867f034c5cca0"
+                ],
+                "kind": "whitespace",
+                "quote": "interacting with our virtual financial assistant Erica® more than 693 million times",
+                "ref": 1
+              },
+              {
+                "anchors": [
+                  "span_8590283f22f18ff4e3b046e710d9ddf117c718c0d1caccb4b9bc4c79d8ed140f"
+                ],
+                "kind": "whitespace",
+                "quote": "In 2025, more than 49 million consumer and small business clients used our digital platforms, interacting with our virtual financial assistant Erica® more than 693 million times",
+                "ref": 20
+              }
+            ],
+            "reason": "The excerpt reports actual usage of Erica, a virtual financial assistant, in the digital-banking context. It does not expressly identify Erica as AI-powered, so the usage claim is DIGITAL, not AI.",
+            "recovery": "coordinate-enclosure",
+            "status": "KEEP"
+          },
+          "review_cards": [
+            {
+              "slot": 201,
+              "scope": "DIGITAL",
+              "identity_status": "UNCERTAIN",
+              "grouping_status": "UNCERTAIN",
+              "detail_id": null
+            }
+          ],
+          "original_block": "Elevating the client experience through digital\nOur award-winning digital capabilities — including our innovative \nartificial intelligence-powered tools — are designed to make \nbanking easier and more convenient. In 2025, more than \n\n49 million consumer and small business clients used our digital \nplatforms, interacting with our virtual financial assistant Erica® \nmore than 693 million times and transacting nearly 1.8 billion \npayments through Zelle®. "
+        }
+      ]
+    },
+    {
+      "case": "Cumulative usage isolated",
+      "reference_judgment": "The original 2024 annual report contains the 2.5B+ cumulative claim; recover source reading, do not invent observation date or infer growth.",
+      "records": [
+        {
+          "fact_id": "r2f_31804606ab634996a1c2",
+          "status": "QUARANTINED",
+          "anchor_id": "span_404eddc07cfec7968a85eb150c719e2a2600f2faaab53a1fcc0cc3f9460ca207",
+          "quote": "2.5B+ Erica® interactions \nsince launch in 20184 ",
+          "locator": "第 20 頁 · block 27",
+          "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+          "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "prior_disposition": {
+            "claims": 0,
+            "contract": "source-bound-1",
+            "fact_id": "r2f_31804606ab634996a1c2",
+            "reason": "Source outside original candidate",
+            "status": "QUARANTINED"
+          },
+          "review_cards": [],
+          "original_block": "2.5B+ Erica® interactions \nsince launch in 20184 "
+        }
+      ]
+    },
+    {
+      "case": "Employee product separate",
+      "reference_judgment": "Separate employee technology support from customer Erica. Review the 55% IT service desk reduction in the same source block as a distinct potential detail, require scope evidence.",
+      "records": [
+        {
+          "fact_id": "r2f_ac306db405b5019b18c4",
+          "status": "KEEP",
+          "anchor_id": "span_9741fc3b78b716d06ea1ba78b253fddd77df652dacacbefb03576860390a5f91",
+          "quote": "Since 2020, Erica for Employees has provided our teammates \nwith technology support",
+          "locator": "第 38 頁 · block 4",
+          "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+          "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "prior_disposition": {
+            "basis_anchors": [
+              "span_9741fc3b78b716d06ea1ba78b253fddd77df652dacacbefb03576860390a5f91"
+            ],
+            "basis_normalizations": [],
+            "claims": 1,
+            "contract": "source-bound-1",
+            "fact_id": "r2f_ac306db405b5019b18c4",
+            "normalizations": [
+              {
+                "anchors": [
+                  "span_a4cfa6c96ac9010b89fc5ce915a202dc2fc32cef1a3cd24eaff9b9359ecd2f57"
+                ],
+                "kind": "whitespace",
+                "quote": "We are a long-time leader in AI, including through the \ndeployment of Erica® — the world’s first widely adopted \nAI-driven virtual financial assistant — demonstrating our \ncommitment to using AI responsibly to meet client and \nemployee needs. ",
+                "ref": 11
+              }
+            ],
+            "reason": "The excerpt supports actual provision of technology support by Erica for Employees since 2020; it does not explicitly scope that support as AI.",
+            "status": "KEEP"
+          },
+          "review_cards": [
+            {
+              "slot": 230,
+              "scope": "UNVERIFIED",
+              "identity_status": "UNCERTAIN",
+              "grouping_status": "UNCERTAIN",
+              "detail_id": null
+            }
+          ],
+          "original_block": "Since 2020, Erica for Employees has provided our teammates \nwith technology support and reduced IT service desk calls \nby more than 55%. Its functionality has broadened from \ntechnology to human resources and other requests, such \nas where employees can review their health benefits. Erica \ntechnology also helps resolve a wide range of business \nand client inquiries and is a tool for wealth management \nteammates to source and curate information and deliver \nexceptional client experiences."
+        }
+      ]
+    },
+    {
+      "case": "Direct AI identity",
+      "reference_judgment": "Explicit direct AI proof for the named customer assistant; 20M people and nearly 200M interactions are distinct measures, currently combined in one projected detail.",
+      "records": [
+        {
+          "fact_id": "r2f_de5abd000621b2bcfc37",
+          "status": "KEEP",
+          "anchor_id": "span_2126d37a51d12f6cb5bf3b4c152a31c1ef4497bc5db7b852bd1d0f56b7dd33ef",
+          "quote": "We deployed an AI agent (Erica®) in 2018",
+          "locator": "第 10 頁 · block 7",
+          "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+          "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "prior_disposition": {
+            "basis_anchors": [
+              "span_2126d37a51d12f6cb5bf3b4c152a31c1ef4497bc5db7b852bd1d0f56b7dd33ef"
+            ],
+            "basis_normalizations": [],
+            "claims": 1,
+            "contract": "source-bound-1",
+            "fact_id": "r2f_de5abd000621b2bcfc37",
+            "normalizations": [],
+            "reason": "The excerpt explicitly identifies Erica as an AI agent and states that it was deployed in 2018.",
+            "status": "KEEP"
+          },
+          "review_cards": [
+            {
+              "slot": 187,
+              "scope": "AI",
+              "identity_status": "IDENTIFIED",
+              "grouping_status": "GROUPED",
+              "detail_id": "detail_5fb0acb440ea19ef5499c8b83eafe271"
+            }
+          ],
+          "original_block": "I often get questions about AI from shareholders, teammates \n\nand others. AI is not a new concept at Bank of America, neither \n\nis “agentic” activity. We deployed an AI agent (Erica®) in 2018; \n\n20 million people used it in the fourth quarter of 2025 nearly \n\n200 million times. The same technology permits our strong alerts \npractices with our mobile app, with billions sent in the last year."
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "issuer": "Wells_Fargo",
+      "name": "Fargo",
+      "kind": "OBSERVED_USAGE",
+      "status": "UNAPPROVED_PROPOSAL",
+      "earlier": "Wells Fargo introduced Fargo in April 2023.",
+      "later": "Fargo handled nearly 600 million autonomous customer interactions in 2025.",
+      "earlier_id": "detail_36db4765675fdf1cd181304a410b676d",
+      "later_id": "detail_a18e188d29ea366e43e0c35efead2688"
+    },
+    {
+      "issuer": "US_Bancorp",
+      "name": "AI-powered contact-center assistance",
+      "kind": "FEATURE_PROGRESS",
+      "status": "PENDING_ENDPOINT",
+      "earlier": "U.S. Bank was focused on implementing AI in operations to reduce call-center times.",
+      "later": "A GenAI-powered assistant helps contact center agents provide better and faster assistance when clients call.",
+      "earlier_id": "detail_0ff6c2d53d017adc8e120dc75944645a",
+      "later_id": "detail_182b88400b94f11e3d1cb02e8d0d088d"
+    },
+    {
+      "issuer": "Citi",
+      "name": "Citi Token Services",
+      "kind": "DEPLOYMENT_PROGRESS",
+      "status": "UNAPPROVED_PROPOSAL",
+      "earlier": "Citi Treasury and Trade Solutions announced the creation and piloting of Citi Token Services for cash management and trade finance.",
+      "later": "Citi Token Services marks a new milestone in delivering next-generation transaction banking services to institutional clients.",
+      "earlier_id": "detail_bac83e35327c929c46fe21a127ae18aa",
+      "later_id": "detail_2f22afc6e24f4148dba8b9dbfeb397f5"
+    },
+    {
+      "issuer": "Citi",
+      "name": "Citi Transformation",
+      "kind": "ADVERSE_PROGRESS",
+      "status": "UNAPPROVED_PROPOSAL",
+      "earlier": "Citi identified accelerating work to strengthen regulatory reporting and remediate data as a priority.",
+      "later": "Not all Citi Transformation deliverables were completed on time.",
+      "earlier_id": "detail_2c5a3da07af86d75b157f849ca701bc2",
+      "later_id": "detail_f1514e2e6c0cf7b971d7b581e40b5d9d"
+    },
+    {
+      "issuer": "Citi",
+      "name": "Citi Transformation",
+      "kind": "DEPLOYMENT_PROGRESS",
+      "status": "UNAPPROVED_PROPOSAL",
+      "earlier": "Citi identified accelerating work to strengthen regulatory reporting and remediate data as a priority.",
+      "later": "Citi retired or replaced 548 applications during 2025, representing 9% of all applications.",
+      "earlier_id": "detail_2c5a3da07af86d75b157f849ca701bc2",
+      "later_id": "detail_f2966773e291517a9797e9c4dbb55cf8"
+    },
+    {
+      "issuer": "Citi",
+      "name": "Citi Transformation",
+      "kind": "DEPLOYMENT_PROGRESS",
+      "status": "UNAPPROVED_PROPOSAL",
+      "earlier": "Citi made progress on work to simplify and modernize its operating model for the digital age.",
+      "later": "Citi is modernizing its operating model for the digital age.",
+      "earlier_id": "detail_382ed37bb27d2799170427834290263d",
+      "later_id": "detail_f2a8b57bf33facc86c5df9556629376f"
+    },
+    {
+      "issuer": "Citi",
+      "name": "Citi Transformation",
+      "kind": "DEPLOYMENT_PROGRESS",
+      "status": "UNAPPROVED_PROPOSAL",
+      "earlier": "Citi’s 2025 transformation initiatives will focus on automating regulatory processes and remediating data-quality issues.",
+      "later": "Citi retired or replaced 548 applications during 2025, representing 9% of all applications.",
+      "earlier_id": "detail_dc899985d68998984bfde0c415d48220",
+      "later_id": "detail_f2966773e291517a9797e9c4dbb55cf8"
+    },
+    {
+      "issuer": "Citi",
+      "name": "FRB and OCC consent-order remediation",
+      "kind": "ADVERSE_PROGRESS",
+      "status": "UNAPPROVED_PROPOSAL",
+      "earlier": "Citigroup and Citibank are required under the October 2020 FRB and OCC consent orders to implement targeted action plans and submit quarterly reports on the status and results of specified improvements.",
+      "later": "The OCC deemed that Citibank had failed to make sufficient and sustainable progress toward compliance with its 2020 Consent Order.",
+      "earlier_id": "detail_582a252a6a985df9eba0316fe9cb8768",
+      "later_id": "detail_1c39fc8dbdf36c8e0801942cdd5a734b"
+    },
+    {
+      "issuer": "Bank_of_America",
+      "name": "Erica",
+      "kind": "OBSERVED_USAGE",
+      "status": "PENDING_ENDPOINT",
+      "earlier": "Erica is a channel for delivering important information to clients and addressing their questions and concerns in real time.",
+      "later": "Erica is nearing 1.9 billion interactions with more than 40 million of our clients.",
+      "earlier_id": "detail_065cdefdf38e2ee4144653f35ff259f7",
+      "later_id": "detail_6d67e1dd0a850940a93f43512416c747"
+    }
+  ],
+  "next_review": [
+    "Resolve scope from concrete initiative identity, not a per-quote mutually exclusive AI/digital gate; require affirmative cross-source AI evidence, no merge by brand or name alone.",
+    "Review 73 quarantined and 7 uncertain original candidates; do not auto-promote. Check all existing AI cards plus concrete cross-scope candidates and exclusions with relevant source evidence.",
+    "Resolve pending duplicates and revalidate previous supported follow-ups from immutable receipts; Fargo Spanish earlier revalidated in prior review, not silently promoted into this exact latest projection.",
+    "Review all currently accepted links for incorrect scope/time/population/value; track source gaps separately.",
+    "No further whole-bank reread; use compact existing source-bound evidence, focused review only."
+  ]
+}

@@ -1,0 +1,33 @@
+# BankAI v5: native Streamlit theme (no remote fonts or UI dependency).
+[theme]
+base = "light"
+primaryColor = "#245E97"
+backgroundColor = "#F4F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#172B43"
+font = "'Segoe UI', 'Microsoft JhengHei', 'Noto Sans CJK TC', sans-serif"
+baseFontSize = 18
+baseFontWeight = 400
+headingFontSizes = ["2.25rem", "1.65rem", "1.28rem", "1.15rem", "1.05rem", "1rem"]
+headingFontWeights = [700, 700, 650, 650, 600, 600]
+metricValueFontSize = "2.5rem"
+metricValueFontWeight = 700
+baseRadius = "14px"
+buttonRadius = "10px"
+borderColor = "#D9E2EC"
+showWidgetBorder = true
+showSidebarBorder = false
+chartCategoricalColors = ["#245E97", "#087766", "#A15C00", "#6946A1", "#52677F", "#A83737"]
+[theme.sidebar]
+backgroundColor = "#14243B"
+secondaryBackgroundColor = "#213955"
+textColor = "#F2F6FC"
+primaryColor = "#82B9F4"
+borderColor = "#425A77"
+headingFontSizes = ["1.6rem", "1.3rem", "1.1rem"]
+
+[server]
+# Local single-operator mode; external deployment requires authentication and roles.
+address = "127.0.0.1"
+# Research upload cap (MB per file); batch checks in code/sources.py.
+maxUploadSize = 300

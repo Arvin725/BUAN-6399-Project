@@ -1,0 +1,1091 @@
+{
+  "version": "targeted-qualification-1",
+  "cutoff": "2026-11-25",
+  "method": "AI-assisted bounded original-text and public-search lead review; no independent human review, no new production facts or paid analysis",
+  "input_sha256": {
+    "eligibility_screen.json": "734249f8e8985bb39add92a6b0d725a5762918db7ecce81294a2fb46d8054738",
+    "periodic_return_review.json": "4872bf90ec99f4cf49d0c8982c88fd403839ecfe7aa7b3b4e058fcb446098d2e",
+    "source_qualification_return_review.json": "d68778cf99c7cd8c1fd6951983080de0c8648af12f8546c71d7e7a4c7f7ed360",
+    "research_archive_manifest.json": "9306c3f0e5aaf5b3ffb64b8ca44425544052bb4dc4dcc226637b4bc50cac2c62"
+  },
+  "origin_rows": [
+    {
+      "review_no": 3,
+      "fact_id": "r2f_d69af27c4f0b3c836b07",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_ff91111640fda4dd92dd",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "source_path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+          "locator": "第 24 頁 · block 6",
+          "page": 24,
+          "quote": "continue to invest in technology to \nmodernize our service platform",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2023-03-07",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 24,
+      "fact_id": "r2f_0a84a46a94745e468dff",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_eb940c85bc81d786836a",
+          "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+          "source_path": "data/Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+          "locator": "HTML block 46 · li",
+          "page": null,
+          "quote": "Further enhancements to CashPro Forecasting",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": null,
+      "date_basis": "NON_ANNUAL_NOT_CHECKED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 59,
+      "fact_id": "r2f_0472c149f240956f3d11",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_04c45764561c1b947ba3",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 15",
+          "page": 8,
+          "quote": "Modernizing key corporate risk platforms",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2023-03-15",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 67,
+      "fact_id": "r2f_246b6420cb013e3b9d2d",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_027be9278a0ed9e83565",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 8",
+          "page": 8,
+          "quote": "• \nEnabling the modernization and advancement of the enterprise-wide, global payments capabilities creating \noptimized flow of payments, improving operational efficiency, and preparing for potential changes in the market ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2024-03-18",
+      "date_basis": "UNLOCATED_OR_UNCHECKED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 2,
+      "fact_id": "r2f_7c55ff8c3a4e8e5c44de",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_11d7656778096f19fe5a",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "source_path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+          "locator": "第 24 頁 · block 6",
+          "page": 24,
+          "quote": "more seamlessly move money",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2023-03-07",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 9,
+      "fact_id": "r2f_bc1b27808dc6b00765c3",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_36fb90ac255346908859",
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "source_path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+          "locator": "第 35 頁 · block 1",
+          "page": 35,
+          "quote": "We continue to invest, innovate and expand our digital and \nautomation capabilities to drive operational eﬃciencies.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2024-03-11",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 10,
+      "fact_id": "r2f_e347b131f8ec85e836e8",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_477ab12b0f3b0dce65d8",
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "source_path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+          "locator": "第 40 頁 · block 1",
+          "page": 40,
+          "quote": "Client use of our digital capabilities  \ncontinues to climb.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "r2a_a0c90be3a5473a197378",
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "source_path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+          "locator": "第 40 頁 · block 2",
+          "page": 40,
+          "quote": "We continue to invest in digital capabilities",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2024-03-11",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 11,
+      "fact_id": "r2f_6a6ae6f5379fdd25a5d0",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_96afdeab52ce23e62d5b",
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "source_path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+          "locator": "第 40 頁 · block 2",
+          "page": 40,
+          "quote": "invest in digital capabilities",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2024-03-11",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 14,
+      "fact_id": "r2f_7009b7cf07fe14bac2bb",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_a680c956ce199187a0d7",
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "source_path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 23",
+          "page": 17,
+          "quote": "To propel our business forward, we continue to invest thoughtfully",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "r2a_2362f4686f241a6b3493",
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "source_path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 24",
+          "page": 17,
+          "quote": "in new technologies, such as artificial intelligence, and leverage \ninnovative quantitative initiatives to empower our world-class \ntalent and increase workflow efficiencies.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2025-03-10",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 15,
+      "fact_id": "r2f_3d92fd40c18901022edb",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_6ccba7c2950251ab6953",
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "source_path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+          "locator": "第 20 頁 · block 14",
+          "page": 20,
+          "quote": "We continue to invest in digital capabilities that help allow individuals, families and businesses to seamlessly manage their finances. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2025-03-10",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 23,
+      "fact_id": "r2f_181985aceb0717d5932b",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_23f66f26382f1b913c9e",
+          "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+          "source_path": "data/Bank_of_America/BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients _ Newsroom _ Bank of America.mhtml",
+          "locator": "HTML block 42 · p",
+          "page": null,
+          "quote": "streamlined workflows for routine treasury tasks",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": null,
+      "date_basis": "NON_ANNUAL_NOT_CHECKED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 26,
+      "fact_id": "r2f_5c9d21454506b46b2f8c",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_59a9074991f20362fab2",
+          "file_sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+          "source_path": "data/Citi/Citi_2022_Annual_Report.pdf",
+          "locator": "第 62 頁 · block 4",
+          "page": 62,
+          "quote": "continued significant investments by Citi during 2023 \nand beyond",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2023-03-15",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 27,
+      "fact_id": "r2f_e65981a5e4c2bf864a1d",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_00922abb0c160ae18f49",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "source_path": "data/Citi/Citi_2023_Annual_Report.pdf",
+          "locator": "第 5 頁 · block 63",
+          "page": 5,
+          "quote": "investing in our Transformation. \nThis is our multi-year effort to strengthen our risk and \ncontrols environment and data architecture",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2024-03-19",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 28,
+      "fact_id": "r2f_586eaa17b42c2fea0652",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_05abd15c3096f955aade",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "source_path": "data/Citi/Citi_2023_Annual_Report.pdf",
+          "locator": "第 5 頁 · block 64",
+          "page": 5,
+          "quote": "keep making upgrades and improvements",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2024-03-19",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 30,
+      "fact_id": "r2f_c36d7362bede4dd4e7a3",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_fe343576fc7a624aa36f",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "source_path": "data/Citi/Citi_2023_Annual_Report.pdf",
+          "locator": "第 60 頁 · block 6",
+          "page": 60,
+          "quote": "Citi continues to work\non enhancing its data availability and quality.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2024-03-19",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 31,
+      "fact_id": "r2f_83b0ac41dc323256439d",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_433b2579f50d0fba68ca",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "source_path": "data/Citi/Citi_2023_Annual_Report.pdf",
+          "locator": "第 67 頁 · block 7",
+          "page": 67,
+          "quote": "continued significant \ninvestments by Citi during 2024 and beyond",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2024-03-19",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 32,
+      "fact_id": "r2f_983a87cb0fae2c21fdc0",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_49a9cf325baa8f87708f",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "source_path": "data/Citi/Citi_2024_Annual_Report.pdf",
+          "locator": "第 18 頁 · block 9",
+          "page": 18,
+          "quote": "Citi’s transformation initiatives will continue to entail \nsignificant investments during 2025 and beyond",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2025-03-19",
+      "date_basis": "UNLOCATED_OR_UNCHECKED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 33,
+      "fact_id": "r2f_a2b85bdcdf5f9b9df5c4",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_d844bfc975bee98d0a40",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "source_path": "data/Citi/Citi_2024_Annual_Report.pdf",
+          "locator": "第 18 頁 · block 9",
+          "page": 18,
+          "quote": "automating regulatory processes and remediating data quality \nissues",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2025-03-19",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 60,
+      "fact_id": "r2f_c18b06dc2a399e17e316",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_bb222bf56d0d4162c47d",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 16",
+          "page": 8,
+          "quote": "Refreshing our Auto loans platform",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2023-03-15",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 1,
+      "fact_id": "r2f_93cde205030b3e190a20",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_b6094634e31271b73483",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "source_path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+          "locator": "第 24 頁 · block 6",
+          "page": 24,
+          "quote": "working to introduce new features \nto help clients digitally open accounts",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2023-03-07",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 20,
+      "fact_id": "r2f_8c0a9f3267fe0f8bd6f9",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_cb2634cbc607fac9fd47",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+          "locator": "第 29 頁 · block 4",
+          "page": 29,
+          "quote": "we will scale automation",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2026-03-23",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 21,
+      "fact_id": "r2f_30b59511e0b43e31da4c",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_cfa6fb434455c95c433e",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+          "locator": "第 29 頁 · block 4",
+          "page": 29,
+          "quote": "expand algorithmic execution",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2026-03-23",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 22,
+      "fact_id": "r2f_fa4cd73324d377a1087e",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_7068093d650a9e8f9ec7",
+          "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+          "source_path": "data/Bank_of_America/BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients _ Newsroom _ Bank of America.mhtml",
+          "locator": "HTML block 42 · p",
+          "page": null,
+          "quote": "support for credit inquiries through CashPro Chat",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": null,
+      "date_basis": "NON_ANNUAL_NOT_CHECKED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 25,
+      "fact_id": "r2f_64a39a1a05f328f09c2e",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_c7120822a3a5e838888f",
+          "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+          "source_path": "data/Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+          "locator": "HTML block 46 · li",
+          "page": null,
+          "quote": "more robust functionality added to CashPro Search, including the ability to initiate and track investigations",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": null,
+      "date_basis": "NON_ANNUAL_NOT_CHECKED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 29,
+      "fact_id": "r2f_1d13a4ae921995ef94f3",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_d6965194a80e4f6c03dc",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "source_path": "data/Citi/Citi_2023_Annual_Report.pdf",
+          "locator": "第 5 頁 · block 65",
+          "page": 5,
+          "quote": "accelerating our work to strengthen \nour regulatory reporting and data remediation",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2024-03-19",
+      "date_basis": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "formal_publication_verified": false
+    },
+    {
+      "review_no": 65,
+      "fact_id": "r2f_01cda3ecf7c5787c0d15",
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_acac379a05e55225f5f4",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 10",
+          "page": 8,
+          "quote": "• \nRefreshing our auto-lending decisioning platform ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "date_proxy": "2024-03-18",
+      "date_basis": "UNLOCATED_OR_UNCHECKED",
+      "formal_publication_verified": false
+    }
+  ],
+  "groups": [
+    {
+      "review_numbers": [
+        1,
+        2,
+        3
+      ],
+      "scope": "Private Bank",
+      "assessment": "Same Private Bank disclosure; distinct service-platform work vs account opening and money movement not resolved. Merrill Edge service platform is a different scope. No matched outcome.",
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null
+    },
+    {
+      "review_numbers": [
+        9,
+        14,
+        20,
+        21
+      ],
+      "scope": "Global Markets",
+      "assessment": "Ongoing digital/automation and later scaling/algorithmic execution overlap; do not count each as an independent origin or infer completed results.",
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null
+    },
+    {
+      "review_numbers": [
+        10,
+        11,
+        15
+      ],
+      "scope": "General digital investment",
+      "assessment": "Current adoption and recurring strategy, no distinct deliverable; no separate candidate endpoint.",
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null
+    },
+    {
+      "review_numbers": [
+        22,
+        23
+      ],
+      "scope": "CashPro Chat",
+      "assessment": "Credit inquiry and routine treasury workflow prospective; generic adoption and service data not feature-specific fulfillment.",
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null
+    },
+    {
+      "review_numbers": [
+        24,
+        25
+      ],
+      "scope": "CashPro Forecasting/Search",
+      "assessment": "Different named functions; 2024 Search investigation deployment lead distinct from Forecasting upgrade; both supplementary baseline. 2025 Forecasting disclosure late and product-level benefit not isolated upgrade effect.",
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null
+    },
+    {
+      "review_numbers": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "scope": "Citi transformation",
+      "assessment": "2024-Q2 filed 2024-08-02 expressly states automation/remediation for remainder of 2024 through 2025; 2024 annual repeats focus. New regulatory reporting platform and data onboarding are progress, coexist with adverse regulatory findings; do not split or declare success.",
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null
+    },
+    {
+      "review_numbers": [
+        59
+      ],
+      "scope": "Wells Fargo risk platforms",
+      "assessment": "2022 architecture mentions CIB value-at-risk models, not sufficient to equate with all corporate risk platforms. Ongoing transformation, distinct identity and outcome unresolved.",
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null
+    },
+    {
+      "review_numbers": [
+        60,
+        65
+      ],
+      "scope": "Wells Fargo auto lending",
+      "assessment": "2022 auto loan platform refresh vs 2023 decisioning platform; potentially narrower phase; no supported independent origin or observed result.",
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null
+    },
+    {
+      "review_numbers": [
+        67
+      ],
+      "scope": "Wells Fargo payments",
+      "assessment": "2022 payment platforms across businesses and continued Treasury Services and Payments modernization precede 2023 global payment capabilities in report sequence; not proven identical, no scoped value result.",
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null
+    }
+  ],
+  "context_checks": {
+    "private_bank": {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 24,
+      "quote": "The Private Bank has more than",
+      "normalized_text_match": true
+    },
+    "risk_and_payment_architecture": {
+      "path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+      "sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "page": 5,
+      "quote": "our value-at-risk models in Corporate and Investment Banking, and our payment platforms across businesses.",
+      "normalized_text_match": true
+    },
+    "risk_and_payments_priorities": {
+      "path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+      "sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "page": 8,
+      "quote": "Continued modernization of our Treasury Services and Payments platforms",
+      "normalized_text_match": true
+    },
+    "auto_prior": {
+      "path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+      "sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "page": 8,
+      "quote": "Refreshing our Auto loans platform",
+      "normalized_text_match": true
+    },
+    "auto_later": {
+      "path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+      "sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "page": 8,
+      "quote": "Refreshing our auto-lending decisioning platform",
+      "normalized_text_match": true
+    },
+    "citi_prior": {
+      "path": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "page": 5,
+      "quote": "Those efforts will build on the progress we have made this year.",
+      "normalized_text_match": true
+    },
+    "citi_platform": {
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "page": 18,
+      "quote": "Launched a new regulatory reporting platform with advanced capabilities to improve quality and efficiency",
+      "normalized_text_match": true
+    },
+    "citi_coverage": {
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "page": 18,
+      "quote": "Approximately 76% of all product data onboarded to strategic data redistribution platforms with stronger data quality controls",
+      "normalized_text_match": true
+    },
+    "citi_adverse": {
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "page": 18,
+      "quote": "ongoing deficiencies related to its data quality management program",
+      "normalized_text_match": true
+    }
+  },
+  "periodic_inventory": [
+    {
+      "accession": "0000070858-23-000142",
+      "issuer_id": "Bank_of_America",
+      "filing_date": "2023-05-01",
+      "sha256": "ce8a749a76bc1b53394f1f7882bea3d40da74e3c89da96a5084c7dae243afee5",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085823000142/bac-20230331.htm",
+      "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-23-000142.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000070858-23-000176",
+      "issuer_id": "Bank_of_America",
+      "filing_date": "2023-07-31",
+      "sha256": "420ce305494e194c3b8f5160d98299a0578de69d569980302c1ddd6da3438483",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085823000176/bac-20230630.htm",
+      "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-23-000176.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000070858-23-000272",
+      "issuer_id": "Bank_of_America",
+      "filing_date": "2023-10-31",
+      "sha256": "a7757cbf18c066ca7514c2037b97a9242287bc45b202a4a9e8a9d972c10ae2cd",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085823000272/bac-20230930.htm",
+      "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-23-000272.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000070858-24-000122",
+      "issuer_id": "Bank_of_America",
+      "filing_date": "2024-02-20",
+      "sha256": "65425b5561223ef98b273761ba9cb88e3cc44869c916317ab3b7afa31c7d2484",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000122/bac-20231231.htm",
+      "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-24-000122.html",
+      "searched": true,
+      "hit_count": 1
+    },
+    {
+      "accession": "0000070858-24-000156",
+      "issuer_id": "Bank_of_America",
+      "filing_date": "2024-04-30",
+      "sha256": "da8f120317fbbb47c740be51035e29aed0fbe83dba130133878cafb374d8a86d",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000156/bac-20240331.htm",
+      "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-24-000156.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000070858-24-000208",
+      "issuer_id": "Bank_of_America",
+      "filing_date": "2024-07-30",
+      "sha256": "29552822def50044c5a9c40aa2d03423ec4ab4196ba832f65952fdd91682c75e",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000208/bac-20240630.htm",
+      "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-24-000208.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000070858-25-000405",
+      "issuer_id": "Bank_of_America",
+      "filing_date": "2025-10-31",
+      "sha256": "b12054b2d33a546a9afe7a62a4dfeddaccb017e92f67012d50dcd373eecf06f0",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000405/bac-20250930.htm",
+      "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-25-000405.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000070858-26-000157",
+      "issuer_id": "Bank_of_America",
+      "filing_date": "2026-02-25",
+      "sha256": "d1277ed764f851d6cfb57b4c10d0e799ea1ca96440c7aa2afea2452d495acecf",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+      "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-26-000157.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000070858-26-000249",
+      "issuer_id": "Bank_of_America",
+      "filing_date": "2026-05-01",
+      "sha256": "b02885bc3eb649cadaa86e5cc86b9c8ebe2bae3441f622fea7dc89254efe4dd3",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000249/bac-20260331.htm",
+      "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-26-000249.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000070858-26-000394",
+      "issuer_id": "Bank_of_America",
+      "filing_date": "2026-07-31",
+      "sha256": "a4e871bbc00096b60bb06bd1d74be38f40b4f21000f32f387482f8da1bf0ee64",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000394/bac-20260630.htm",
+      "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-26-000394.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000831001-23-000132",
+      "issuer_id": "Citi",
+      "filing_date": "2023-11-03",
+      "sha256": "9ae01f209f66ddeafb36da5cd871238081357eb7bea4f474c433f966d70bf63d",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100123000132/c-20230930.htm",
+      "path": "output/research/periodic_acquisition/filings/Citi_0000831001-23-000132.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000831001-24-000033",
+      "issuer_id": "Citi",
+      "filing_date": "2024-02-23",
+      "sha256": "cc8a232ef2fc009eb5b7caa51d5ea4954374ab0b5a99344f47b972bbe330ce40",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+      "path": "output/research/periodic_acquisition/filings/Citi_0000831001-24-000033.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000831001-24-000051",
+      "issuer_id": "Citi",
+      "filing_date": "2024-05-03",
+      "sha256": "4f31a01666da0c16d870f57fdac20d7f6dc4b43d69b455b96a91690ef8c10317",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000051/c-20240331.htm",
+      "path": "output/research/periodic_acquisition/filings/Citi_0000831001-24-000051.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000831001-24-000100",
+      "issuer_id": "Citi",
+      "filing_date": "2024-08-02",
+      "sha256": "d5c00ba2e7a169220365ae63ed821776f68048537e24c467c46a7663ab47e262",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000100/c-20240630.htm",
+      "path": "output/research/periodic_acquisition/filings/Citi_0000831001-24-000100.html",
+      "searched": true,
+      "hit_count": 1
+    },
+    {
+      "accession": "0000831001-24-000134",
+      "issuer_id": "Citi",
+      "filing_date": "2024-11-07",
+      "sha256": "a6343f2cbee372f638b06db745f7d0751d531c9537050aa759b19e0660ba085c",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000134/c-20240930.htm",
+      "path": "output/research/periodic_acquisition/filings/Citi_0000831001-24-000134.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000831001-25-000067",
+      "issuer_id": "Citi",
+      "filing_date": "2025-02-21",
+      "sha256": "73432a5422c43234a7d8b963fedf644078dac35725891ee5f73241d056ee6a78",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000067/c-20241231.htm",
+      "path": "output/research/periodic_acquisition/filings/Citi_0000831001-25-000067.html",
+      "searched": true,
+      "hit_count": 2
+    },
+    {
+      "accession": "0000036104-25-000028",
+      "issuer_id": "US_Bancorp",
+      "filing_date": "2025-05-06",
+      "sha256": "5a2038475c92854505bfb83d1b83f0944640ad5f29abafbcccc3ab463fea75d3",
+      "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610425000028/usb-20250331.htm",
+      "path": "output/research/periodic_acquisition/filings/US_Bancorp_0000036104-25-000028.html",
+      "searched": false,
+      "hit_count": null
+    },
+    {
+      "accession": "0000036104-25-000055",
+      "issuer_id": "US_Bancorp",
+      "filing_date": "2025-08-07",
+      "sha256": "0d4de50c9f48b616a955095c6399225b5ffe484e14665aa41d00f28434ed4ca4",
+      "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610425000055/usb-20250630.htm",
+      "path": "output/research/periodic_acquisition/filings/US_Bancorp_0000036104-25-000055.html",
+      "searched": false,
+      "hit_count": null
+    },
+    {
+      "accession": "0000036104-25-000064",
+      "issuer_id": "US_Bancorp",
+      "filing_date": "2025-11-05",
+      "sha256": "08b8ed74f6a6606e97c69d1191d792fa4bd1a64495d67c1b050c30f5a2281eff",
+      "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610425000064/usb-20250930.htm",
+      "path": "output/research/periodic_acquisition/filings/US_Bancorp_0000036104-25-000064.html",
+      "searched": false,
+      "hit_count": null
+    },
+    {
+      "accession": "0000036104-26-000011",
+      "issuer_id": "US_Bancorp",
+      "filing_date": "2026-02-23",
+      "sha256": "3a9e5fc1aff0e3711d2cb0049f809f5102c29b2f859ebca2105364ba761c752a",
+      "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000011/usb-20251231.htm",
+      "path": "output/research/periodic_acquisition/filings/US_Bancorp_0000036104-26-000011.html",
+      "searched": false,
+      "hit_count": null
+    },
+    {
+      "accession": "0000072971-23-000102",
+      "issuer_id": "Wells_Fargo",
+      "filing_date": "2023-05-02",
+      "sha256": "d2324df95d0bb8d712e3cb9848c4cb437c8528a9c62ee94efb8f8f8893364a22",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297123000102/wfc-20230331.htm",
+      "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-23-000102.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000072971-23-000138",
+      "issuer_id": "Wells_Fargo",
+      "filing_date": "2023-08-01",
+      "sha256": "356bcfb09bcf73870a265903bc0b1009a5e674a24e47ec4bc506455211f66ac7",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297123000138/wfc-20230630.htm",
+      "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-23-000138.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000072971-23-000170",
+      "issuer_id": "Wells_Fargo",
+      "filing_date": "2023-10-31",
+      "sha256": "840f19ce6b71f79be4d97668fe61d897d9c4eb07feec3c876e31be8c908639cc",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297123000170/wfc-20230930.htm",
+      "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-23-000170.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000072971-24-000064",
+      "issuer_id": "Wells_Fargo",
+      "filing_date": "2024-02-20",
+      "sha256": "20ab2f11703ee81b4736b71831099aeb4fa291858ae1fac9e5bdd1ecf29fce11",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000064/wfc-20231231.htm",
+      "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-24-000064.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000072971-24-000129",
+      "issuer_id": "Wells_Fargo",
+      "filing_date": "2024-05-02",
+      "sha256": "12817dbfeb418fbc0716e8f784b7c8b5aafa42dd809dae9464d6f6f7d1bae643",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000129/wfc-20240331.htm",
+      "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-24-000129.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000072971-24-000185",
+      "issuer_id": "Wells_Fargo",
+      "filing_date": "2024-08-01",
+      "sha256": "5d9c65200308d5481f82e7aa48db73f13ce2ac43cb596396dd3152bd0fac57ec",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000185/wfc-20240630.htm",
+      "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-24-000185.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000072971-24-000243",
+      "issuer_id": "Wells_Fargo",
+      "filing_date": "2024-10-31",
+      "sha256": "e9d12dd2a57bdd1ffff00b9fa33c09d0ea846108bd6c6a34eaabba47c3b9fe7f",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000243/wfc-20240930.htm",
+      "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-24-000243.html",
+      "searched": true,
+      "hit_count": 0
+    },
+    {
+      "accession": "0000072971-25-000066",
+      "issuer_id": "Wells_Fargo",
+      "filing_date": "2025-02-25",
+      "sha256": "9987f76563e62760d75a2bcbe74d933b529d47a2911aa4b54b11f41351ab1283",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297125000066/wfc-20241231.htm",
+      "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-25-000066.html",
+      "searched": true,
+      "hit_count": 0
+    }
+  ],
+  "periodic_keyword_patterns": {
+    "Bank_of_America": "cashpro|service platform|algorithmic execution|digital account.opening",
+    "Wells_Fargo": "corporate risk platforms?|risk management platforms?|auto.lending decisioning|auto loans platform|global payments capabilities|treasury services and payments|payment platforms?|vantage.{0,40}payment",
+    "Citi": "automating regulatory processes|regulatory.reporting platform|data remediation|regulatory reporting and data|data quality issues"
+  },
+  "periodic_hits": [
+    {
+      "accession": "0000070858-24-000122",
+      "xpath": "/html/body/div[251]/div[3]/div[4]",
+      "text": "Deposits includes the results of consumer deposit activities that consist of a comprehensive range of products provided to consumers and small businesses. Our deposit products include noninterest- and interest-bearing checking accounts, money market savings accounts, traditional savings accounts, CDs and IRAs, as well as investment accounts and products. Net interest income is allocated to deposit products using our funds transfer pricing process that matches assets and liabilities with similar interest rate sensitivity and maturity characteristics. Deposits generates fees such as account service fees and ATM fees, as well as investment and brokerage fees from Consumer Investment accounts. Consumer Investments serves investment client relationships through the Merrill Edge integrated investing and banking service platform, providing investment advice and guidance, client brokerage asset services, self-directed online investing and key banking capabilities including access to the Corporation’s network of financial centers and ATMs.",
+      "scope_judgment": "Merrill Edge consumer investments, not Private Bank"
+    },
+    {
+      "accession": "0000831001-24-000100",
+      "xpath": "/html/body/div[137]/div[1]/div[11]",
+      "text": "Citi completed significant planning and foundational work for the transformation in 2021 and 2022. In 2023, Citi progressed its transformation efforts into implementation mode. Citi’s transformation initiatives in the near term (the remainder of 2024 through 2025) will continue to focus on (i) accelerating progress on automating regulatory processes and",
+      "scope_judgment": "Citi program continuation or deployment; not attributed value endpoint"
+    },
+    {
+      "accession": "0000831001-25-000067",
+      "xpath": "/html/body/div[92]/div[3]/div[2]",
+      "text": "Citi’s transformation initiatives will continue to entail significant investments during 2025 and beyond. Citi’s transformation initiatives in 2025 will continue to focus on (i) automating regulatory processes and remediating data quality issues, particularly related to regulatory reporting, and (ii) further strengthening stress testing and resolution and recovery capabilities.",
+      "scope_judgment": "Citi program continuation or deployment; not attributed value endpoint"
+    },
+    {
+      "accession": "0000831001-25-000067",
+      "xpath": "/html/body/div[92]/div[3]/div[21]",
+      "text": "•Launched a new regulatory reporting platform with advanced capabilities to improve quality and efficiency",
+      "scope_judgment": "Citi program continuation or deployment; not attributed value endpoint"
+    }
+  ],
+  "citi_split_passage": [
+    {
+      "accession": "0000831001-24-000100",
+      "source_sha256": "d5c00ba2e7a169220365ae63ed821776f68048537e24c467c46a7663ab47e262",
+      "filing_date": "2024-08-02",
+      "xpath": "/html/body/div[137]/div[1]/div[11]",
+      "text": "Citi completed significant planning and foundational work for the transformation in 2021 and 2022. In 2023, Citi progressed its transformation efforts into implementation mode. Citi’s transformation initiatives in the near term (the remainder of 2024 through 2025) will continue to focus on (i) accelerating progress on automating regulatory processes and"
+    },
+    {
+      "accession": "0000831001-24-000100",
+      "source_sha256": "d5c00ba2e7a169220365ae63ed821776f68048537e24c467c46a7663ab47e262",
+      "filing_date": "2024-08-02",
+      "xpath": "/html/body/div[137]/div[3]/div[1]",
+      "text": "in remediating data, particularly related to regulatory reporting, and (ii) further strengthening stress testing and resolution and recovery capabilities."
+    }
+  ],
+  "public_leads": [
+    {
+      "date": "2022-01-13",
+      "url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2022/01/bank-of-america-launches-cashpro-forecasting",
+      "summary": "Initial Forecasting launch; precedes later enhancement pledge.",
+      "status": "PUBLIC_SEARCH_TEXT_LEAD_NOT_ARCHIVED"
+    },
+    {
+      "date": "2023-09-18",
+      "url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2023/09/enhancements-to-bofa-s-cashpro--chat-create-greater-efficiencies.html",
+      "summary": "Visible dateline and forthcoming Forecasting/Search enhancements agree with local MHTML. Not proof of first publication.",
+      "status": "PUBLIC_SEARCH_TEXT_CORROBORATES_LOCAL_DATELINE"
+    },
+    {
+      "date": "2024-07-11",
+      "url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2024/07/bofa-unveils-intelligent-transaction-search-on-cashpro--",
+      "summary": "New CashPro Search with integrated investigation capabilities; scope-specific deployment lead within both proxy horizons, not proof of realized value.",
+      "status": "PUBLIC_SEARCH_TEXT_LEAD_NOT_ARCHIVED; DIRECT_PAGE_JS_ONLY"
+    },
+    {
+      "date": "2025-12-11",
+      "url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2025/12/bofa-s-ai-solution-cashpro-forecasting--helps-clients-navigate-y",
+      "summary": "Reports April 2025 model upgrade with fivefold data processing speed and over 250,000 hours saved by more than 3,000 companies in 2025 at product level. Disclosure is later than both windows; attribution to specific 2023 pledge unresolved.",
+      "status": "PUBLIC_SEARCH_TEXT_LEAD_NOT_ARCHIVED; DIRECT_PAGE_JS_ONLY"
+    }
+  ],
+  "candidate_windows": {
+    "CashPro_2023_09_18": {
+      "date_status": "local visible dateline corroborated by indexed official text, not verified first publication",
+      "12_month_end": "2024-09-18",
+      "24_month_end": "2025-09-18",
+      "forecast_disclosure_days_after_24m": 84,
+      "search_deployment_days_after_baseline": 297
+    }
+  },
+  "summary": {
+    "action_leads": 4,
+    "shared_continuation_leads": 15,
+    "companion_rows": 7,
+    "origin_anchor_checks": 28,
+    "context_quote_checks": 9,
+    "filing_hashes": 28,
+    "filings_targeted": 24,
+    "keyword_hits": 4,
+    "formal_sample": 0,
+    "new_provider_calls": 0
+  },
+  "limitations": [
+    "Keyword navigation is not exhaustive semantic review; no hit is not absence. HTML block scan can split passages; Citi adjacent split blocks individually preserved. Four US Bancorp filings hash checked only; no target-scope search.",
+    "External search result text is not byte-archived primary source; direct open for 2024/2025 leads returned JavaScript shell. Do not register as accepted evidence.",
+    "Date proxies and local datelines not formal first disclosures; no complete expected inventory or independent review. Do not recode, merge, exclude or infer endpoint."
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "status": "EXPLICIT_PRODUCT_REVIEW_NOT_FORMAL_RESEARCH",
+  "reviewer": "Developer explicit original-source review 2026-11-27 historical intake",
+  "groups": [
+    {
+      "document": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "issuer": "Bank_of_America",
+      "context": "Bank of America is actively expanding CashPro’s capabilities to meet evolving client needs. Upcoming enhancements include support for credit inquiries through CashPro Chat and streamlined workflows for routine treasury tasks – reinforcing the bank’s commitment to intelligent, scalable solutions for corporate clients worldwide",
+      "items": [
+        {
+          "fact_id": "r2f_fa4cd73324d377a1087e",
+          "quote": "support for credit inquiries through CashPro Chat",
+          "initiative": {
+            "existing_id": "initiative_044e9864eb191ffeac69cab285597d7e"
+          },
+          "detail": {
+            "kind": "COMMITMENT",
+            "modality": "PROSPECTIVE",
+            "statement": "Bank of America plans to add support for credit inquiries through CashPro Chat."
+          },
+          "reason": "The original paragraph calls it an upcoming enhancement and explicitly names the existing CashPro Chat service. Does not establish rollout or credit-inquiry outcomes."
+        }
+      ]
+    },
+    {
+      "document": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "issuer": "Wells_Fargo",
+      "context": "We have developed an internal platform which gives employees access to tools from other technology providers and multiple \nmodels or Large Language Models. This platform provides access to both public and private data, in a secure and controlled \nenvironment, where employees can build and eventually deploy custom GenAI solutions and agents. We currently have about \n25,000 users and we will continue adding users throughout the year. ",
+      "items": [
+        {
+          "fact_id": "r2f_b962dcf07d5579ec94b1",
+          "quote": "We have developed an internal platform",
+          "initiative": {
+            "name": "Internal GenAI platform",
+            "scope": "AI",
+            "reason": "Annual report explicitly describes an internal platform for multiple LLMs, controlled data access and custom GenAI solutions. Distinct from Microsoft Copilot, Fargo and Advisor Gateway."
+          },
+          "detail": {
+            "kind": "CAPABILITY",
+            "modality": "OBSERVED",
+            "statement": "Wells Fargo developed an internal platform providing employees access to multiple language models and public/private data in a controlled environment."
+          },
+          "reason": "Original 2025 annual report PDF page 9 distinguishes the internal platform from Copilot tools. Event date unspecified; do not infer deployment of custom agents."
+        },
+        {
+          "fact_id": "gap_fact_800595c44ec6b009fcd93c319c4ba1d3",
+          "quote": "We currently have about \n25,000 users",
+          "initiative": {
+            "existing_id": "local:r2f_b962dcf07d5579ec94b1"
+          },
+          "detail": {
+            "kind": "ADOPTION",
+            "modality": "OBSERVED",
+            "statement": "Wells Fargo reported approximately 25,000 users of its internal GenAI platform.",
+            "metric": "Internal GenAI platform users",
+            "unit": "users",
+            "value": "about 25,000",
+            "population": "Internal platform users"
+          },
+          "reason": "Same paragraph describes current users of this platform, not Copilot access, and not a verified measurement date."
+        },
+        {
+          "fact_id": "r2f_cd2220ba6b47576c7a55",
+          "quote": "we will continue adding users throughout the year",
+          "initiative": {
+            "existing_id": "local:r2f_b962dcf07d5579ec94b1"
+          },
+          "detail": {
+            "kind": "COMMITMENT",
+            "modality": "PROSPECTIVE",
+            "statement": "Wells Fargo plans to continue adding users to its internal GenAI platform throughout the year."
+          },
+          "reason": "Same paragraph explicitly states future expansion; no numerical target or verified deadline. Do not count prior 25,000 users as follow-up."
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Two source documents; local original hash plus exact PDF page/MHTML paragraph checked.",
+    "No formal sample promotion; prior research source IDs retained.",
+    "Citi Token Services is blockchain in original context; broader sponsor research remains separate from AI product.",
+    "Generic treasury workflows are not explicitly attributed to Chat; hold.",
+    "Three U.S. Bank AI priority scopes share one disclosure; keep research candidates, not automatically create independent programs."
+  ]
+}

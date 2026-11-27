@@ -1,0 +1,11 @@
+# 第二次真實模型試跑及修正證據
+
+## 現行主線｜第2階段：結構化輸出及兩次收據恢復（2026-11-26）
+- 最新本機回報已直接解壓 Semantic Recovery 更新包，初次命令因根目錄無更新 ZIP、第二次因原始結果 ZIP 路徑錯誤中止，均未新增派送；現已回傳 `BankAI_Semantic_Continuation_Results.zip`，CRC正常、SHA256 `133313a1ff4c08e924b85d91b42fcfa9bc6f7e9de711a5b22aa1a094c28d3a08`。原始第1次37,161 input / 6,003 output，第2次23,028 input / 2,792 output，gpt-6-luna completed、19.437秒；累計2次，60,189 input / 8,795 output。第2次 JSON 多一個右大括號（offset 4176），無任何Citi寫入；剩餘4次原累計額度。不應再跑舊命令；既有結果ZIP是正常防護，不是新錯誤。工作副本以094853完整快照加 Recovery 累積包重建；未取得新的本機全目錄雜湊。
+- 完整重建25文件、1,021候選、1,520 anchors、252舊ID；第2次原始request及wire雜湊完全相同。離線移除唯一多餘括號後四筆均通過契約與來源驗證。原始回應原封保存；另以原件2023/2024新聞稿及2024年報校正institutional clients客群、保留multimillion-dollar定性資訊而非精確量測、移除Trade前瞻旁文作觀察證據。Citi 1 DIGITAL計畫、Cash/Trade兩功能、3細節（現金試點、正式商用、Trade試點），重複年報不重算。兩次恢復合計AI 2計畫4細節、DIGITAL 2計畫7細節、1排除。開發者依兩份新聞稿發布順序與明示階段轉換在隔離測試建立1個Cash後續關聯；正常續跑投影不預植此配對，留由模型自主提出。非獨立Gold、非正式產品指標、非自動辨識準確率。Erica未知截止/定義仍不硬配。
+- 根因：舊 `b2.provider` 只要求自由文字JSON，Python Schema不能阻止生成非法JSON。`semantic_contract.provider_format` 由同一型別契約產生strict JSON Schema（anyOf、所有欄位必填、nullable、禁止額外欄位），日期/長度/業務規則仍由本地原契約驗證；`semantic_pilot.structured_provider` 將完全相同的wire（含text.format）落盤及呼叫Responses API，保留HTTP錯誤/收據，不自動降級或重試。模型是否支援該Schema尚待實際驗證；本環境無OpenAI SDK/專案金鑰。原有App、b2歷史付費路徑、正式DB、原始研究資料、首頁未改。
+- 兩份原始付費ZIP及來源審查衍生版隨累積更新保留於 `docs/corpus_review_evidence/semantic_pilot/`。新版入口 `--resume-reviewed` 自動讀取，不要求根目錄有ZIP或手動重命名；舊CLI退役。新版使用獨立固定 Verification 結果路徑，不移除舊防護。先重播歷史2次，才派送USB6筆、WF5筆、至多兩次配對。新結果存在直接顯示路徑且零派送；未完成日誌依原規則恢復，未知派送不重試。已核對原始舊根目錄ZIP及完整相同內容資料夾才封存至 `BankAI_Archive`；不覆蓋、不刪、不移動新結果或有額外資料的資料夾。使用者無需自己判斷清理。
+- **唯一下一步**：關閉App，下載 `BankAI_Semantic_Verification_Update.zip`，直接解壓縮至專案根目錄，合併覆蓋，不要求ZIP本身放在根目錄。執行 `uv run --no-sync python code/semantic_pilot.py --execute --resume-reviewed --max-calls 6 --model gpt-6-luna`，回傳根目錄 `BankAI_Semantic_Verification_Results.zip`；成功或中止都回傳，不重跑。上限累計6次、最多新增4次、每次最多10,000 output tokens、原request上限180,000字元（結構化Schema額外負擔）。模擬新兩辨識及兩配對約202,402 input字元（未含外部Schema與真實registry差異）；按歷史費率估約數美分、非固定美元上限或帳單。未取得新版真實模型回應，不能宣稱完成。
+- 驗證：實際原始回應離線復原與來源正例，模擬四次流程/再執行保護及封存，3個新增測試通過（11.311秒，SDK以明示stub測試呼叫參數，不是真實API）；完整舊recovery測試曾逾時，未宣稱整套回歸通過。全量registry成長、成本、真實陌生案例及自主配對尚待驗證。保留歷史擷取缺口（Flex Loan、AI code review等），不重掃25文件，不先全量或UI。正式樣本0、相關性不可估、Sponsor正式0/5、12/8期限不變。
+
+來源：同一目錄 `BankAI_Semantic_Continuation_Results.zip` 與 `reviewed_continuation.json`。原始 JSON 語法錯誤及人工來源修正分開保留；請求與收據均綁定原始雜湊。兩次重播僅作隔離資料層，無正式研究核准。

@@ -1,0 +1,1434 @@
+{
+  "snapshot_sha256": "b8fa86935e620fd0d9ef55efd2400563c0a5f9b39e97c9f7a6f93d482161bb92",
+  "study_sha256": "49097fb30c04fd6a8692a6d46b9d8b9fbec82c05d35faa58da0433bf4b900d7d",
+  "method": "Reconstructed lexical navigation, top 3 per source, not exhaustive. Earlier 25 passage adjudications not recovered.",
+  "cache_manifest": [
+    {
+      "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "cache_payload_sha256": "47b4e62c939502d859e9081f648eea972c4361f1650482e4b1f1b09cce82503c",
+      "parser_version": "r2-layout-2",
+      "blocks": 4430,
+      "visual_review_pages": 28
+    },
+    {
+      "file_sha256": "140fd506ec4371859e9b5bc2705e2311265307bed9c9d8fbeeac68410eb062ea",
+      "cache_payload_sha256": "43b23d9beee0ccc360f7762065494b71406d737617f580f4893b6959b31ce733",
+      "parser_version": "r2-layout-2",
+      "blocks": 68,
+      "visual_review_pages": 0
+    },
+    {
+      "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+      "cache_payload_sha256": "31f4defd647ba1f652eb4c7ef9a0a969cfc24f072373b9364e46611cc12949d4",
+      "parser_version": "r2-layout-2",
+      "blocks": 41,
+      "visual_review_pages": 0
+    },
+    {
+      "file_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+      "cache_payload_sha256": "0447a34abe20d97409e29dce7f2a085cfa5c3bf51d846bcccb6d6f0b0bb37ac0",
+      "parser_version": "r2-layout-2",
+      "blocks": 5994,
+      "visual_review_pages": 0
+    },
+    {
+      "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "cache_payload_sha256": "0d991c20a01feb3286cafdaa3748a689f4e80a93e44d3493081b1c200994e5f8",
+      "parser_version": "r2-layout-2",
+      "blocks": 8205,
+      "visual_review_pages": 10
+    },
+    {
+      "file_sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "cache_payload_sha256": "0ccf4e5baa94c990f697625dbdadb6397f87f57456c62527fed250517b9360e7",
+      "parser_version": "r2-layout-2",
+      "blocks": 4145,
+      "visual_review_pages": 5
+    },
+    {
+      "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "cache_payload_sha256": "d2a454ccb405563a7035f24e0eaf90acd9eaf54035745ae5235166214a2c35ec",
+      "parser_version": "r2-layout-2",
+      "blocks": 3902,
+      "visual_review_pages": 12
+    },
+    {
+      "file_sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "cache_payload_sha256": "e822ad15b31b21c028e7787b933feffabfb65ef0b57e725bb157889b0bb29708",
+      "parser_version": "r2-layout-2",
+      "blocks": 8111,
+      "visual_review_pages": 8
+    },
+    {
+      "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "cache_payload_sha256": "ecefe46c03451868d896683e16eaad64ab1d7f4aaa93e109a5bf52de817e8d9f",
+      "parser_version": "r2-layout-2",
+      "blocks": 163,
+      "visual_review_pages": 0
+    },
+    {
+      "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "cache_payload_sha256": "e0099597e5691209dab18e438b01fa965e81955e9799cdee70ba160a4f782839",
+      "parser_version": "r2-layout-2",
+      "blocks": 4599,
+      "visual_review_pages": 32
+    },
+    {
+      "file_sha256": "4e69e137bbad2ab913f0157400317315697e88576f0c1a2e015703fe0b4b5a4c",
+      "cache_payload_sha256": "8e8ba75cda03008b57c2b13af50ff08fc846ac742aeea1a3487e53cd83847dd3",
+      "parser_version": "r2-layout-2",
+      "blocks": 24,
+      "visual_review_pages": 0
+    },
+    {
+      "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "cache_payload_sha256": "bdfd9c33e3a7f37c413455b962fddb16827b3776621541e234f845e5233dfce8",
+      "parser_version": "r2-layout-2",
+      "blocks": 4443,
+      "visual_review_pages": 23
+    },
+    {
+      "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "cache_payload_sha256": "e968ff3f58bd7aa678a4fc4032575fe78a845599f8ceb87cc01fbc317f30353c",
+      "parser_version": "r2-layout-2",
+      "blocks": 8075,
+      "visual_review_pages": 9
+    },
+    {
+      "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "cache_payload_sha256": "f729143db6a54914decce080a9f251b9495f06b39d4d0e9fd4f98f12d6d699fb",
+      "parser_version": "r2-layout-2",
+      "blocks": 6372,
+      "visual_review_pages": 0
+    },
+    {
+      "file_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "cache_payload_sha256": "d875ad21c63ac4ab78e41d08632cf5bcaa004519cc99c761a1ed612746662d4c",
+      "parser_version": "r2-layout-2",
+      "blocks": 3043,
+      "visual_review_pages": 6
+    },
+    {
+      "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "cache_payload_sha256": "aeff2a1158685d2ff888ca30c3928d618d2ee43327acaa5d2a9aa9cf47450e58",
+      "parser_version": "r2-layout-2",
+      "blocks": 6447,
+      "visual_review_pages": 0
+    },
+    {
+      "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "cache_payload_sha256": "c96843cbeaec211865b6716fc0cf7a847244e9df4d86b216563bb0832f9de80c",
+      "parser_version": "r2-layout-2",
+      "blocks": 3967,
+      "visual_review_pages": 1
+    },
+    {
+      "file_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "cache_payload_sha256": "36562c92d98fb9cf13d42a32cb7282bf2f1f745c9eb77815523282a692879042",
+      "parser_version": "r2-layout-2",
+      "blocks": 76,
+      "visual_review_pages": 3
+    },
+    {
+      "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "cache_payload_sha256": "18541bb2d4a92b6f99f1faf9f14a025dad7460b892255bd62ec974a78691de86",
+      "parser_version": "r2-layout-2",
+      "blocks": 8345,
+      "visual_review_pages": 10
+    },
+    {
+      "file_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "cache_payload_sha256": "03704b34d15cd7cd9db653a003a34359f9cb4710ff2ae838e7a57109854f9d59",
+      "parser_version": "r2-layout-2",
+      "blocks": 37,
+      "visual_review_pages": 0
+    },
+    {
+      "file_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+      "cache_payload_sha256": "0d50f5b0dc8f6822f5d8ddf1036740dc20865065cd63d71934fd12b80cc5d11d",
+      "parser_version": "r2-layout-2",
+      "blocks": 51,
+      "visual_review_pages": 0
+    },
+    {
+      "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "cache_payload_sha256": "0deeb1cc660ea62cbd24c8e9cc80b009e5c87dc41a5fc5ed0b4535592ed0eb46",
+      "parser_version": "r2-layout-2",
+      "blocks": 5838,
+      "visual_review_pages": 0
+    },
+    {
+      "file_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+      "cache_payload_sha256": "63eb2e66a5616d72c6c3023be25a6afc2442c3598f0520af0895330da53e6679",
+      "parser_version": "r2-layout-2",
+      "blocks": 44,
+      "visual_review_pages": 0
+    },
+    {
+      "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "cache_payload_sha256": "6f7766a2dc79150f38522ffa1d420130ee0f2468f9694e7cf4bd860d5c5e6095",
+      "parser_version": "r2-layout-2",
+      "blocks": 4203,
+      "visual_review_pages": 44
+    },
+    {
+      "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+      "cache_payload_sha256": "f8c480eccc6241cead45a04312124fdcbba666abf408d14b6c1cf8e9d45e93b0",
+      "parser_version": "r2-layout-2",
+      "blocks": 169,
+      "visual_review_pages": 0
+    }
+  ],
+  "rankings": [
+    {
+      "origin_fact_id": "r2f_93cde205030b3e190a20",
+      "query": "Introduce digital account-opening features",
+      "sources": [
+        {
+          "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+          "date_proxy": "2025-10-27",
+          "window": "AFTER_24_MONTH_PROXY",
+          "searched_blocks": 163,
+          "hits": [
+            {
+              "block_id": "r2b_6953135ab6f63345ea454216",
+              "locator": "HTML block 48 · li",
+              "quote": "Digital and Technology",
+              "block_sha256": "96e293a195c876c2257600da32b48bca5a3e4edb303400be0f944935e9e5a664",
+              "score": 6.151811424587072
+            },
+            {
+              "block_id": "r2b_c304ad7114a2c81659be89b8",
+              "locator": "HTML block 133 · p",
+              "quote": "Bank of America does not sell personal information, but we may share personal information for targeted advertising. You have the right to opt-out of the selling or sharing of your personal information. By switching the toggle to the left and clicking save, you are indicating that you do not want us to sell your personal information or share your personal information for online targeted advertising activities. If you do not have an account or if you are not logged into your account, your request to opt-out of sale/sharing will be linked to your browser identifier only and not linked to any account information because the connection between your browser and the account is not known to us. At any time, you may change your preference setting using the toggle bar.  Any manual adjustment will override previous settings.",
+              "block_sha256": "aca864848a8319c74b33eb85f0805ce08b25211c6f707efbb105bcf290058e57",
+              "score": 2.721619634764666
+            },
+            {
+              "block_id": "r2b_eb4ba0beffeea1ebd63eeb9c",
+              "locator": "HTML block 44 · p",
+              "quote": "Bank of America is one of the world’s leading financial institutions, serving individual consumers, small and middle-market businesses and large corporations with a full range of banking, investing, asset management and other financial and risk management products and services. The company provides unmatched convenience in the United States, serving nearly 70 million consumer and small business clients with approximately 3,600 retail financial centers, approximately 15,000 A T Ms ATMs (automated teller machines) and award-winning digital banking with approximately 59 million verified digital users. Bank of America is a global leader in wealth management, corporate and investment banking and trading across a broad range of asset classes, serving corporations, governments, institutions and individuals around the world. Bank of America offers industry-leading support to approximately 4 million small business households through a suite of innovative, easy-to-use online products and services. The company serves clients through operations across the United States, its territories and more than 35 countries. Bank of America Corporation stock ( N Y S E B A C NYSE: BAC ) is listed on the New York Stock Exchange.",
+              "block_sha256": "c3b1175656ddab06ac6b902f1cfbf094b87b8a7d9ed8599d6783024d88479d19",
+              "score": 1.2730435409780863
+            }
+          ]
+        },
+        {
+          "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+          "date_proxy": "2023-09-18",
+          "window": "WITHIN_12_MONTH_PROXY",
+          "searched_blocks": 169,
+          "hits": [
+            {
+              "block_id": "r2b_24dcee2a55b35adc43a46773",
+              "locator": "HTML block 139 · p",
+              "quote": "Bank of America does not sell personal information, but we may share personal information for targeted advertising. You have the right to opt-out of the selling or sharing of your personal information. By switching the toggle to the left and clicking save, you are indicating that you do not want us to sell your personal information or share your personal information for online targeted advertising activities. If you do not have an account or if you are not logged into your account, your request to opt-out of sale/sharing will be linked to your browser identifier only and not linked to any account information because the connection between your browser and the account is not known to us. At any time, you may change your preference setting using the toggle bar.  Any manual adjustment will override previous settings.",
+              "block_sha256": "aca864848a8319c74b33eb85f0805ce08b25211c6f707efbb105bcf290058e57",
+              "score": 2.864753635315361
+            },
+            {
+              "block_id": "r2b_c9b40db8723fd21f3b209555",
+              "locator": "HTML block 38 · li",
+              "quote": "CashPro is the banking platform that 40,000 Bank of America clients use to manage and monitor their payments, deposits, loans and trade finance transactions. CashPro offers a premium user experience that is delivered through multiple technology patents centered on digital innovation. The platform currently has 25 granted patents with more pending.",
+              "block_sha256": "f26b7c3debb456fb4a638d5cf864fe0a5aacbf515760ca0c069074ecddaea136",
+              "score": 2.097970415347227
+            },
+            {
+              "block_id": "r2b_9b6d7b6fc966ca68e6cb132f",
+              "locator": "HTML block 48 · p",
+              "quote": "Bank of America is one of the world’s leading financial institutions, serving individual consumers, small and middle-market businesses and large corporations with a full range of banking, investing, asset management and other financial and risk management products and services. The company provides unmatched convenience in the United States, serving approximately 68 million consumer and small business clients with approximately 3,900 retail financial centers, approximately 15,000 ATMs (automated teller machines) and award-winning digital banking with approximately 57 million verified digital users. Bank of America is a global leader in wealth management, corporate and investment banking and trading across a broad range of asset classes, serving corporations, governments, institutions and individuals around the world. Bank of America offers industry-leading support to approximately 4 million small business households through a suite of innovative, easy-to-use online products and services. The company serves clients through operations across the United States, its territories and more than 35 countries. Bank of America Corporation stock is listed on the New York Stock Exchange (NYSE: BAC).",
+              "block_sha256": "7da724e78a813f7d9fb9fc9bb787ce2c515e892c57912095106e571f4aaa9a26",
+              "score": 1.3647225429092158
+            }
+          ]
+        },
+        {
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "date_proxy": "2024-03-11",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 4599,
+          "hits": [
+            {
+              "block_id": "r2b_3883324c242f3927ecb9c6e2",
+              "locator": "第 67 頁 · block 39",
+              "quote": "THE DIGITAL BANKER\nGlobal Private Banking Innovation Awards — Digital \nInnovation — Best Account Opening \nGlobal Private Banking Innovation Awards — Technology \nAward — Outstanding Use of Technology ",
+              "block_sha256": "58e3c78eeb3b0bde98c54f3c5186cc7c4930311f14d24c1165e03951b7acb296",
+              "score": 18.2374974267456
+            },
+            {
+              "block_id": "r2b_e57c389a0fe6e4153b104a70",
+              "locator": "第 42 頁 · block 18",
+              "quote": "marketplace and directory that features more ",
+              "block_sha256": "4273a5cba3568e1368c39ff34d94af45a3258e03db26bfa8c3531ce7fb1c43da",
+              "score": 9.92274466008839
+            },
+            {
+              "block_id": "r2b_d1271069af3e35fda4dbd382",
+              "locator": "第 74 頁 · block 5",
+              "quote": "As of year-end 2023, we had 5.8 million SafeBalance® Banking \naccounts. SafeBalance®, a no overdra\\ fee account, is a low-cost \ndeposit product that contributes to the improvement of consumer \nﬁnancial health by providing protection from unexpected fees, help \nmanaging spending, and access to leading digital tools and resources \nand Bank On certiﬁed since 2015. Account owners under age 25 or \nthat maintain a $500 minimum daily balance in the account are eligible \nfor a waiver of the monthly maintenance fee.\nSASB: FN-CB-240a.3",
+              "block_sha256": "6d6e2573586dc33f12a5a32e53de9e903ae508dffa44ea464d6d0d1bb8217eac",
+              "score": 7.17992519866157
+            }
+          ]
+        },
+        {
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "date_proxy": "2025-03-10",
+          "window": "AFTER_24_MONTH_PROXY",
+          "searched_blocks": 4443,
+          "hits": [
+            {
+              "block_id": "r2b_6766215a984b6ddebfcc24c4",
+              "locator": "第 23 頁 · block 5",
+              "quote": "Other health benefits \nWe listen to employee feedback and strive to introduce new and \ninnovative benefits to meet their expressed needs. For example: ",
+              "block_sha256": "0d8f46cdf570f2251382225beb3d22efa0d0627e69c92a0308672e5f93fd3a18",
+              "score": 8.55286685249235
+            },
+            {
+              "block_id": "r2b_ea0d78d6ebc5eb036d163706",
+              "locator": "第 13 頁 · block 21",
+              "quote": "• Introduce more Bank of America clients to our \nindustry-leading capabilities—We once again expanded \nour partnerships across the company, driving record referrals \nbetween The Private Bank and other lines of business. ",
+              "block_sha256": "fca010504f80901343ac7b906f3ac375872cb3bbbbf3a9219116b63896cf7807",
+              "score": 7.427690413176866
+            },
+            {
+              "block_id": "r2b_f6bc2be4b8f11cab82fdbf61",
+              "locator": "第 20 頁 · block 17",
+              "quote": "digital capabilities ",
+              "block_sha256": "fab6f3fa9209738e76525ec1410704ef8fd67d2fd18c7018b4adbe26be32b8e5",
+              "score": 7.058943821856618
+            }
+          ]
+        },
+        {
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "date_proxy": "2026-03-23",
+          "window": "AFTER_24_MONTH_PROXY",
+          "searched_blocks": 4203,
+          "hits": [
+            {
+              "block_id": "r2b_93405f4e3b25269066e9aa2a",
+              "locator": "第 17 頁 · block 5",
+              "quote": "Introduce \nBankAmericard, \nexpanding financial \ninclusion by giving \nconsumers a \nnew, secure way \nto pay for goods \nand services and \nmanage credit ",
+              "block_sha256": "8a201ffd46e8af62a0662b0c50aa9a07fe6264a9470826605eea6f6ad3d32ba8",
+              "score": 9.20763245152049
+            },
+            {
+              "block_id": "r2b_ea00ddb36c0427c17903286c",
+              "locator": "第 32 頁 · block 7",
+              "quote": "•\t Opening two mobile financial centers and committing to rebuild \nnew financial centers in Altadena and the Pacific Palisades",
+              "block_sha256": "bf200555e58eba523a133c234d4efab4d7c1e9050a9edea59191f3de4e04c8e9",
+              "score": 8.28071255667262
+            },
+            {
+              "block_id": "r2b_b2a77901d28b8606ee29fbfb",
+              "locator": "第 15 頁 · block 7",
+              "quote": "Help stabilize the \nU.S. economy during \nWorld War I and \nlater expand abroad, \nopening in the United \nKingdom in 1931 as \nthe U.S. became a \nglobal creditor",
+              "block_sha256": "988e0e0ceaebbb3fcfc83665384f68be069ed9a9e52da5a51302acd25c534f57",
+              "score": 7.770382142928145
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_fa4cd73324d377a1087e",
+      "query": "Enable credit inquiries in CashPro Chat",
+      "sources": [
+        {
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "date_proxy": "2026-03-23",
+          "window": "WITHIN_12_MONTH_PROXY",
+          "searched_blocks": 4203,
+          "hits": [
+            {
+              "block_id": "r2b_68636e3f9f24bcb76fe753a1",
+              "locator": "第 39 頁 · block 7",
+              "quote": "CashPro® Chat \ninquiries handled \ndirectly through our ",
+              "block_sha256": "940d2a170d263d3c6989e1f736b9be98098f15ad666904004a4e3bb482afe739",
+              "score": 28.455368064160698
+            },
+            {
+              "block_id": "r2b_868cd1204f195cec19d61b5c",
+              "locator": "第 38 頁 · block 3",
+              "quote": "Launched in 2018, Erica has had more than 3.2 billion \ninteractions since launch, and today, Erica helps more than \n\n20 million clients manage their financial lives. For instance, \nmore than 40% of CashPro® Chat inquiries are handled directly \nthrough Erica and approximately 23 million ask MERRILL® and \nask PRIVATE BANK® interactions occur annually on Erica.",
+              "block_sha256": "e91573d29a1d4d43d3ceade41f083e395b9573e3d1f3b0ef4bc46aa3f651f5f0",
+              "score": 15.611232836381522
+            },
+            {
+              "block_id": "r2b_8ebf3f70e7a72d5b9e68da3c",
+              "locator": "第 27 頁 · block 10",
+              "quote": "Eighty-six percent of our clients are digitally active,2 and CashPro®, \nour digital platform, is transforming the way businesses operate. \nOur clients rely on CashPro to manage working capital globally, \ndrive cash forecasting, access virtual servicing through CashPro \nChat and gain strategic insights informed by real-time analytics.",
+              "block_sha256": "7a51fccb80050e94684bb7cd8a6d1779938f813ec72670a1c79f0a8d6158a2c4",
+              "score": 14.520104863837286
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_702b95e583a2411971bb",
+      "query": "Integrate tokenized deposits and smart contracts for cash management and trade finance",
+      "sources": [
+        {
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "date_proxy": "2025-03-19",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 8345,
+          "hits": [
+            {
+              "block_id": "r2b_96f4faa96de1d4af94b182c1",
+              "locator": "第 157 頁 · block 6",
+              "quote": "Citibank\nCitibank, N.A. (Citibank) is a commercial bank and indirect \nwholly owned subsidiary of Citigroup. Citibank’s principal \nofferings include investment banking, commercial banking, \ncash management, trade finance and e-commerce; private \nbanking products and services; consumer finance, credit cards \nand mortgage lending; and retail banking products and \nservices. ",
+              "block_sha256": "3758aff2f346804870502a8f085ea77142ce240f2d7f60c54ee3abae23b1750f",
+              "score": 13.726241153412452
+            },
+            {
+              "block_id": "r2b_bbbff89073a91542a85733ab",
+              "locator": "第 319 頁 · block 20",
+              "quote": "Cash and due from banks (including segregated cash and other deposits)\n$ \n14 $ \n11 $ \n15 ",
+              "block_sha256": "c1bd16e0bd33d6f7e2a92213a1b15bbaa32bd0818f5ce2eb9a65dc2b75c4ae9d",
+              "score": 10.097632927288831
+            },
+            {
+              "block_id": "r2b_2840bb4834cbde86cf16b400",
+              "locator": "第 151 頁 · block 5",
+              "quote": " \n \nCash and due from banks (including segregated cash and other deposits)\n$ \n22,782 $ \n27,342 ",
+              "block_sha256": "a010862ed8a6446ea4ccf31a3a021b0e53abb9c80ed42801c4dbeb47851f29ed",
+              "score": 9.863953716072793
+            }
+          ]
+        },
+        {
+          "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+          "date_proxy": "2024-10-10",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 41,
+          "hits": [
+            {
+              "block_id": "r2b_307273e08b6f450d2c39e5c5",
+              "locator": "HTML block 23 · p",
+              "quote": "For the first time, CB Fenton and GAC Panama Shipping have utilized Citi Token Services for transit operations to streamline payments. These pilot transits are the first real-world use of Citi Token Services for Trade in global shipping. By replacing transactions such as guarantees and letters of credit with smart contracts backed by tokenized cash, Citi Token Services for Trade will bring trade finance into an increasingly real-time world. The completely digital process will enable 24/7 settlements, when predetermined criteria are met, between Citi clients and their counterparties to automatically execute and provide provisional payments. This technology will significantly reduce transaction processing times from days to minutes.",
+              "block_sha256": "38884bf415985bcbcbaa26eaaf34ddfb8fa7a450e93b6700eaab4aa6a412a382",
+              "score": 6.821677940164003
+            },
+            {
+              "block_id": "r2b_c14399741c45cf4000c8c002",
+              "locator": "HTML block 16 · p",
+              "quote": "“The continued progress of Citi Token Services is a key component of Citi’s pursuit of real-time, always-on services for its institutional clients.  By using Distributed Ledger Technology (DLT) and smart contracts, Citi has created a patented programmable payment and liquidity platform, which will reduce costs and streamline processes” said Ryan Rugg, Head of Digital Assets, Treasury and Trade Solutions, Citi.",
+              "block_sha256": "9b6b9000d47e7d0c4a22d5487b980db0bcfcfeacf2ae61c555308fde0575eec3",
+              "score": 4.183168304419137
+            },
+            {
+              "block_id": "r2b_7d685c96c9873e219580a4a4",
+              "locator": "HTML block 22 · p",
+              "quote": "Citi Token Services for Trade",
+              "block_sha256": "dca927d333a9890473cf072c9ea5293e463e5e4cc8242953164e8fd61559f848",
+              "score": 2.654474915527265
+            }
+          ]
+        },
+        {
+          "file_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+          "date_proxy": "2025-08-13",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 51,
+          "hits": [
+            {
+              "block_id": "r2b_4296ab7565bb1584b6d0a78b",
+              "locator": "HTML block 21 · p",
+              "quote": "CitiDirect ® Commercial Banking brings together Citi’s global products and services into a single digital platform, providing clients with a 360° consolidated view of their Citi banking relationship across Cash, Loans, Trade, FX, Servicing and Onboarding/ ‘Know Your Client’ (KYC).",
+              "block_sha256": "81639d8ec09be54ff6f20b11720c36dbe8f0efc4c85e8cd8084679c058d396e7",
+              "score": 4.095374295096619
+            },
+            {
+              "block_id": "r2b_c0b506d113fc28cdcdcb9717",
+              "locator": "HTML block 29 · li",
+              "quote": "Seamless Enterprise Resource Planning (ERP) integration : Citi Integrator has reduced ERP implementation time from seven weeks to under a day, enabling clients to integrate their systems rapidly and more efficiently.",
+              "block_sha256": "8b700cbd4db9dab0082526476c18c0a13a8384b4c0db63a1832d5abc8d2826b5",
+              "score": 2.167153446458671
+            },
+            {
+              "block_id": "r2b_b0b1db1117231b2e3427b44c",
+              "locator": "HTML block 36 · p",
+              "quote": "Citi is a preeminent banking partner for institutions with cross-border needs, a global leader in wealth management and a valued personal bank in its home market of the United States. Citi does business in more than 180 countries and jurisdictions, providing corporations, governments, investors, institutions and individuals with a broad range of financial products and services.",
+              "block_sha256": "35d77674a74fc692431e9cb9f8bd3d7695564b507fedc284f74d75c46d67b85f",
+              "score": 1.8510166305521443
+            }
+          ]
+        },
+        {
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "date_proxy": "2024-03-19",
+          "window": "WITHIN_12_MONTH_PROXY",
+          "searched_blocks": 8075,
+          "hits": [
+            {
+              "block_id": "r2b_4c73d7d23ecbf9fa2ace6f5c",
+              "locator": "第 159 頁 · block 6",
+              "quote": "Citibank\nCitibank, N.A. (Citibank) is a commercial bank and indirect \nwholly owned subsidiary of Citigroup. Citibank’s principal \nofferings include investment banking, commercial banking, \ncash management, trade finance and e-commerce; private \nbanking products and services; consumer finance, credit cards \nand mortgage lending; and retail banking products and \nservices. ",
+              "block_sha256": "3758aff2f346804870502a8f085ea77142ce240f2d7f60c54ee3abae23b1750f",
+              "score": 13.688553871335827
+            },
+            {
+              "block_id": "r2b_0166b45905bee729d77b7410",
+              "locator": "第 174 頁 · block 8",
+              "quote": "Services\nServices includes Treasury and Trade Solutions (TTS) and \nSecurities Services. TTS provides an integrated suite of \ntailored cash management, trade and working capital solutions \nto multinational corporations, financial institutions and public \nsector organizations. Securities Services provides cross-border \nsupport for clients, providing on-the-ground local market ",
+              "block_sha256": "4ffdb5f0e239ff9336155c80572ceedd7a755ff84287557e2df9f793d5fa465c",
+              "score": 10.265463475673023
+            },
+            {
+              "block_id": "r2b_07e3aab1e8672f9deb1f24b1",
+              "locator": "第 320 頁 · block 20",
+              "quote": "Cash and due from banks (including segregated cash and other deposits)\n$ \n11 $ \n15 $ \n17 ",
+              "block_sha256": "71b761ff787e17d60ff62ab970c2a5e80d9e094669ff084487373c7de145dd21",
+              "score": 10.065330428213713
+            }
+          ]
+        },
+        {
+          "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "date_proxy": "2026-04-02",
+          "window": "AFTER_24_MONTH_PROXY",
+          "searched_blocks": 8205,
+          "hits": [
+            {
+              "block_id": "r2b_30d7b51d7a246fb4461b33d9",
+              "locator": "第 154 頁 · block 7",
+              "quote": "•\ninvestment banking\n•\ncommercial banking\n•\ncash management\n•\ntrade finance and e-commerce\n•\nprivate banking products and services\n•\nconsumer finance, credit cards and mortgage lending\n•\nretail banking products and services",
+              "block_sha256": "48e38cbcbb03a9a0008bd2b322317eb4de2608963e325873cb2cec60776423e5",
+              "score": 17.2263579219044
+            },
+            {
+              "block_id": "r2b_3fe62177d525639acb727544",
+              "locator": "第 170 頁 · block 16",
+              "quote": "Cash and deposits with banks(1)\n$ \n4,700 ",
+              "block_sha256": "ecc45f615998cf09565b87babc271cd46b76aa50a44064757715299884d5b34b",
+              "score": 10.934917426394259
+            },
+            {
+              "block_id": "r2b_e5e723c5ed84fabc244e5b9b",
+              "locator": "第 171 頁 · block 6",
+              "quote": "Cash and deposits with banks\n$ \n1,954 ",
+              "block_sha256": "ebca894633a6e0a2c0e8a26a53b47bfe27809fe8aa1ff1cf5a69a8c6d7f85e7c",
+              "score": 10.934917426394259
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_f627cbac0b0aabaa0c23",
+      "query": "AI use in call-center operations",
+      "sources": [
+        {
+          "file_sha256": "4e69e137bbad2ab913f0157400317315697e88576f0c1a2e015703fe0b4b5a4c",
+          "date_proxy": "2025-10-21",
+          "window": "WITHIN_12_MONTH_PROXY",
+          "searched_blocks": 24,
+          "hits": []
+        },
+        {
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "date_proxy": "2026-03-10",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 3902,
+          "hits": [
+            {
+              "block_id": "r2b_a7169bf48d18aecfa94effee",
+              "locator": "第 13 頁 · block 1",
+              "quote": "AI: Increasing productivity,  \nimproving client experiences  ",
+              "block_sha256": "48645bbfa8b70b7fe8beb001d85454845264726c42d214c9085a8fa78f3c5acb",
+              "score": 7.589230343109245
+            },
+            {
+              "block_id": "r2b_e64cb4ec982d1e99f7239ba7",
+              "locator": "第 13 頁 · block 5",
+              "quote": "• A GenAI-powered assistant helps our contact center agents  \nprovide better and faster assistance when a client calls. ",
+              "block_sha256": "b31c43b7546bf90867cc2643240032400658ec3ed66c7aa3f8ef387feeed1672",
+              "score": 7.286896482594776
+            },
+            {
+              "block_id": "r2b_068119e58b48ed9520bf637a",
+              "locator": "第 19 頁 · block 10",
+              "quote": "We also launched foundational AI courses in our online Skills \nAcademy, empowering team members to explore AI solutions \nand use them responsibly. This supports our commitment to \ncontinuous learning and high performance. ",
+              "block_sha256": "bdb1ca58d7f5d38ade702cbec8d9e0dafa277cd0fc4d1525ad40eb2be313525b",
+              "score": 7.124964540816983
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+      "query": "AI-supported software development and testing",
+      "sources": [
+        {
+          "file_sha256": "4e69e137bbad2ab913f0157400317315697e88576f0c1a2e015703fe0b4b5a4c",
+          "date_proxy": "2025-10-21",
+          "window": "WITHIN_12_MONTH_PROXY",
+          "searched_blocks": 24,
+          "hits": [
+            {
+              "block_id": "r2b_82d8f69756a886f738175061",
+              "locator": "第 1 頁 · block 8",
+              "quote": "Leverage U.S. Bank's trusted brand and comprehensive infrastructure – from merchant relationships to online banking, disputes and\nreporting.\nDesign financing your way with robust modular APIs and try-before-you-buy options – no upfront development investment is needed.\nPartner with dedicated solution engineers and strategic advisors committed to your implementation success.",
+              "block_sha256": "a9666d8ce12378c60684edd1a999faa7f72ac077f6d4962606bca49720044cca",
+              "score": 2.0569893561294257
+            }
+          ]
+        },
+        {
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "date_proxy": "2026-03-10",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 3902,
+          "hits": [
+            {
+              "block_id": "r2b_406cefcc86a431e70fc4b693",
+              "locator": "第 78 頁 · block 4",
+              "quote": "Capitalized Software The Company capitalizes certain \ncosts associated with the acquisition or development of \ninternal-use software. Once the software is ready for its \nintended use, these costs are amortized on a straight-line \nbasis over the software’s expected useful life and reviewed \nfor impairment on an ongoing basis. Estimated useful lives ",
+              "block_sha256": "80489c543d159da283618008dd7b26da09d85f59609b1cc6347b8a18b9d6eb94",
+              "score": 12.014646595865079
+            },
+            {
+              "block_id": "r2b_a7169bf48d18aecfa94effee",
+              "locator": "第 13 頁 · block 1",
+              "quote": "AI: Increasing productivity,  \nimproving client experiences  ",
+              "block_sha256": "48645bbfa8b70b7fe8beb001d85454845264726c42d214c9085a8fa78f3c5acb",
+              "score": 7.589230343109245
+            },
+            {
+              "block_id": "r2b_e036fc10b28e4edbbb2a3676",
+              "locator": "第 155 頁 · block 13",
+              "quote": "(Economic Development) ",
+              "block_sha256": "1a732164731bb258f9c959947af5ce194228518425968e3993d8b085a0826ce5",
+              "score": 7.1452080144375305
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_7e4f91ad71007f98e37c",
+      "query": "AI-supported marketing personalization",
+      "sources": [
+        {
+          "file_sha256": "4e69e137bbad2ab913f0157400317315697e88576f0c1a2e015703fe0b4b5a4c",
+          "date_proxy": "2025-10-21",
+          "window": "WITHIN_12_MONTH_PROXY",
+          "searched_blocks": 24,
+          "hits": [
+            {
+              "block_id": "r2b_a9e023f865c176ddc9118f5f",
+              "locator": "第 1 頁 · block 11",
+              "quote": "Designed to facilitate integration, Avvance maximizes flexibility to access a dedicated merchant portal with all the Avvance functionalities,\nincluding marketing materials, invoicing, pricing management and transaction tracking. U.S. Bank manages the consumer loan application\nprocess. For more details, visit the Avvance developer portal site.",
+              "block_sha256": "e3fe47d5089ca3a95323bb8abac8a00277f0b9ef8f6a89c4d88eb37b0aa77337",
+              "score": 2.1591843344911426
+            }
+          ]
+        },
+        {
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "date_proxy": "2026-03-10",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 3902,
+          "hits": [
+            {
+              "block_id": "r2b_bd01e20da13517fc4232aab5",
+              "locator": "第 155 頁 · block 44",
+              "quote": "Consumer Chief Marketing Officer ",
+              "block_sha256": "7ad865c72fc5169c4aae50dff29b88a5fda9ff5da0ec9a2184ae4f58ac5614ac",
+              "score": 7.867624141049102
+            },
+            {
+              "block_id": "r2b_a7169bf48d18aecfa94effee",
+              "locator": "第 13 頁 · block 1",
+              "quote": "AI: Increasing productivity,  \nimproving client experiences  ",
+              "block_sha256": "48645bbfa8b70b7fe8beb001d85454845264726c42d214c9085a8fa78f3c5acb",
+              "score": 7.589230343109245
+            },
+            {
+              "block_id": "r2b_9ee4e5b989e122611675b7b6",
+              "locator": "第 68 頁 · block 33",
+              "quote": "Marketing and business development \n705  \n619  \n726 ",
+              "block_sha256": "e273e66e58751245eae0c709cd03b834d077c87d710617f4b347f2ed2483e446",
+              "score": 7.320483757241486
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_878c915f067935e4b265",
+      "query": "AI-supported fraud identification",
+      "sources": [
+        {
+          "file_sha256": "4e69e137bbad2ab913f0157400317315697e88576f0c1a2e015703fe0b4b5a4c",
+          "date_proxy": "2025-10-21",
+          "window": "WITHIN_12_MONTH_PROXY",
+          "searched_blocks": 24,
+          "hits": []
+        },
+        {
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "date_proxy": "2026-03-10",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 3902,
+          "hits": [
+            {
+              "block_id": "r2b_a7169bf48d18aecfa94effee",
+              "locator": "第 13 頁 · block 1",
+              "quote": "AI: Increasing productivity,  \nimproving client experiences  ",
+              "block_sha256": "48645bbfa8b70b7fe8beb001d85454845264726c42d214c9085a8fa78f3c5acb",
+              "score": 7.589230343109245
+            },
+            {
+              "block_id": "r2b_068119e58b48ed9520bf637a",
+              "locator": "第 19 頁 · block 10",
+              "quote": "We also launched foundational AI courses in our online Skills \nAcademy, empowering team members to explore AI solutions \nand use them responsibly. This supports our commitment to \ncontinuous learning and high performance. ",
+              "block_sha256": "bdb1ca58d7f5d38ade702cbec8d9e0dafa277cd0fc4d1525ad40eb2be313525b",
+              "score": 7.124964540816983
+            },
+            {
+              "block_id": "r2b_d3191b731b22f460ebcb3576",
+              "locator": "第 140 頁 · block 6",
+              "quote": "The Company could also incur losses resulting from the \nrisk of human error by employees, unauthorized access to \nits computer systems, the execution of unauthorized \ntransactions by employees, errors relating to transaction \nprocessing and technology, breaches of internal control \nsystems and compliance requirements, failures of business \ncontinuation and disaster recovery processes and systems, \nand misconduct or fraud by employees, customers or other \npersons outside the Company. The increasing \nsophistication in AI technologies may increase the risk of \nfraud, such as through identity theft and bypassing \ncontrols, and may make it more difficult to detect fraud. \nThis risk of loss also includes customer remediation costs; \npotential legal actions, fines or civil money penalties that \ncould arise resulting from an operational deficiency or \nnoncompliance with applicable regulatory standards, \nadverse business decisions or their implementation; and \nharm to the Company’s brand and customer attrition due to \nnegative publicity. ",
+              "block_sha256": "226bc77ee544e81a81134f70bc2ce224110a3b803bdd6dccea05db541162f67d",
+              "score": 6.916408734558117
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_4c3321e4915cc592c052",
+      "query": "Fargo customer rollout",
+      "sources": [
+        {
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "date_proxy": "2024-03-18",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 6447,
+          "hits": [
+            {
+              "block_id": "r2b_54c93945e28099b515f2d7c8",
+              "locator": "第 181 頁 · block 14",
+              "quote": "Customer remediation \n207 \n2,691 \n536 ",
+              "block_sha256": "ea28427a2abb883a3ac15de14421d555e4bbfa4e571fc88397eed7698f5b9ed3",
+              "score": 6.03159420303944
+            },
+            {
+              "block_id": "r2b_986ace2530ea31a5fed754f8",
+              "locator": "第 8 頁 · block 6",
+              "quote": "• \nModernization of our core banking systems, with a new pricing platform and customer information management \nsystem ",
+              "block_sha256": "aea967c0373b485f20599e7f568a7eddb12d047f3b43ffb54c31cdf6ca60fdbb",
+              "score": 4.926743592370995
+            },
+            {
+              "block_id": "r2b_987d587f15e994389444f0cb",
+              "locator": "第 5 頁 · block 22",
+              "quote": "These products have been well received in the marketplace because they offer clear and simple customer value \npropositions. That’s something we’ll continue to focus on as we build our Cards business, while we also work to \nimprove our fraud capabilities, line assignments, and customer service. ",
+              "block_sha256": "9166050a4a99659ec4a0b90ef73debcd70a534fc3ff8e33ed12450914402dbfb",
+              "score": 4.854159269658384
+            }
+          ]
+        },
+        {
+          "file_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+          "date_proxy": "2025-03-19",
+          "window": "AFTER_24_MONTH_PROXY",
+          "searched_blocks": 5994,
+          "hits": [
+            {
+              "block_id": "r2b_e8d379547a22ff0b4aecc3cb",
+              "locator": "第 174 頁 · block 13",
+              "quote": "Customer remediation \n722 \n207 \n2,691 ",
+              "block_sha256": "369a17a3029e0e61cec3c5aee64377775fb63aa77361af8878c7ae7de494b21a",
+              "score": 6.042248109385185
+            },
+            {
+              "block_id": "r2b_08bc49bf0239b2aa4c3a005d",
+              "locator": "第 81 頁 · block 4",
+              "quote": "For additional information, see the “Overview – Customer \nRemediation Activities” section in this Report. ",
+              "block_sha256": "cc7c50301c5a1f9c61526074007b5d71183ec6a81f104079be762456dd80f32d",
+              "score": 5.2493874731998735
+            },
+            {
+              "block_id": "r2b_9020455cc0ba7316d21cda17",
+              "locator": "第 11 頁 · block 13",
+              "quote": "Customer Remediation Activities \nCustomer remediation activities are associated with our efforts \nto identify areas or instances where customers may have \nexperienced financial harm and provide remediation as \nappropriate. We have accrued for the probable and estimable \ncosts related to our customer remediation activities, which \namounts may change based on additional facts and information, \nas well as ongoing reviews and communications with our \nregulators. We had $236 million and $819 million of accrued \nliabilities for customer remediation activities as of December 31, \n2024 and 2023, respectively. ",
+              "block_sha256": "0b5accad6e7fde5b9a5bbcdf80f4e04937760e880d3ae26142c6329dad40df18",
+              "score": 5.24392734419931
+            }
+          ]
+        },
+        {
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "date_proxy": "2026-03-18",
+          "window": "AFTER_24_MONTH_PROXY",
+          "searched_blocks": 5838,
+          "hits": [
+            {
+              "block_id": "r2b_fcbba01db5f7a050eea94cf9",
+              "locator": "第 8 頁 · block 10",
+              "quote": "We are working closely with Early Warning Services (EWS) to support the rollout and expansion of Paze, an online checkout solution. \nPaze simplifies online shopping by allowing customers to use their eligible Wells Fargo credit and debit cards without entering card \ndetails, enhancing security and convenience at participating merchants. ",
+              "block_sha256": "f0fbd5acb369a57cfbbb65a950dff142fabaa7613ba71b18937167df66886ea8",
+              "score": 7.419410013134162
+            },
+            {
+              "block_id": "r2b_fc1c17b89d79c8340b86c780",
+              "locator": "第 175 頁 · block 27",
+              "quote": "Customer remediation (3) \n65 \n722 \n207 ",
+              "block_sha256": "a65c554d20cd482d4fe49c0c8f5e4b11ca303200954ee6802860cb26d4da5e46",
+              "score": 6.028123913950969
+            },
+            {
+              "block_id": "r2b_d810ee24de517df4886fba98",
+              "locator": "第 146 頁 · block 26",
+              "quote": "include non-economic hedges not part of our portfolio of \ncustomer accommodation trading derivatives. ",
+              "block_sha256": "c5586e8a181c8f469785519b36d0e590101c066a0c968b009ec37a5918e7961d",
+              "score": 4.929042262579199
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_e20bf0ada6e0a1c61aec",
+      "query": "Commercial Banking blockchain payment pilot",
+      "sources": []
+    },
+    {
+      "origin_fact_id": "r2f_08a496ec9991d6e6dec2",
+      "query": "Develop reserve-backed interoperable stablecoin with EWS",
+      "sources": []
+    },
+    {
+      "origin_fact_id": "r2f_cd2220ba6b47576c7a55",
+      "query": "Expand users of internal GenAI platform",
+      "sources": []
+    },
+    {
+      "origin_fact_id": "r2f_8c0a9f3267fe0f8bd6f9",
+      "query": "Scale Global Markets automation",
+      "sources": []
+    },
+    {
+      "origin_fact_id": "r2f_30b59511e0b43e31da4c",
+      "query": "Expand algorithmic execution",
+      "sources": []
+    },
+    {
+      "origin_fact_id": "r2f_64a39a1a05f328f09c2e",
+      "query": "CashPro Search investigation functionality",
+      "sources": [
+        {
+          "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+          "date_proxy": "2025-10-27",
+          "window": "AFTER_24_MONTH_PROXY",
+          "searched_blocks": 163,
+          "hits": [
+            {
+              "block_id": "r2b_4196591e5e94fcd51cff6500",
+              "locator": "HTML block 36 · h2",
+              "quote": "CashPro Search: Visibility Across Transactions",
+              "block_sha256": "7e544756c99885c05af43578515dae91e3798303c950a2ec9d27c2b9ea24ecf9",
+              "score": 7.603890412796385
+            },
+            {
+              "block_id": "r2b_de7fb2ab916701688e422da8",
+              "locator": "HTML block 28 · p",
+              "quote": "BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients",
+              "block_sha256": "0bb503a8cdcd47f0e2f353bf762d20bc2fd7c26f2ec9e10797ac3e557756d7c7",
+              "score": 5.287130946440085
+            },
+            {
+              "block_id": "r2b_72505928a08e2d227170d3d3",
+              "locator": "HTML block 19 · div",
+              "quote": "Search",
+              "block_sha256": "49c266baaaa70981ea188fa714d5c40cf13830d786a861c9943ae0d26a7f3fe9",
+              "score": 5.0797059826136675
+            }
+          ]
+        },
+        {
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "date_proxy": "2024-03-11",
+          "window": "WITHIN_12_MONTH_PROXY",
+          "searched_blocks": 4599,
+          "hits": [
+            {
+              "block_id": "r2b_d69d455bf975985cbb263de6",
+              "locator": "第 41 頁 · block 15",
+              "quote": "Erica’s functionality has been expanded to facilitate CashPro® Chat, a virtual  \nservice advisor that allows clients to self-serve when using the bank’s digital  \ntreasury banking capabilities.",
+              "block_sha256": "5fb24e9aac6674797234e4d188e38d2607401b30ceef4767be331ec59d8420ab",
+              "score": 14.828799001027171
+            },
+            {
+              "block_id": "r2b_ed41caf8e929c921ddf597f6",
+              "locator": "第 29 頁 · block 15",
+              "quote": "Introduced Erica® proprietary \ntechnology to CashPro® Chat in 2023",
+              "block_sha256": "9d71545220d0896fa474e50c1c5874c8fdd17938eb178fda03a2aea73d562030",
+              "score": 8.303861515742476
+            },
+            {
+              "block_id": "r2b_e085e767b9921870aff75bc5",
+              "locator": "第 9 頁 · block 8",
+              "quote": "Similar growth can be seen in our CashPro® and BA360 platforms \nfor commercial, corporate, and business banking clients. Seventy-ﬁve \npercent of those clients are digitally active on the platforms, as of \nfourth-quarter 2023. Our easy-to-use CashPro app also continues \nto save our commercial clients time, including an ever-increasing \npercentage of credit documents uploaded digitally. CashPro app  \nengagement in the fourth quarter of 2023 saw active users \nincreasing 21% and sign-ins increasing 24%, in turn driving a  \n35% increase in quarterly CashPro app payment approvals for a \nrecord value of $245 billion. Erica has been added to CashPro  \nand is oﬀ to a great start.",
+              "block_sha256": "b7c2c6f3626d2cee2786a707a5514f6d84e41c7c03e5307a8fd723fc9d76da35",
+              "score": 7.983095778551952
+            }
+          ]
+        },
+        {
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "date_proxy": "2025-03-10",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 4443,
+          "hits": [
+            {
+              "block_id": "r2b_5847fcd58f24d906e180d137",
+              "locator": "第 15 頁 · block 19",
+              "quote": "CashPro® App in 2024 ",
+              "block_sha256": "40266f28668693bee07b1858a1d653ff60b4f3ef630ac7c148ba2e5d94ee042c",
+              "score": 9.337411782094563
+            },
+            {
+              "block_id": "r2b_fb914b5ca5b21bd8f09b5f73",
+              "locator": "第 20 頁 · block 31",
+              "quote": "CashPro® App for business clients6 ",
+              "block_sha256": "8077b64b578e54b15724325e46121c2f4f70004140540b2fd964a7181990f924",
+              "score": 9.072215922572079
+            },
+            {
+              "block_id": "r2b_5cecf327ce2ee1067173b204",
+              "locator": "第 15 頁 · block 21",
+              "quote": "For the third consecutive year, CashPro received the top \nmobile banking spot in Coalition Greenwich’s annual Digital \nTransformation Benchmarking Study, and the CashPro App \nreached more than $1 trillion for corporate payment approvals  \nin 2024, an increase of more than 30% year-over-year. ",
+              "block_sha256": "4b3397c80fe734bf0a6a464d4c95840441e6cc142d537f441ea23e4cc78f03e9",
+              "score": 7.677010921501463
+            }
+          ]
+        },
+        {
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "date_proxy": "2026-03-23",
+          "window": "AFTER_24_MONTH_PROXY",
+          "searched_blocks": 4203,
+          "hits": [
+            {
+              "block_id": "r2b_68636e3f9f24bcb76fe753a1",
+              "locator": "第 39 頁 · block 7",
+              "quote": "CashPro® Chat \ninquiries handled \ndirectly through our ",
+              "block_sha256": "940d2a170d263d3c6989e1f736b9be98098f15ad666904004a4e3bb482afe739",
+              "score": 9.105430403099705
+            },
+            {
+              "block_id": "r2b_8ebf3f70e7a72d5b9e68da3c",
+              "locator": "第 27 頁 · block 10",
+              "quote": "Eighty-six percent of our clients are digitally active,2 and CashPro®, \nour digital platform, is transforming the way businesses operate. \nOur clients rely on CashPro to manage working capital globally, \ndrive cash forecasting, access virtual servicing through CashPro \nChat and gain strategic insights informed by real-time analytics.",
+              "block_sha256": "7a51fccb80050e94684bb7cd8a6d1779938f813ec72670a1c79f0a8d6158a2c4",
+              "score": 8.72581502839044
+            },
+            {
+              "block_id": "r2b_1b38b29d6491f96af93134a1",
+              "locator": "第 24 頁 · block 6",
+              "quote": "Engaging digitally \nDigital innovation is transforming how we work. At year-end, \n86% of Merrill households were digitally active. In addition, \nartificial intelligence-powered tools embedded in our platforms \nhelp us search, summarize and generate content more efficiently, \nto give us more time for deeper client conversations.",
+              "block_sha256": "1fd9acb308150992bb7e0405e0b3f1d0097cd05801f9fe3379331b63b5cfcc66",
+              "score": 6.6841690345221
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_1d13a4ae921995ef94f3",
+      "query": "Strengthen regulatory reporting and data remediation",
+      "sources": [
+        {
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "date_proxy": "2025-03-19",
+          "window": "WITHIN_12_MONTH_PROXY",
+          "searched_blocks": 8345,
+          "hits": [
+            {
+              "block_id": "r2b_ab023039771974c85dda9b8f",
+              "locator": "第 18 頁 · block 5",
+              "quote": "Notwithstanding the 2024 Consent Orders and the \nAmendment, Citi’s transformation target outcomes remain \nfocused on changing its business and operating models such \nthat they simultaneously (i) strengthen controls, enhance data \nquality, reduce risk and improve Citi’s regulatory compliance \nand its culture, and (ii) enhance Citi’s value to customers, \nclients and shareholders.",
+              "block_sha256": "346db3d2e9293f9a4f188581eff28fac123cac2430e2c9db3207f3c5c57c8d4a",
+              "score": 10.058012959462769
+            },
+            {
+              "block_id": "r2b_542b4f44c029f0bf429ac7a3",
+              "locator": "第 18 頁 · block 9",
+              "quote": "Citi’s transformation initiatives will continue to entail \nsignificant investments during 2025 and beyond. Citi’s \ntransformation initiatives in 2025 will continue to focus on (i) \nautomating regulatory processes and remediating data quality \nissues, particularly related to regulatory reporting, and (ii) \nfurther strengthening stress testing and resolution and recovery \ncapabilities.",
+              "block_sha256": "7de1076d7ee228eaa686921882c1992f605850bb4a829a68901c0e1c6fd5c82c",
+              "score": 10.056483368128662
+            },
+            {
+              "block_id": "r2b_ad78720ab8dd83cd29a7a299",
+              "locator": "第 18 頁 · block 4",
+              "quote": "Citi may continue to experience significant challenges in \nprogressing the transformation and satisfying the regulators’ \nexpectations in both sufficiency and timing, particularly with \nregard to data quality management related to governance and \nregulatory reporting. The regulators may also identify \nadditional risk and control issues that could result in further \nregulatory actions. For additional information about these \nregulatory risks, see “Risk Factors—Compliance Risks” \nbelow.",
+              "block_sha256": "b61dafd8a035caf10f9be86f2af067c0701404715c01bc5f3f57280052bfb7cc",
+              "score": 9.647272593617853
+            }
+          ]
+        },
+        {
+          "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+          "date_proxy": "2024-10-10",
+          "window": "WITHIN_12_MONTH_PROXY",
+          "searched_blocks": 41,
+          "hits": [
+            {
+              "block_id": "r2b_112bd885ba5975320983d928",
+              "locator": "HTML block 19 · p",
+              "quote": "“At Mars, we are looking to a future where the treasury ecosystem is always on. As an early adopter of Citi Token Services for Cash, we have seen firsthand that this future requires dynamic, real-time solutions for movement of value. Citi takes an open approach to innovative solutions, while keeping safety, reliability, and scalability top of mind. This solution has enabled us to initiate and program instant payments and liquidity movement between our Citi accounts, reducing the friction caused by cutoff times and streamline our transactions by tokenizing cash. With Citi’s private blockchain, we can access all the benefits of blockchain, without any complexity or additional risk - our processes, reporting, and operational risk remain identical,” Mayela Stuparitz, Global Treasury Director at Mars, Incorporated.",
+              "block_sha256": "6ebe323bada195ae4cb3e2382fba15d4a4953f7ebc149f2fbf08bb249a4a69e8",
+              "score": 1.1655109628168818
+            }
+          ]
+        },
+        {
+          "file_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+          "date_proxy": "2025-08-13",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 51,
+          "hits": [
+            {
+              "block_id": "r2b_120e357f9340c500d10c32a6",
+              "locator": "HTML block 25 · li",
+              "quote": "AI-Powered efficiency and security : AI-driven automation enhancing both efficiency and security by streamlining data extraction, form filling, client query routing and fraud detection.",
+              "block_sha256": "402fd0a612a07e9b7b7e300a6f31773fc2496ca368180257fd849fea61ed2896",
+              "score": 2.225632190252
+            },
+            {
+              "block_id": "r2b_cca4fbcbd94c8c61ce09fcb7",
+              "locator": "HTML block 27 · li",
+              "quote": "Simplified KYC renewals: ‘One field, one-time’ drives a new, fully integrated digital KYC process with automated notifications and pre-filed information to simplify renewals, reducing client effort and risk. Intuitive user experience: Data-driven enhancements based on user behavior analysis, continuously optimizing the platform’s ease of use.",
+              "block_sha256": "d03f976e274fefe4ab9deed75e4cc4f21720a82a385d0da18b4df80674731af8",
+              "score": 1.5544881151427494
+            }
+          ]
+        },
+        {
+          "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "date_proxy": "2026-04-02",
+          "window": "AFTER_24_MONTH_PROXY",
+          "searched_blocks": 8205,
+          "hits": [
+            {
+              "block_id": "r2b_197c3c1707a0891de0a52eb4",
+              "locator": "第 22 頁 · block 4",
+              "quote": "•\nfurther strengthen controls, enhance data quality and \ngovernance, reduce risk and continue to improve Citi’s \nregulatory compliance and its culture\n•\nenhance Citi’s value to customers, clients and \nshareholders",
+              "block_sha256": "618f41083988fb9dcf49b02eb011989ed41fd5024f26072c8cbffb4d7862f521",
+              "score": 13.14382608944872
+            },
+            {
+              "block_id": "r2b_393604456d1833fb7d68d29a",
+              "locator": "第 62 頁 · block 12",
+              "quote": "As part of its multiyear transformation, Citi also continues \nto make significant investments and undertake substantial \nactions across the Company to modernize its data and\ntechnology infrastructure, further strengthen its risk and \ncontrols environment and further enhance safety and \nsoundness (see “Citi’s Multiyear Transformation” above and \nthe legal and regulatory proceedings risk factor below). ",
+              "block_sha256": "17012f716742a28aa677a30cb05bd0ddd0a4d0f2d5a9872fd72d423ffdc3a393",
+              "score": 9.44661807198997
+            },
+            {
+              "block_id": "r2b_eddd4d5c2892ba349da9f82d",
+              "locator": "第 22 頁 · block 5",
+              "quote": "Transformation efforts of this scale involve significant \ncomplexities and uncertainties, including ongoing regulatory \nchallenges and risks. Citi may continue to experience \nsignificant challenges in progressing the transformation and \nsatisfying the regulators’ expectations in both sufficiency and \ntiming, particularly with regard to data quality management \nrelated to governance and regulatory reporting. The regulators \nmay also identify additional risk and control issues that could \nresult in further regulatory actions. For additional information \nabout these regulatory risks, see “Risk Factors—Compliance \nRisks” below.",
+              "block_sha256": "9f203d3591cf61d36090d4c973f2e69f42451c83e9161f2f8b51fc2f37106c2b",
+              "score": 8.816624053909779
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_a00d629844bae1775d5b",
+      "query": "Continue AI and automation productivity programme into 2026",
+      "sources": []
+    },
+    {
+      "origin_fact_id": "r2f_b695518b68466c35d2c8",
+      "query": "Strengthen fraud prevention technology",
+      "sources": [
+        {
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "date_proxy": "2024-03-18",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 6447,
+          "hits": [
+            {
+              "block_id": "r2b_4ff23e4117d692c1f3492a06",
+              "locator": "第 41 頁 · block 11",
+              "quote": "The technology team is led by the Company’s Head of \nTechnology, who reports to the CEO and leads our efforts to \nmanage information security and related risks across the \nenterprise, including overseeing the Company’s Chief \nInformation Security Officer (CISO). Our Head of Technology has \nnearly 20 years of technology and information security risk \nmanagement experience in the financial services industry, \nincluding prior roles with Wells Fargo as Chief Information \nOfficer for the Consumer Technology group and the Enterprise \nFunctions Technology group. Prior to joining Wells Fargo, our \nHead of Technology served as Chief Operations and Technology \nOfficer at a financing and investment solutions company, and \nprior to that served in several technology leadership roles at large \nfinancial institutions. ",
+              "block_sha256": "e89057bc35d7d1dbe4394295e785308110ee6bd308f3d36b75a52d920de4e524",
+              "score": 7.962745914255559
+            },
+            {
+              "block_id": "r2b_4eb28186e528217bab73924d",
+              "locator": "第 203 頁 · block 6",
+              "quote": "Tracy Kerrins \nSenior EVP \nHead of Technology ",
+              "block_sha256": "d7deff2c98f73d180cce38cff8fc965802b55279bf320490aebcb3f7a5984d2d",
+              "score": 7.447506835046276
+            },
+            {
+              "block_id": "r2b_ab747de9c73ce821ec8e6de0",
+              "locator": "第 93 頁 · block 34",
+              "quote": "Technology, telecommunications and equipment \n3,920 \n3,375 \n3,227 ",
+              "block_sha256": "1ee471fdadeea6f427357b3da766b4ba98e81d3761faaf0897dc9ab08d412715",
+              "score": 7.447506835046276
+            }
+          ]
+        },
+        {
+          "file_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+          "date_proxy": "2025-03-19",
+          "window": "AFTER_24_MONTH_PROXY",
+          "searched_blocks": 5994,
+          "hits": [
+            {
+              "block_id": "r2b_1d9f40df9a73aca3f1e81068",
+              "locator": "第 39 頁 · block 10",
+              "quote": "The technology team is led by the Company’s Head of \nTechnology, who reports to the CEO and leads our efforts to \nmanage information security and related risks across the \nenterprise, including overseeing the Company’s CISO. Our Head \nof Technology has over 30 years of technology and information \nsecurity risk management experience in the financial services \nindustry. ",
+              "block_sha256": "f09f1639d1c4848f97734c406033795bdce16d7cdf6fc0af467950040fc93e47",
+              "score": 7.613169445595241
+            },
+            {
+              "block_id": "r2b_0f9fd1a07c3d55700153e071",
+              "locator": "第 194 頁 · block 4",
+              "quote": "Bridget Engle \nSenior EVP \nHead of Technology ",
+              "block_sha256": "dcd1466391ca2916879bee0d22a55367181c89c5cacd70f902fc88f6cc34d3dd",
+              "score": 7.27569810327133
+            },
+            {
+              "block_id": "r2b_69587d7e1962165147b7956c",
+              "locator": "第 88 頁 · block 34",
+              "quote": "Technology, telecommunications and equipment \n4,583 \n3,920 \n3,375 ",
+              "block_sha256": "bded25ffa41d60829bd8d93acf782509b5b1a56c91e8908e460e9c3e0295b344",
+              "score": 7.27569810327133
+            }
+          ]
+        },
+        {
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "date_proxy": "2026-03-18",
+          "window": "AFTER_24_MONTH_PROXY",
+          "searched_blocks": 5838,
+          "hits": [
+            {
+              "block_id": "r2b_54df999d7033cf87d89e53f0",
+              "locator": "第 43 頁 · block 5",
+              "quote": "At the management level, Operational Risk Management and \nTechnology Risk Management, both part of IRM, have oversight \nresponsibility for operational risk. Operational Risk Management \nand Technology Risk Management report to the CRO and \nprovide periodic reports related to operational risk to the Board’s \nRisk Committee. Operational Risk Management’s oversight \nresponsibilities include change management risk, fraud risk, \nhuman capital risk, information management risk, and third-\nparty risk. Technology Risk Management has oversight \nresponsibility for data management risk, technology risk, and \ninformation security risk. ",
+              "block_sha256": "0f8bd23e5c3da1cc3772769eab6214590b7ae1585bb7e91f2c3f67bd12fb40c5",
+              "score": 8.26172754958056
+            },
+            {
+              "block_id": "r2b_e75e6a42f780db19606f2090",
+              "locator": "第 83 頁 · block 5",
+              "quote": "to detect, including attacks that may exploit AI to make fraud \ndetection and authentication more difficult. ",
+              "block_sha256": "933f9385e080d86611981627f3af93a36009216e6dcdd3fd32e42760040f543d",
+              "score": 7.5900758512521636
+            },
+            {
+              "block_id": "r2b_61d6cbd767dd773568a57daf",
+              "locator": "第 43 頁 · block 10",
+              "quote": "The technology team is led by the Company’s Head of \nTechnology, who reports to the CEO and leads our efforts to \nmanage information security and related risks across the \nenterprise, including overseeing the Company’s CISO. Our Head \nof Technology has over 30 years of technology and information \nsecurity risk management experience in the financial services \nindustry. ",
+              "block_sha256": "f09f1639d1c4848f97734c406033795bdce16d7cdf6fc0af467950040fc93e47",
+              "score": 7.0692399206571235
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_01cda3ecf7c5787c0d15",
+      "query": "Refresh auto-lending decisioning platform",
+      "sources": [
+        {
+          "file_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+          "date_proxy": "2025-03-19",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 5994,
+          "hits": [
+            {
+              "block_id": "r2b_7796e5fe047bf969bb083899",
+              "locator": "第 4 頁 · block 10",
+              "quote": "We have reoriented our Consumer Lending business by significantly reducing the size of our Home Lending franchise and increasing \nour investment in credit cards. We also see opportunities to expand our Auto Lending franchise and are doing so modestly. ",
+              "block_sha256": "20e190520932e2b539549f3cf363cfa023942105ef8e77ac8ec8a0c7335ebde6",
+              "score": 9.654551213111642
+            },
+            {
+              "block_id": "r2b_512e15691c54f773034a9b57",
+              "locator": "第 22 頁 · block 2",
+              "quote": "debit cards, as well as home, auto, personal, and small business \nlending. Table 9a and Table 9b provide additional information for \nConsumer Banking and Lending. ",
+              "block_sha256": "8d17bdf47a4a01effe9d4cdd47318f5dfcd3deea270fcbb2ec7c16f5fce3e610",
+              "score": 9.516694503619561
+            },
+            {
+              "block_id": "r2b_3a8f5f12e6b8f282f02d5271",
+              "locator": "第 20 頁 · block 17",
+              "quote": "• Auto ",
+              "block_sha256": "8be35324e9220e8aebdd24ea7b6bf75a85e729879b4818184c1690a89d2746f2",
+              "score": 7.857557945729801
+            }
+          ]
+        },
+        {
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "date_proxy": "2026-03-18",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 5838,
+          "hits": [
+            {
+              "block_id": "r2b_448a809dba0841ac54e97f2f",
+              "locator": "第 26 頁 · block 1",
+              "quote": "Consumer Banking and Lending offers diversified financial \nproducts and services for consumers and small businesses. These \nfinancial products and services include checking and savings \naccounts, credit and debit cards, as well as home, auto, personal, \nand small business lending. ",
+              "block_sha256": "d3ac8b601178113ce05e986bd01982b235644917919327068105ca86e9e00f4c",
+              "score": 8.140490167507897
+            },
+            {
+              "block_id": "r2b_eee547959051938441c8dca4",
+              "locator": "第 170 頁 · block 3",
+              "quote": "Consumer Banking and Lending offers diversified financial \nproducts and services for consumers and small businesses. These \nfinancial products and services include checking and savings \naccounts, credit and debit cards as well as home, auto, personal, \nand small business lending. ",
+              "block_sha256": "a64e34b9e60a7525aff19126c3ac277e8c56368a04c98a343e3367e65c8e250b",
+              "score": 8.140490167507897
+            },
+            {
+              "block_id": "r2b_7030848a67a40024f55d88b4",
+              "locator": "第 7 頁 · block 10",
+              "quote": "We continue to invest across our platform to enhance advisor productivity and ease of doing business, including the ongoing \nmodernization of our fully integrated advisor platform with industry‑leading tools that enable a more seamless and personalized \nclient experience. ",
+              "block_sha256": "b54c489cb48591fca44b165e4503d8e057f4bb8dfafa6b3f63de2fcd7560afdf",
+              "score": 7.908688466786056
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_9af3f0cd527f7c14a5a7",
+      "query": "Bring digital onboarding into branches",
+      "sources": [
+        {
+          "file_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+          "date_proxy": "2025-03-19",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 5994,
+          "hits": [
+            {
+              "block_id": "r2b_7b67cfb6c0c941a7b4037a9e",
+              "locator": "第 22 頁 · block 42",
+              "quote": "Retail bank branches (#, period-end) \n4,177 \n4,311 \n(3) \n4,598 \n(6) ",
+              "block_sha256": "ba66a9f7201ef39a2b9f60eed5337e4e9cc173f3bbcf61b28570b069af3143e2",
+              "score": 8.24187716499218
+            },
+            {
+              "block_id": "r2b_88b0032c42a5e73b0fb8eaf7",
+              "locator": "第 99 頁 · block 12",
+              "quote": "AS LESSEE. We enter into lease agreements to obtain the right to \nuse assets for our business operations, which includes real estate \nsuch as office space and branches. Lease liabilities and right-of-\nuse (ROU) assets are recognized when we enter into operating or \nfinancing leases and represent our obligations and rights to use \nthese assets over the period of the leases and may be re-\nmeasured for certain modifications. ",
+              "block_sha256": "ec8a721871744c13cdf28cc503ce18a3d2258b230089edb1a07fbc5803fa6e77",
+              "score": 8.208636532677753
+            },
+            {
+              "block_id": "r2b_24e27c179c842024b55a64bc",
+              "locator": "第 194 頁 · block 19",
+              "quote": "Ather Williams III \nSenior EVP \nHead of Strategy, Digital, \nand Innovation ",
+              "block_sha256": "4eac5fb85ff9c6dc05bb3958bbdac8c152c303e8931d9d403a33749be0fb08a4",
+              "score": 7.971503462435725
+            }
+          ]
+        },
+        {
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "date_proxy": "2026-03-18",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 5838,
+          "hits": [
+            {
+              "block_id": "r2b_58ea10ca8995b84f07800e68",
+              "locator": "第 5 頁 · block 4",
+              "quote": "We ended the year with 4,090 branches and continued to aggressively update our branch system. We invested in bankers, \nmarketing, and branch refurbishments to enhance the in-person experience while growing our digital footprint. We refurbished \napproximately 700 branches in 2025, with over half our network now complete, and we are on track to finish the rest over the next \nfew years. ",
+              "block_sha256": "e0d266508546601e491faf421d3e17433e74d20286cce872bdd43353cc7cc5db",
+              "score": 10.322988350455335
+            },
+            {
+              "block_id": "r2b_5faf06cfdcdd26514d8e1248",
+              "locator": "第 26 頁 · block 42",
+              "quote": "Retail bank branches (#, period-end) \n4,090 \n4,177 \n(2) \n4,311 \n(3) ",
+              "block_sha256": "078767698bcc1249afde0e39a4798aa18050ff100d8115f7671ea50b1a7c0f5d",
+              "score": 8.252792093350209
+            },
+            {
+              "block_id": "r2b_b4ae4f76f300140f8299913f",
+              "locator": "第 104 頁 · block 2",
+              "quote": "AS LESSEE. We enter into lease agreements to obtain the right to \nuse assets for our business operations, which includes real estate \nsuch as office space and branches. Lease liabilities and right-of-\nuse (ROU) assets are recognized when we enter into operating or \nfinancing leases and represent our obligations and rights to use \nthese assets over the period of the leases and may be re-\nmeasured for certain modifications. ",
+              "block_sha256": "ec8a721871744c13cdf28cc503ce18a3d2258b230089edb1a07fbc5803fa6e77",
+              "score": 8.200255924823804
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_36a2fad9f919456d1b60",
+      "query": "Launch Vantage for commercial clients",
+      "sources": [
+        {
+          "file_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+          "date_proxy": "2025-03-19",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 5994,
+          "hits": [
+            {
+              "block_id": "r2b_58fbeb0cd31b9cb43ee4a802",
+              "locator": "第 7 頁 · block 8",
+              "quote": "We have targeted our investment banking capabilities toward our Commercial Banking clients. We are still early in these efforts, but \nwe are starting to see results. For example, our investment banking market share with our Commercial Banking clients increased by \napproximately 150 basis points in 2024, which includes helping some clients access the capital markets for the first time. \nAdditionally, we have been working closely with our clients to support their M&A activity, driving higher M&A-related revenue. ",
+              "block_sha256": "bf809e004b82326bb13b9a08395daf121e865758a25a1fc02b2c1fdba8affd27",
+              "score": 9.124687963002842
+            },
+            {
+              "block_id": "r2b_7aaf531be54a4b5f3f7575fb",
+              "locator": "第 7 頁 · block 13",
+              "quote": "In addition to benefiting from the growing strength of our clients, we are hopeful that the new Administration’s policies will allow us \nto do more to help our clients expand, and to help the communities where we operate grow, as the government relooks at \nregulation and supervision. ",
+              "block_sha256": "1e9664c1849df557589fd1c17fc421bd52d1138c94caebf39d8b2b95c7f0b175",
+              "score": 6.29403673877046
+            },
+            {
+              "block_id": "r2b_c0c6a3d79416960946260cdb",
+              "locator": "第 169 頁 · block 5",
+              "quote": "Corporate and Investment Banking delivers a suite of capital \nmarkets, banking, and financial products and services to \ncorporate, commercial real estate, government and institutional \nclients globally. Products and services include corporate banking, \ninvestment banking, treasury management, commercial real \nestate lending and servicing, equity and fixed income solutions as \nwell as sales, trading, and research capabilities. ",
+              "block_sha256": "885133f1f73a3a83b9733e4f8f36242eac2a1d1828e0e320a7058223e7c870d5",
+              "score": 5.899201625237234
+            }
+          ]
+        },
+        {
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "date_proxy": "2026-03-18",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 5838,
+          "hits": [
+            {
+              "block_id": "r2b_32eb518078921081718797e2",
+              "locator": "第 8 頁 · block 8",
+              "quote": "Payments are one such place where significant competition has emerged and we believe being the primary provider of payments for \nour clients remains critical for building a broader relationship. In our wholesale businesses, we accelerated investments in digital \npayment solutions, including the modernization of our Wells Fargo Vantage portal, which serves as a one-stop shop for corporate \nclients to manage accounts, move money, and automate payments. ",
+              "block_sha256": "196d384edd1f65bc9ac1e39fb0ce62b7af1c417e691540616c044a0935a2153e",
+              "score": 9.92923985036489
+            },
+            {
+              "block_id": "r2b_c1f94e7ccc414b2681635f44",
+              "locator": "第 5 頁 · block 9",
+              "quote": "Commercial Banking (CB) serves middle-market companies, real estate clients, and government entities. ",
+              "block_sha256": "2a8a5b2df2a6850fb27eaabe7f1ff0a28317526e770b40df3984cba76c6c8f45",
+              "score": 9.177825956295916
+            },
+            {
+              "block_id": "r2b_012f5ac3f3037cb19a6be694",
+              "locator": "第 5 頁 · block 16",
+              "quote": "I have discussed in prior letters that we had a significant opportunity to better serve our Commercial Banking clients with our \nCorporate and Investment Banking capabilities. We have expanded CIB coverage to CB clients where we already have an existing \nrelationship and provide credit or cash management services. We have seen great progress with over 25% growth in investment \nbanking and markets fees from Commercial Banking clients in 2025. ",
+              "block_sha256": "6b8ffa84ff9b2600740071398b416b1016544f70260e21a5ac8c0ae27839f3b0",
+              "score": 9.075500243590504
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_fccc007c00ce308d8a18",
+      "query": "Support Paze rollout and expansion",
+      "sources": []
+    },
+    {
+      "origin_fact_id": "r2f_b3667ecbf75e278e25f8",
+      "query": "Digitize business lending origination and servicing",
+      "sources": [
+        {
+          "file_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+          "date_proxy": "2025-03-19",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 5994,
+          "hits": [
+            {
+              "block_id": "r2b_7796e5fe047bf969bb083899",
+              "locator": "第 4 頁 · block 10",
+              "quote": "We have reoriented our Consumer Lending business by significantly reducing the size of our Home Lending franchise and increasing \nour investment in credit cards. We also see opportunities to expand our Auto Lending franchise and are doing so modestly. ",
+              "block_sha256": "20e190520932e2b539549f3cf363cfa023942105ef8e77ac8ec8a0c7335ebde6",
+              "score": 8.47664581296075
+            },
+            {
+              "block_id": "r2b_512e15691c54f773034a9b57",
+              "locator": "第 22 頁 · block 2",
+              "quote": "debit cards, as well as home, auto, personal, and small business \nlending. Table 9a and Table 9b provide additional information for \nConsumer Banking and Lending. ",
+              "block_sha256": "8d17bdf47a4a01effe9d4cdd47318f5dfcd3deea270fcbb2ec7c16f5fce3e610",
+              "score": 8.222404718360416
+            },
+            {
+              "block_id": "r2b_0b431d0a2f1d954b785406f3",
+              "locator": "第 123 頁 · block 26",
+              "quote": "Term loans by origination year ",
+              "block_sha256": "2a5b450b3d07edca8641a5362fa926f64e317f64b41994f9375fd39f48ee0713",
+              "score": 7.789640959383705
+            }
+          ]
+        },
+        {
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "date_proxy": "2026-03-18",
+          "window": "WITHIN_24_MONTH_PROXY_ONLY",
+          "searched_blocks": 5838,
+          "hits": [
+            {
+              "block_id": "r2b_549be6ba12176bc624043f02",
+              "locator": "第 5 頁 · block 1",
+              "quote": "Home Lending revenue declined due to our strategic decision to be smaller in this business. Mortgage originations totaled around \n$26 billion for the year, with average loans at $200 billion. We have made good progress in transforming and simplifying the Home \nLending business, reducing headcount by over 50% over the past three years and the servicing portfolio by $90 billion in 2025 alone. ",
+              "block_sha256": "2f5fe06cfac504a5e39241806422844b4f5546d3313da397f880ca47962c2480",
+              "score": 9.651751186822096
+            },
+            {
+              "block_id": "r2b_9bfaf9dde4827d155d9e142f",
+              "locator": "第 130 頁 · block 24",
+              "quote": "(1) \nRelated to the sales of the non-agency portion of our commercial mortgage third-party servicing business (Corporate and Investment Banking) and the rail car leasing business (Corporate). ",
+              "block_sha256": "61bcffdafff9d57e7e14d9d67afd45d3419b4cc78efc709a8389750b3828ba07",
+              "score": 8.320265312326876
+            },
+            {
+              "block_id": "r2b_19bf65c5afcb3135cc5eb068",
+              "locator": "第 132 頁 · block 21",
+              "quote": "(1) \nIn first quarter 2025, we sold the non-agency portion of our commercial mortgage third-party servicing business. ",
+              "block_sha256": "32f45f41298e5601c31aee559c78e122e1e5b3a71bf4528c57dd940a5da1aa27",
+              "score": 8.276343770580878
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed_passages": [
+    {
+      "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+      "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "locator": "第 13 頁 · block 3",
+      "block_id": "r2b_d14213c37d6df607175dd3f8",
+      "block_sha256": "ac1c17993806d464393ec7364d8571a5d59da2946e4f66b7d039f8087e672f7b",
+      "quote": "• Our engineers use AI tools to write and review code faster  \nand to automate processes. Our GenAI-powered code-review \nassistant reduces review time by 75%, so our engineers can  \nfocus on higher-value work.",
+      "source_date_proxy": "2026-03-10",
+      "assessment": "PARTIAL_REPORTED_VALUE",
+      "reason": "Narrow reported code-review time; comparator and period not established; not overall developer productivity.",
+      "formal_pair": false,
+      "window": "WITHIN_24_MONTH_PROXY_ONLY"
+    },
+    {
+      "origin_fact_id": "r2f_f627cbac0b0aabaa0c23",
+      "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "locator": "第 13 頁 · block 5",
+      "block_id": "r2b_e64cb4ec982d1e99f7239ba7",
+      "block_sha256": "b31c43b7546bf90867cc2643240032400658ec3ed66c7aa3f8ef387feeed1672",
+      "quote": "• A GenAI-powered assistant helps our contact center agents  \nprovide better and faster assistance when a client calls. ",
+      "source_date_proxy": "2026-03-10",
+      "assessment": "PARTIAL_REPORTED_VALUE",
+      "reason": "Qualitative service assistance, not a quantified handling-time reduction.",
+      "formal_pair": false,
+      "window": "WITHIN_24_MONTH_PROXY_ONLY"
+    }
+  ],
+  "formal_approvals": 0
+}

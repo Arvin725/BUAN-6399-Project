@@ -1,0 +1,887 @@
+{
+  "snapshot_sha256": "b8fa86935e620fd0d9ef55efd2400563c0a5f9b39e97c9f7a6f93d482161bb92",
+  "source_results_sha256": "aa83b4147d41df805d5d0b282c801c6f126ae9edd5e14907ba8e819200314763",
+  "metadata_records_rechecked": 16,
+  "counts": {
+    "REPORTED_EXACT_BYTES": 444,
+    "ONE_PAGE_MATCH": 709,
+    "NOT_LOCATED": 141,
+    "MULTIPLE_PAGES": 44
+  },
+  "commitment_counts": {
+    "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED": 60,
+    "UNLOCATED_OR_UNCHECKED": 9,
+    "NON_ANNUAL_NOT_CHECKED": 9
+  },
+  "commitment_origin_review": [
+    {
+      "fact_id": "r2f_926e9fb27b326bd4e2de",
+      "issuer_id": "Citi",
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "observed_sec_disclosure_date": "2025-03-19",
+      "anchor_statuses": {
+        "r2a_8a75b4870226663b3d39": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_983a87cb0fae2c21fdc0",
+      "issuer_id": "Citi",
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "observed_sec_disclosure_date": "2025-03-19",
+      "anchor_statuses": {
+        "r2a_49a9cf325baa8f87708f": "NOT_LOCATED"
+      },
+      "category": "UNLOCATED_OR_UNCHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_a2b85bdcdf5f9b9df5c4",
+      "issuer_id": "Citi",
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "observed_sec_disclosure_date": "2025-03-19",
+      "anchor_statuses": {
+        "r2a_d844bfc975bee98d0a40": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_63c7e0e634607dea9728",
+      "issuer_id": "Citi",
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "observed_sec_disclosure_date": "2025-03-19",
+      "anchor_statuses": {
+        "r2a_2e20ae8486c898393b80": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_d7e59a4338434a8fff0e",
+      "issuer_id": "Citi",
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "observed_sec_disclosure_date": "2025-03-19",
+      "anchor_statuses": {
+        "r2a_d63b82e21e771c495cc7": "NOT_LOCATED"
+      },
+      "category": "UNLOCATED_OR_UNCHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_702b95e583a2411971bb",
+      "issuer_id": "Citi",
+      "source_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+      "observed_sec_disclosure_date": null,
+      "anchor_statuses": {
+        "r2a_e5e9b154fe0c29d4f78d": "NON_ANNUAL_NOT_CHECKED"
+      },
+      "category": "NON_ANNUAL_NOT_CHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_a0eb69a1f781c15f2020",
+      "issuer_id": "Citi",
+      "source_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+      "observed_sec_disclosure_date": null,
+      "anchor_statuses": {
+        "r2a_0a9573420f4eeb8221eb": "NON_ANNUAL_NOT_CHECKED"
+      },
+      "category": "NON_ANNUAL_NOT_CHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_714852497f3e0a96f933",
+      "issuer_id": "Citi",
+      "source_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+      "observed_sec_disclosure_date": null,
+      "anchor_statuses": {
+        "r2a_b987be200d63e4053fff": "NON_ANNUAL_NOT_CHECKED"
+      },
+      "category": "NON_ANNUAL_NOT_CHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_fa4cd73324d377a1087e",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "observed_sec_disclosure_date": null,
+      "anchor_statuses": {
+        "r2a_7068093d650a9e8f9ec7": "NON_ANNUAL_NOT_CHECKED"
+      },
+      "category": "NON_ANNUAL_NOT_CHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_181985aceb0717d5932b",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "observed_sec_disclosure_date": null,
+      "anchor_statuses": {
+        "r2a_23f66f26382f1b913c9e": "NON_ANNUAL_NOT_CHECKED"
+      },
+      "category": "NON_ANNUAL_NOT_CHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_0a84a46a94745e468dff",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+      "observed_sec_disclosure_date": null,
+      "anchor_statuses": {
+        "r2a_eb940c85bc81d786836a": "NON_ANNUAL_NOT_CHECKED"
+      },
+      "category": "NON_ANNUAL_NOT_CHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_64a39a1a05f328f09c2e",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+      "observed_sec_disclosure_date": null,
+      "anchor_statuses": {
+        "r2a_c7120822a3a5e838888f": "NON_ANNUAL_NOT_CHECKED"
+      },
+      "category": "NON_ANNUAL_NOT_CHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_d8fb1054904f7448325e",
+      "issuer_id": "Citi",
+      "source_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "observed_sec_disclosure_date": null,
+      "anchor_statuses": {
+        "r2a_1104491a52d06bf4c0df": "NON_ANNUAL_NOT_CHECKED"
+      },
+      "category": "NON_ANNUAL_NOT_CHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_16f68fa1c44eea1f12ec",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "observed_sec_disclosure_date": null,
+      "anchor_statuses": {
+        "r2a_515983e596421bb44e1a": "NON_ANNUAL_NOT_CHECKED",
+        "r2a_a3b41c2ae116ab1d74be": "NON_ANNUAL_NOT_CHECKED"
+      },
+      "category": "NON_ANNUAL_NOT_CHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_5c9d21454506b46b2f8c",
+      "issuer_id": "Citi",
+      "source_sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "observed_sec_disclosure_date": "2023-03-15",
+      "anchor_statuses": {
+        "r2a_59a9074991f20362fab2": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_e65981a5e4c2bf864a1d",
+      "issuer_id": "Citi",
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "observed_sec_disclosure_date": "2024-03-19",
+      "anchor_statuses": {
+        "r2a_00922abb0c160ae18f49": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_586eaa17b42c2fea0652",
+      "issuer_id": "Citi",
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "observed_sec_disclosure_date": "2024-03-19",
+      "anchor_statuses": {
+        "r2a_05abd15c3096f955aade": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_1d13a4ae921995ef94f3",
+      "issuer_id": "Citi",
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "observed_sec_disclosure_date": "2024-03-19",
+      "anchor_statuses": {
+        "r2a_d6965194a80e4f6c03dc": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_c36d7362bede4dd4e7a3",
+      "issuer_id": "Citi",
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "observed_sec_disclosure_date": "2024-03-19",
+      "anchor_statuses": {
+        "r2a_fe343576fc7a624aa36f": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_83b0ac41dc323256439d",
+      "issuer_id": "Citi",
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "observed_sec_disclosure_date": "2024-03-19",
+      "anchor_statuses": {
+        "r2a_433b2579f50d0fba68ca": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_f809d000bc5fa7ab7a59",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "observed_sec_disclosure_date": "2023-03-07",
+      "anchor_statuses": {
+        "r2a_b51038ee7a80c8cf3d9f": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_4370ef2a240b46516c0c",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "observed_sec_disclosure_date": "2023-03-07",
+      "anchor_statuses": {
+        "r2a_16a0df35e9f2e18a4e66": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_93cde205030b3e190a20",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "observed_sec_disclosure_date": "2023-03-07",
+      "anchor_statuses": {
+        "r2a_b6094634e31271b73483": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_7c55ff8c3a4e8e5c44de",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "observed_sec_disclosure_date": "2023-03-07",
+      "anchor_statuses": {
+        "r2a_11d7656778096f19fe5a": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_d69af27c4f0b3c836b07",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "observed_sec_disclosure_date": "2023-03-07",
+      "anchor_statuses": {
+        "r2a_ff91111640fda4dd92dd": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_e7285503bf1c05802cc7",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "observed_sec_disclosure_date": "2023-03-07",
+      "anchor_statuses": {
+        "r2a_4fc2c602dc67c830a451": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_850491df50b0b4a54beb",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "observed_sec_disclosure_date": "2023-03-07",
+      "anchor_statuses": {
+        "r2a_9e975a5984e46ae22aa8": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_a5e833cadfb95f8a0c98",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "observed_sec_disclosure_date": "2024-03-11",
+      "anchor_statuses": {
+        "r2a_1c2d62b40fdf25e621b5": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_bc1b27808dc6b00765c3",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "observed_sec_disclosure_date": "2024-03-11",
+      "anchor_statuses": {
+        "r2a_36fb90ac255346908859": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_e347b131f8ec85e836e8",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "observed_sec_disclosure_date": "2024-03-11",
+      "anchor_statuses": {
+        "r2a_477ab12b0f3b0dce65d8": "REPORTED_EXACT_BYTES",
+        "r2a_a0c90be3a5473a197378": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_6a6ae6f5379fdd25a5d0",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "observed_sec_disclosure_date": "2024-03-11",
+      "anchor_statuses": {
+        "r2a_96afdeab52ce23e62d5b": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_19268bfb93637fbe920c",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "observed_sec_disclosure_date": "2025-03-10",
+      "anchor_statuses": {
+        "r2a_c922ff1d12710e5be000": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_60dec07a40dcca5f74a1",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "observed_sec_disclosure_date": "2025-03-10",
+      "anchor_statuses": {
+        "r2a_6bddf5d14ac0202497e6": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_5955ff3b76ecdc918d7b",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "observed_sec_disclosure_date": "2025-03-10",
+      "anchor_statuses": {
+        "r2a_d429e694c6e375d8f356": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_7009b7cf07fe14bac2bb",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "observed_sec_disclosure_date": "2025-03-10",
+      "anchor_statuses": {
+        "r2a_a680c956ce199187a0d7": "ONE_PAGE_MATCH",
+        "r2a_2362f4686f241a6b3493": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_3d92fd40c18901022edb",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "observed_sec_disclosure_date": "2025-03-10",
+      "anchor_statuses": {
+        "r2a_6ccba7c2950251ab6953": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_4c3321e4915cc592c052",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "observed_sec_disclosure_date": "2023-03-15",
+      "anchor_statuses": {
+        "r2a_192a67bc9aef7222cc30": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_b695518b68466c35d2c8",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "observed_sec_disclosure_date": "2023-03-15",
+      "anchor_statuses": {
+        "r2a_ec0f59d716abbfe58996": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_0472c149f240956f3d11",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "observed_sec_disclosure_date": "2023-03-15",
+      "anchor_statuses": {
+        "r2a_04c45764561c1b947ba3": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_c18b06dc2a399e17e316",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "observed_sec_disclosure_date": "2023-03-15",
+      "anchor_statuses": {
+        "r2a_bb222bf56d0d4162c47d": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_bda07aaa1cb333cb4431",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "observed_sec_disclosure_date": "2023-03-15",
+      "anchor_statuses": {
+        "r2a_cd7892186902db1e40ec": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_2104b0653441a339619b",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "observed_sec_disclosure_date": "2023-03-15",
+      "anchor_statuses": {
+        "r2a_baa3295deb9e03d24d05": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_a2b8c1105ffec347665e",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "observed_sec_disclosure_date": "2023-03-15",
+      "anchor_statuses": {
+        "r2a_2c4541009237f2563723": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_9af3f0cd527f7c14a5a7",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "observed_sec_disclosure_date": "2024-03-18",
+      "anchor_statuses": {
+        "r2a_745b1277871419e7ee0d": "NOT_LOCATED"
+      },
+      "category": "UNLOCATED_OR_UNCHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_b3667ecbf75e278e25f8",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "observed_sec_disclosure_date": "2024-03-18",
+      "anchor_statuses": {
+        "r2a_49873c2664f6ea9ef13d": "NOT_LOCATED"
+      },
+      "category": "UNLOCATED_OR_UNCHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_246b6420cb013e3b9d2d",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "observed_sec_disclosure_date": "2024-03-18",
+      "anchor_statuses": {
+        "r2a_027be9278a0ed9e83565": "NOT_LOCATED"
+      },
+      "category": "UNLOCATED_OR_UNCHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_36a2fad9f919456d1b60",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "observed_sec_disclosure_date": "2024-03-18",
+      "anchor_statuses": {
+        "r2a_cf4cfa035674d461c1de": "NOT_LOCATED"
+      },
+      "category": "UNLOCATED_OR_UNCHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_01cda3ecf7c5787c0d15",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "observed_sec_disclosure_date": "2024-03-18",
+      "anchor_statuses": {
+        "r2a_acac379a05e55225f5f4": "NOT_LOCATED"
+      },
+      "category": "UNLOCATED_OR_UNCHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_2818d5a2359723492178",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "observed_sec_disclosure_date": "2024-03-18",
+      "anchor_statuses": {
+        "r2a_e2060f22840bf64bb94a": "NOT_LOCATED"
+      },
+      "category": "UNLOCATED_OR_UNCHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_0a0854e1903926ca876e",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "observed_sec_disclosure_date": "2024-03-18",
+      "anchor_statuses": {
+        "r2a_17fdcdf3f053b5eea654": "NOT_LOCATED"
+      },
+      "category": "UNLOCATED_OR_UNCHECKED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_e120b3b111dcffb61644",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+      "observed_sec_disclosure_date": "2025-03-19",
+      "anchor_statuses": {
+        "r2a_e703fb46558be2733486": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_f37b4e8fee2987797de6",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+      "observed_sec_disclosure_date": "2025-03-19",
+      "anchor_statuses": {
+        "r2a_ffe3dedd4d6648063e42": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_582d9a5169b1feba5c3d",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "observed_sec_disclosure_date": "2026-03-18",
+      "anchor_statuses": {
+        "r2a_557bf2f25d67f389ebdd": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_e20bf0ada6e0a1c61aec",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "observed_sec_disclosure_date": "2026-03-18",
+      "anchor_statuses": {
+        "r2a_5c7ec70aec7cc733198b": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_fccc007c00ce308d8a18",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "observed_sec_disclosure_date": "2026-03-18",
+      "anchor_statuses": {
+        "r2a_1ecc792b95731515d7d2": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_08a496ec9991d6e6dec2",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "observed_sec_disclosure_date": "2026-03-18",
+      "anchor_statuses": {
+        "r2a_dbaacb2e9e18243228c2": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_cd2220ba6b47576c7a55",
+      "issuer_id": "Wells_Fargo",
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "observed_sec_disclosure_date": "2026-03-18",
+      "anchor_statuses": {
+        "r2a_6ea8997ecf48b1e0b0f9": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_567364dba958779dcd3c",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "observed_sec_disclosure_date": "2023-03-07",
+      "anchor_statuses": {
+        "r2a_7c3fb16dae9e09cb59dd": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_19e398e15f30477f6867",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "observed_sec_disclosure_date": "2023-03-07",
+      "anchor_statuses": {
+        "r2a_0095c165d49cf292211f": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_199643d7f30b9e3a2840",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "observed_sec_disclosure_date": "2023-03-07",
+      "anchor_statuses": {
+        "r2a_cbe7fc9d87977f3e95e0": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_3f2ce1c89ddd0e567520",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "observed_sec_disclosure_date": "2023-03-07",
+      "anchor_statuses": {
+        "r2a_5f36af5e3b9c4bafb4c0": "ONE_PAGE_MATCH",
+        "r2a_f3ddbee3fe2de02917e3": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_f627cbac0b0aabaa0c23",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "observed_sec_disclosure_date": "2025-03-05",
+      "anchor_statuses": {
+        "r2a_55bf9b0ba5b5ba026b05": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_f459dc6304cdf7515c25",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "observed_sec_disclosure_date": "2025-03-05",
+      "anchor_statuses": {
+        "r2a_a46982613ce9835c7f24": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_7e4f91ad71007f98e37c",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "observed_sec_disclosure_date": "2025-03-05",
+      "anchor_statuses": {
+        "r2a_9df92d9f1d52d183e7bf": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_878c915f067935e4b265",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "observed_sec_disclosure_date": "2025-03-05",
+      "anchor_statuses": {
+        "r2a_1603b10afed1f2f22492": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_dd88c24b3bb2054c33ad",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "observed_sec_disclosure_date": "2026-03-23",
+      "anchor_statuses": {
+        "r2a_f2ee7e3d8a16040db66b": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_613ce07d6c5c48823da0",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "observed_sec_disclosure_date": "2026-03-23",
+      "anchor_statuses": {
+        "r2a_a858369eab38dac3c6ad": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_ab4ce60f380984a26d7d",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "observed_sec_disclosure_date": "2026-03-23",
+      "anchor_statuses": {
+        "r2a_d31decf42df2d11021e1": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_8c0a9f3267fe0f8bd6f9",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "observed_sec_disclosure_date": "2026-03-23",
+      "anchor_statuses": {
+        "r2a_cb2634cbc607fac9fd47": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_30b59511e0b43e31da4c",
+      "issuer_id": "Bank_of_America",
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "observed_sec_disclosure_date": "2026-03-23",
+      "anchor_statuses": {
+        "r2a_cfa6fb434455c95c433e": "REPORTED_EXACT_BYTES"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_a00d629844bae1775d5b",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "observed_sec_disclosure_date": "2026-03-10",
+      "anchor_statuses": {
+        "r2a_7393091f50e0dae39491": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_704232fbc58d699d2496",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "observed_sec_disclosure_date": "2026-03-10",
+      "anchor_statuses": {
+        "r2a_5ef99b708f61e23a919f": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_0f85fbb3ca4aa10291a8",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "observed_sec_disclosure_date": "2026-03-10",
+      "anchor_statuses": {
+        "r2a_98f2ba97e873d1d2f53b": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_0f21df808eeed2ab02a0",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "observed_sec_disclosure_date": "2026-03-10",
+      "anchor_statuses": {
+        "r2a_55c431f62c1c5f471101": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_1f9b45d27bf091ed4adc",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "observed_sec_disclosure_date": "2026-03-10",
+      "anchor_statuses": {
+        "r2a_989a42922b7ee1fcadd2": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_13cd2a4c4d5af3c34a66",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "observed_sec_disclosure_date": "2026-03-10",
+      "anchor_statuses": {
+        "r2a_39d27fbfbcd8a90b4cf4": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_158c922f87974adeaf36",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "observed_sec_disclosure_date": "2026-03-10",
+      "anchor_statuses": {
+        "r2a_ad232153d3f4070e15cf": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    },
+    {
+      "fact_id": "r2f_3f5ce4e756552bc0ce30",
+      "issuer_id": "US_Bancorp",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "observed_sec_disclosure_date": "2026-03-10",
+      "anchor_statuses": {
+        "r2a_687e6f5d36ca7af50933": "ONE_PAGE_MATCH"
+      },
+      "category": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "review_status": "PENDING"
+    }
+  ],
+  "limitations": [
+    "Official PDF bytes not returned; exact byte matches and quote matches are locally reported, not independently recomputed.",
+    "SEC filing date is an observed disclosure checkpoint, not first publication.",
+    "Quote presence does not establish whole-document equivalence, semantic applicability, coverage or formal approval."
+  ],
+  "formal_approvals": 0,
+  "model_calls": 0
+}

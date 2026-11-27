@@ -1,0 +1,27 @@
+.......................................................................Bank_of_America 2022 EXACT_BYTES_MATCH
+Bank_of_America 2023 DISTINCT_PDF_QUOTE_CHECK_ONLY
+Bank_of_America 2024 UNRESOLVED
+Bank_of_America 2025 UNRESOLVED
+Citi 2022 EXACT_BYTES_MATCH
+Citi 2023 DISTINCT_PDF_QUOTE_CHECK_ONLY
+Citi 2024 UNRESOLVED
+Citi 2025 UNRESOLVED
+US_Bancorp 2022 EXACT_BYTES_MATCH
+US_Bancorp 2023 DISTINCT_PDF_QUOTE_CHECK_ONLY
+US_Bancorp 2024 UNRESOLVED
+US_Bancorp 2025 UNRESOLVED
+Wells_Fargo 2022 EXACT_BYTES_MATCH
+Wells_Fargo 2023 DISTINCT_PDF_QUOTE_CHECK_ONLY
+Wells_Fargo 2024 UNRESOLVED
+Wells_Fargo 2025 UNRESOLVED
+...................................
+----------------------------------------------------------------------
+Ran 106 tests in 1.682s
+
+OK
+{
+  "EXACT_BYTES_MATCH": 4,
+  "DISTINCT_PDF_QUOTE_CHECK_ONLY": 4,
+  "UNRESOLVED": 8
+}
+Return archive: /tmp/tmp9fxpg54h/return.zip

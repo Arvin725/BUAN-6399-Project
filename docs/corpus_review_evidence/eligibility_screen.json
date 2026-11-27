@@ -1,0 +1,3292 @@
+{
+  "version": "eligibility-screen-1",
+  "cutoff": "2026-11-25",
+  "method": "AI-assisted local text scope screen, not independent review or automatic production classification. Previous 22 identity assessments and 10 reclassification proposals carried forward; 46 new origin screens. Direct normalized original PDF page/HTML text match is not visual or semantic verification. MHTML MIME parts without charset were decoded with strict UTF-8 (all selected parts valid); the first pass used the email library default which inserted replacement characters in two quotations, corrected by re-reading actual bytes; mismatch does not refute a quote. No source acquisition, coverage certification, or new endpoint.",
+  "input_hashes": {
+    "baseline_context.json": "5ea51f595b31db9ed1f83a5a229c1a8d91b92477db9b654ea0a7ebcdcbfd1089",
+    "study_review_reconstructed_result.json": "49097fb30c04fd6a8692a6d46b9d8b9fbec82c05d35faa58da0433bf4b900d7d",
+    "exploratory_qualification_review.json": "7336ad156578094271bf275f2f05d36acdb7b45107d09aa5d726c50a788e9d04",
+    "research_archive_manifest.json": "9306c3f0e5aaf5b3ffb64b8ca44425544052bb4dc4dcc226637b4bc50cac2c62",
+    "exploratory_coded_dataset.csv": "f722a4f7924d79a81167742d5ccb800537d34f0c14704ded71ae93d8588fd99e"
+  },
+  "summary": {
+    "origin_rows": 78,
+    "new_pending_origin_screened": 46,
+    "new_dispositions": {
+      "SHARED_OR_CONTINUATION_LEAD": 15,
+      "RETAIN_ACTION_LEAD": 4,
+      "BROAD_OR_UNSPECIFIED": 20,
+      "NON_PROSPECTIVE_OR_OUT_OF_SCOPE_LEAD": 1,
+      "RISK_DISCLOSURE_NOT_DISTINCT_ACTION_LEAD": 6
+    },
+    "prior_22_retained": 22,
+    "prior_reclassification_retained": 10,
+    "origin_anchor_checks": 82,
+    "origin_anchor_raw_matches": 82,
+    "baseline_anchor_checks": 44,
+    "baseline_anchor_raw_matches": 44,
+    "followup_links": 12,
+    "followup_anchor_checks": 13,
+    "followup_anchor_raw_matches": 13,
+    "targeted_original_text_checks": 4,
+    "targeted_matches": 4,
+    "baseline_investor_tier_candidates": 19,
+    "stated_fields": 34,
+    "mature_12_proxy": 15,
+    "mature_24_proxy": 10,
+    "verified_publication": 0,
+    "formal_eligible": 0,
+    "approved_commitments": 0,
+    "approved_pairs": 0,
+    "model_calls": 0
+  },
+  "origin_rows": [
+    {
+      "review_no": 1,
+      "fact_id": "r2f_93cde205030b3e190a20",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "rationale": "Digital account opening is a concrete prospective action; the adjacent launched features and 86% digital activity precede it.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_b6094634e31271b73483",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "source_path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+          "locator": "第 24 頁 · block 6",
+          "page": 24,
+          "quote": "working to introduce new features \nto help clients digitally open accounts",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 2,
+      "fact_id": "r2f_7c55ff8c3a4e8e5c44de",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "Same planned features sentence as row 1; money movement may be a second deliverable but no specific feature is named. Do not split automatically.",
+      "related_review_numbers": [
+        1
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_11d7656778096f19fe5a",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "source_path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+          "locator": "第 24 頁 · block 6",
+          "page": 24,
+          "quote": "more seamlessly move money",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 3,
+      "fact_id": "r2f_d69af27c4f0b3c836b07",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "RETAIN_ACTION_LEAD",
+      "rationale": "Explicit service-platform modernization, but intended platform scope and first origin remain to be resolved.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_ff91111640fda4dd92dd",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "source_path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+          "locator": "第 24 頁 · block 6",
+          "page": 24,
+          "quote": "continue to invest in technology to \nmodernize our service platform",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 4,
+      "fact_id": "r2f_e7285503bf1c05802cc7",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "Continuous client enhancement plus existing CashPro capabilities; no new specified change.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_4fc2c602dc67c830a451",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "source_path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+          "locator": "第 30 頁 · block 12",
+          "page": 30,
+          "quote": "We continue enhancing interactions with \nour clients to help them increase eﬃciency, \nextract insights from their data and \nmanage risk well using our cutting-edge \ntechnology.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 5,
+      "fact_id": "r2f_850491df50b0b4a54beb",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "NON_PROSPECTIVE_OR_OUT_OF_SCOPE_LEAD",
+      "rationale": "Specific student curriculum is workforce education, not a specified AI/digital transformation implementation.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_9e975a5984e46ae22aa8",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "source_path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+          "locator": "第 41 頁 · block 15",
+          "page": 41,
+          "quote": "• Developing a two-year skills-based curriculum to \nsupplement science, technology, engineering and math \n(STEM) curriculum for 40 students to help prepare them for \nentry-level roles in global technology and operations",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 6,
+      "fact_id": "r2f_f809d000bc5fa7ab7a59",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "General expansion of digital platforms without a specific deliverable.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_b51038ee7a80c8cf3d9f",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "source_path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+          "locator": "第 9 頁 · block 12",
+          "page": 9,
+          "quote": "The case for continued development of our digital platforms  \nis simple: clients tell us they clearly appreciate the value  \nand convenience it provides — so we will continue to provide  \nand expand it. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 7,
+      "fact_id": "r2f_4370ef2a240b46516c0c",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "All-products digital enablement is a broad objective; prior-year budget and expected spending are not success measures.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_16a0df35e9f2e18a4e66",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "source_path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+          "locator": "第 9 頁 · block 13",
+          "page": 9,
+          "quote": "We continue to take the steps necessary to fully digitally enable \nall products to drive growth and maximize the client experience.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 8,
+      "fact_id": "r2f_a5e833cadfb95f8a0c98",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "Generic technology investment and client experience goal, no identified action beyond continuation.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_1c2d62b40fdf25e621b5",
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "source_path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+          "locator": "第 27 頁 · block 6",
+          "page": 27,
+          "quote": "We continue to invest in technology to better serve clients, \nleveraging data-driven insights to enhance their experience  \nand how we serve them.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 9,
+      "fact_id": "r2f_bc1b27808dc6b00765c3",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "Markets digital/automation expansion describes ongoing capability; compare later distinct scaling/algorithmic initiatives without merging automatically.",
+      "related_review_numbers": [
+        20,
+        21
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_36fb90ac255346908859",
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "source_path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+          "locator": "第 35 頁 · block 1",
+          "page": 35,
+          "quote": "We continue to invest, innovate and expand our digital and \nautomation capabilities to drive operational eﬃciencies.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 10,
+      "fact_id": "r2f_e347b131f8ec85e836e8",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "Same paragraph and ongoing digital investment claim as row 11; adoption is contemporaneous.",
+      "related_review_numbers": [
+        11,
+        15
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_477ab12b0f3b0dce65d8",
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "source_path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+          "locator": "第 40 頁 · block 1",
+          "page": 40,
+          "quote": "Client use of our digital capabilities  \ncontinues to climb.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "r2a_a0c90be3a5473a197378",
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "source_path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+          "locator": "第 40 頁 · block 2",
+          "page": 40,
+          "quote": "We continue to invest in digital capabilities",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 11,
+      "fact_id": "r2f_6a6ae6f5379fdd25a5d0",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "Same disclosure as row 10, repeated general claim in row 15.",
+      "related_review_numbers": [
+        10,
+        15
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_96afdeab52ce23e62d5b",
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "source_path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+          "locator": "第 40 頁 · block 2",
+          "page": 40,
+          "quote": "invest in digital capabilities",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 12,
+      "fact_id": "r2f_60dec07a40dcca5f74a1",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "Award for an existing digital ecosystem contextualizes general enhancements, no specified future change.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_6bddf5d14ac0202497e6",
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "source_path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+          "locator": "第 12 頁 · block 15",
+          "page": 12,
+          "quote": "technology platform \nenhancements that help advisors better engage and serve their \nclients",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 13,
+      "fact_id": "r2f_5955ff3b76ecdc918d7b",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "Technology priority with historical active-use KPI, no future deliverable.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_d429e694c6e375d8f356",
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "source_path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+          "locator": "第 13 頁 · block 22",
+          "page": 13,
+          "quote": "Prioritize investments in technology to improve the \nclient experience",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 14,
+      "fact_id": "r2f_7009b7cf07fe14bac2bb",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "Ongoing Markets AI/automation with existing capabilities; compare rows 9, 20 and 21 for scope and chronology.",
+      "related_review_numbers": [
+        9,
+        20,
+        21
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_a680c956ce199187a0d7",
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "source_path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 23",
+          "page": 17,
+          "quote": "To propel our business forward, we continue to invest thoughtfully",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "r2a_2362f4686f241a6b3493",
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "source_path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 24",
+          "page": 17,
+          "quote": "in new technologies, such as artificial intelligence, and leverage \ninnovative quantitative initiatives to empower our world-class \ntalent and increase workflow efficiencies.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 15,
+      "fact_id": "r2f_3d92fd40c18901022edb",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "Near-repeat of 2023 general digital investment disclosure; no separate deliverable.",
+      "related_review_numbers": [
+        10,
+        11
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_6ccba7c2950251ab6953",
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "source_path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+          "locator": "第 20 頁 · block 14",
+          "page": 20,
+          "quote": "We continue to invest in digital capabilities that help allow individuals, families and businesses to seamlessly manage their finances. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 16,
+      "fact_id": "r2f_19268bfb93637fbe920c",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "RECLASSIFICATION_PROPOSED",
+      "review_scope": "PRIOR_TRIAGE_RETAINED",
+      "proposed_disposition": "PRIOR_RECLASSIFICATION_PROPOSAL",
+      "rationale": "General employee operating responsibility; not itself a discrete future technology initiative.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_c922ff1d12710e5be000",
+          "file_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+          "source_path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+          "locator": "第 3 頁 · block 14",
+          "page": 3,
+          "quote": "apply technology to simplify \nor eliminate work",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 17,
+      "fact_id": "r2f_dd88c24b3bb2054c33ad",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "Continuing AI use for client service/growth, no specified new capability.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_f2ee7e3d8a16040db66b",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+          "locator": "第 23 頁 · block 4",
+          "page": 23,
+          "quote": "Looking ahead, we’re continuing to use artificial \nintelligence to better serve clients and drive future growth.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 18,
+      "fact_id": "r2f_613ce07d6c5c48823da0",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "General ongoing investment across people, process and technology.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_a858369eab38dac3c6ad",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+          "locator": "第 28 頁 · block 4",
+          "page": 28,
+          "quote": "ongoing commitment to investing in \nour people, processes and technology",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 19,
+      "fact_id": "r2f_ab4ce60f380984a26d7d",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "General AI investment for advice and deal execution without specified deliverable.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_d31decf42df2d11021e1",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+          "locator": "第 28 頁 · block 5",
+          "page": 28,
+          "quote": "We’re committed to responsibly advancing our \ninvestments in technology, including artificial intelligence",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 20,
+      "fact_id": "r2f_8c0a9f3267fe0f8bd6f9",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "rationale": "Scaling automation and expanding algorithmic execution in same Global Markets forward-looking sentence; independent scope unclear.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_cb2634cbc607fac9fd47",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+          "locator": "第 29 頁 · block 4",
+          "page": 29,
+          "quote": "we will scale automation",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 21,
+      "fact_id": "r2f_30b59511e0b43e31da4c",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "rationale": "Algorithmic execution expansion may be separable, but same Global Markets forward-looking program and baseline.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_cfa6fb434455c95c433e",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+          "locator": "第 29 頁 · block 4",
+          "page": 29,
+          "quote": "expand algorithmic execution",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 22,
+      "fact_id": "r2f_fa4cd73324d377a1087e",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "rationale": "Credit inquiry support is distinct from generic Chat rollout; do not merge with investigation functionality merely because both use CashPro.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_7068093d650a9e8f9ec7",
+          "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+          "source_path": "data/Bank_of_America/BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients _ Newsroom _ Bank of America.mhtml",
+          "locator": "HTML block 42 · p",
+          "page": null,
+          "quote": "support for credit inquiries through CashPro Chat",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 23,
+      "fact_id": "r2f_181985aceb0717d5932b",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "Upcoming treasury workflows alongside row 22; routine tasks not specified, independent scope unresolved.",
+      "related_review_numbers": [
+        22
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_23f66f26382f1b913c9e",
+          "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+          "source_path": "data/Bank_of_America/BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients _ Newsroom _ Bank of America.mhtml",
+          "locator": "HTML block 42 · p",
+          "page": null,
+          "quote": "streamlined workflows for routine treasury tasks",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 24,
+      "fact_id": "r2f_0a84a46a94745e468dff",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "RETAIN_ACTION_LEAD",
+      "rationale": "Explicit forthcoming CashPro Forecasting enhancement, distinct product from Search but exact enhancement unspecified.",
+      "related_review_numbers": [
+        25
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_eb940c85bc81d786836a",
+          "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+          "source_path": "data/Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+          "locator": "HTML block 46 · li",
+          "page": null,
+          "quote": "Further enhancements to CashPro Forecasting",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 25,
+      "fact_id": "r2f_64a39a1a05f328f09c2e",
+      "issuer_id": "Bank_of_America",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "rationale": "Original section heading explicitly marks this as coming soon; investigation capability is separate from current Search.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_c7120822a3a5e838888f",
+          "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+          "source_path": "data/Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+          "locator": "HTML block 46 · li",
+          "page": null,
+          "quote": "more robust functionality added to CashPro Search, including the ability to initiate and track investigations",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 26,
+      "fact_id": "r2f_5c9d21454506b46b2f8c",
+      "issuer_id": "Citi",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "Previously disclosed 2020 consent-order programme with quarterly reporting; funding continuation is not a new commitment.",
+      "related_review_numbers": [
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        36
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_59a9074991f20362fab2",
+          "file_sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+          "source_path": "data/Citi/Citi_2022_Annual_Report.pdf",
+          "locator": "第 62 頁 · block 4",
+          "page": 62,
+          "quote": "continued significant investments by Citi during 2023 \nand beyond",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 27,
+      "fact_id": "r2f_e65981a5e4c2bf864a1d",
+      "issuer_id": "Citi",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "Continuation of existing transformation risk/control/data programme; scope overlaps consent-order disclosures.",
+      "related_review_numbers": [
+        26,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_00922abb0c160ae18f49",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "source_path": "data/Citi/Citi_2023_Annual_Report.pdf",
+          "locator": "第 5 頁 · block 63",
+          "page": 5,
+          "quote": "investing in our Transformation. \nThis is our multi-year effort to strengthen our risk and \ncontrols environment and data architecture",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 28,
+      "fact_id": "r2f_586eaa17b42c2fea0652",
+      "issuer_id": "Citi",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "Prior consent orders motivate continued upgrades, no distinct upgrade specified.",
+      "related_review_numbers": [
+        26,
+        27
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_05abd15c3096f955aade",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "source_path": "data/Citi/Citi_2023_Annual_Report.pdf",
+          "locator": "第 5 頁 · block 64",
+          "page": 5,
+          "quote": "keep making upgrades and improvements",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 29,
+      "fact_id": "r2f_1d13a4ae921995ef94f3",
+      "issuer_id": "Citi",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "CONTINUATION_OR_INCREMENT",
+      "rationale": "Accelerating regulatory reporting and data remediation explicitly builds on progress; origin of underlying remediation predates this wording.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_d6965194a80e4f6c03dc",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "source_path": "data/Citi/Citi_2023_Annual_Report.pdf",
+          "locator": "第 5 頁 · block 65",
+          "page": 5,
+          "quote": "accelerating our work to strengthen \nour regulatory reporting and data remediation",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 30,
+      "fact_id": "r2f_c36d7362bede4dd4e7a3",
+      "issuer_id": "Citi",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "Existing regulatory data-quality remediation effort; no independent deliverable identified.",
+      "related_review_numbers": [
+        26,
+        29,
+        31,
+        33
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_fe343576fc7a624aa36f",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "source_path": "data/Citi/Citi_2023_Annual_Report.pdf",
+          "locator": "第 60 頁 · block 6",
+          "page": 60,
+          "quote": "Citi continues to work\non enhancing its data availability and quality.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 31,
+      "fact_id": "r2f_83b0ac41dc323256439d",
+      "issuer_id": "Citi",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "Repeated consent-order funding and reporting language with updated year, not an independent new promise.",
+      "related_review_numbers": [
+        26,
+        27,
+        29,
+        32
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_433b2579f50d0fba68ca",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "source_path": "data/Citi/Citi_2023_Annual_Report.pdf",
+          "locator": "第 67 頁 · block 7",
+          "page": 67,
+          "quote": "continued significant \ninvestments by Citi during 2024 and beyond",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 32,
+      "fact_id": "r2f_983a87cb0fae2c21fdc0",
+      "issuer_id": "Citi",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "Programme-level continuation; more specific prospective regulatory process automation in row 33.",
+      "related_review_numbers": [
+        26,
+        31,
+        33
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_49a9cf325baa8f87708f",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "source_path": "data/Citi/Citi_2024_Annual_Report.pdf",
+          "locator": "第 18 頁 · block 9",
+          "page": 18,
+          "quote": "Citi’s transformation initiatives will continue to entail \nsignificant investments during 2025 and beyond",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 33,
+      "fact_id": "r2f_a2b85bdcdf5f9b9df5c4",
+      "issuer_id": "Citi",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "2025 regulatory automation and data remediation are concrete actions, potentially incremental scope of row 29; resolve whether new deliverable.",
+      "related_review_numbers": [
+        29,
+        32
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_d844bfc975bee98d0a40",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "source_path": "data/Citi/Citi_2024_Annual_Report.pdf",
+          "locator": "第 18 頁 · block 9",
+          "page": 18,
+          "quote": "automating regulatory processes and remediating data quality \nissues",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 34,
+      "fact_id": "r2f_926e9fb27b326bd4e2de",
+      "issuer_id": "Citi",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "Generic services technology enhancement; Mastercard integration is already completed.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_8a75b4870226663b3d39",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "source_path": "data/Citi/Citi_2024_Annual_Report.pdf",
+          "locator": "第 3 頁 · block 16",
+          "page": 3,
+          "quote": "enhancing our technology",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 35,
+      "fact_id": "r2f_d7e59a4338434a8fff0e",
+      "issuer_id": "Citi",
+      "prior_status": "RECLASSIFICATION_PROPOSED",
+      "review_scope": "PRIOR_TRIAGE_RETAINED",
+      "proposed_disposition": "PRIOR_RECLASSIFICATION_PROPOSAL",
+      "rationale": "Glossary definition of existing Transformation programme, not a new independent commitment.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_d63b82e21e771c495cc7",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "source_path": "data/Citi/Citi_2024_Annual_Report.pdf",
+          "locator": "第 333 頁 · block 18",
+          "page": 333,
+          "quote": "Transformation: Citi has embarked on a multiyear \ntransformation, with the target outcome to change Citi’s \nbusiness and operating models such that they simultaneously \nstrengthen risk and controls and improve Citi’s value to \ncustomers, clients and shareholders. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 36,
+      "fact_id": "r2f_63c7e0e634607dea9728",
+      "issuer_id": "Citi",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "RISK_DISCLOSURE_NOT_DISTINCT_ACTION_LEAD",
+      "rationale": "Regulatory-change expenditure requirement is risk context, not a separately specified transformation deliverable.",
+      "related_review_numbers": [
+        26,
+        31
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_2e20ae8486c898393b80",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "source_path": "data/Citi/Citi_2024_Annual_Report.pdf",
+          "locator": "第 69 頁 · block 5",
+          "page": 69,
+          "quote": "continued substantial technology \nand other investments",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 37,
+      "fact_id": "r2f_702b95e583a2411971bb",
+      "issuer_id": "Citi",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "RETAIN_MULTI_SCOPE_CANDIDATE",
+      "rationale": "One prospective integration spans cash and trade; separate applications are not independent commitments without a split decision.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_e5e9b154fe0c29d4f78d",
+          "file_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+          "source_path": "data/Citi/Citi Develops New Digital Asset Capabilities for Institutional Clients.html",
+          "locator": "HTML block 15 · p",
+          "page": null,
+          "quote": "Citi Token Services will integrate tokenized deposits and smart contracts into Citi’s global network, upgrading core cash management and trade finance capabilities.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 38,
+      "fact_id": "r2f_a0eb69a1f781c15f2020",
+      "issuer_id": "Citi",
+      "prior_status": "RECLASSIFICATION_PROPOSED",
+      "review_scope": "PRIOR_TRIAGE_RETAINED",
+      "proposed_disposition": "PRIOR_RECLASSIFICATION_PROPOSAL",
+      "rationale": "Milestone and service vision, not itself a discrete future action.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_0a9573420f4eeb8221eb",
+          "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+          "source_path": "data/Citi/Citi Token Services Marks New Milestone in Delivering Next Gen Transaction Banking Services to Institutional Clients.html",
+          "locator": "HTML block 15 · p",
+          "page": null,
+          "quote": "This marks a significant milestone in Citi’s journey to deliver real-time, always-on, next generation transaction banking services to some of its largest global clients.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 39,
+      "fact_id": "r2f_d8fb1054904f7448325e",
+      "issuer_id": "Citi",
+      "prior_status": "RECLASSIFICATION_PROPOSED",
+      "review_scope": "PRIOR_TRIAGE_RETAINED",
+      "proposed_disposition": "PRIOR_RECLASSIFICATION_PROPOSAL",
+      "rationale": "Platform launch already announced; strategic investment purpose is not new prospective delivery.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_1104491a52d06bf4c0df",
+          "file_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+          "source_path": "data/Citi/Citi Commercial Bank launches new digital client platform, CitiDirect® Commercial Banking.html",
+          "locator": "HTML block 15 · p",
+          "page": null,
+          "quote": "This is part of Citi’s significant strategic investment plan to meet the growing global needs of these clients by delivering a single-entry point digital platform.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 40,
+      "fact_id": "r2f_714852497f3e0a96f933",
+      "issuer_id": "Citi",
+      "prior_status": "RECLASSIFICATION_PROPOSED",
+      "review_scope": "PRIOR_TRIAGE_RETAINED",
+      "proposed_disposition": "PRIOR_RECLASSIFICATION_PROPOSAL",
+      "rationale": "Expected cost reduction describes anticipated benefit; not an independent action or observed value.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_b987be200d63e4053fff",
+          "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+          "source_path": "data/Citi/Citi Token Services Marks New Milestone in Delivering Next Gen Transaction Banking Services to Institutional Clients.html",
+          "locator": "HTML block 16 · p",
+          "page": null,
+          "quote": "which will reduce costs and streamline processes",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 41,
+      "fact_id": "r2f_199643d7f30b9e3a2840",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "RECLASSIFICATION_PROPOSED",
+      "review_scope": "PRIOR_TRIAGE_RETAINED",
+      "proposed_disposition": "PRIOR_RECLASSIFICATION_PROPOSAL",
+      "rationale": "Partnership and service already announced; evidence is historical deployment/capability.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_cbe7fc9d87977f3e95e0",
+          "file_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+          "source_path": "data/US_Bancorp/US_Bancorp_2022_Annual_Report.pdf",
+          "locator": "第 10 頁 · block 13",
+          "page": 10,
+          "quote": "a partnership  \nannounced in March 2022 with the auto sales \ne-commerce site Driveway.com to support \ninstant settlement for online car purchases  \non the secondary market",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 42,
+      "fact_id": "r2f_19e398e15f30477f6867",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "RECLASSIFICATION_PROPOSED",
+      "review_scope": "PRIOR_TRIAGE_RETAINED",
+      "proposed_disposition": "PRIOR_RECLASSIFICATION_PROPOSAL",
+      "rationale": "Historical Microsoft collaboration with existing integrations; check for separate future action, do not count this as one automatically.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_0095c165d49cf292211f",
+          "file_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+          "source_path": "data/US_Bancorp/US_Bancorp_2022_Annual_Report.pdf",
+          "locator": "第 10 頁 · block 9",
+          "page": 10,
+          "quote": "a significant \ncollaboration with Microsoft to drive our \ntechnology transformation through the power \nof cloud computing",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 43,
+      "fact_id": "r2f_3f2ce1c89ddd0e567520",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "RECLASSIFICATION_PROPOSED",
+      "review_scope": "PRIOR_TRIAGE_RETAINED",
+      "proposed_disposition": "PRIOR_RECLASSIFICATION_PROPOSAL",
+      "rationale": "Agreement already entered and solutions already available; deployment/capability evidence.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_5f36af5e3b9c4bafb4c0",
+          "file_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+          "source_path": "data/US_Bancorp/US_Bancorp_2022_Annual_Report.pdf",
+          "locator": "第 11 頁 · block 13",
+          "page": 11,
+          "quote": "we entered \ninto an agreement with trade-finance fintech LiquidX to expedite \nand simplify supply chain transactions",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "r2a_f3ddbee3fe2de02917e3",
+          "file_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+          "source_path": "data/US_Bancorp/US_Bancorp_2022_Annual_Report.pdf",
+          "locator": "第 11 頁 · block 14",
+          "page": 11,
+          "quote": "This collaboration pairs our strong balance sheet with LiquidX’s \nstreamlined platform technology",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 44,
+      "fact_id": "r2f_567364dba958779dcd3c",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "Use prior technology advances to evolve markets, not a specific prospective technology action.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_7c3fb16dae9e09cb59dd",
+          "file_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+          "source_path": "data/US_Bancorp/US_Bancorp_2022_Annual_Report.pdf",
+          "locator": "第 5 頁 · block 21",
+          "page": 5,
+          "quote": "leveraging the advances we have \nmade in our technology to evolve in the markets \nwe serve",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 45,
+      "fact_id": "r2f_f627cbac0b0aabaa0c23",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "rationale": "Call-center use is a distinct possible operational scope within the four-use-case paragraph; CoE is shared.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_55bf9b0ba5b5ba026b05",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "source_path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 5",
+          "page": 17,
+          "quote": "using artificial intelligence in operations to reduce call center times",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 46,
+      "fact_id": "r2f_f459dc6304cdf7515c25",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "rationale": "Development/testing is a possible separate scope, but CoE is shared.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_a46982613ce9835c7f24",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "source_path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 5",
+          "page": 17,
+          "quote": "increase developer productivity with faster code development and \ntesting",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 47,
+      "fact_id": "r2f_7e4f91ad71007f98e37c",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "rationale": "Marketing personalization listed as a use case, not an independently dated or governed commitment.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_9df92d9f1d52d183e7bf",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "source_path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 5",
+          "page": 17,
+          "quote": "improve marketing performance with scaled personalization",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 48,
+      "fact_id": "r2f_878c915f067935e4b265",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "rationale": "Fraud identification listed as a use case, shared CoE.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_1603b10afed1f2f22492",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "source_path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 5",
+          "page": 17,
+          "quote": "reduce fraud with enhanced fraud identification",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 49,
+      "fact_id": "r2f_1f9b45d27bf091ed4adc",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "Payments business strategy priority, concrete implementation not identified.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_989a42922b7ee1fcadd2",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+          "locator": "第 14 頁 · block 2",
+          "page": 14,
+          "quote": "The world is becoming more digitally connected than ever, and many people and \nbusinesses are looking for ways to move money quickly and easily. We want to \nbe part of that interaction – whether it is tapping a card at a store, transferring \nmoney to a smart device, or sending money to and from clients to businesses \ninstantly. Knowing that, we have made transforming our payments business  \na priority and are committed to advancing the strategy to meet client needs.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 50,
+      "fact_id": "r2f_13cd2a4c4d5af3c34a66",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "RECLASSIFICATION_PROPOSED",
+      "review_scope": "PRIOR_TRIAGE_RETAINED",
+      "proposed_disposition": "PRIOR_RECLASSIFICATION_PROPOSAL",
+      "rationale": "Risk disclosure of expenditure needed to adapt to technology, not a concrete prospective delivery commitment.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_39d27fbfbcd8a90b4cf4",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+          "locator": "第 149 頁 · block 7",
+          "page": 149,
+          "quote": "The adoption and rapid growth of new technologies, \nincluding generative AI, cryptocurrencies, stablecoins, \nother digital assets, blockchain and other distributed ledger \ntechnologies, have required, and will continue to require, \nthe Company to incur substantial expense to adapt its \nsystems, products and services",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 51,
+      "fact_id": "r2f_158c922f87974adeaf36",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "RECLASSIFICATION_PROPOSED",
+      "review_scope": "PRIOR_TRIAGE_RETAINED",
+      "proposed_disposition": "PRIOR_RECLASSIFICATION_PROPOSAL",
+      "rationale": "Competitive risk and generic expenditure requirement, no identifiable future delivery action.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_ad232153d3f4070e15cf",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+          "locator": "第 150 頁 · block 1",
+          "page": 150,
+          "quote": "the adoption of new technologies and \nfurther developments in current technologies require the \nCompany to make substantial expenditures to modify or \nadapt its existing products and services",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 52,
+      "fact_id": "r2f_3f5ce4e756552bc0ce30",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "RISK_DISCLOSURE_NOT_DISTINCT_ACTION_LEAD",
+      "rationale": "Competition risk discussion describes need to develop products; no committed delivery.",
+      "related_review_numbers": [
+        50,
+        51
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_687e6f5d36ca7af50933",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+          "locator": "第 150 頁 · block 1",
+          "page": 150,
+          "quote": "to develop \nnew products and services to keep pace with technological \ndevelopments",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 53,
+      "fact_id": "r2f_a00d629844bae1775d5b",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "CONTINUATION_OR_INCREMENT",
+      "rationale": "Four signature productivity programs will continue into 2026; AI and automation is one of four, not a newly established independent program.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_7393091f50e0dae39491",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+          "locator": "第 5 頁 · block 7",
+          "page": 5,
+          "quote": "will \ncontinue into 2026",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 54,
+      "fact_id": "r2f_704232fbc58d699d2496",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "Future customer-service channels include AI agents as a strategic option; no specific implementation commitment.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_5ef99b708f61e23a919f",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+          "locator": "第 6 頁 · block 7",
+          "page": 6,
+          "quote": "with a human \ntouch or AI agents",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 55,
+      "fact_id": "r2f_0f85fbb3ca4aa10291a8",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "Investment intent across several businesses and digital assets/AI, no particular deliverable.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_98f2ba97e873d1d2f53b",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+          "locator": "第 6 頁 · block 7",
+          "page": 6,
+          "quote": "We will invest \nand innovate around our strengths in capital \nmarkets, payments and investment services to \ncapture the potential of digital assets and AI",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 56,
+      "fact_id": "r2f_0f21df808eeed2ab02a0",
+      "issuer_id": "US_Bancorp",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "General strategy of embracing technology and simplicity, not distinct action.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_55c431f62c1c5f471101",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+          "locator": "第 6 頁 · block 7",
+          "page": 6,
+          "quote": "fully embracing \ntechnology and simplicity",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 57,
+      "fact_id": "r2f_4c3321e4915cc592c052",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "EARLIER_ORIGIN_LEAD",
+      "rationale": "Local October 2022 newsroom record already announces customer rollout; 2022 annual report may refine timing, not a new commitment.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_192a67bc9aef7222cc30",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+          "locator": "第 7 頁 · block 31",
+          "page": 7,
+          "quote": "set to begin rolling out to customers during the first half of \nthis year",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 58,
+      "fact_id": "r2f_b695518b68466c35d2c8",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "SCOPE_TOO_BROAD_PENDING",
+      "rationale": "Strengthening fraud prevention capabilities names a domain but no bounded initiative or independent origin.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_ec0f59d716abbfe58996",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 14",
+          "page": 8,
+          "quote": "Strengthening our technological capabilities in fraud \nprevention",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 59,
+      "fact_id": "r2f_0472c149f240956f3d11",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "RETAIN_ACTION_LEAD",
+      "rationale": "Explicit modernization of corporate risk platforms in a list of planned technology priorities; identify specific platform/earliest disclosure.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_04c45764561c1b947ba3",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 15",
+          "page": 8,
+          "quote": "Modernizing key corporate risk platforms",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 60,
+      "fact_id": "r2f_c18b06dc2a399e17e316",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "SHARED_OR_CONTINUATION_LEAD",
+      "rationale": "2022 planned auto loans platform refresh precedes 2023 decisioning-platform refresh; could be same or narrower phase, do not count both as independent yet.",
+      "related_review_numbers": [
+        65
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_bb222bf56d0d4162c47d",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 16",
+          "page": 8,
+          "quote": "Refreshing our Auto loans platform",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 61,
+      "fact_id": "r2f_bda07aaa1cb333cb4431",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "Umbrella multi-year transformation wording, not an additional independent action.",
+      "related_review_numbers": [
+        59,
+        60
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_cd7892186902db1e40ec",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 17",
+          "page": 8,
+          "quote": "These enhanced digital capabilities are just the start of the \ninitiatives we have planned as part of our multi-year digital \ntransformation.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 62,
+      "fact_id": "r2f_2104b0653441a339619b",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "Existing-platform modernization without identifying platform or deliverable; may cover listed priorities.",
+      "related_review_numbers": [
+        59,
+        60
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_baa3295deb9e03d24d05",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+          "locator": "第 9 頁 · block 22",
+          "page": 9,
+          "quote": "we will \nmodernize our existing platforms",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 63,
+      "fact_id": "r2f_a2b8c1105ffec347665e",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "General continued spending on service, technology and products.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_2c4541009237f2563723",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+          "locator": "第 9 頁 · block 22",
+          "page": 9,
+          "quote": "we will continue to make \nthe investments necessary serve our customers through service, \ntechnology and product enhancements",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 64,
+      "fact_id": "r2f_9af3f0cd527f7c14a5a7",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "rationale": "Extending digital onboarding to branches is a specific rollout scope; not initial digital onboarding launch.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_745b1277871419e7ee0d",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 7 頁 · block 12",
+          "page": 7,
+          "quote": "We are bringing our digital onboarding experience to our branches",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 65,
+      "fact_id": "r2f_01cda3ecf7c5787c0d15",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "rationale": "Refreshing specific auto-lending decisioning platform is distinguishable from general lending digitization, but earlier origin and source support pending.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_acac379a05e55225f5f4",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 10",
+          "page": 8,
+          "quote": "• \nRefreshing our auto-lending decisioning platform ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 66,
+      "fact_id": "r2f_b3667ecbf75e278e25f8",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "CONTINUATION_OR_INCREMENT",
+      "rationale": "Explicit continued work across multiple lending segments; cannot assume new independent origin.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_49873c2664f6ea9ef13d",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 7",
+          "page": 8,
+          "quote": "• \nContinued work to digitize lending origination and servicing platforms for Small Business, Commercial Banking, \nand CIB clients ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 67,
+      "fact_id": "r2f_246b6420cb013e3b9d2d",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "RETAIN_ACTION_LEAD",
+      "rationale": "Enterprise global payments modernization is a concrete prospective domain; compare prior Treasury Services and Payments modernization on same 2022 page.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_027be9278a0ed9e83565",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 8",
+          "page": 8,
+          "quote": "• \nEnabling the modernization and advancement of the enterprise-wide, global payments capabilities creating \noptimized flow of payments, improving operational efficiency, and preparing for potential changes in the market ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 68,
+      "fact_id": "r2f_36a2fad9f919456d1b60",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "EARLIER_ORIGIN_LEAD",
+      "rationale": "2022 annual report already mentions December Vantage announcement; 2023 annual wording may describe delivery or rollout of same channel, not first commitment.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_cf4cfa035674d461c1de",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 9",
+          "page": 8,
+          "quote": "• \nWorking to launch VantageSM, our new digital channel for Commercial Banking and CIB clients to perform real-\ntime payments, automated clearing house, lending servicing, and FX transactions ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 69,
+      "fact_id": "r2f_2818d5a2359723492178",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "RISK_DISCLOSURE_NOT_DISTINCT_ACTION_LEAD",
+      "rationale": "Digital/mobile strategy is embedded in a cybersecurity risk-factor list, not specific investment deliverable.",
+      "related_review_numbers": [
+        71
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_e2060f22840bf64bb94a",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 85 頁 · block 3",
+          "page": 85,
+          "quote": "our plans to continue to implement our digital and \nmobile banking channel strategies",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 70,
+      "fact_id": "r2f_0a0854e1903926ca876e",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "RISK_DISCLOSURE_NOT_DISTINCT_ACTION_LEAD",
+      "rationale": "Remote connectivity solutions in same risk-factor list are unspecified; repeated next year.",
+      "related_review_numbers": [
+        72
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_17fdcdf3f053b5eea654",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 85 頁 · block 3",
+          "page": 85,
+          "quote": "develop additional remote \nconnectivity solutions to serve our customers when and how \nthey want to be served",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 71,
+      "fact_id": "r2f_e120b3b111dcffb61644",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "RISK_DISCLOSURE_NOT_DISTINCT_ACTION_LEAD",
+      "rationale": "Repeats prior digital/mobile banking strategy risk disclosure.",
+      "related_review_numbers": [
+        69
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_e703fb46558be2733486",
+          "file_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2024_Annual_Report.pdf",
+          "locator": "第 80 頁 · block 1",
+          "page": 80,
+          "quote": "our plans to continue to implement our digital and \nmobile banking channel strategies",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 72,
+      "fact_id": "r2f_f37b4e8fee2987797de6",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PENDING_GROUP_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "RISK_DISCLOSURE_NOT_DISTINCT_ACTION_LEAD",
+      "rationale": "Repeats prior remote connectivity risk disclosure.",
+      "related_review_numbers": [
+        70
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_ffe3dedd4d6648063e42",
+          "file_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2024_Annual_Report.pdf",
+          "locator": "第 80 頁 · block 1",
+          "page": 80,
+          "quote": "develop additional remote \nconnectivity solutions",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 73,
+      "fact_id": "r2f_582d9a5169b1feba5c3d",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "Consumer business growth investment across marketing/technology/resources, no specific technology action.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_557bf2f25d67f389ebdd",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+          "locator": "第 5 頁 · block 7",
+          "page": 5,
+          "quote": "will continue to invest",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 74,
+      "fact_id": "r2f_e20bf0ada6e0a1c61aec",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "rationale": "Commercial banking blockchain payment pilot specifies pilot and segment; purpose overlaps stablecoin but mechanism and scope not established identical.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_5c7ec70aec7cc733198b",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+          "locator": "第 6 頁 · block 5",
+          "page": 6,
+          "quote": "pilot blockchain-based payment solutions this year",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 75,
+      "fact_id": "r2f_fccc007c00ce308d8a18",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "CONTINUATION_OR_INCREMENT",
+      "rationale": "Supporting rollout and expansion with EWS is ongoing partner activity, not necessarily new commitment origin.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_1ecc792b95731515d7d2",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 10",
+          "page": 8,
+          "quote": "support the rollout and expansion of Paze",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 76,
+      "fact_id": "r2f_08a496ec9991d6e6dec2",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "rationale": "EWS stablecoin development specifies reserve backing and interoperability; potential related program to payments pilot, not proven same.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_dbaacb2e9e18243228c2",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 12",
+          "page": 8,
+          "quote": "actively involved in developing a stablecoin",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 77,
+      "fact_id": "r2f_cd2220ba6b47576c7a55",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PILOT_CODED_EXPLORATORY",
+      "review_scope": "PRIOR_22_REVIEW_RETAINED",
+      "proposed_disposition": "CONTINUATION_OR_INCREMENT",
+      "rationale": "Existing internal platform and 25,000 users predate intended further users; evaluate expansion as incremental scope, not original deployment.",
+      "related_review_numbers": [],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_6ea8997ecf48b1e0b0f9",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+          "locator": "第 9 頁 · block 7",
+          "page": 9,
+          "quote": "we will continue adding users throughout the year",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    },
+    {
+      "review_no": 78,
+      "fact_id": "r2f_16f68fa1c44eea1f12ec",
+      "issuer_id": "Wells_Fargo",
+      "prior_status": "PENDING_FULL_REVIEW",
+      "review_scope": "NEW_SCOPED_AI_REVIEW",
+      "proposed_disposition": "BROAD_OR_UNSPECIFIED",
+      "rationale": "Broad cloud/digital infrastructure strategy with third-party expertise, no specific new deliverable beyond Fargo.",
+      "related_review_numbers": [
+        57
+      ],
+      "origin_checks": [
+        {
+          "anchor_id": "r2a_515983e596421bb44e1a",
+          "file_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+          "source_path": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+          "locator": "第 2 頁 · block 1",
+          "page": 2,
+          "quote": "Fargo builds on Wells Fargo’s strategic cloud partnerships as the bank plans to leverage third-party expertise and capabilities to execute a new",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "r2a_a3b41c2ae116ab1d74be",
+          "file_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+          "source_path": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+          "locator": "第 2 頁 · block 2",
+          "page": 2,
+          "quote": "digital infrastructure strategy. These enhanced digital capabilities are just the start of many initiatives in Wells Fargo’s multiyear plan to become\ndigital-first and reinvent personal finance.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "formal_approved": false
+    }
+  ],
+  "case_gate_rows": [
+    {
+      "origin_fact_id": "r2f_93cde205030b3e190a20",
+      "scope": "Introduce digital account-opening features",
+      "prior_identity_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_b6094634e31271b73483",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "source_path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+          "locator": "第 24 頁 · block 6",
+          "page": 24,
+          "quote": "working to introduce new features \nto help clients digitally open accounts",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_43fb6b6d0899689f9da93b01",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "source_path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+          "locator": "第 24 頁 · block 6",
+          "page": 24,
+          "quote": "Driving innovation \nWe continuously strive to serve our \nclients with greater speed, security and \nconvenience. In 2022, we launched new \nonline and mobile features, such as \nexpanded e-signature capabilities and \ndigital wire transfers, to help clients more \neasily transact and access a growing \nnumber of products and services online. \nToday, we’re proud to have a record 86% \nof clients digitally active at year-end 2022 \nand are working to introduce new features \nto help clients digitally open accounts \nand more seamlessly move money. We \nalso continue to invest in technology to \nmodernize our service platform as part \nof our commitment to deliver a fully \nintegrated and tailored client experience.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 1,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "No reviewed scope-specific subsequent value; baseline segment and prior origin require review."
+    },
+    {
+      "origin_fact_id": "r2f_fa4cd73324d377a1087e",
+      "scope": "Enable credit inquiries in CashPro Chat",
+      "prior_identity_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_7068093d650a9e8f9ec7",
+          "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+          "source_path": "data/Bank_of_America/BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients _ Newsroom _ Bank of America.mhtml",
+          "locator": "HTML block 42 · p",
+          "page": null,
+          "quote": "support for credit inquiries through CashPro Chat",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_19261bb711ec5af081b97289",
+          "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+          "source_path": "data/Bank_of_America/BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients _ Newsroom _ Bank of America.mhtml",
+          "locator": "HTML block 42 · p",
+          "page": null,
+          "quote": "Bank of America is actively expanding CashPro’s capabilities to meet evolving client needs. Upcoming enhancements include support for credit inquiries through CashPro Chat and streamlined workflows for routine treasury tasks – reinforcing the bank’s commitment to intelligent, scalable solutions for corporate clients worldwide",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [
+        {
+          "fact_id": "r2f_87c2e9a3aeb655e36423",
+          "assessment": "BASELINE_OR_EARLIER",
+          "checks": [
+            {
+              "anchor_id": "r2a_06ac506b9ac33f4b6fac",
+              "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+              "source_path": "data/Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+              "locator": "HTML block 29 · p",
+              "page": null,
+              "quote": "Integration of Erica® Technology Strengthens Self-Service Capabilities for Over 40,000 Clients Around the World",
+              "cached_span_match": true,
+              "direct_normalized_text_match": true
+            },
+            {
+              "anchor_id": "r2a_d1d264919dd0df686c8b",
+              "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+              "source_path": "data/Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+              "locator": "HTML block 31 · p",
+              "page": null,
+              "quote": "CashPro Chat now includes the same proprietary artificial intelligence (AI) and machine learning capabilities behind Erica",
+              "cached_span_match": true,
+              "direct_normalized_text_match": true
+            }
+          ]
+        },
+        {
+          "fact_id": "r2f_19c64aa34dab1a568f5f",
+          "assessment": "RELATED_NOT_ATTRIBUTABLE",
+          "checks": [
+            {
+              "anchor_id": "r2a_285eb8871c294db98bd7",
+              "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+              "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+              "locator": "第 27 頁 · block 10",
+              "page": 27,
+              "quote": "Our clients rely on CashPro to manage working capital globally, \ndrive cash forecasting, access virtual servicing through CashPro \nChat and gain strategic insights informed by real-time analytics.",
+              "cached_span_match": true,
+              "direct_normalized_text_match": true
+            }
+          ]
+        }
+      ],
+      "existing_stated_count": 1,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": false,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Earlier Erica rollout and later generic CashPro use are not credit-inquiry outcome."
+    },
+    {
+      "origin_fact_id": "r2f_702b95e583a2411971bb",
+      "scope": "Integrate tokenized deposits and smart contracts for cash management and trade finance",
+      "prior_identity_disposition": "RETAIN_MULTI_SCOPE_CANDIDATE",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_e5e9b154fe0c29d4f78d",
+          "file_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+          "source_path": "data/Citi/Citi Develops New Digital Asset Capabilities for Institutional Clients.html",
+          "locator": "HTML block 15 · p",
+          "page": null,
+          "quote": "Citi Token Services will integrate tokenized deposits and smart contracts into Citi’s global network, upgrading core cash management and trade finance capabilities.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_8300d6505b045f2f9a71e27b",
+          "file_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+          "source_path": "data/Citi/Citi Develops New Digital Asset Capabilities for Institutional Clients.html",
+          "locator": "HTML block 15 · p",
+          "page": null,
+          "quote": "TORONTO - Citi Treasury and Trade Solutions (TTS) announces the creation and piloting of Citi Token Services for cash management and trade finance. The service uses blockchain and smart contract technologies to deliver digital asset solutions for institutional clients. Citi Token Services will integrate tokenized deposits and smart contracts into Citi’s global network, upgrading core cash management and trade finance capabilities.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [
+        {
+          "fact_id": "r2f_20144feae3c4d471a26c",
+          "assessment": "PROGRESS",
+          "checks": [
+            {
+              "anchor_id": "r2a_8c547474c226e37ced81",
+              "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+              "source_path": "data/Citi/Citi Token Services Marks New Milestone in Delivering Next Gen Transaction Banking Services to Institutional Clients.html",
+              "locator": "HTML block 15 · p",
+              "page": null,
+              "quote": "Citi Token Services for Cash has moved from a pilot program to a live commercial solution, facilitating multimillion dollar transactions for institutional clients.",
+              "cached_span_match": true,
+              "direct_normalized_text_match": true
+            }
+          ]
+        },
+        {
+          "fact_id": "r2f_d21c2cb124be3eae2449",
+          "assessment": "PROGRESS",
+          "checks": [
+            {
+              "anchor_id": "r2a_af22a41ed6767acf8050",
+              "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+              "source_path": "data/Citi/Citi_2024_Annual_Report.pdf",
+              "locator": "第 5 頁 · block 5",
+              "page": 5,
+              "quote": "Elevated Citi Token Services for Cash from a \n\npilot program to a live commercial solution",
+              "cached_span_match": true,
+              "direct_normalized_text_match": true
+            }
+          ]
+        },
+        {
+          "fact_id": "r2f_e2e219ea3d5a88084130",
+          "assessment": "PROGRESS",
+          "checks": [
+            {
+              "anchor_id": "r2a_fef520c0de30815c881c",
+              "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+              "source_path": "data/Citi/Citi Token Services Marks New Milestone in Delivering Next Gen Transaction Banking Services to Institutional Clients.html",
+              "locator": "HTML block 15 · p",
+              "page": null,
+              "quote": "Citi Token Services for Trade also marked a historic milestone by facilitating pilot transactions in partnership with shipping agents, CB Fenton and GAC Panama Shipping.",
+              "cached_span_match": true,
+              "direct_normalized_text_match": true
+            }
+          ]
+        },
+        {
+          "fact_id": "r2f_e4159651a8f7fdb23580",
+          "assessment": "PARTIAL_REPORTED_VALUE",
+          "checks": [
+            {
+              "anchor_id": "r2a_9960c7b058db0a7db0de",
+              "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+              "source_path": "data/Citi/Citi Token Services Marks New Milestone in Delivering Next Gen Transaction Banking Services to Institutional Clients.html",
+              "locator": "HTML block 19 · p",
+              "page": null,
+              "quote": "This solution has enabled us to initiate and program instant payments and liquidity movement between our Citi accounts",
+              "cached_span_match": true,
+              "direct_normalized_text_match": true
+            }
+          ]
+        },
+        {
+          "fact_id": "r2f_9673a42b24a802752431",
+          "assessment": "PARTIAL_REPORTED_VALUE",
+          "checks": [
+            {
+              "anchor_id": "r2a_4bfb2dbf0debfa0ca617",
+              "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+              "source_path": "data/Citi/Citi Token Services Marks New Milestone in Delivering Next Gen Transaction Banking Services to Institutional Clients.html",
+              "locator": "HTML block 19 · p",
+              "page": null,
+              "quote": "reducing the friction caused by cutoff times",
+              "cached_span_match": true,
+              "direct_normalized_text_match": true
+            }
+          ]
+        }
+      ],
+      "existing_stated_count": 1,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "UNKNOWN",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": false,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Cash commercial rollout and trade pilot are progress, two testimonial facts one customer-side qualitative event; outside 12-month proxy, supplementary-only baseline."
+    },
+    {
+      "origin_fact_id": "r2f_f627cbac0b0aabaa0c23",
+      "scope": "AI use in call-center operations",
+      "prior_identity_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_55bf9b0ba5b5ba026b05",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "source_path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 5",
+          "page": 17,
+          "quote": "using artificial intelligence in operations to reduce call center times",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_12f70e593a6f765054a30c6e",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "source_path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 5",
+          "page": 17,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [
+        {
+          "fact_id": "r2f_9286445e91fe28fd8d84",
+          "assessment": "RELATED_NOT_ATTRIBUTABLE",
+          "checks": [
+            {
+              "anchor_id": "r2a_012b64de543cf1418af7",
+              "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+              "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+              "locator": "第 5 頁 · block 7",
+              "page": 5,
+              "quote": "helped us achieve meaningful cost \nsavings within our core operations",
+              "cached_span_match": true,
+              "direct_normalized_text_match": true
+            }
+          ]
+        }
+      ],
+      "existing_stated_count": 3,
+      "unassessable_fields": [
+        "timeframe",
+        "rollout",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Later qualitative faster assistance is narrower than call-center handling time and disclosed beyond 12-month proxy."
+    },
+    {
+      "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+      "scope": "AI-supported software development and testing",
+      "prior_identity_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_a46982613ce9835c7f24",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "source_path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 5",
+          "page": 17,
+          "quote": "increase developer productivity with faster code development and \ntesting",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_12f70e593a6f765054a30c6e",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "source_path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 5",
+          "page": 17,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [
+        {
+          "fact_id": "r2f_9ea92674a000781f7db6",
+          "assessment": "PARTIAL_REPORTED_VALUE",
+          "checks": [
+            {
+              "anchor_id": "r2a_ef5954cc8e134a0b8d1e",
+              "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+              "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+              "locator": "第 13 頁 · block 3",
+              "page": 13,
+              "quote": "Our engineers use AI tools to write and review code faster  \nand to automate processes.",
+              "cached_span_match": true,
+              "direct_normalized_text_match": true
+            }
+          ]
+        }
+      ],
+      "existing_stated_count": 3,
+      "unassessable_fields": [
+        "timeframe",
+        "rollout",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Code-writing and review outcomes narrower than full development/testing; comparison period unknown, disclosed beyond 12-month proxy."
+    },
+    {
+      "origin_fact_id": "r2f_7e4f91ad71007f98e37c",
+      "scope": "AI-supported marketing personalization",
+      "prior_identity_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_9df92d9f1d52d183e7bf",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "source_path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 5",
+          "page": 17,
+          "quote": "improve marketing performance with scaled personalization",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_12f70e593a6f765054a30c6e",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "source_path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 5",
+          "page": 17,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 2,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "No reviewed attributable value for marketing performance."
+    },
+    {
+      "origin_fact_id": "r2f_878c915f067935e4b265",
+      "scope": "AI-supported fraud identification",
+      "prior_identity_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_1603b10afed1f2f22492",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "source_path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 5",
+          "page": 17,
+          "quote": "reduce fraud with enhanced fraud identification",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_12f70e593a6f765054a30c6e",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "source_path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+          "locator": "第 17 頁 · block 5",
+          "page": 17,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [
+        {
+          "fact_id": "r2f_5085876d267a194728ce",
+          "assessment": "BASELINE_OR_EARLIER",
+          "checks": [
+            {
+              "anchor_id": "r2a_93b57eb09061222a0af5",
+              "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+              "source_path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+              "locator": "第 143 頁 · block 6",
+              "page": 143,
+              "quote": "to automate certain business \ndecisions and risk management practices, such as fraud \nidentification",
+              "cached_span_match": true,
+              "direct_normalized_text_match": true
+            }
+          ]
+        }
+      ],
+      "existing_stated_count": 2,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Same baseline fraud use is not subsequent observed fraud reduction."
+    },
+    {
+      "origin_fact_id": "r2f_4c3321e4915cc592c052",
+      "scope": "Fargo customer rollout",
+      "prior_identity_disposition": "EARLIER_ORIGIN_LEAD",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_192a67bc9aef7222cc30",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+          "locator": "第 7 頁 · block 31",
+          "page": 7,
+          "quote": "set to begin rolling out to customers during the first half of \nthis year",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_c6152c57f793658bdb05123d",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+          "locator": "第 7 頁 · block 31",
+          "page": 7,
+          "quote": "•  We rolled out our new consumer mobile app with a simpler, \nmore intuitive user experience which has improved customer \nsatisfaction. We also completed the development of Fargo, \nour new AI-powered virtual assistant, which provides a more \npersonalized, convenient, and simple consumer banking \nexperience. Fargo is currently live for eligible employees and is \nset to begin rolling out to customers during the first half of \nthis year. Providing such digitized services directly to our \ncustomers reduces operational complexity in our service \ncenters and increases customer satisfaction. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [
+        {
+          "fact_id": "r2f_314a1be78cd3bc3d5166",
+          "assessment": "PROGRESS",
+          "checks": [
+            {
+              "anchor_id": "r2a_71438168ff22ac2e3656",
+              "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+              "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+              "locator": "第 7 頁 · block 6",
+              "page": 7,
+              "quote": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year",
+              "cached_span_match": true,
+              "direct_normalized_text_match": true
+            }
+          ]
+        },
+        {
+          "fact_id": "r2f_0dd9c8f1abe305643c56",
+          "assessment": "PROGRESS",
+          "checks": [
+            {
+              "anchor_id": "r2a_81b73974975d63ef72a2",
+              "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+              "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+              "locator": "第 7 頁 · block 6",
+              "page": 7,
+              "quote": "Consumers \ninteracted over 21 million times last year with Fargo",
+              "cached_span_match": true,
+              "direct_normalized_text_match": true
+            }
+          ]
+        }
+      ],
+      "existing_stated_count": 3,
+      "unassessable_fields": [
+        "success_metric",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "April 2023 introduction and Spanish expansion/21m interactions are deployment/adoption, not direct value; earlier origin must be adjudicated before resetting windows."
+    },
+    {
+      "origin_fact_id": "r2f_e20bf0ada6e0a1c61aec",
+      "scope": "Commercial Banking blockchain payment pilot",
+      "prior_identity_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_5c7ec70aec7cc733198b",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+          "locator": "第 6 頁 · block 5",
+          "page": 6,
+          "quote": "pilot blockchain-based payment solutions this year",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_12ad34b023a268c1a0fb8106",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+          "locator": "第 6 頁 · block 5",
+          "page": 6,
+          "quote": "We are also investing in building new digital tools for faster loan approvals and payments and are upgrading our lending systems, \ndigital client experiences, and payment infrastructure. We will also pilot blockchain-based payment solutions this year in \nCommercial Banking to streamline cross-border transactions. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 3,
+      "unassessable_fields": [
+        "success_metric",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Immature at cutoff under filing proxy; no later source in original corpus."
+    },
+    {
+      "origin_fact_id": "r2f_08a496ec9991d6e6dec2",
+      "scope": "Develop reserve-backed interoperable stablecoin with EWS",
+      "prior_identity_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_dbaacb2e9e18243228c2",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 12",
+          "page": 8,
+          "quote": "actively involved in developing a stablecoin",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_93c0ab8f636f446f93d2526c",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 12",
+          "page": 8,
+          "quote": "We are also working inside Wells Fargo and with others in the industry on stablecoins and tokenization. Through our collaboration \nwith Early Warning Services, we are actively involved in developing a stablecoin aimed at facilitating efficient, low-cost payments for \nretail and cross-border transactions. This stablecoin, backed by reserves and designed for interoperability, will leverage \nblockchain technology. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 1,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Immature; intended low cost is not realized value."
+    },
+    {
+      "origin_fact_id": "r2f_cd2220ba6b47576c7a55",
+      "scope": "Expand users of internal GenAI platform",
+      "prior_identity_disposition": "CONTINUATION_OR_INCREMENT",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_6ea8997ecf48b1e0b0f9",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+          "locator": "第 9 頁 · block 7",
+          "page": 9,
+          "quote": "we will continue adding users throughout the year",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_6e77ded5473ee2dd407fe022",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+          "locator": "第 9 頁 · block 7",
+          "page": 9,
+          "quote": "We have developed an internal platform which gives employees access to tools from other technology providers and multiple \nmodels or Large Language Models. This platform provides access to both public and private data, in a secure and controlled \nenvironment, where employees can build and eventually deploy custom GenAI solutions and agents. We currently have about \n25,000 users and we will continue adding users throughout the year. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 2,
+      "unassessable_fields": [
+        "success_metric",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Immature; user count is baseline adoption."
+    },
+    {
+      "origin_fact_id": "r2f_8c0a9f3267fe0f8bd6f9",
+      "scope": "Scale Global Markets automation",
+      "prior_identity_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_cb2634cbc607fac9fd47",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+          "locator": "第 29 頁 · block 4",
+          "page": 29,
+          "quote": "we will scale automation",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_e595f5a5705e3b45a27f5f5f",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+          "locator": "第 29 頁 · block 4",
+          "page": 29,
+          "quote": "Driving innovation for client success\nInnovation remains central to our strategy. We’re leveraging artificial \nintelligence to help enhance capital efficiency and the client \nexperience, automating research, intelligence and workflows to \naccelerate decision-making. Ongoing investment in data and analytics \nhelps enable real-time insights and predictive capabilities. Looking \nahead, we will scale automation, expand algorithmic execution and \nexplore solutions to streamline settlement and reduce risk. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 1,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Immature; prior automation described as ongoing."
+    },
+    {
+      "origin_fact_id": "r2f_30b59511e0b43e31da4c",
+      "scope": "Expand algorithmic execution",
+      "prior_identity_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_cfa6fb434455c95c433e",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+          "locator": "第 29 頁 · block 4",
+          "page": 29,
+          "quote": "expand algorithmic execution",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_e595f5a5705e3b45a27f5f5f",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "source_path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+          "locator": "第 29 頁 · block 4",
+          "page": 29,
+          "quote": "Driving innovation for client success\nInnovation remains central to our strategy. We’re leveraging artificial \nintelligence to help enhance capital efficiency and the client \nexperience, automating research, intelligence and workflows to \naccelerate decision-making. Ongoing investment in data and analytics \nhelps enable real-time insights and predictive capabilities. Looking \nahead, we will scale automation, expand algorithmic execution and \nexplore solutions to streamline settlement and reduce risk. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 1,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Immature; no distinct outcome observed."
+    },
+    {
+      "origin_fact_id": "r2f_64a39a1a05f328f09c2e",
+      "scope": "CashPro Search investigation functionality",
+      "prior_identity_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_c7120822a3a5e838888f",
+          "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+          "source_path": "data/Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+          "locator": "HTML block 46 · li",
+          "page": null,
+          "quote": "more robust functionality added to CashPro Search, including the ability to initiate and track investigations",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_5bd0c920211b8602f7a2d727",
+          "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+          "source_path": "data/Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+          "locator": "HTML block 46 · li",
+          "page": null,
+          "quote": "Further enhancements to CashPro Forecasting and more robust functionality added to CashPro Search, including the ability to initiate and track investigations.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 1,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "UNKNOWN",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": false,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Existing Search and Chat metrics cannot be attributed to later investigation functionality."
+    },
+    {
+      "origin_fact_id": "r2f_1d13a4ae921995ef94f3",
+      "scope": "Strengthen regulatory reporting and data remediation",
+      "prior_identity_disposition": "CONTINUATION_OR_INCREMENT",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_d6965194a80e4f6c03dc",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "source_path": "data/Citi/Citi_2023_Annual_Report.pdf",
+          "locator": "第 5 頁 · block 65",
+          "page": 5,
+          "quote": "accelerating our work to strengthen \nour regulatory reporting and data remediation",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_55b661e5e97b681093b61d14",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "source_path": "data/Citi/Citi_2023_Annual_Report.pdf",
+          "locator": "第 5 頁 · block 65",
+          "page": 5,
+          "quote": "This year’s priorities include accelerating our work to strengthen \nour regulatory reporting and data remediation. Those efforts will \nbuild on the progress we have made this year. Our controls are \nmore robust, exemplified by our new wholesale credit risk target \noperating model. By automating processes, they’re getting \nbetter and faster: booking or amending loans in North America \nnow takes half the time it once did. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 1,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "2024 adverse regulatory event and later platform/data onboarding are scope-related; no causal or binary endpoint."
+    },
+    {
+      "origin_fact_id": "r2f_a00d629844bae1775d5b",
+      "scope": "Continue AI and automation productivity programme into 2026",
+      "prior_identity_disposition": "CONTINUATION_OR_INCREMENT",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_7393091f50e0dae39491",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+          "locator": "第 5 頁 · block 7",
+          "page": 5,
+          "quote": "will \ncontinue into 2026",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_47618fbf6c5865bd31de7e38",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "source_path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+          "locator": "第 5 頁 · block 7",
+          "page": 5,
+          "quote": "During the past six years, we undertook an \nambitious effort to elevate our digital capabilities \nfrom customer experiences to production \nsystems across custody, loan underwriting, \nforeign exchange, mortgage, card, merchant \ngateways, broker dealer and more. These legacy \ninvestments – augmented by our cloud migration \nand rapid deployment of artificial intelligence (AI) \ncapabilities – helped us achieve meaningful cost \nsavings within our core operations and essentially \nmaintain flat expenses, even as we invested more \nthan $2.5 billion in 2025 to drive organic growth. \nEarly in 2025, we organized our efforts around \nfour signature productivity programs: AI and \nautomation, location optimization, real estate \nrationalization, and organizational simplicity. \nThese programs have further runway and will \ncontinue into 2026.",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 2,
+      "unassessable_fields": [
+        "success_metric",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Immature; aggregate savings are prior and multi-factor."
+    },
+    {
+      "origin_fact_id": "r2f_b695518b68466c35d2c8",
+      "scope": "Strengthen fraud prevention technology",
+      "prior_identity_disposition": "SCOPE_TOO_BROAD_PENDING",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_ec0f59d716abbfe58996",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 14",
+          "page": 8,
+          "quote": "Strengthening our technological capabilities in fraud \nprevention",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_27e14d089c633508b05b0803",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 14",
+          "page": 8,
+          "quote": "•  Strengthening our technological capabilities in fraud \nprevention ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 1,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "No reviewed attributable fraud loss reduction."
+    },
+    {
+      "origin_fact_id": "r2f_01cda3ecf7c5787c0d15",
+      "scope": "Refresh auto-lending decisioning platform",
+      "prior_identity_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_acac379a05e55225f5f4",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 10",
+          "page": 8,
+          "quote": "• \nRefreshing our auto-lending decisioning platform ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_e1fdc88f63e30c508e40ac5b",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 10",
+          "page": 8,
+          "quote": "• \nRefreshing our auto-lending decisioning platform ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 1,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Generic loan results cannot establish decisioning platform impact."
+    },
+    {
+      "origin_fact_id": "r2f_9af3f0cd527f7c14a5a7",
+      "scope": "Bring digital onboarding into branches",
+      "prior_identity_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_745b1277871419e7ee0d",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 7 頁 · block 12",
+          "page": 7,
+          "quote": "We are bringing our digital onboarding experience to our branches",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_9a9d9ff0b57bfa5538d5ea13",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 7 頁 · block 12",
+          "page": 7,
+          "quote": "• \nWe are bringing our digital onboarding experience to our branches, creating a fast and easy \nexperience for our customers. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 1,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Source support pending; no reviewed attributable branch outcome."
+    },
+    {
+      "origin_fact_id": "r2f_36a2fad9f919456d1b60",
+      "scope": "Launch Vantage for commercial clients",
+      "prior_identity_disposition": "EARLIER_ORIGIN_LEAD",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_cf4cfa035674d461c1de",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 9",
+          "page": 8,
+          "quote": "• \nWorking to launch VantageSM, our new digital channel for Commercial Banking and CIB clients to perform real-\ntime payments, automated clearing house, lending servicing, and FX transactions ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_561f53327929d67e2dddde3b",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 9",
+          "page": 8,
+          "quote": "• \nWorking to launch VantageSM, our new digital channel for Commercial Banking and CIB clients to perform real-\ntime payments, automated clearing house, lending servicing, and FX transactions ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 1,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "2025 annual modernization describes ongoing platform; not evidence of original launch date or value."
+    },
+    {
+      "origin_fact_id": "r2f_fccc007c00ce308d8a18",
+      "scope": "Support Paze rollout and expansion",
+      "prior_identity_disposition": "CONTINUATION_OR_INCREMENT",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_1ecc792b95731515d7d2",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 10",
+          "page": 8,
+          "quote": "support the rollout and expansion of Paze",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_90ad2eb3dfbe6ea06617dfd5",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 10",
+          "page": 8,
+          "quote": "We are working closely with Early Warning Services (EWS) to support the rollout and expansion of Paze, an online checkout solution. \nPaze simplifies online shopping by allowing customers to use their eligible Wells Fargo credit and debit cards without entering card \ndetails, enhancing security and convenience at participating merchants. ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 1,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Immature; convenience/security describe intended capability, not realized value."
+    },
+    {
+      "origin_fact_id": "r2f_b3667ecbf75e278e25f8",
+      "scope": "Digitize business lending origination and servicing",
+      "prior_identity_disposition": "CONTINUATION_OR_INCREMENT",
+      "baseline_checks": [
+        {
+          "anchor_id": "r2a_49873c2664f6ea9ef13d",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 7",
+          "page": 8,
+          "quote": "• \nContinued work to digitize lending origination and servicing platforms for Small Business, Commercial Banking, \nand CIB clients ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        },
+        {
+          "anchor_id": "baseline_3bfcefc16bcca39cc6c00cb9",
+          "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+          "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+          "locator": "第 8 頁 · block 7",
+          "page": 8,
+          "quote": "• \nContinued work to digitize lending origination and servicing platforms for Small Business, Commercial Banking, \nand CIB clients ",
+          "cached_span_match": true,
+          "direct_normalized_text_match": true
+        }
+      ],
+      "followup_checks": [],
+      "existing_stated_count": 1,
+      "unassessable_fields": [
+        "success_metric",
+        "timeframe",
+        "rollout",
+        "governance",
+        "tracking"
+      ],
+      "publication_verified": false,
+      "source_provenance": "UNVERIFIED",
+      "source_coverage": "PARTIAL",
+      "independent_commitment_approved": false,
+      "reviewed_complete_followup_inventory": false,
+      "independent_review_approved": false,
+      "primary_baseline_tier_candidate": true,
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "formal_eligible_12": false,
+      "formal_eligible_24": false,
+      "positive_value_signal_12": null,
+      "positive_value_signal_24": null,
+      "outcome_assessment_retained": "Source support pending; broad loan figures not attributable to this initiative."
+    }
+  ],
+  "targeted_checks": [
+    {
+      "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "page": 8,
+      "quote": "Refreshing our Auto loans platform",
+      "direct_normalized_text_match": true,
+      "interpretation": "Earlier broad refresh lead for 2023 narrower auto-lending decisioning; identity not resolved."
+    },
+    {
+      "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "page": 8,
+      "quote": "Refreshing our auto-lending decisioning platform",
+      "direct_normalized_text_match": true,
+      "interpretation": "Later narrower refresh is a planned action, not completion evidence."
+    },
+    {
+      "source_path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "page": 8,
+      "quote": "Continued modernization of our Treasury Services and Payments platforms",
+      "direct_normalized_text_match": true,
+      "interpretation": "Earlier payments modernization scope lead; compare enterprise-wide global payments action in 2023."
+    },
+    {
+      "source_path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "page": 8,
+      "quote": "Enabling the modernization and advancement of the enterprise-wide, global payments capabilities",
+      "direct_normalized_text_match": true,
+      "interpretation": "Later modernization action, not a realized efficiency measurement."
+    }
+  ]
+}

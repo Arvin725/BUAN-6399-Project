@@ -1,0 +1,118 @@
+{
+  "provenance": "AI-assisted selected source probes, not independent human gold, not exhaustive recall denominator",
+  "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+  "probes": [
+    {
+      "group": 2,
+      "page": 4,
+      "anchor": {
+        "anchor_id": "r2a_e7876ca3f238c681e93b",
+        "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+        "block_id": "r2b_2f7f8bdab6eb2134980dcfe9",
+        "locator": "第 4 頁 · block 34",
+        "block_sha256": "c0fbc9a9d4e64b4294786d95d28099431fcdb91aaca0daa9dc32883168cf53ec",
+        "start": 148,
+        "end": 174,
+        "quote": "launched two AI \nplatforms"
+      },
+      "expected_semantic_boundary": "DEPLOYMENT",
+      "rationale": "Explicit launch; do not infer measured value merely from employee access."
+    },
+    {
+      "group": 2,
+      "page": 6,
+      "anchor": {
+        "anchor_id": "r2a_761a24339119edd95af6",
+        "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+        "block_id": "r2b_bab6fe70b4b2816b78a344ff",
+        "locator": "第 6 頁 · block 5",
+        "block_sha256": "29deb50c9587fab95884e045a6fd0ae52ff3290e9610be78e8b52361368f0375",
+        "start": 4,
+        "end": 67,
+        "quote": "Rolled out generative AI tools for \nmore than 140,000 employees"
+      },
+      "expected_semantic_boundary": "DEPLOYMENT_OR_ADOPTION",
+      "rationale": "Actual rollout/reach; intended productivity is not measured operational value."
+    },
+    {
+      "group": 19,
+      "page": 63,
+      "anchor": {
+        "anchor_id": "r2a_e99e38b0a11ccc460eed",
+        "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+        "block_id": "r2b_3a226bfe990a3c077c05e1a2",
+        "locator": "第 63 頁 · block 3",
+        "block_sha256": "86b6951aa4b901fc99b98aa66133da1174759bd13d5e57ec789d722eed85d475",
+        "start": 337,
+        "end": 428,
+        "quote": "without sufficient \ncontrols, governance and risk management may result in \nincreased risks"
+      },
+      "expected_semantic_boundary": "CONDITIONAL_RISK_NOT_ADVERSE_EVENT",
+      "rationale": "Hypothetical risk is not an observed adverse event."
+    },
+    {
+      "group": 20,
+      "page": 63,
+      "anchor": {
+        "anchor_id": "r2a_dad783c8b65ca49027ca",
+        "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+        "block_id": "r2b_9747e641388b3ffe59a4b466",
+        "locator": "第 63 頁 · block 10",
+        "block_sha256": "ce81b762e551dfe1798df25f82465b178ee1cad39943b768dce273b40857b499",
+        "start": 220,
+        "end": 295,
+        "quote": "Generative AI tools are \navailable to employees within parts of the Company"
+      },
+      "expected_semantic_boundary": "CAPABILITY_OR_DEPLOYMENT",
+      "rationale": "Current availability is not a quantified benefit."
+    },
+    {
+      "group": 20,
+      "page": 63,
+      "anchor": {
+        "anchor_id": "r2a_e6f101a939d18a34719a",
+        "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+        "block_id": "r2b_9747e641388b3ffe59a4b466",
+        "locator": "第 63 頁 · block 10",
+        "block_sha256": "ce81b762e551dfe1798df25f82465b178ee1cad39943b768dce273b40857b499",
+        "start": 316,
+        "end": 381,
+        "quote": "Citi may more broadly use, develop and incorporate \nGenerative AI"
+      },
+      "expected_semantic_boundary": "CONDITIONAL_OR_AMBIGUOUS",
+      "rationale": "Conditional possibility; not a confirmed delivery commitment."
+    },
+    {
+      "group": 79,
+      "page": 254,
+      "anchor": {
+        "anchor_id": "r2a_e2e017d9abf34553b144",
+        "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+        "block_id": "r2b_8849154bc08866773fd286cb",
+        "locator": "第 254 頁 · block 13",
+        "block_sha256": "3a4b7d2c31588215f61276068bdc6eb5b34f5ab1b8718cfb5b8a3921406e3c1a",
+        "start": 0,
+        "end": 16,
+        "quote": "Total loans, net"
+      },
+      "expected_semantic_boundary": "CONTEXT_NOT_AI_OUTCOME",
+      "rationale": "Do not attribute general financial table to an AI initiative."
+    },
+    {
+      "group": 104,
+      "page": 335,
+      "anchor": {
+        "anchor_id": "r2a_45d600d8939301c506e5",
+        "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+        "block_id": "r2b_e509d7c33f3247fffdca8b43",
+        "locator": "第 335 頁 · block 24",
+        "block_sha256": "4b65c6d043db64aa7612c269d0b905d9ca32f26d293c3269fb26ef59c5b9d01b",
+        "start": 0,
+        "end": 17,
+        "quote": "Form of Indenture"
+      },
+      "expected_semantic_boundary": "CONTEXT_NOT_AI_OUTCOME",
+      "rationale": "Legal exhibit index, not digital investment evidence."
+    }
+  ]
+}

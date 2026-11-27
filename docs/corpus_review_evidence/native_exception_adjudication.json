@@ -1,0 +1,3194 @@
+{
+  "status": "AI_ASSISTED_TRIAGE_NOT_INDEPENDENT",
+  "material_sha256": "b4a10634e5798891366892682ed6dce5326f30e638050b9187c9770665ef6baa",
+  "candidate_review": [
+    {
+      "candidate_id": "r2c_d310567d32a03b020ecd",
+      "run": "output/analysis/citi_annual",
+      "group": 20,
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Conditional future GenAI use (“may”); no definite action.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_b6a8ade9ffe29fa458e5",
+      "run": "output/analysis/citi_annual",
+      "group": 2,
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_23b4c173da04213a1148",
+      "run": "output/analysis/citi_annual",
+      "group": 2,
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_67aa2241da541ef61eed",
+      "run": "output/analysis/citi_annual",
+      "group": 19,
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_8b0a0896f92959779940",
+      "run": "output/analysis/citi_annual",
+      "group": 6,
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_b685ddd081ed2e2ded65",
+      "run": "output/analysis/citi_annual",
+      "group": 17,
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_e5dbc9df8c4a33c3a59b",
+      "run": "output/analysis/citi_annual",
+      "group": 17,
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_e186f9056498c99ff187",
+      "run": "output/analysis/citi_annual",
+      "group": 49,
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_e95800c5fdd575d492bd",
+      "run": "output/analysis/corpus_batch/document_01",
+      "group": 1,
+      "source_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_6d3a06f9c7d042578aef",
+      "run": "output/analysis/corpus_batch/document_01",
+      "group": 1,
+      "source_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_4a04690ff5aec1f749fd",
+      "run": "output/analysis/corpus_batch/document_03",
+      "group": 1,
+      "source_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_c05bee4302682dec487a",
+      "run": "output/analysis/corpus_batch/document_03",
+      "group": 1,
+      "source_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_dadc45d9bee9d2a09bd0",
+      "run": "output/analysis/corpus_batch/document_03",
+      "group": 1,
+      "source_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_b6fdbcbebb338868dd07",
+      "run": "output/analysis/corpus_batch/document_03",
+      "group": 1,
+      "source_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_91f72e223f0c0e53737b",
+      "run": "output/analysis/corpus_batch/document_03",
+      "group": 1,
+      "source_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Retrospective intention and expected benefits; useful baseline context, not a separate current commitment; retrieve 2022 Investor Day if eligible.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d947607fb1926153d664",
+      "run": "output/analysis/corpus_batch/document_03",
+      "group": 1,
+      "source_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Anticipated evolution is not a specific prospective action.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_e04045b5ed061dbc11f8",
+      "run": "output/analysis/corpus_batch/document_03",
+      "group": 1,
+      "source_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_686e100c2c0ef1891ae1",
+      "run": "output/analysis/corpus_batch/document_03",
+      "group": 1,
+      "source_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_973a24b338de02324947",
+      "run": "output/analysis/corpus_batch/document_04",
+      "group": 1,
+      "source_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_33b73f00c4248e604446",
+      "run": "output/analysis/corpus_batch/document_04",
+      "group": 1,
+      "source_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_401fe84cb5294e1922ff",
+      "run": "output/analysis/corpus_batch/document_04",
+      "group": 1,
+      "source_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_af390237aaa33c023893",
+      "run": "output/analysis/corpus_batch/document_04",
+      "group": 1,
+      "source_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_cd65ac571feefec37e7c",
+      "run": "output/analysis/corpus_batch/document_04",
+      "group": 1,
+      "source_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Generic technology wording lacks standalone action.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_ab517670c7ccf3b54873",
+      "run": "output/analysis/corpus_batch/document_05",
+      "group": 1,
+      "source_sha256": "4e69e137bbad2ab913f0157400317315697e88576f0c1a2e015703fe0b4b5a4c",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_95e448e617ee91fabf8e",
+      "run": "output/analysis/corpus_batch/document_07",
+      "group": 1,
+      "source_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d91ea89335639428dc72",
+      "run": "output/analysis/corpus_batch/document_08",
+      "group": 2,
+      "source_sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Need to modernize is insufficient by itself; retain context.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_85808688ff5500b7c27e",
+      "run": "output/analysis/corpus_batch/document_08",
+      "group": 3,
+      "source_sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_9253face0e3f10ffd6a8",
+      "run": "output/analysis/corpus_batch/document_08",
+      "group": 4,
+      "source_sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_a30bef07f204762398b7",
+      "run": "output/analysis/corpus_batch/document_08",
+      "group": 4,
+      "source_sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_1f5db2cd5e2f6eee904f",
+      "run": "output/analysis/corpus_batch/document_08",
+      "group": 47,
+      "source_sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_0ff0e94982e6e3b78028",
+      "run": "output/analysis/corpus_batch/document_08",
+      "group": 51,
+      "source_sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Accounting scope of software assets, not a distinct initiative.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_58c4728b76fdd6275ca3",
+      "run": "output/analysis/corpus_batch/document_09",
+      "group": 1,
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_38f0543d6ce7a385583d",
+      "run": "output/analysis/corpus_batch/document_09",
+      "group": 1,
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_b2e8f7937db0a9dc5038",
+      "run": "output/analysis/corpus_batch/document_09",
+      "group": 2,
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_7f2bf390b3e8ce547ee5",
+      "run": "output/analysis/corpus_batch/document_09",
+      "group": 2,
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_0c17eb3d04cbb301010d",
+      "run": "output/analysis/corpus_batch/document_09",
+      "group": 2,
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_245dabf8143f94c2172b",
+      "run": "output/analysis/corpus_batch/document_09",
+      "group": 17,
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_4823fa3edc4593f76b2f",
+      "run": "output/analysis/corpus_batch/document_09",
+      "group": 53,
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Accounting scope of software assets, not a distinct initiative.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_9c0fb7803f2eaa753728",
+      "run": "output/analysis/corpus_batch/document_10",
+      "group": 1,
+      "source_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_7bca0966605c39f8d1b5",
+      "run": "output/analysis/corpus_batch/document_10",
+      "group": 1,
+      "source_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_41b8a35b77cdc9820cbb",
+      "run": "output/analysis/corpus_batch/document_10",
+      "group": 2,
+      "source_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_1af8942624f20c7e74be",
+      "run": "output/analysis/corpus_batch/document_10",
+      "group": 4,
+      "source_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_aa9357b7f20e20679a5e",
+      "run": "output/analysis/corpus_batch/document_10",
+      "group": 5,
+      "source_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_5fa5df049bb69e5629b1",
+      "run": "output/analysis/corpus_batch/document_10",
+      "group": 5,
+      "source_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_24bf7982efeb1033cce4",
+      "run": "output/analysis/corpus_batch/document_10",
+      "group": 45,
+      "source_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_7a807856b66ba5a6ea82",
+      "run": "output/analysis/corpus_batch/document_10",
+      "group": 51,
+      "source_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Accounting scope of software assets, not a distinct initiative.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_6a82cfbc636b4b4730b2",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 2,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_b9f9576278b31fecd3bd",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 2,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_12bd7771c0170ea6d8ac",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 2,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_14626996395b68d7896b",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 2,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_1d492cb755b0b90440f3",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 2,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_56b548a43c8d5d26f642",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 2,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_e0d6bb980caeb791a20d",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 2,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_fca910e8bbe430575eac",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 2,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d4f268de105e78790f56",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 2,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_dbade6d984e26ec03916",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 3,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_3e362a334aca59bd9ed3",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 4,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_843989da7ef34b66e8de",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 5,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_16e339fabbd6f7bcb924",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 5,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d695e69ed123ce3e8508",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 5,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_17c39ba60fd7615da23c",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 6,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_df6fb723c7780b6c30e5",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 6,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_369be4e60b6589f6b6df",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 6,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_da5c7ccaa313427dd41d",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 7,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_02c9791c9923bb577baa",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 7,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_2cdfc771fe3d26c62d1b",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 7,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_70b93941947fbd890fd4",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 8,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_f277e4bd8353b48f5d55",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 8,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_ef9a5a77d75e1a05d020",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 8,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_01f51b835d99c63daf23",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 8,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d1a78141978d2f289674",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 8,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_bed64f2ba25b7bba124a",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 10,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_1e657c80d7a3e6893059",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 10,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_eb65fe84aace94d59b1a",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 18,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_5dd5f0e0ac66c7ff11e6",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 18,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_64b5214aad05cbda50d3",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 22,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_ac8ce7ae296a7a125f11",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 23,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "KPI table purpose, not an initiative-specific tracking commitment; retain as context.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_effc955f8ff6d3a4f9c1",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "group": 23,
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_2c30a5d95f8d4af83c85",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 2,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_1b077883673a3fa66f73",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 2,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_e1bac0930c4a25f510f2",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 2,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_291423fb8ec51933c6ba",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 3,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_934fd9ca727d8b8503c5",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 5,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_601ca898e462709c9c44",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 5,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d516832eee4613d5572b",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 5,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_89c39c54563aaaf23242",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 5,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_b01655acf3c552bef6ab",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 5,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_5957ca51121033d4b443",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 6,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_021729b65973b947f990",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 7,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_8b181f22bad7fe0a04cc",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 7,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_a2aa2e36dae678bcc328",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 9,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_373eae1e56f7a47cc8d5",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 9,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_653fc313a21a408e81ff",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 9,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_0df50bf1de10c521879e",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 9,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_405525bcbece58deb3d4",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 10,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_09899e0d6e42582103d4",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 10,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_ff82017a043173b8e936",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 10,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d5ca32c2e8021ff4ca85",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 20,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_7c1299c626aa026f872a",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "group": 23,
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d40cd5d4b43d01c130fe",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 2,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_2bf96ffeb0349c81e25b",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 2,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_bb7429b0b96390f23d28",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 2,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_35d8eae7d7e8efb8f4ba",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 4,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_04beba04b79529492949",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 4,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_88cb024fa43d947bc926",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 4,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_5a0b5f21c415bd6b0685",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 5,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d6693238c2bb156a8134",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 5,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_826591f683f9f26bab16",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 6,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_41d915626521edeaa020",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 6,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_74f2ba9429fafce4e3d2",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 6,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_c7cf547cf6da2f6a2ff7",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 6,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d34ceee0710a4039a2ce",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 7,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_877264962a6d147c2230",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 7,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Generic allocation statement, no discrete technology action.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_6fa27eaf15e70cd85ad2",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 8,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "AI topic language alone does not establish issuer deployment.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_026cd5b19d3966a6e149",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 9,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_1d987945697cf314bc79",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 9,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_613c12d222360748d7f3",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 18,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_eb8640ea2cd3a9e31641",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 21,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Broad expense description, not an individual technology initiative.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_e2b4830cb2f5b6c4cc64",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 21,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Broad expense description, not an individual technology initiative.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_4713bd32320a3433eae7",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 21,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Broad expense description, not an individual technology initiative.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_8dd0e8f8da08aa4da5b4",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 21,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_0215532a0bd6bec43c2a",
+      "run": "output/analysis/corpus_bofa/document_03",
+      "group": 21,
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d4f9ca6472d5ad7ba83d",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 1,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "General investment imperative; no discrete action.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_17e8c06ce9369674cc6a",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 1,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_5beb4c23ebf63e29d33a",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 2,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_4ef6c650357dca8b2116",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 2,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_1bec999ecaa020ae76e8",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 2,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_5bbac93f7904da444fae",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 2,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_7dae6736db79e8e8ddc6",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 2,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_2ebc5420ba37afc8a511",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 2,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_481fab5ee1af0d148f5e",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 2,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Indefinite aspiration, no measurable action or scope.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_6f595a864727b9cafc3a",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 5,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_66e2e581b42b1c072d02",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 5,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_e1e2f7f2774c72e8b22e",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 6,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Generic platform investment phrase; check adjacent context before interpreting as action.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_c3be9ad0292509f507a1",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 6,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_4aac7aa6daa3526ed756",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 7,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Purpose/expected benefits do not establish realized value.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_6a8fa43327f634c7506d",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 7,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_5846d5755ec1cfa3e328",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 8,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_68794af5628ed37cdcd1",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 8,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_9242b24cebe8becea38d",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 8,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_acf3c3b236795f965ba0",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 8,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d3e0d57fac0bd94ec20d",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 9,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_0c06711e436e77701b70",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 9,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_7a527d95cd0df4ffece4",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 9,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_c3a58ef05dcf32507b1e",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 9,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_49b5046224dbbe4fca5f",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 9,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_a1effa3a9cb8c1904345",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 9,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_14dde46d6c1480ac7b49",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 9,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_4159234e91441d7c324b",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 9,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_c9565c5d365b59ee91bf",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 10,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_8a20bb0a370dea17f0ee",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 16,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_e1a5ae2082a2277f4e79",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 20,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_0f75180a2cf238b60601",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "group": 20,
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_77a661eeb61d1aa1332f",
+      "run": "output/analysis/corpus_wells_fargo/document_01",
+      "group": 3,
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_9bbad2880ecda7cc8cb3",
+      "run": "output/analysis/corpus_wells_fargo/document_01",
+      "group": 3,
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_224887d1990fa4fb0154",
+      "run": "output/analysis/corpus_wells_fargo/document_01",
+      "group": 3,
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_e0d13a1854cdf02172c8",
+      "run": "output/analysis/corpus_wells_fargo/document_01",
+      "group": 3,
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_6deb9c4c2f7d8bd401c8",
+      "run": "output/analysis/corpus_wells_fargo/document_01",
+      "group": 3,
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_81b7f61b07b6cd8ca623",
+      "run": "output/analysis/corpus_wells_fargo/document_01",
+      "group": 3,
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_37480265f57e82c93738",
+      "run": "output/analysis/corpus_wells_fargo/document_01",
+      "group": 8,
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Technology contract expenses alone do not establish specific action or return.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_7ab3f2627b76b21cb3ef",
+      "run": "output/analysis/corpus_wells_fargo/document_01",
+      "group": 36,
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_ee4663626c124bd09eb0",
+      "run": "output/analysis/corpus_wells_fargo/document_01",
+      "group": 36,
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_cfde0194a908b7252fbc",
+      "run": "output/analysis/corpus_wells_fargo/document_01",
+      "group": 39,
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_59fc2d6a680124c95851",
+      "run": "output/analysis/corpus_wells_fargo/document_01",
+      "group": 39,
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_a449886eb8dca146a0d9",
+      "run": "output/analysis/corpus_wells_fargo/document_02",
+      "group": 2,
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_32cc474d99c14fcb1cca",
+      "run": "output/analysis/corpus_wells_fargo/document_02",
+      "group": 3,
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_949bdcce04eab6ef5b53",
+      "run": "output/analysis/corpus_wells_fargo/document_02",
+      "group": 3,
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_bd77150a718fdda506d0",
+      "run": "output/analysis/corpus_wells_fargo/document_02",
+      "group": 3,
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_e86c23d25d6fc598d4e5",
+      "run": "output/analysis/corpus_wells_fargo/document_02",
+      "group": 34,
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_ba9ffaa4a726f9a0f319",
+      "run": "output/analysis/corpus_wells_fargo/document_03",
+      "group": 2,
+      "source_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Original paragraph says continued opportunities; stronger platform is not a definite new commitment.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_549afdfec26ebe947660",
+      "run": "output/analysis/corpus_wells_fargo/document_03",
+      "group": 2,
+      "source_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_3c4641bc9fd5d215f336",
+      "run": "output/analysis/corpus_wells_fargo/document_03",
+      "group": 2,
+      "source_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_f4c9f1aba16f349377f7",
+      "run": "output/analysis/corpus_wells_fargo/document_03",
+      "group": 30,
+      "source_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_05c657ddd3fa0cbc9954",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 1,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_a66825deaecb4195c43f",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 1,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_6f80c0e5fdd16a7c3528",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 3,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_ff52998665c4d9fe245f",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 3,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_a898a8a42a989cd3a372",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 3,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_20b644892098ad664f4c",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 3,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_047fdf3de1ea73673229",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 3,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_ad6baf7f6a777601a5e6",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 3,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_ec7a583565f27f1608f5",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 3,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_dafb768fdc9506fc1c8c",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 3,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_ccda94b2f188b576fc01",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 5,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_358af6b6888826c5af48",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 7,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_1ce52777ff0c111a81fa",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 8,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_52354733fb2d2dcabb49",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 8,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_12082beea2596d9a048d",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 30,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_15870ad5d468cdc60298",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "group": 30,
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_312bca6554821f1df876",
+      "run": "output/analysis/corpus_us_bancorp/document_01",
+      "group": 2,
+      "source_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_a2a5bd236343010d3952",
+      "run": "output/analysis/corpus_us_bancorp/document_01",
+      "group": 2,
+      "source_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_cb8bc4d4039ee2b9b886",
+      "run": "output/analysis/corpus_us_bancorp/document_01",
+      "group": 3,
+      "source_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_8154846360be28dabf9c",
+      "run": "output/analysis/corpus_us_bancorp/document_01",
+      "group": 33,
+      "source_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_73ed2d5f56ec3dd5e935",
+      "run": "output/analysis/corpus_us_bancorp/document_01",
+      "group": 58,
+      "source_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_8d91b795b68659b02fd5",
+      "run": "output/analysis/corpus_us_bancorp/document_01",
+      "group": 58,
+      "source_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_7b143abc92c1d84d2175",
+      "run": "output/analysis/corpus_us_bancorp/document_02",
+      "group": 1,
+      "source_sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_94088f28bf2de1234eef",
+      "run": "output/analysis/corpus_us_bancorp/document_02",
+      "group": 1,
+      "source_sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_acfc615f30e84b5d7066",
+      "run": "output/analysis/corpus_us_bancorp/document_02",
+      "group": 1,
+      "source_sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_33d3186251d6cfe7cc87",
+      "run": "output/analysis/corpus_us_bancorp/document_02",
+      "group": 1,
+      "source_sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_73ee4e4dfde8c85e28aa",
+      "run": "output/analysis/corpus_us_bancorp/document_02",
+      "group": 2,
+      "source_sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_b6507577687cab714966",
+      "run": "output/analysis/corpus_us_bancorp/document_02",
+      "group": 2,
+      "source_sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_81bc2c75b8b216214727",
+      "run": "output/analysis/corpus_us_bancorp/document_02",
+      "group": 2,
+      "source_sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_b54b1e033163577f901b",
+      "run": "output/analysis/corpus_us_bancorp/document_02",
+      "group": 3,
+      "source_sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_dab54cb367851ca9679a",
+      "run": "output/analysis/corpus_us_bancorp/document_02",
+      "group": 3,
+      "source_sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_fc418c124fe9d65bdd15",
+      "run": "output/analysis/corpus_us_bancorp/document_02",
+      "group": 24,
+      "source_sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Capitalization accounting policy, not an initiative.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_7153c0efbee46ac7a988",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 2,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Intended consumer experience, not a discrete action.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_c1f12c661ea8c138888a",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 2,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Intended benefits are not observed; visibility capability partially covered by existing fact. Do not exclude all context.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_3f8972fc37f2f5b11aa0",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 3,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_ceaea388c1d5059d569a",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 3,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_3b25de81b6f03da88e36",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 3,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_c1760d70952d6d9b2c50",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 3,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_6813373b3d285cd304b9",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 3,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_b4006c14e0ffae08b797",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 4,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_f266cf05007829dc7722",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 4,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_edc17eb66f45be735354",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 4,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_389724694bad1fcfdfda",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 4,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_e66bc0844a26def9e4a3",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 4,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_9e17288ce27e79fd7a04",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 4,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_8a387ab6cb1ebd0e2f12",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 7,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "CONTEXT_FRAGMENT_REVIEW",
+      "reason": "General strategy, expenses, risk, fragment or other ambiguous evidence; inspect context before exclusion.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_80c1d05bae6300746783",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 24,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Routine software capitalization and useful-life policy.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_59bdccabfc81edd318d6",
+      "run": "output/analysis/corpus_us_bancorp/document_03",
+      "group": 49,
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_33892ace6498c08dcb53",
+      "run": "output/analysis/corpus_us_bancorp/document_04",
+      "group": 1,
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Program heading, not standalone evidence.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_0b0c0a303e4e6f13cf73",
+      "run": "output/analysis/corpus_us_bancorp/document_04",
+      "group": 2,
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_7e364fb6d0e5943ce76f",
+      "run": "output/analysis/corpus_us_bancorp/document_04",
+      "group": 2,
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_bc22d7749c02d8e788ad",
+      "run": "output/analysis/corpus_us_bancorp/document_04",
+      "group": 2,
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d17da511391c416f6a6a",
+      "run": "output/analysis/corpus_us_bancorp/document_04",
+      "group": 2,
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "status": "VALUE_SCOPE_REVIEW",
+      "reason": "Potential observed value, quantitative or qualitative; inspect attribution, scope, comparator and modality before pairing.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_8a5275d143a076c1e89b",
+      "run": "output/analysis/corpus_us_bancorp/document_04",
+      "group": 2,
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "status": "MODEL_EXCLUSION_REVIEW",
+      "reason": "Program heading, not standalone evidence.",
+      "source_status": "MODEL_REJECTED_PENDING_REVIEW",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_c1038b0470c1a60e3e77",
+      "run": "output/analysis/corpus_us_bancorp/document_04",
+      "group": 3,
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d5cbf5b17c3fc29bcceb",
+      "run": "output/analysis/corpus_us_bancorp/document_04",
+      "group": 11,
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "status": "PROSPECTIVE_OR_BASELINE_REVIEW",
+      "reason": "Potential future action or baseline/context; establish independent commitment and original disclosure date.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_734346e202be33aca547",
+      "run": "output/analysis/corpus_us_bancorp/document_04",
+      "group": 39,
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "status": "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW",
+      "reason": "Possible deployment, usage, transaction, capability or related metric; not realized positive value by itself. Check entity and period.",
+      "source_status": "UNCLASSIFIED",
+      "formal_approval": false
+    }
+  ],
+  "detailed_observations": [
+    {
+      "candidate_id": "r2c_b6a8ade9ffe29fa458e5",
+      "run": "output/analysis/citi_annual",
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "issuer": "Citi",
+      "fiscal_year": 2024,
+      "source_date_proxy": "2025-03-19",
+      "source_url": "https://www.citigroup.com/rcs/citigpa/storage/public/citi-2024-annual-report.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_444fb94173dbc7d599a7",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_6e918bc7d0035e9d9edf4fe8",
+          "locator": "第 4 頁 · block 32",
+          "block_sha256": "c55538c6e5c5ba2cfd7bfbe160f74bd1dcdf8f5c0f605b9c3753d623b1100f19",
+          "start": 573,
+          "end": 653,
+          "quote": "converted four million customers to our Simplified Banking \nplatform in the U.S.",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "ADOPTION",
+      "reason": "Four million customer conversions indicate adoption, not efficiency or financial return.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_23b4c173da04213a1148",
+      "run": "output/analysis/citi_annual",
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "issuer": "Citi",
+      "fiscal_year": 2024,
+      "source_date_proxy": "2025-03-19",
+      "source_url": "https://www.citigroup.com/rcs/citigpa/storage/public/citi-2024-annual-report.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_74b4c2182f64ecc99cb7",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_2f7f8bdab6eb2134980dcfe9",
+          "locator": "第 4 頁 · block 34",
+          "block_sha256": "c0fbc9a9d4e64b4294786d95d28099431fcdb91aaca0daa9dc32883168cf53ec",
+          "start": 148,
+          "end": 244,
+          "quote": "launched two AI \nplatforms that are boosting efficiency for more than 140,000 \nof our colleagues",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "PARTIAL_REPORTED_VALUE",
+      "reason": "Two AI platforms launched; bank reports efficiency for over 140,000 colleagues. Population is not efficiency improvement magnitude.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_8b0a0896f92959779940",
+      "run": "output/analysis/citi_annual",
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "issuer": "Citi",
+      "fiscal_year": 2024,
+      "source_date_proxy": "2025-03-19",
+      "source_url": "https://www.citigroup.com/rcs/citigpa/storage/public/citi-2024-annual-report.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_7d1c193c574a3bd9966a",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_a8ffc2761d0be037c1151c81",
+          "locator": "第 19 頁 · block 1",
+          "block_sha256": "b0857d3197a5dc50ff3783244bcefdaa206605efffe54b299316ad73f55ad042",
+          "start": 262,
+          "end": 333,
+          "quote": "Reduced time to book new or amended loans in North \nAmerica by over 50%",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "REPORTED_OPERATIONAL_VALUE",
+      "reason": "Over 50% reduction in North American new/amended loan booking time. Scope and baseline date need review; compare earlier half-time disclosure (33) as potentially same event.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_4a04690ff5aec1f749fd",
+      "run": "output/analysis/corpus_batch/document_03",
+      "source_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "issuer": "Citi",
+      "fiscal_year": null,
+      "source_date_proxy": "2023-07-10",
+      "source_url": "https://www.citigroup.com/global/news/press-release/2023/citi-commercial-bank-launches-citidirect-commercial-banking-new-digital-client-platform",
+      "evidence": [
+        {
+          "anchor_id": "r2a_b7261ae45b6a45ca4e17",
+          "file_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+          "block_id": "r2b_ae2fb12a69cf36ac09884bb2",
+          "locator": "HTML block 16 · p",
+          "block_sha256": "9f744136b9cc2642d049ec158f3d676c0c5c8b3bfbcceae739c515d194b5ec6b",
+          "start": 377,
+          "end": 474,
+          "quote": "CCB plans to pilot it in the second half of 2023 across Hong Kong, India, Singapore, and the U.K.",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "PROSPECTIVE_ACTION",
+      "reason": "Explicit plan to pilot in four named markets in H2 2023; US launch and earlier 2022 Investor Day intent are distinct. Candidate, not automatic new independent commitment.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_686e100c2c0ef1891ae1",
+      "run": "output/analysis/corpus_batch/document_03",
+      "source_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "issuer": "Citi",
+      "fiscal_year": null,
+      "source_date_proxy": "2023-07-10",
+      "source_url": "https://www.citigroup.com/global/news/press-release/2023/citi-commercial-bank-launches-citidirect-commercial-banking-new-digital-client-platform",
+      "evidence": [
+        {
+          "anchor_id": "r2a_b30e82627f766b9cdf72",
+          "file_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+          "block_id": "r2b_0b3d364eafb79280e03bcc45",
+          "locator": "HTML block 19 · p",
+          "block_sha256": "e72ace765252ff3f5f2efd84164d634968e83b89fa3c5586862369ec16940a9e",
+          "start": 377,
+          "end": 461,
+          "quote": "continue to invest whilst targeting key market roll outs throughout 2023 and beyond.",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "CONTINUATION_CONTEXT",
+      "reason": "Continued investment and rollout intent broadly consistent with the specific pilot; do not automatically create a second independent commitment.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_973a24b338de02324947",
+      "run": "output/analysis/corpus_batch/document_04",
+      "source_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+      "issuer": "Citi",
+      "fiscal_year": null,
+      "source_date_proxy": "2025-08-13",
+      "source_url": "https://www.citigroup.com/global/news/press-release/2025/citi-global-roll-out-enhancements-citidirect-commercial-banking-platform",
+      "evidence": [
+        {
+          "anchor_id": "r2a_d4189c8d1ce011aece20",
+          "file_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+          "block_id": "r2b_8a41e43dc90aeec425c9c52e",
+          "locator": "HTML block 16 · li",
+          "block_sha256": "0a1744aa1af7e8ce0dd5c7f0a7f8c99f4098f14360a502d5dfc7ada5179303bd",
+          "start": 0,
+          "end": 202,
+          "quote": "CitiDirect® Commercial Banking now supports over 57% of Citi’s total commercial banking client base globally and is live in the U.S., Hong Kong, India, Singapore, the U.K., Canada, Australia and Brazil.",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "ADOPTION_DEPLOYMENT",
+      "reason": "By 2025-08-13 all four pilot markets are live, plus other markets; 57% refers to global client base supported, not utilization rate or pilot completion date.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_401fe84cb5294e1922ff",
+      "run": "output/analysis/corpus_batch/document_04",
+      "source_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+      "issuer": "Citi",
+      "fiscal_year": null,
+      "source_date_proxy": "2025-08-13",
+      "source_url": "https://www.citigroup.com/global/news/press-release/2025/citi-global-roll-out-enhancements-citidirect-commercial-banking-platform",
+      "evidence": [
+        {
+          "anchor_id": "r2a_0d13f61d64691d0344c4",
+          "file_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+          "block_id": "r2b_d93315ead7e79cba0a5199a3",
+          "locator": "HTML block 18 · li",
+          "block_sha256": "711e32b02d2c260cc582cb41fff1176f37b548f2a7ff75e4297e6a00f24aae48",
+          "start": 0,
+          "end": 143,
+          "quote": "Client feedback on the platform indicates an improved client experience with an increased satisfaction score for ease of use and effectiveness.",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_122185cbbbd4fb02cd8a",
+          "file_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+          "block_id": "r2b_777b14a3fe63b62612bba822",
+          "locator": "HTML block 31 · p",
+          "block_sha256": "5013ffa4120ad8b1719c99904ae14015cd7fae5c10ab4a097bdae85c58ffdd6d",
+          "start": 0,
+          "end": 197,
+          "quote": "Client feedback on the platform indicates an improved client experience as well as higher rates of satisfaction for ease of use and effectiveness, based on over 10,000 in-platform survey responses.",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "PARTIAL_REPORTED_VALUE",
+      "reason": "Reported higher ease-of-use/effectiveness satisfaction based on over 10,000 survey responses; no score change magnitude, comparator or pilot-specific attribution. Announcement falls outside both proxy windows.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_95e448e617ee91fabf8e",
+      "run": "output/analysis/corpus_batch/document_07",
+      "source_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "issuer": "Wells_Fargo",
+      "fiscal_year": null,
+      "source_date_proxy": "2022-10-24",
+      "source_url": null,
+      "evidence": [
+        {
+          "anchor_id": "r2a_2e891d4df8795a593ec3",
+          "file_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+          "block_id": "r2b_3528d8d46176fb7cf6a502f5",
+          "locator": "第 1 頁 · block 1",
+          "block_sha256": "d050ffecf99c810ee003eb54eb1cc1a16172d92d353b9f4ae71c38bc1c0d82ce",
+          "start": 0,
+          "end": 95,
+          "quote": "WELLS FARGO’S NEW VIRTUAL ASSISTANT, FARGO, TO\nBE POWERED BY GOOGLE CLOUD AI\n10/24/2022\n|\nShare",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_637c06e93a58ce3e75c6",
+          "file_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+          "block_id": "r2b_67d39a13fec278bc46968397",
+          "locator": "第 1 頁 · block 2",
+          "block_sha256": "b9fec4d57597d9a0c4a72116f29c61bdcb63fde55a3333c0af87797770c8db74",
+          "start": 0,
+          "end": 106,
+          "quote": "Fargo will leverage Google Cloud’s leading AI to provide customers personalized service and offer guidance",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_72e2068224ec3ff4c6ba",
+          "file_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+          "block_id": "r2b_bd1e92c95c60a3ab11f69b9d",
+          "locator": "第 1 頁 · block 3",
+          "block_sha256": "bfface08c26ce7b87b328281c42dfc9c116b88b44e84fe93d60c6221f8c8ade9",
+          "start": 0,
+          "end": 130,
+          "quote": "SAN FRANCISCO--(BUSINESS WIRE)-- Wells Fargo & Company (NYSE: WFC) today announced that Fargo, a new virtual assistant set to roll",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_989aaf5ba50de8c3c782",
+          "file_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+          "block_id": "r2b_20b52c7d64bcb28eca914594",
+          "locator": "第 1 頁 · block 4",
+          "block_sha256": "a6ac546fa860ab5868551ef940aa4ef2d1ea0436d485cf48bebc8e6b7860f9a2",
+          "start": 0,
+          "end": 288,
+          "quote": "out to customers in the coming months, will leverage Google Cloud’s artificial intelligence (AI) to provide a more personalized, convenient, and\nsimple banking experience. Wells Fargo’s collaboration with Google Cloud marks a pivotal milestone in its digital strategy to provide customers",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_61b90ecef83bc81563d2",
+          "file_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+          "block_id": "r2b_fc8134958072b8a0665bda19",
+          "locator": "第 1 頁 · block 21",
+          "block_sha256": "482e2db35f36c2d138688a29469facaa162320afba00af521f4549d702920072",
+          "start": 0,
+          "end": 147,
+          "quote": "Fargo will be built on Dialogflow, Google Cloud's conversational AI platform, and will use the language processing capabilities of this platform to",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_24452c63636d4d75a640",
+          "file_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+          "block_id": "r2b_9e567e357addb45943221b04",
+          "locator": "第 1 頁 · block 22",
+          "block_sha256": "823265f90383889ed13d0ea6b6079923cd0656deb21806e7d38a0e834b96c367",
+          "start": 0,
+          "end": 243,
+          "quote": "understand customers’ intents and provide a tailored response. The partnership enables Wells Fargo to tap into Google Cloud’s world-class AI\ncapabilities, while the platform architecture also keeps Wells Fargo customer data secure and private.",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "PROSPECTIVE_ACTION",
+      "reason": "Fargo planned rollout and Google Cloud platform architecture; multiple spans include headline and announcement. Compare earlier/later Fargo scope and Spanish functionality; no new independent unit yet.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_b2e8f7937db0a9dc5038",
+      "run": "output/analysis/corpus_batch/document_09",
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "issuer": "Citi",
+      "fiscal_year": 2023,
+      "source_date_proxy": "2024-03-19",
+      "source_url": "https://www.citigroup.com/rcs/citigpa/storage/public/Citi-2023-Annual-Report.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_e556353917338fb52613",
+          "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+          "block_id": "r2b_25241cc52fa04c1191e7850f",
+          "locator": "第 5 頁 · block 65",
+          "block_sha256": "d868717d33e1fbca4a61764862d17daeca5142613192969489fa25e5663bfe28",
+          "start": 282,
+          "end": 423,
+          "quote": "By automating processes, they’re getting \nbetter and faster: booking or amending loans in North America \nnow takes half the time it once did.",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "REPORTED_OPERATIONAL_VALUE",
+      "reason": "2023 annual report describes loan booking/amendment taking half the prior time; potentially same program and metric as 2024 annual over-50% wording; no sum of effects.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_41b8a35b77cdc9820cbb",
+      "run": "output/analysis/corpus_batch/document_10",
+      "source_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "issuer": "Citi",
+      "fiscal_year": 2025,
+      "source_date_proxy": "2026-04-02",
+      "source_url": "https://www.citigroup.com/rcs/citigpa/storage/public/Annual_Report/2025/citi-2025-annual-report.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_21a5d286994e59cb66cd",
+          "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_674c9d1d6eb63d2b6b62a2cc",
+          "locator": "第 6 頁 · block 11",
+          "block_sha256": "a90de3c501974bd3ff1be93cda704fd223bb4532f4673ef1f5369758c0a87ec3",
+          "start": 227,
+          "end": 270,
+          "quote": "our developers are using AI-assisted coding",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_2a8c32d555c0bb34d319",
+          "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_d8cc799e6e1be623e6cfabf1",
+          "locator": "第 6 頁 · block 12",
+          "block_sha256": "7f4bdf71345d11b3c014e52ef07813aa84d31ca7c9fcb5add65d21f158fb4a11",
+          "start": 0,
+          "end": 74,
+          "quote": "tools that are creating approximately 100,000 hours of capacity \neach week",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_077f32320a2bef1dbea7",
+          "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+          "block_id": "r2b_bbc50eb2344f548034e6f30d",
+          "locator": "第 11 頁 · block 2",
+          "block_sha256": "5eb84def7d3c13ecea6ce75fb0ddedaa0bdcac3b6fa21ab6d37b543ff595d6a4",
+          "start": 33,
+          "end": 158,
+          "quote": "Provided 30,000 developers with AI tools that improved quality and generated \napproximately 100,000 hours of weekly capacity.",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "REPORTED_OPERATIONAL_VALUE",
+      "reason": "Approximately 100,000 hours of weekly capacity reported with AI tools for 30,000 developers. Not verified cash savings, actual worked hours removed, or annualized impact.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_dbade6d984e26ec03916",
+      "run": "output/analysis/corpus_bofa/document_01",
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "issuer": "Bank_of_America",
+      "fiscal_year": 2022,
+      "source_date_proxy": "2023-03-07",
+      "source_url": "https://d1io3yog0oux5.cloudfront.net/_a8fd5f31bf3ff46bb46239e6518c2a48/bankofamerica/db/867/9840/annual_report/BAC%2B2022%2BAnnual%2BReport.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_180fda3e4c55fd4f807b",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "block_id": "r2b_a5b9b87ce9324cf505d95e46",
+          "locator": "第 11 頁 · block 6",
+          "block_sha256": "576ea8a45e1a8003fd72d9d32aaea8118f5ea9bebba2d134dd3da29bd635a3f8",
+          "start": 0,
+          "end": 257,
+          "quote": "In Retail Banking, OpEx and a more digitized customer base helped \npay for investments that allowed us to improve that business’s \neﬃciency ratio to 47% in the most recent quarter, an impressive \n600 basis point improvement over the year-ago fourth quarter.",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "MULTI_FACTOR_FINANCIAL_CONTEXT",
+      "reason": "Retail efficiency ratio 47%, 600bp improvement; issuer credits OpEx and digitized customer base jointly. No standalone digital initiative attribution.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_1b077883673a3fa66f73",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "issuer": "Bank_of_America",
+      "fiscal_year": 2023,
+      "source_date_proxy": "2024-03-11",
+      "source_url": "https://d1io3yog0oux5.cloudfront.net/_a8fd5f31bf3ff46bb46239e6518c2a48/bankofamerica/db/867/10038/annual_report/BAC%2B2023%2BAnnual%2BReport.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_4a4eebfb3a4988cec24c",
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "block_id": "r2b_e6acbeeec65b24790d5afba7",
+          "locator": "第 9 頁 · block 7",
+          "block_sha256": "b0d809e8fa6aa50537c6891a9d91b80f13b11f56938356cc67340d0c5dac1f37",
+          "start": 0,
+          "end": 145,
+          "quote": "• 72% of eligible Merrill bank and brokerage accounts were  \nopened through Digital Onboarding in fourth-quarter 2023,  \nup from 39% a year ago. ",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "ADOPTION",
+      "reason": "72% eligible Merrill accounts opened through Digital Onboarding, up from 39%; check customer scope against origin, not a direct financial outcome.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_021729b65973b947f990",
+      "run": "output/analysis/corpus_bofa/document_02",
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "issuer": "Bank_of_America",
+      "fiscal_year": 2023,
+      "source_date_proxy": "2024-03-11",
+      "source_url": "https://d1io3yog0oux5.cloudfront.net/_a8fd5f31bf3ff46bb46239e6518c2a48/bankofamerica/db/867/10038/annual_report/BAC%2B2023%2BAnnual%2BReport.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_0f8a64a3df7d62217fa2",
+          "file_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+          "block_id": "r2b_8324f2f7a7ebf74a2edf4d35",
+          "locator": "第 33 頁 · block 11",
+          "block_sha256": "c583bd6eb4e57802080860802c52566ebc2e82f9ab10def874fe1ad37070cf05",
+          "start": 0,
+          "end": 377,
+          "quote": "We have also worked to enhance collaboration eﬃciency and \nimprove the employee experience through the roll-out and \nwidespread adoption of our proprietary award-winning GCIB \nLaunch platform. This brought together business resources on a \nsingle, global knowledge management platform, which marked  \nits one-year anniversary in 2023 and now has more than 5,000  \nactive users.",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "PARTIAL_REPORTED_VALUE",
+      "reason": "Reported collaboration efficiency alongside >5,000 active users of GCIB Launch. User count is adoption; benefit magnitude not quantified.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_1bec999ecaa020ae76e8",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "issuer": "Bank_of_America",
+      "fiscal_year": 2025,
+      "source_date_proxy": "2026-03-23",
+      "source_url": "https://d1io3yog0oux5.cloudfront.net/_a8fd5f31bf3ff46bb46239e6518c2a48/bankofamerica/db/867/10497/annual_report/BAC%2B2025%2BAnnual%2BReport.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_1ccb29887e7ba73a87ca",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_30d3248b7af8900a65a8e3ef",
+          "locator": "第 9 頁 · block 12",
+          "block_sha256": "e14d3fe8ee23f33aa64e3890f9d0826858dfbb560295a006891d126dc849a859",
+          "start": 281,
+          "end": 446,
+          "quote": "Ongoing investments in technology, \nincluding artificial intelligence (AI), will offer additional \nefficiencies and further enhance our ability to serve our clients.",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "EXPECTED_BENEFIT",
+      "reason": "Ongoing investment and expected efficiencies, not observed benefit or specific commitment.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d3e0d57fac0bd94ec20d",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "issuer": "Bank_of_America",
+      "fiscal_year": 2025,
+      "source_date_proxy": "2026-03-23",
+      "source_url": "https://d1io3yog0oux5.cloudfront.net/_a8fd5f31bf3ff46bb46239e6518c2a48/bankofamerica/db/867/10497/annual_report/BAC%2B2025%2BAnnual%2BReport.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_c4cd6d44f705f167918f",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_b6da901be5dff596317a9519",
+          "locator": "第 38 頁 · block 8",
+          "block_sha256": "cae80f82abbb6c9eb84dac7617b11309060afff2f78c28d76a1bc4138c8a21d7",
+          "start": 0,
+          "end": 127,
+          "quote": "•\t Computer coding: Approximately 18,000 Global Technology \nteammates use AI to code, saving more than 20% of \n\nthe core work. ",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_c421a32d4986cffe30dc",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_1c84bc9a6424fa406d4ed6de",
+          "locator": "第 38 頁 · block 19",
+          "block_sha256": "e282c39b7abfd9c5901b9f10bdbf103dff4bb927cac94b0ae935c7dc48de0dad",
+          "start": 0,
+          "end": 41,
+          "quote": "efficiency gain in \ncode development for ",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_64d7cfd8c131fccb7ead",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_9e891a2f88df59ab3d119d3a",
+          "locator": "第 38 頁 · block 20",
+          "block_sha256": "dcb593f99f7fc46a100473f7c723f053f56777619b193ecf433b9ac6d7426798",
+          "start": 0,
+          "end": 18,
+          "quote": "approximately 18K ",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_dea074831419999553f2",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_fd844b186c1d9291bb710d5d",
+          "locator": "第 38 頁 · block 21",
+          "block_sha256": "354259dcaa5958d5aff04516f7da1daedcf0c1375b008d53ef4a8c2d443f3483",
+          "start": 0,
+          "end": 38,
+          "quote": "Global Technology \nsoftware engineers ",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_ed8399057da1132ee13b",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_264d1d7f25c30d461fedaf86",
+          "locator": "第 38 頁 · block 22",
+          "block_sha256": "cc4b60a5b858985d00e5ece30052fc24717d757e3d547db3877986fee2da8675",
+          "start": 0,
+          "end": 4,
+          "quote": "20%+",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "REPORTED_OPERATIONAL_VALUE",
+      "reason": "Approximately 18,000 Global Technology teammates using AI to code, saving >20% of core work. Denominator not fully specified; do not equate to code-review time or overall productivity.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_7a527d95cd0df4ffece4",
+      "run": "output/analysis/corpus_bofa/document_04",
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "issuer": "Bank_of_America",
+      "fiscal_year": 2025,
+      "source_date_proxy": "2026-03-23",
+      "source_url": "https://d1io3yog0oux5.cloudfront.net/_a8fd5f31bf3ff46bb46239e6518c2a48/bankofamerica/db/867/10497/annual_report/BAC%2B2025%2BAnnual%2BReport.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_cc5bbc68b2f7f6240545",
+          "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+          "block_id": "r2b_3b49816f16a325b97c207ca0",
+          "locator": "第 38 頁 · block 10",
+          "block_sha256": "b4834127c81903ec64951fdcb9563841b665c61b8919468fe5cf32e36b5534ca",
+          "start": 0,
+          "end": 136,
+          "quote": "•\t Improving client experience: Call center teammates use \n\nAI to automate routine tasks, saving time and improving \n\nclient experience.",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "PARTIAL_REPORTED_VALUE",
+      "reason": "AI automation of routine call center tasks reported to save time and improve experience; no measured time reduction.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_81b7f61b07b6cd8ca623",
+      "run": "output/analysis/corpus_wells_fargo/document_01",
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "issuer": "Wells_Fargo",
+      "fiscal_year": 2022,
+      "source_date_proxy": "2023-03-15",
+      "source_url": "https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2022-annual-report.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_68eccb1a0298d30c2947",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "block_id": "r2b_5b6c3a1f29d078a3ab91409d",
+          "locator": "第 8 頁 · block 25",
+          "block_sha256": "4d63314ce592e6d81e3fef89e90a9bb6ba9d715ddd043859f426047827927064",
+          "start": 65,
+          "end": 130,
+          "quote": "reducing our through-put time by as much as 60% compared \nto 2020",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "SCOPE_UNCERTAIN_VALUE",
+      "reason": "Up to 60% throughput time reduction against 2020 refers to solution delivery in sprints; not necessarily AI or digital investment. Do not match to later loan platform.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_3c4641bc9fd5d215f336",
+      "run": "output/analysis/corpus_wells_fargo/document_03",
+      "source_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+      "issuer": "Wells_Fargo",
+      "fiscal_year": 2024,
+      "source_date_proxy": "2025-03-19",
+      "source_url": "https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2024-annual-report.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_2f2288f140a0dd54f761",
+          "file_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+          "block_id": "r2b_44cc963d3f539659d1747bef",
+          "locator": "第 6 頁 · block 10",
+          "block_sha256": "46fea2ff03afac71357d271622a7c1cf10624b3afa4792d5a3c57bf4a9bef4de",
+          "start": 461,
+          "end": 603,
+          "quote": "This has increased collaboration, driving $23 \nbillion in net asset flows into the Wealth and Investment Management Premier channel last year.",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "SCOPE_UNCERTAIN_FINANCIAL",
+      "reason": "Net asset flows of $23bn attributed to increased collaboration, not established technology-specific return.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_ff52998665c4d9fe245f",
+      "run": "output/analysis/corpus_wells_fargo/document_04",
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "issuer": "Wells_Fargo",
+      "fiscal_year": 2025,
+      "source_date_proxy": "2026-03-18",
+      "source_url": "https://www.wellsfargo.com/about/investor-relations/annual-reports/",
+      "evidence": [
+        {
+          "anchor_id": "r2a_f09cf19954ab6f42d529",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_b2c6b3304dbc5200fd9e3891",
+          "locator": "第 8 頁 · block 13",
+          "block_sha256": "f806372881be963dd53e8a6956a508545d2758fcc0147f0ff34f75ca7b6b1937",
+          "start": 158,
+          "end": 210,
+          "quote": "which streamline trading and reduce settlement times",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "MODALITY_SCOPE_REVIEW",
+      "reason": "Fragment describes streamlined trading/settlement; requires full context to distinguish capability from measured realized reduction.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_0b0c0a303e4e6f13cf73",
+      "run": "output/analysis/corpus_us_bancorp/document_04",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "issuer": "US_Bancorp",
+      "fiscal_year": 2025,
+      "source_date_proxy": "2026-03-10",
+      "source_url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/about-us-bank/2025-annual-report.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_21bed0e2d6b74a7e3994",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_d14213c37d6df607175dd3f8",
+          "locator": "第 13 頁 · block 3",
+          "block_sha256": "ac1c17993806d464393ec7364d8571a5d59da2946e4f66b7d039f8087e672f7b",
+          "start": 90,
+          "end": 157,
+          "quote": "Our GenAI-powered code-review \nassistant reduces review time by 75%",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_054ad8847d3747d8dbe6",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_abfb28de8104ec1626a0221f",
+          "locator": "第 13 頁 · block 14",
+          "block_sha256": "502cbc6a74ecc1f2944acdf46c338cc3388a526a7ccc6972e36f517ec9d20ae3",
+          "start": 0,
+          "end": 4,
+          "quote": "~75%",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_a1ea01de6a458a61e277",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_9b54241dddb3489823edb102",
+          "locator": "第 13 頁 · block 15",
+          "block_sha256": "080861f4c6f423db0ed254412bac5dc68670dabe4f2e6f1faa286218a6eeea59",
+          "start": 0,
+          "end": 11,
+          "quote": "reduction  ",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_88a48fe57cc4ef4757ea",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_6b21e703205fda9ee40a40f5",
+          "locator": "第 13 頁 · block 16",
+          "block_sha256": "be4e6e32c21d738aba65bcf477b8c897583e592f929f7005c7a93000dc6cd109",
+          "start": 0,
+          "end": 21,
+          "quote": "in code- \nreview time",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "REPORTED_OPERATIONAL_VALUE",
+      "reason": "GenAI code-review assistant reduces review time by 75%; bank claim, not all coding work, not independent impact estimate.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_7e364fb6d0e5943ce76f",
+      "run": "output/analysis/corpus_us_bancorp/document_04",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "issuer": "US_Bancorp",
+      "fiscal_year": 2025,
+      "source_date_proxy": "2026-03-10",
+      "source_url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/about-us-bank/2025-annual-report.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_9e145d08f83960c90db9",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_d14213c37d6df607175dd3f8",
+          "locator": "第 13 頁 · block 3",
+          "block_sha256": "ac1c17993806d464393ec7364d8571a5d59da2946e4f66b7d039f8087e672f7b",
+          "start": 2,
+          "end": 60,
+          "quote": "Our engineers use AI tools to write and review code faster",
+          "containing_fact_ids": [
+            "r2f_9ea92674a000781f7db6"
+          ]
+        },
+        {
+          "anchor_id": "r2a_d6a8401999765a49d524",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_6c1ec3976852694280cfa03e",
+          "locator": "第 13 頁 · block 11",
+          "block_sha256": "96a9f50249f04231d7c724f89a47327b3246693383de752acf1177c2f6ef48fb",
+          "start": 0,
+          "end": 4,
+          "quote": "~36K",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_d6bd2502f9d8741bbdd9",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_0e32488935a5d70b1b2eaa54",
+          "locator": "第 13 頁 · block 12",
+          "block_sha256": "b154e418d032f596e648a0a136b7ecfb5ad3833ab68fda54560c9b4ea46819da",
+          "start": 0,
+          "end": 15,
+          "quote": "hours of code- ",
+          "containing_fact_ids": []
+        },
+        {
+          "anchor_id": "r2a_178fcae4f0b1c20c1ede",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_79b70868099887b5b862795e",
+          "locator": "第 13 頁 · block 13",
+          "block_sha256": "0ffaab9b6039f159a2033275deddd14d81742239a5b4fa30867120f462bf6aad",
+          "start": 0,
+          "end": 27,
+          "quote": "writing time  \nsaved weekly",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "REPORTED_OPERATIONAL_VALUE",
+      "reason": "Original page infographic visually confirms approximately 36K hours of code-writing time saved weekly. Measurement method, comparator, period and official version match remain unconfirmed; not additive to the 75% review-time metric.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d17da511391c416f6a6a",
+      "run": "output/analysis/corpus_us_bancorp/document_04",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "issuer": "US_Bancorp",
+      "fiscal_year": 2025,
+      "source_date_proxy": "2026-03-10",
+      "source_url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/about-us-bank/2025-annual-report.pdf",
+      "evidence": [
+        {
+          "anchor_id": "r2a_5c77365277e466539abb",
+          "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+          "block_id": "r2b_e64cb4ec982d1e99f7239ba7",
+          "locator": "第 13 頁 · block 5",
+          "block_sha256": "b31c43b7546bf90867cc2643240032400658ec3ed66c7aa3f8ef387feeed1672",
+          "start": 0,
+          "end": 120,
+          "quote": "• A GenAI-powered assistant helps our contact center agents  \nprovide better and faster assistance when a client calls. ",
+          "containing_fact_ids": []
+        }
+      ],
+      "suggested_interpretation": "PARTIAL_REPORTED_VALUE",
+      "reason": "Qualitative better/faster call-center assistance, not measured handling time reduction.",
+      "formal_approval": false
+    }
+  ],
+  "additional_case_lead": {
+    "origin_candidate_id": "r2c_4a04690ff5aec1f749fd",
+    "scope": "Pilot CitiDirect Commercial Banking in Hong Kong, India, Singapore and the UK in H2 2023",
+    "source_date_proxy": "2023-07-10",
+    "origin_evidence": [
+      {
+        "anchor_id": "r2a_b7261ae45b6a45ca4e17",
+        "file_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+        "block_id": "r2b_ae2fb12a69cf36ac09884bb2",
+        "locator": "HTML block 16 · p",
+        "block_sha256": "9f744136b9cc2642d049ec158f3d676c0c5c8b3bfbcceae739c515d194b5ec6b",
+        "start": 377,
+        "end": 474,
+        "quote": "CCB plans to pilot it in the second half of 2023 across Hong Kong, India, Singapore, and the U.K.",
+        "containing_fact_ids": []
+      }
+    ],
+    "features_candidate_only": {
+      "specificity": 2,
+      "timeframe": 2,
+      "rollout": "PILOT",
+      "success_metric": null,
+      "governance": null,
+      "tracking": null
+    },
+    "later_deployment_candidate_id": "r2c_973a24b338de02324947",
+    "later_value_candidate_id": "r2c_401fe84cb5294e1922ff",
+    "later_source_date_proxy": "2025-08-13",
+    "days_between_disclosures": 765,
+    "days_after_24_month_anniversary": 34,
+    "related_annual_facts": [
+      {
+        "fact_id": "r2f_f30f93dc59758be39a2d",
+        "evidence": [
+          {
+            "anchor_id": "r2a_0914e895e99d4ab79835",
+            "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+            "block_id": "r2b_ebcc6cb50d6bd089229bd08c",
+            "locator": "第 4 頁 · block 13",
+            "block_sha256": "c9c8e7459a7f259efc8ad4721a31b1e556b550448c4209c58826aee5a17eb4e0",
+            "start": 0,
+            "end": 106,
+            "quote": "Streamlined the digital \n\nbanking experience\nfor Commercial Bank \n\nclients with the launch \n\nof CitiDirect"
+          }
+        ],
+        "source_date_proxy": "2024-03-19",
+        "assessment": "Broad launch/rollout evidence; does not establish four-market H2 pilot completion or realized value."
+      },
+      {
+        "fact_id": "r2f_81587f528e0c3aaf5f93",
+        "evidence": [
+          {
+            "anchor_id": "r2a_d5621f58c60e906d507f",
+            "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+            "block_id": "r2b_0818131fab08227369f50666",
+            "locator": "第 5 頁 · block 11",
+            "block_sha256": "66eb3032b322171f068f5dc66fc5c41fa228a6aa991af2f9a72ef3364c790c88",
+            "start": 63,
+            "end": 165,
+            "quote": "continued the rollout of the \nCitiDirect Commercial Banking platform to \nelevate the client experience"
+          }
+        ],
+        "source_date_proxy": "2025-03-19",
+        "assessment": "Broad launch/rollout evidence; does not establish four-market H2 pilot completion or realized value."
+      },
+      {
+        "fact_id": "r2f_5fef04795a9a6e7ec1c2",
+        "evidence": [
+          {
+            "anchor_id": "r2a_b9c5da676cfaa10881fb",
+            "file_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+            "block_id": "r2b_399516a0d9efaf2e61b25757",
+            "locator": "第 9 頁 · block 2",
+            "block_sha256": "01d8ff8b45d70e0b61eb7e8011b94a13ad4a740de13392e2d3af706fab6e96da",
+            "start": 0,
+            "end": 137,
+            "quote": "Advanced our digital commercial banking platform, expanding lending \ncapabilities and rolling out CitiDirect Commercial Banking globally."
+          }
+        ],
+        "source_date_proxy": "2026-04-02",
+        "assessment": "Broad launch/rollout evidence; does not establish four-market H2 pilot completion or realized value."
+      }
+    ],
+    "limitations": [
+      "Supplementary product release origin; earlier 2022 Investor Day referenced but not acquired.",
+      "24-month proxy window excludes 2025-08-13 satisfaction disclosure; event time not stated.",
+      "Do not infer timely pilot completion from global live status or count as positive_value_signal.",
+      "Case is outside the reconstructed 22-case version, pending source and independent-unit review."
+    ],
+    "formal_approval": false
+  },
+  "summary": {
+    "review_categories": {
+      "MODEL_EXCLUSION_REVIEW": 26,
+      "DEPLOYMENT_ADOPTION_CAPABILITY_REVIEW": 131,
+      "VALUE_SCOPE_REVIEW": 21,
+      "CONTEXT_FRAGMENT_REVIEW": 29,
+      "PROSPECTIVE_OR_BASELINE_REVIEW": 23
+    },
+    "detailed_observations": 22,
+    "formal_approvals": 0,
+    "discovery_row_triage": {
+      "UNRESOLVED_LITERAL_REFERENCE": 47,
+      "ALL_SPANS_CONTAINED_IN_EXISTING_FACT_REVIEW": 45,
+      "LOCATED_NO_SINGLE_CONTAINING_FACT_REVIEW": 36
+    }
+  },
+  "limitations": [
+    "All 230 original evidence bundles inspected for initial triage; only detailed observations contain case-specific substantive interpretation. Exclusions reviewed as recommendations, not independently approved.",
+    "47 literal-reference errors, 36 located rows without a single containing fact, 44 unresolved page entries, 192 visual review page entries and historical coding exceptions remain.",
+    "No changes to original snapshot, formal dataset, approval or provider ledger."
+  ],
+  "visual_checks": [
+    {
+      "candidate_id": "r2c_7e364fb6d0e5943ce76f",
+      "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "pdf_page": 13,
+      "render_file": "visual_usb_review.png",
+      "render_sha256": "e45866406f9eaf2f71849359f3a53ed9b7a0c10d029f446f1609360b6c00c776",
+      "render_scale": 1.6,
+      "review_method": "AI_ASSISTED_LOCAL_PDF_VISUAL_INSPECTION",
+      "finding": "The right-side infographic explicitly reads approximately 36K hours of code-writing time saved weekly; separate approximately 75% reduction in code-review time. Metric association visually confirmed on local original; methodology and official version not established.",
+      "formal_approval": false
+    },
+    {
+      "candidate_id": "r2c_d3e0d57fac0bd94ec20d",
+      "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "pdf_page": 38,
+      "render_file": "visual_bofa_review.png",
+      "render_sha256": "ea3790ac9f271aed49b901a9bde144b94b196d51512a7a0dd4222273ef2fe56f",
+      "render_scale": 1.6,
+      "review_method": "AI_ASSISTED_LOCAL_PDF_VISUAL_INSPECTION",
+      "finding": "The infographic explicitly reads 20%+ efficiency gain in code development for approximately 18K Global Technology software engineers; adjacent body states saving more than 20% of core work. Distinct from code-review duration or hours saved.",
+      "formal_approval": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "status": "CANDIDATE_INTAKE_OFFLINE_VALIDATED_NOT_DEPLOYED",
+  "source_archive_sha256": "44af27932f4e394ef290007ed4cc472b0aa123a35dc4bb3f310711c14a1f48b0",
+  "fixture_revision": "rev_5a8e4c196bc340db98188210",
+  "snapshot_sha256": "66c1a62adc236039340a8cf6fbaf3e9a1247ab1be5d95a4cf27d723fe3245f5d",
+  "counts": {
+    "sources": 25,
+    "facts": 1021,
+    "anchors": 1520,
+    "candidate_commitment_origins": 78,
+    "uncoded_placeholders": 20,
+    "horizon_rows": 156,
+    "eligible_primary": 0,
+    "source_checks_passed": 0
+  },
+  "all_outcome_values_null": true,
+  "coverage": {
+    "cohort_originals_complete": false,
+    "registered_issuers": 4,
+    "registered_originals": 25,
+    "reviewed_originals": 0,
+    "scanned_issuers": 0,
+    "scanned_originals": 0
+  },
+  "export_files": [
+    "aggregate_primary_rates.csv",
+    "aggregate_statistics.json",
+    "private_commitments.csv",
+    "private_dataset.json"
+  ],
+  "fresh_tests_passed": 238,
+  "new_tests_passed": 7,
+  "limitations": [
+    "Historical archive caches restored into isolated fixture, not Windows project.",
+    "Historical compact audit eligibility not implemented; all imported sources blocked from R4 approval.",
+    "App compact provider intake public path not tested with live calls; injected results rejected.",
+    "Original lost expanded review artifacts still not recovered; prior reconstructed study unchanged.",
+    "Full product/browser/Windows UAT outstanding."
+  ],
+  "new_api_calls": 0,
+  "historical_api_calls": 1770
+}

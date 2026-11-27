@@ -1,0 +1,64 @@
+Initial isolated failures: missing DB/data, then invalid data symlink. Fixed test environment using original project copies; not a product code change.
+.......................................................................................................................................................................................................................Bank_of_America 2022 EXACT_BYTES_MATCH
+Bank_of_America 2023 DISTINCT_PDF_QUOTE_CHECK_ONLY
+Bank_of_America 2024 UNRESOLVED
+Bank_of_America 2025 UNRESOLVED
+Citi 2022 EXACT_BYTES_MATCH
+Citi 2023 DISTINCT_PDF_QUOTE_CHECK_ONLY
+Citi 2024 UNRESOLVED
+Citi 2025 UNRESOLVED
+US_Bancorp 2022 EXACT_BYTES_MATCH
+US_Bancorp 2023 DISTINCT_PDF_QUOTE_CHECK_ONLY
+US_Bancorp 2024 UNRESOLVED
+US_Bancorp 2025 UNRESOLVED
+Wells_Fargo 2022 EXACT_BYTES_MATCH
+Wells_Fargo 2023 DISTINCT_PDF_QUOTE_CHECK_ONLY
+Wells_Fargo 2024 UNRESOLVED
+Wells_Fargo 2025 UNRESOLVED
+................................................................{
+  "EXACT_BYTES_MATCH": 4,
+  "DISTINCT_PDF_QUOTE_CHECK_ONLY": 4,
+  "UNRESOLVED": 8
+}
+Return archive: /tmp/tmpx41_m6nj/return.zip
+document_01 data/0.txt — up to 3 additional calls; batch remaining 3
+document_02 data/1.txt — up to 1 additional calls; batch remaining 1
+document_02 data/1.txt — up to 5 additional calls; batch remaining 5
+...
+----------------------------------------------------------------------
+Ran 282 tests in 15.817s
+
+OK
+
+Final affected guard tests:
+..............
+----------------------------------------------------------------------
+Ran 14 tests in 0.614s
+
+OK
+
+Real native replay:
+PASS citi_annual 104 96 144 1
+PASS document_01 2 1 8 0
+PASS document_02 2 2 8 0
+PASS document_03 1 0 6 2
+PASS document_04 1 0 5 1
+PASS document_05 1 0 2 0
+PASS document_06 1 1 2 0
+PASS document_07 1 0 5 0
+PASS document_08 101 97 118 2
+PASS document_09 102 95 130 1
+PASS document_10 98 91 124 1
+PASS document_01 75 63 122 1
+PASS document_02 77 65 117 0
+PASS document_03 75 64 115 5
+PASS document_04 70 57 116 4
+PASS document_01 78 72 106 1
+PASS document_02 75 72 99 0
+PASS document_03 69 66 81 1
+PASS document_04 68 61 95 0
+PASS document_01 64 56 87 0
+PASS document_02 52 48 72 1
+PASS document_03 51 46 78 3
+PASS document_04 49 44 74 2
+elapsed 15.59998369216919

@@ -1,0 +1,14 @@
+{
+  "scope": "offline isolated clone and actual compact backend with injected responses; browser not run",
+  "originals_verified_and_copied": 25,
+  "registered_after_synthetic_upload": 26,
+  "prepared_attempts": 0,
+  "injected_attempts": 2,
+  "provider_attempts": 0,
+  "candidate_facts": 1,
+  "repeated_read_unchanged": true,
+  "csv_execution_kind": "INJECTED_TEST",
+  "pytest_passed": 22,
+  "pytest_subtests_passed": 6,
+  "streamlit_installed": false
+}

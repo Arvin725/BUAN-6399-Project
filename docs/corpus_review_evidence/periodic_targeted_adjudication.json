@@ -1,0 +1,140 @@
+{
+  "version": "periodic-targeted-adjudication-1",
+  "review_sha256": "4872bf90ec99f4cf49d0c8982c88fd403839ecfe7aa7b3b4e058fcb446098d2e",
+  "exhibit_references": [
+    {
+      "accession": "0000036104-26-000011",
+      "issuer_id": "US_Bancorp",
+      "report_date": "2025-12-31",
+      "filing_date": "2026-02-23",
+      "link": {
+        "xpath": "/html/body/div[400]/table/tr[11]/td[2]/div/span[1]/a",
+        "text": "2025 Annual Report, pages 21 through 153.",
+        "relative_href": "usb-20251231_d2.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000011/usb-20251231_d2.htm",
+        "source_sha256": "3a9e5fc1aff0e3711d2cb0049f809f5102c29b2f859ebca2105364ba761c752a"
+      },
+      "status": "REFERENCE_IDENTIFIED_NOT_ACQUIRED",
+      "decision": "Compare linked annual-report material to existing ARS before any targeted retrieval; do not infer coverage or backdate disclosures."
+    },
+    {
+      "accession": "0000072971-24-000064",
+      "issuer_id": "Wells_Fargo",
+      "report_date": "2023-12-31",
+      "filing_date": "2024-02-20",
+      "link": {
+        "xpath": "/html/body/div[207]/table/tr[3]/td[3]/div/span/a[3]",
+        "text": "Annual Report to Shareholders.",
+        "relative_href": "wfc-20231231_d2.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000064/wfc-20231231_d2.htm",
+        "source_sha256": "20ab2f11703ee81b4736b71831099aeb4fa291858ae1fac9e5bdd1ecf29fce11"
+      },
+      "status": "REFERENCE_IDENTIFIED_NOT_ACQUIRED",
+      "decision": "Compare linked annual-report material to existing ARS before any targeted retrieval; do not infer coverage or backdate disclosures."
+    },
+    {
+      "accession": "0000072971-25-000066",
+      "issuer_id": "Wells_Fargo",
+      "report_date": "2024-12-31",
+      "filing_date": "2025-02-25",
+      "link": {
+        "xpath": "/html/body/div[208]/table/tr[3]/td[3]/div/span/a[3]",
+        "text": "Annual Report to Shareholders.",
+        "relative_href": "wfc-20241231_d2.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297125000066/wfc-20241231_d2.htm",
+        "source_sha256": "9987f76563e62760d75a2bcbe74d933b529d47a2911aa4b54b11f41351ab1283"
+      },
+      "status": "REFERENCE_IDENTIFIED_NOT_ACQUIRED",
+      "decision": "Compare linked annual-report material to existing ARS before any targeted retrieval; do not infer coverage or backdate disclosures."
+    }
+  ],
+  "reviewed_passages": [
+    {
+      "case_id": "r2f_1d13a4ae921995ef94f3",
+      "block_ref": "0000831001-24-000051:9036",
+      "text_sha256": "407c5092b64a53e2b955308aea2fd71c9e132db37f84c4685fad88c5e54dca6a",
+      "decision": "GOVERNANCE_TRACKING_CONTEXT",
+      "reason": "Quarterly progress reporting requirement for the broad 2020 consent orders, disclosed after origin proxy. Do not use as baseline without contemporaneous evidence.",
+      "formal_approved": false
+    },
+    {
+      "case_id": "r2f_1d13a4ae921995ef94f3",
+      "block_ref": "0000831001-24-000100:201",
+      "text_sha256": "f06ba1bbd11c50994e6bbece530e950ae1ce441cd3651044d7d59938611cb767",
+      "decision": "ADVERSE_EVENT_CONTEXT",
+      "reason": "July 10, 2024 consent orders and amendment. Related program context, not a causal finding.",
+      "formal_approved": false
+    },
+    {
+      "case_id": "r2f_1d13a4ae921995ef94f3",
+      "block_ref": "0000831001-24-000100:206",
+      "text_sha256": "3a8d706df00925c9fdf8ae7b094b661749348ea72a724636e673fde38c9fd6ff",
+      "decision": "CONTINUED_COMMITMENT",
+      "reason": "Near-term 2024–2025 regulatory automation priority; sentence continues in next block 207.",
+      "formal_approved": false
+    },
+    {
+      "case_id": "r2f_1d13a4ae921995ef94f3",
+      "block_ref": "0000831001-24-000100:207",
+      "text_sha256": "04ce1bd8510b5e04b2128080ed2fb2f41340cd52ce443b20bcb0e7375f466fc5",
+      "decision": "CONTINUED_COMMITMENT",
+      "reason": "Continuation of 206; data remediation related to regulatory reporting. Not a new independent commitment by default.",
+      "formal_approved": false
+    },
+    {
+      "case_id": "r2f_1d13a4ae921995ef94f3",
+      "block_ref": "0000831001-24-000100:220",
+      "text_sha256": "18f619b9bfa4c15350ac47d4e3368c74fb8916ecf3ea3e21a1ce1675ee83818a",
+      "decision": "ADVERSE_EVENT_CANDIDATE",
+      "reason": "Regulators found ongoing data-quality deficiencies and insufficient sustainable progress. Related to origin scope; attribution and event timing for the individual initiative require review. Not Y=0.",
+      "formal_approved": false
+    },
+    {
+      "case_id": "r2f_1d13a4ae921995ef94f3",
+      "block_ref": "0000831001-24-000100:227",
+      "text_sha256": "f5a1e969afbb12908a037dbc0314668277f67095aa15beb271cec963cd7d1e32",
+      "decision": "TRACKING_CONTEXT",
+      "reason": "Explicit quarterly progress reporting, but broad order scope and later filing date. No baseline promotion.",
+      "formal_approved": false
+    },
+    {
+      "case_id": "r2f_1d13a4ae921995ef94f3",
+      "block_ref": "0000831001-24-000100:231",
+      "text_sha256": "1d76f97b85e6fadbd7c3268239b9ad38eb36bcd18b6e20076f3cf5054b7f1cf3",
+      "decision": "GOVERNANCE_CONTEXT",
+      "reason": "Steering committee communicates progress to board; later filing and shared transformation scope.",
+      "formal_approved": false
+    },
+    {
+      "case_id": "r2f_1d13a4ae921995ef94f3",
+      "block_ref": "0000831001-25-000067:4905",
+      "text_sha256": "6967676c3cf91cc5fab72624904b3067edf0866c250a1ec7142245e1575c2e9b",
+      "decision": "POTENTIAL_REPEAT_ADVERSE_EVENT",
+      "reason": "Same July 10, 2024 orders; do not count as independent new event.",
+      "formal_approved": false
+    },
+    {
+      "case_id": "r2f_9af3f0cd527f7c14a5a7",
+      "block_ref": "0000072971-24-000129:10104",
+      "text_sha256": "aa76185f58b0dc3e7bf66620e989adcc0ecf3525ef63631daca141c454d49cfc",
+      "decision": "SCOPE_MISMATCH",
+      "reason": "Account opening refers to advisory cash sweep investigation, not branch digital onboarding.",
+      "formal_approved": false
+    }
+  ],
+  "citi_case_timing": {
+    "origin_proxy": "2024-03-19",
+    "event_reported_date": "2024-07-10",
+    "followup_filing_date": "2024-08-02",
+    "days_to_event": 113,
+    "days_to_filing": 136,
+    "formal_eligible": false,
+    "positive_value_signal": null
+  },
+  "limitations": [
+    "9 selected passages reviewed, not all 140 lexical leads.",
+    "Three linked exhibits identified, not obtained.",
+    "No new formal outcome, no causal attribution, no negative outcome inferred from no hit."
+  ],
+  "model_calls": 0
+}

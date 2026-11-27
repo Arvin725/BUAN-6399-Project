@@ -1,0 +1,368 @@
+{
+  "original_zip_sha256": "a8e8e410551302a138eb7ed1400f552890928b18256c4b4709b2b4ed29977e24",
+  "original_request_id": "91f9d73ac791fbae6a3380fdce274f161e855f98649eaeafc0c21ff0488beb59",
+  "original_response_id": "resp_042a28efeddb383b016b07f8b2d80087d1b8eeb4cddcbd5983",
+  "actor": "Developer source-reviewed correction of historical provider proposal; not independent Gold or autonomous output",
+  "notes": [
+    "Scope enums assigned by source review, not keyword coercion.",
+    "2018 deployment year bounded; no exact date invented.",
+    "Cumulative observations retain since-launch origin; actual cutoffs unknown. Client-facing scope supported by 2024 footnote and 2025 paragraph; comparability still subject to review.",
+    "Employee ongoing support since 2020 does not establish exact deployment interval.",
+    "CashPro Q4 is measurement period; growth baseline and actual observation cutoff unknown; commercial client scope from surrounding paragraph. No metric definition invented.",
+    "2025 report does not establish the same metric coverage definition as the 2024 footnote; leave definition unknown rather than assert comparability."
+  ],
+  "decisions": [
+    {
+      "fact_id": "r2f_de5abd000621b2bcfc37",
+      "action": "NEW_DETAIL",
+      "reason": "The source identifies a concrete deployment: Bank of America deployed Erica as an AI agent in 2018. This establishes an AI initiative, not merely a general technology strategy.",
+      "evidence": [
+        {
+          "ref": "R804495807b583a5e8065e9412acac639",
+          "quote": "We deployed an AI agent (Erica®) in 2018"
+        }
+      ],
+      "initiative": {
+        "name": "Erica AI agent",
+        "scope": "AI",
+        "reason": "The source directly names Erica and identifies it as an AI agent.",
+        "evidence": [
+          {
+            "ref": "R804495807b583a5e8065e9412acac639",
+            "quote": "We deployed an AI agent (Erica®) in 2018"
+          }
+        ]
+      },
+      "feature": null,
+      "detail": {
+        "kind": "DEPLOYMENT",
+        "modality": "OBSERVED",
+        "statement": "Bank of America deployed Erica as an AI agent.",
+        "event_start": "2018-01-01",
+        "event_end": "2018-12-31",
+        "population": null,
+        "metric": null,
+        "unit": null,
+        "value": null,
+        "classification_correction": null
+      }
+    },
+    {
+      "fact_id": "r2f_31804606ab634996a1c2",
+      "action": "NEW_DETAIL",
+      "reason": "The 2024 report gives a cumulative Erica-interaction measure since its 2018 launch. It differs from the later, higher cumulative measure reported in 2025, so it is not a duplicate event.",
+      "evidence": [
+        {
+          "ref": "Re97c00c0184df6a0b2e71af73e5a485b",
+          "quote": "2.5B+ Erica® interactions \nsince launch in 20184 "
+        },
+        {
+          "ref": "R03c99d05772beaca7d6745beb97be919",
+          "quote": "4 Erica engagement represents mobile and online activity across client-facing platforms powered by Erica. "
+        }
+      ],
+      "initiative": {
+        "existing_id": "local:r2f_de5abd000621b2bcfc37"
+      },
+      "feature": null,
+      "detail": {
+        "kind": "ADOPTION",
+        "modality": "OBSERVED",
+        "statement": "Erica had 2.5B+ interactions since launch in 2018, as reported in the 2024 annual report.",
+        "event_start": null,
+        "event_end": null,
+        "population": "client-facing Erica users",
+        "metric": "Erica interactions since launch",
+        "unit": "interactions",
+        "value": "2.5B+",
+        "classification_correction": null,
+        "measurement_basis": "CUMULATIVE",
+        "measurement_origin": "since launch in 2018",
+        "metric_definition": "Cumulative interactions on client-facing platforms powered by Erica"
+      }
+    },
+    {
+      "fact_id": "r2f_05ba422951f55490b681",
+      "action": "NEW_DETAIL",
+      "reason": "The 2025 report states that Erica had more than 3.2 billion interactions since launch. This is a later cumulative measure than the 2.5B+ reported in 2024, not a repeated disclosure of the same measure and period.",
+      "evidence": [
+        {
+          "ref": "R3b930f876f0793286000d498d75a2fab",
+          "quote": "Launched in 2018, Erica has had more than 3.2 billion \ninteractions since launch"
+        },
+        {
+          "ref": "R39ce31b0fed45f5c4188dadf0f910ca9",
+          "quote": "Erica helps more than \n\n20 million clients manage their financial lives."
+        }
+      ],
+      "initiative": {
+        "existing_id": "local:r2f_de5abd000621b2bcfc37"
+      },
+      "feature": null,
+      "detail": {
+        "kind": "ADOPTION",
+        "modality": "OBSERVED",
+        "statement": "Erica had more than 3.2 billion interactions since its 2018 launch, as reported in the 2025 annual report.",
+        "event_start": null,
+        "event_end": null,
+        "population": "client-facing Erica users",
+        "metric": "Erica interactions since launch",
+        "unit": "interactions",
+        "value": "more than 3.2 billion",
+        "classification_correction": null,
+        "measurement_basis": "CUMULATIVE",
+        "measurement_origin": "since launch in 2018",
+        "metric_definition": null
+      }
+    },
+    {
+      "fact_id": "r2f_ac306db405b5019b18c4",
+      "action": "NEW_DETAIL",
+      "reason": "The source names the distinct employee-facing use, Erica for Employees, and says it has provided teammates technology support since 2020. The report separately identifies Erica as AI-driven and says the AI commitment serves employee needs; this employee use is therefore not merged with Erica’s client-facing use.",
+      "evidence": [
+        {
+          "ref": "R177921a5485046dc85227b9de02b13f1",
+          "quote": "Since 2020, Erica for Employees has provided our teammates \nwith technology support"
+        }
+      ],
+      "initiative": {
+        "name": "Erica for Employees",
+        "scope": "AI",
+        "reason": "The report identifies this as an employee-specific Erica use, distinct from the client-facing Erica interaction disclosures; the report also explicitly describes Erica as AI-driven and refers to meeting employee needs.",
+        "evidence": [
+          {
+            "ref": "R177921a5485046dc85227b9de02b13f1",
+            "quote": "Since 2020, Erica for Employees has provided our teammates \nwith technology support"
+          },
+          {
+            "ref": "R7cb7b59ae01e682bdda0fd48c04a2f16",
+            "quote": "deployment of Erica® — the world’s first widely adopted \nAI-driven virtual financial assistant"
+          },
+          {
+            "ref": "R7cb7b59ae01e682bdda0fd48c04a2f16",
+            "quote": "using AI responsibly to meet client and \nemployee needs."
+          }
+        ]
+      },
+      "feature": null,
+      "detail": {
+        "kind": "DEPLOYMENT",
+        "modality": "OBSERVED",
+        "statement": "Since 2020, Erica for Employees has provided teammates with technology support.",
+        "event_start": null,
+        "event_end": null,
+        "population": "Bank of America teammates",
+        "metric": null,
+        "unit": null,
+        "value": null,
+        "classification_correction": null
+      }
+    },
+    {
+      "fact_id": "r2f_786c440211769523bdb4",
+      "action": "SPLIT",
+      "reason": "The source reports four separable CashPro app measures for fourth-quarter 2023: active-user growth, sign-in growth, payment-approval growth, and the record dollar value of those approvals. Each is represented as a separate detail.",
+      "parts": [
+        {
+          "action": "NEW_DETAIL",
+          "reason": "The anchor reports a 21% increase in CashPro app active users during fourth-quarter 2023.",
+          "evidence": [
+            {
+              "ref": "Rcf25b4a150e610d1cf56b849891ffefe",
+              "quote": "CashPro app  \nengagement in the fourth quarter of 2023 saw active users \nincreasing 21% and sign-ins increasing 24%, in turn driving a  \n35% increase in quarterly CashPro app payment approvals for a \nrecord value of $245 billion."
+            },
+            {
+              "ref": "Ra4c6bd7c5ad0cb81a8598a156a61f282",
+              "quote": "Our easy-to-use CashPro app also continues \nto save our commercial clients time"
+            },
+            {
+              "ref": "Ra4c6bd7c5ad0cb81a8598a156a61f282",
+              "quote": "Our easy-to-use CashPro app also continues \nto save our commercial clients time"
+            }
+          ],
+          "initiative": {
+            "name": "CashPro app",
+            "scope": "DIGITAL",
+            "reason": "The report explicitly identifies the CashPro app and its commercial-client use.",
+            "evidence": [
+              {
+                "ref": "Ra4c6bd7c5ad0cb81a8598a156a61f282",
+                "quote": "Our easy-to-use CashPro app also continues \nto save our commercial clients time"
+              }
+            ]
+          },
+          "feature": null,
+          "detail": {
+            "kind": "ADOPTION",
+            "modality": "OBSERVED",
+            "statement": "CashPro app active users increased 21% in fourth-quarter 2023.",
+            "event_start": null,
+            "event_end": null,
+            "population": "CashPro commercial clients",
+            "metric": "increase in active users",
+            "unit": "percent",
+            "value": "21%",
+            "classification_correction": null,
+            "measurement_start": "2023-10-01",
+            "measurement_end": "2023-12-31",
+            "measurement_basis": "PERIOD",
+            "measurement_grain": "QUARTER"
+          },
+          "claim": [
+            {
+              "ref": "Rcf25b4a150e610d1cf56b849891ffefe",
+              "quote": "active users \nincreasing 21%"
+            }
+          ]
+        },
+        {
+          "action": "NEW_DETAIL",
+          "reason": "The anchor separately reports that CashPro app sign-ins increased 24% during fourth-quarter 2023.",
+          "evidence": [
+            {
+              "ref": "Rcf25b4a150e610d1cf56b849891ffefe",
+              "quote": "CashPro app  \nengagement in the fourth quarter of 2023 saw active users \nincreasing 21% and sign-ins increasing 24%, in turn driving a  \n35% increase in quarterly CashPro app payment approvals for a \nrecord value of $245 billion."
+            },
+            {
+              "ref": "Ra4c6bd7c5ad0cb81a8598a156a61f282",
+              "quote": "Our easy-to-use CashPro app also continues \nto save our commercial clients time"
+            },
+            {
+              "ref": "Ra4c6bd7c5ad0cb81a8598a156a61f282",
+              "quote": "Our easy-to-use CashPro app also continues \nto save our commercial clients time"
+            }
+          ],
+          "initiative": {
+            "existing_id": "local:r2f_786c440211769523bdb4#1"
+          },
+          "feature": null,
+          "detail": {
+            "kind": "ADOPTION",
+            "modality": "OBSERVED",
+            "statement": "CashPro app sign-ins increased 24% in fourth-quarter 2023.",
+            "event_start": null,
+            "event_end": null,
+            "population": "CashPro commercial clients",
+            "metric": "increase in sign-ins",
+            "unit": "percent",
+            "value": "24%",
+            "classification_correction": null,
+            "measurement_start": "2023-10-01",
+            "measurement_end": "2023-12-31",
+            "measurement_basis": "PERIOD",
+            "measurement_grain": "QUARTER"
+          },
+          "claim": [
+            {
+              "ref": "Rcf25b4a150e610d1cf56b849891ffefe",
+              "quote": "sign-ins increasing 24%"
+            }
+          ]
+        },
+        {
+          "action": "NEW_DETAIL",
+          "reason": "The anchor reports a 35% increase in quarterly CashPro app payment approvals, a separate measure from user and sign-in growth.",
+          "evidence": [
+            {
+              "ref": "Rcf25b4a150e610d1cf56b849891ffefe",
+              "quote": "CashPro app  \nengagement in the fourth quarter of 2023 saw active users \nincreasing 21% and sign-ins increasing 24%, in turn driving a  \n35% increase in quarterly CashPro app payment approvals for a \nrecord value of $245 billion."
+            },
+            {
+              "ref": "Ra4c6bd7c5ad0cb81a8598a156a61f282",
+              "quote": "Our easy-to-use CashPro app also continues \nto save our commercial clients time"
+            },
+            {
+              "ref": "Ra4c6bd7c5ad0cb81a8598a156a61f282",
+              "quote": "Our easy-to-use CashPro app also continues \nto save our commercial clients time"
+            }
+          ],
+          "initiative": {
+            "existing_id": "local:r2f_786c440211769523bdb4#1"
+          },
+          "feature": null,
+          "detail": {
+            "kind": "ADOPTION",
+            "modality": "OBSERVED",
+            "statement": "Quarterly CashPro app payment approvals increased 35% in fourth-quarter 2023.",
+            "event_start": null,
+            "event_end": null,
+            "population": "CashPro commercial clients",
+            "metric": "increase in quarterly payment approvals",
+            "unit": "percent",
+            "value": "35%",
+            "classification_correction": null,
+            "measurement_start": "2023-10-01",
+            "measurement_end": "2023-12-31",
+            "measurement_basis": "PERIOD",
+            "measurement_grain": "QUARTER"
+          },
+          "claim": [
+            {
+              "ref": "Rcf25b4a150e610d1cf56b849891ffefe",
+              "quote": "a  \n35% increase in quarterly CashPro app payment approvals"
+            }
+          ]
+        },
+        {
+          "action": "NEW_DETAIL",
+          "reason": "The source separately states the record dollar value associated with quarterly CashPro app payment approvals; this is distinct from the percentage increase in approvals.",
+          "evidence": [
+            {
+              "ref": "Rcf25b4a150e610d1cf56b849891ffefe",
+              "quote": "CashPro app  \nengagement in the fourth quarter of 2023 saw active users \nincreasing 21% and sign-ins increasing 24%, in turn driving a  \n35% increase in quarterly CashPro app payment approvals for a \nrecord value of $245 billion."
+            },
+            {
+              "ref": "Ra4c6bd7c5ad0cb81a8598a156a61f282",
+              "quote": "Our easy-to-use CashPro app also continues \nto save our commercial clients time"
+            },
+            {
+              "ref": "Ra4c6bd7c5ad0cb81a8598a156a61f282",
+              "quote": "Our easy-to-use CashPro app also continues \nto save our commercial clients time"
+            }
+          ],
+          "initiative": {
+            "existing_id": "local:r2f_786c440211769523bdb4#1"
+          },
+          "feature": null,
+          "detail": {
+            "kind": "ADOPTION",
+            "modality": "OBSERVED",
+            "statement": "CashPro app payment approvals reached a record value of $245 billion in fourth-quarter 2023.",
+            "event_start": null,
+            "event_end": null,
+            "population": "CashPro commercial clients",
+            "metric": "value of quarterly payment approvals",
+            "unit": "USD",
+            "value": "$245 billion",
+            "classification_correction": null,
+            "measurement_start": "2023-10-01",
+            "measurement_end": "2023-12-31",
+            "measurement_basis": "PERIOD",
+            "measurement_grain": "QUARTER"
+          },
+          "claim": [
+            {
+              "ref": "Rcf25b4a150e610d1cf56b849891ffefe",
+              "quote": "a \nrecord value of $245 billion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fact_id": "r2f_7009b7cf07fe14bac2bb",
+      "action": "OUT_OF_SCOPE",
+      "reason": "The anchors state broad prospective investment in new technologies and quantitative initiatives to improve workflow efficiency. They do not identify a concrete, bounded initiative or specific AI use case, so this is general strategy rather than an initiative detail.",
+      "evidence": [
+        {
+          "ref": "Rc846af96cc42aafa48449e819c111e91",
+          "quote": "To propel our business forward, we continue to invest thoughtfully"
+        },
+        {
+          "ref": "Re8ed32863e039dc2808d55da7a8c0633",
+          "quote": "in new technologies, such as artificial intelligence, and leverage \ninnovative quantitative initiatives to empower our world-class \ntalent and increase workflow efficiencies."
+        }
+      ]
+    }
+  ]
+}

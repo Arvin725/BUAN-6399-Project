@@ -1,0 +1,176 @@
+{
+  "verified_request_receipt_files": 816,
+  "unchanged_prior_request_receipt_files": 718,
+  "provider_statuses": {
+    "completed": 408
+  },
+  "new_usage": {
+    "input_tokens": 947373,
+    "output_tokens": 3665,
+    "total_tokens": 951038
+  },
+  "batch_total_usage": {
+    "input_tokens": 6035769,
+    "output_tokens": 129702,
+    "total_tokens": 6165471
+  },
+  "documents": [
+    {
+      "document": "data/Bank_of_America/BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients _ Newsroom _ Bank of America.mhtml",
+      "groups": 2,
+      "accounted": 1,
+      "facts": 13,
+      "commitment_facts": 2,
+      "coded": 2,
+      "mechanical_recoveries": 0,
+      "pending_classification": 2,
+      "provider_attempts": 8
+    },
+    {
+      "document": "data/Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+      "groups": 2,
+      "accounted": 2,
+      "facts": 16,
+      "commitment_facts": 2,
+      "coded": 1,
+      "mechanical_recoveries": 0,
+      "pending_classification": 0,
+      "provider_attempts": 8
+    },
+    {
+      "document": "data/Citi/Citi Commercial Bank launches new digital client platform, CitiDirect® Commercial Banking.html",
+      "groups": 1,
+      "accounted": 0,
+      "facts": 6,
+      "commitment_facts": 1,
+      "coded": 1,
+      "mechanical_recoveries": 0,
+      "pending_classification": 6,
+      "provider_attempts": 6
+    },
+    {
+      "document": "data/Citi/Citi Continues Global Roll Out and Enhancements to CitiDirect® Commercial Banking Platform.html",
+      "groups": 1,
+      "accounted": 0,
+      "facts": 10,
+      "commitment_facts": 0,
+      "coded": 0,
+      "mechanical_recoveries": 0,
+      "pending_classification": 4,
+      "provider_attempts": 5
+    },
+    {
+      "document": "data/US_Bancorp/U-S--Bank-Avvance-Launches-Customized-Embedded-Financing-Offering-2025.pdf",
+      "groups": 1,
+      "accounted": 0,
+      "facts": 3,
+      "commitment_facts": 0,
+      "coded": 0,
+      "mechanical_recoveries": 0,
+      "pending_classification": 1,
+      "provider_attempts": 2
+    },
+    {
+      "document": "data/US_Bancorp/U.S. Bank Launches Avvance Point of Sale Lending Solution _ News _ Elavon.mhtml",
+      "groups": 1,
+      "accounted": 1,
+      "facts": 1,
+      "commitment_facts": 0,
+      "coded": 0,
+      "mechanical_recoveries": 0,
+      "pending_classification": 0,
+      "provider_attempts": 2
+    },
+    {
+      "document": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+      "groups": 1,
+      "accounted": 0,
+      "facts": 10,
+      "commitment_facts": 1,
+      "coded": 0,
+      "mechanical_recoveries": 0,
+      "pending_classification": 1,
+      "provider_attempts": 5
+    },
+    {
+      "document": "data/Citi/Citi_2022_Annual_Report.pdf",
+      "groups": 101,
+      "accounted": 97,
+      "facts": 32,
+      "commitment_facts": 1,
+      "coded": 0,
+      "mechanical_recoveries": 1,
+      "pending_classification": 4,
+      "provider_attempts": 118
+    },
+    {
+      "document": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "groups": 102,
+      "accounted": 95,
+      "facts": 44,
+      "commitment_facts": 5,
+      "coded": 1,
+      "mechanical_recoveries": 2,
+      "pending_classification": 6,
+      "provider_attempts": 130
+    },
+    {
+      "document": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "groups": 98,
+      "accounted": 91,
+      "facts": 58,
+      "commitment_facts": 0,
+      "coded": 0,
+      "mechanical_recoveries": 0,
+      "pending_classification": 7,
+      "provider_attempts": 124
+    }
+  ],
+  "merged_sources": 13,
+  "facts": 348,
+  "commitment_facts": 20,
+  "original_coded": 8,
+  "recovered_coded": 7,
+  "review_pairs": 3732,
+  "priority_counts": {
+    "REVIEW_PROGRESS_OR_CONTEXT": 201,
+    "CHECK_TIME_EXCLUSION": 113,
+    "REVIEW_VALUE_IDENTITY_SCOPE": 26,
+    "RESOLVE_SOURCE_DATE": 3392
+  },
+  "facts_by_issuer": {
+    "Citi": 305,
+    "Bank_of_America": 29,
+    "US_Bancorp": 4,
+    "Wells_Fargo": 10
+  },
+  "codes_by_issuer": {
+    "Citi": 12,
+    "Bank_of_America": 3
+  },
+  "formal_approvals": 0,
+  "new_api_calls_in_review": 0,
+  "next_plans": [
+    {
+      "bank": "Bank_of_America",
+      "plan": "corpus_bofa_plan.json",
+      "groups_linux": 301,
+      "cap": 400,
+      "documents": 4
+    },
+    {
+      "bank": "Wells_Fargo",
+      "plan": "corpus_wells_fargo_plan.json",
+      "groups_linux": 289,
+      "cap": 400,
+      "documents": 4
+    },
+    {
+      "bank": "US_Bancorp",
+      "plan": "corpus_us_bancorp_plan.json",
+      "groups_linux": 217,
+      "cap": 300,
+      "documents": 4
+    }
+  ]
+}

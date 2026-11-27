@@ -1,0 +1,1795 @@
+{
+  "version": "study-review-1",
+  "snapshot_sha256": "b8fa86935e620fd0d9ef55efd2400563c0a5f9b39e97c9f7a6f93d482161bb92",
+  "cutoff": "2026-11-25",
+  "review_method": "AI_ASSISTED_EXPLORATORY_NOT_INDEPENDENT",
+  "rows": [
+    {
+      "origin_fact_id": "r2f_93cde205030b3e190a20",
+      "issuer_id": "Bank_of_America",
+      "scope": "Introduce digital account-opening features",
+      "reason": "The original paragraph explicitly distinguishes developing digital opening functionality from previously launched e-signature and wire capabilities.",
+      "source_type": "ANNUAL_REPORT",
+      "source_url": "https://d1io3yog0oux5.cloudfront.net/_a8fd5f31bf3ff46bb46239e6518c2a48/bankofamerica/db/867/9840/annual_report/BAC%2B2022%2BAnnual%2BReport.pdf",
+      "source_date_proxy": "2023-03-07",
+      "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "coding": {
+        "specificity": {
+          "value": 2,
+          "status": "STATED",
+          "rationale": "Specified intended customer-facing account-opening function.",
+          "anchor_ids": [
+            "baseline_43fb6b6d0899689f9da93b01"
+          ]
+        },
+        "success_metric": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "timeframe": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "rollout": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "governance": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "tracking": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        }
+      },
+      "baseline_anchors": [
+        {
+          "anchor_id": "r2a_b6094634e31271b73483",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "block_id": "r2b_934697e037add8d9d6bf8bdb",
+          "locator": "第 24 頁 · block 6",
+          "block_sha256": "7b2c08a80dd40cd74789f14f1efc85c5d3b237e80b52ca8ec8aa15e438eb76e4",
+          "start": 434,
+          "end": 508,
+          "quote": "working to introduce new features \nto help clients digitally open accounts"
+        },
+        {
+          "anchor_id": "baseline_43fb6b6d0899689f9da93b01",
+          "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+          "block_id": "r2b_934697e037add8d9d6bf8bdb",
+          "locator": "第 24 頁 · block 6",
+          "block_sha256": "7b2c08a80dd40cd74789f14f1efc85c5d3b237e80b52ca8ec8aa15e438eb76e4",
+          "start": 0,
+          "end": 708,
+          "quote": "Driving innovation \nWe continuously strive to serve our \nclients with greater speed, security and \nconvenience. In 2022, we launched new \nonline and mobile features, such as \nexpanded e-signature capabilities and \ndigital wire transfers, to help clients more \neasily transact and access a growing \nnumber of products and services online. \nToday, we’re proud to have a record 86% \nof clients digitally active at year-end 2022 \nand are working to introduce new features \nto help clients digitally open accounts \nand more seamlessly move money. We \nalso continue to invest in technology to \nmodernize our service platform as part \nof our commitment to deliver a fully \nintegrated and tailored client experience."
+        }
+      ],
+      "followups": [],
+      "formal_eligible": false,
+      "positive_value_signal": null,
+      "review_status": "AI_ASSISTED_EXPLORATORY_NOT_INDEPENDENT",
+      "limitations": [
+        "Money movement in the same sentence is a separately unresolved candidate. No specific delivery follow-up adjudicated."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_fa4cd73324d377a1087e",
+      "issuer_id": "Bank_of_America",
+      "scope": "Enable credit inquiries in CashPro Chat",
+      "reason": "Upcoming enhancement names product and function.",
+      "source_type": "PRESS_RELEASE",
+      "source_url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2025/10/bofa-s-ai-driven-cashpro-chat-and-transaction-search-capabilitie.html",
+      "source_date_proxy": "2025-10-27",
+      "source_date_basis": "LOCAL_DATELINE_PROVENANCE_PENDING",
+      "origin_source_support": "NON_ANNUAL_NOT_CHECKED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "coding": {
+        "specificity": {
+          "value": 2,
+          "status": "STATED",
+          "rationale": "Explicit new function of named product.",
+          "anchor_ids": [
+            "baseline_19261bb711ec5af081b97289"
+          ]
+        },
+        "success_metric": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "timeframe": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "rollout": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "governance": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "tracking": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        }
+      },
+      "baseline_anchors": [
+        {
+          "anchor_id": "r2a_7068093d650a9e8f9ec7",
+          "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+          "block_id": "r2b_727f128aec75322ea4f6ed9a",
+          "locator": "HTML block 42 · p",
+          "block_sha256": "7cd7adc069e2ee58d7f774d7cb5499b7d8fa7d1735f6a07d8f042a6f68704b5f",
+          "start": 122,
+          "end": 171,
+          "quote": "support for credit inquiries through CashPro Chat"
+        },
+        {
+          "anchor_id": "baseline_19261bb711ec5af081b97289",
+          "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+          "block_id": "r2b_727f128aec75322ea4f6ed9a",
+          "locator": "HTML block 42 · p",
+          "block_sha256": "7cd7adc069e2ee58d7f774d7cb5499b7d8fa7d1735f6a07d8f042a6f68704b5f",
+          "start": 0,
+          "end": 327,
+          "quote": "Bank of America is actively expanding CashPro’s capabilities to meet evolving client needs. Upcoming enhancements include support for credit inquiries through CashPro Chat and streamlined workflows for routine treasury tasks – reinforcing the bank’s commitment to intelligent, scalable solutions for corporate clients worldwide"
+        }
+      ],
+      "followups": [
+        {
+          "fact_id": "r2f_87c2e9a3aeb655e36423",
+          "assessment": "BASELINE_OR_EARLIER",
+          "reason": "Earlier Erica integration is not delivery of later credit inquiries.",
+          "fact_kind": "DEPLOYMENT",
+          "modality": "OBSERVED",
+          "source_type": "PRESS_RELEASE",
+          "source_date_proxy": "2023-09-18",
+          "source_date_basis": "LOCAL_DATELINE_PROVENANCE_PENDING",
+          "source_support": "NON_ANNUAL_NOT_CHECKED",
+          "disclosure_window_proxy": "NOT_LATER",
+          "event_period": null,
+          "event_chronology_verified": false,
+          "anchors": [
+            {
+              "anchor_id": "r2a_06ac506b9ac33f4b6fac",
+              "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+              "block_id": "r2b_bd3e8b064b4dda0e1a28ca7d",
+              "locator": "HTML block 29 · p",
+              "block_sha256": "0967a0428d85a93ae4631f34f09612c15e727bf6cb08d5a03a4f81c69ac46fdb",
+              "start": 0,
+              "end": 111,
+              "quote": "Integration of Erica® Technology Strengthens Self-Service Capabilities for Over 40,000 Clients Around the World"
+            },
+            {
+              "anchor_id": "r2a_d1d264919dd0df686c8b",
+              "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+              "block_id": "r2b_b2e79d1a9e9f75b02c35ba98",
+              "locator": "HTML block 31 · p",
+              "block_sha256": "4fd9bdb16002f1d82481f5f4a18a68fb087c515c0e6e46cab0e8f071b86a5624",
+              "start": 0,
+              "end": 122,
+              "quote": "CashPro Chat now includes the same proprietary artificial intelligence (AI) and machine learning capabilities behind Erica"
+            }
+          ],
+          "formal_pair": false
+        },
+        {
+          "fact_id": "r2f_19c64aa34dab1a568f5f",
+          "assessment": "RELATED_NOT_ATTRIBUTABLE",
+          "reason": "Later generic CashPro use does not establish credit inquiry deployment or benefit.",
+          "fact_kind": "ADOPTION",
+          "modality": "OBSERVED",
+          "source_type": "ANNUAL_REPORT",
+          "source_date_proxy": "2026-03-23",
+          "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+          "source_support": "REPORTED_EXACT_BYTES",
+          "disclosure_window_proxy": "WITHIN_12_MONTH_PROXY",
+          "event_period": null,
+          "event_chronology_verified": false,
+          "anchors": [
+            {
+              "anchor_id": "r2a_285eb8871c294db98bd7",
+              "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+              "block_id": "r2b_8ebf3f70e7a72d5b9e68da3c",
+              "locator": "第 27 頁 · block 10",
+              "block_sha256": "7a51fccb80050e94684bb7cd8a6d1779938f813ec72670a1c79f0a8d6158a2c4",
+              "start": 139,
+              "end": 335,
+              "quote": "Our clients rely on CashPro to manage working capital globally, \ndrive cash forecasting, access virtual servicing through CashPro \nChat and gain strategic insights informed by real-time analytics."
+            }
+          ],
+          "formal_pair": false
+        }
+      ],
+      "formal_eligible": false,
+      "positive_value_signal": null,
+      "review_status": "AI_ASSISTED_EXPLORATORY_NOT_INDEPENDENT",
+      "limitations": [
+        "Supplementary origin; local dateline only."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_702b95e583a2411971bb",
+      "issuer_id": "Citi",
+      "scope": "Integrate tokenized deposits and smart contracts for cash management and trade finance",
+      "reason": "Explicit prospective integration; do not treat the two pilot applications as two newly confirmed promises.",
+      "source_type": "PRESS_RELEASE",
+      "source_url": "https://www.citigroup.com/global/news/press-release/2023/citi-develops-new-digital-asset-capabilities-for-institutional-clients",
+      "source_date_proxy": "2023-09-18",
+      "source_date_basis": "LOCAL_DATELINE_PROVENANCE_PENDING",
+      "origin_source_support": "NON_ANNUAL_NOT_CHECKED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "coding": {
+        "specificity": {
+          "value": 2,
+          "status": "STATED",
+          "rationale": "Specified integration technologies, network, and functional scope.",
+          "anchor_ids": [
+            "baseline_8300d6505b045f2f9a71e27b"
+          ]
+        },
+        "success_metric": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "timeframe": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "rollout": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "governance": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "tracking": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        }
+      },
+      "baseline_anchors": [
+        {
+          "anchor_id": "r2a_e5e9b154fe0c29d4f78d",
+          "file_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+          "block_id": "r2b_c956d6ab3dc977bf1f554def",
+          "locator": "HTML block 15 · p",
+          "block_sha256": "69a4a2966f1dc8f6ccc21a64965138e63f7afb5e0518d1ad343a0527fa8beaf8",
+          "start": 270,
+          "end": 434,
+          "quote": "Citi Token Services will integrate tokenized deposits and smart contracts into Citi’s global network, upgrading core cash management and trade finance capabilities."
+        },
+        {
+          "anchor_id": "baseline_8300d6505b045f2f9a71e27b",
+          "file_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+          "block_id": "r2b_c956d6ab3dc977bf1f554def",
+          "locator": "HTML block 15 · p",
+          "block_sha256": "69a4a2966f1dc8f6ccc21a64965138e63f7afb5e0518d1ad343a0527fa8beaf8",
+          "start": 0,
+          "end": 434,
+          "quote": "TORONTO - Citi Treasury and Trade Solutions (TTS) announces the creation and piloting of Citi Token Services for cash management and trade finance. The service uses blockchain and smart contract technologies to deliver digital asset solutions for institutional clients. Citi Token Services will integrate tokenized deposits and smart contracts into Citi’s global network, upgrading core cash management and trade finance capabilities."
+        }
+      ],
+      "followups": [
+        {
+          "fact_id": "r2f_20144feae3c4d471a26c",
+          "assessment": "PROGRESS",
+          "reason": "Commercial Cash launch covers only part of the original scope.",
+          "fact_kind": "DEPLOYMENT",
+          "modality": "OBSERVED",
+          "source_type": "PRESS_RELEASE",
+          "source_date_proxy": "2024-10-10",
+          "source_date_basis": "LOCAL_DATELINE_PROVENANCE_PENDING",
+          "source_support": "NON_ANNUAL_NOT_CHECKED",
+          "disclosure_window_proxy": "WITHIN_24_MONTH_PROXY_ONLY",
+          "event_period": null,
+          "event_chronology_verified": false,
+          "anchors": [
+            {
+              "anchor_id": "r2a_8c547474c226e37ced81",
+              "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+              "block_id": "r2b_0758975db6d9df519c63ec23",
+              "locator": "HTML block 15 · p",
+              "block_sha256": "9eb0a674b60fa178300460c411e70341fdec5a7a6b840c0f0df44077f58f9d99",
+              "start": 38,
+              "end": 201,
+              "quote": "Citi Token Services for Cash has moved from a pilot program to a live commercial solution, facilitating multimillion dollar transactions for institutional clients."
+            }
+          ],
+          "formal_pair": false
+        },
+        {
+          "fact_id": "r2f_d21c2cb124be3eae2449",
+          "assessment": "PROGRESS",
+          "reason": "Annual report corroborates same Cash commercial launch; not an independent event.",
+          "fact_kind": "DEPLOYMENT",
+          "modality": "OBSERVED",
+          "source_type": "ANNUAL_REPORT",
+          "source_date_proxy": "2025-03-19",
+          "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+          "source_support": "REPORTED_ALL_QUOTE_MATCHES",
+          "disclosure_window_proxy": "WITHIN_24_MONTH_PROXY_ONLY",
+          "event_period": null,
+          "event_chronology_verified": false,
+          "anchors": [
+            {
+              "anchor_id": "r2a_af22a41ed6767acf8050",
+              "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+              "block_id": "r2b_cee53500e72324099496befa",
+              "locator": "第 5 頁 · block 5",
+              "block_sha256": "b0ad0058881be347feecce753c00bbcaac52d56b967de95c73d817ad9b2bc7e8",
+              "start": 4,
+              "end": 94,
+              "quote": "Elevated Citi Token Services for Cash from a \n\npilot program to a live commercial solution"
+            }
+          ],
+          "formal_pair": false
+        },
+        {
+          "fact_id": "r2f_e2e219ea3d5a88084130",
+          "assessment": "PROGRESS",
+          "reason": "Trade pilot is not full delivery.",
+          "fact_kind": "DEPLOYMENT",
+          "modality": "OBSERVED",
+          "source_type": "PRESS_RELEASE",
+          "source_date_proxy": "2024-10-10",
+          "source_date_basis": "LOCAL_DATELINE_PROVENANCE_PENDING",
+          "source_support": "NON_ANNUAL_NOT_CHECKED",
+          "disclosure_window_proxy": "WITHIN_24_MONTH_PROXY_ONLY",
+          "event_period": null,
+          "event_chronology_verified": false,
+          "anchors": [
+            {
+              "anchor_id": "r2a_fef520c0de30815c881c",
+              "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+              "block_id": "r2b_0758975db6d9df519c63ec23",
+              "locator": "HTML block 15 · p",
+              "block_sha256": "9eb0a674b60fa178300460c411e70341fdec5a7a6b840c0f0df44077f58f9d99",
+              "start": 385,
+              "end": 554,
+              "quote": "Citi Token Services for Trade also marked a historic milestone by facilitating pilot transactions in partnership with shipping agents, CB Fenton and GAC Panama Shipping."
+            }
+          ],
+          "formal_pair": false
+        },
+        {
+          "fact_id": "r2f_e4159651a8f7fdb23580",
+          "assessment": "PARTIAL_REPORTED_VALUE",
+          "reason": "Customer-reported payment and liquidity functionality, not quantified realized value for Citi.",
+          "fact_kind": "CONTEXT",
+          "modality": "OBSERVED",
+          "source_type": "PRESS_RELEASE",
+          "source_date_proxy": "2024-10-10",
+          "source_date_basis": "LOCAL_DATELINE_PROVENANCE_PENDING",
+          "source_support": "NON_ANNUAL_NOT_CHECKED",
+          "disclosure_window_proxy": "WITHIN_24_MONTH_PROXY_ONLY",
+          "event_period": null,
+          "event_chronology_verified": false,
+          "anchors": [
+            {
+              "anchor_id": "r2a_9960c7b058db0a7db0de",
+              "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+              "block_id": "r2b_112bd885ba5975320983d928",
+              "locator": "HTML block 19 · p",
+              "block_sha256": "6ebe323bada195ae4cb3e2382fba15d4a4953f7ebc149f2fbf08bb249a4a69e8",
+              "start": 351,
+              "end": 469,
+              "quote": "This solution has enabled us to initiate and program instant payments and liquidity movement between our Citi accounts"
+            }
+          ],
+          "formal_pair": false
+        },
+        {
+          "fact_id": "r2f_9673a42b24a802752431",
+          "assessment": "PARTIAL_REPORTED_VALUE",
+          "reason": "Same testimonial describes reduced cutoff friction; combine as one customer-side qualitative signal, not separate value events.",
+          "fact_kind": "CONTEXT",
+          "modality": "OBSERVED",
+          "source_type": "PRESS_RELEASE",
+          "source_date_proxy": "2024-10-10",
+          "source_date_basis": "LOCAL_DATELINE_PROVENANCE_PENDING",
+          "source_support": "NON_ANNUAL_NOT_CHECKED",
+          "disclosure_window_proxy": "WITHIN_24_MONTH_PROXY_ONLY",
+          "event_period": null,
+          "event_chronology_verified": false,
+          "anchors": [
+            {
+              "anchor_id": "r2a_4bfb2dbf0debfa0ca617",
+              "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+              "block_id": "r2b_112bd885ba5975320983d928",
+              "locator": "HTML block 19 · p",
+              "block_sha256": "6ebe323bada195ae4cb3e2382fba15d4a4953f7ebc149f2fbf08bb249a4a69e8",
+              "start": 471,
+              "end": 515,
+              "quote": "reducing the friction caused by cutoff times"
+            }
+          ],
+          "formal_pair": false
+        }
+      ],
+      "formal_eligible": false,
+      "positive_value_signal": null,
+      "review_status": "AI_ASSISTED_EXPLORATORY_NOT_INDEPENDENT",
+      "limitations": [
+        "Supplementary origin; customer-side report and partial scope; event periods not verified."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_f627cbac0b0aabaa0c23",
+      "issuer_id": "US_Bancorp",
+      "scope": "AI use in call-center operations",
+      "reason": "Listed as distinct intended AI implementation use case in shared paragraph; provisional sub-scope, not adjudicated independent commitment.",
+      "source_type": "ANNUAL_REPORT",
+      "source_url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/disclosures/usbank-annual-report-2024.pdf",
+      "source_date_proxy": "2025-03-05",
+      "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "coding": {
+        "specificity": {
+          "value": 1,
+          "status": "STATED",
+          "rationale": "Identifiable implementation action; bounded delivery scope or measurable target not established.",
+          "anchor_ids": [
+            "baseline_12f70e593a6f765054a30c6e"
+          ]
+        },
+        "success_metric": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "timeframe": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "rollout": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "governance": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "tracking": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        }
+      },
+      "baseline_anchors": [
+        {
+          "anchor_id": "r2a_55bf9b0ba5b5ba026b05",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 913,
+          "end": 984,
+          "quote": "using artificial intelligence in operations to reduce call center times"
+        },
+        {
+          "anchor_id": "baseline_12f70e593a6f765054a30c6e",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 0,
+          "end": 1174,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. "
+        }
+      ],
+      "followups": [
+        {
+          "fact_id": "r2f_9286445e91fe28fd8d84",
+          "assessment": "RELATED_NOT_ATTRIBUTABLE",
+          "reason": "Cost savings are bundled with wider digital and cloud investments, not call-center-specific value.",
+          "fact_kind": "OPERATIONAL_VALUE",
+          "modality": "OBSERVED",
+          "source_type": "ANNUAL_REPORT",
+          "source_date_proxy": "2026-03-10",
+          "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+          "source_support": "REPORTED_ALL_QUOTE_MATCHES",
+          "disclosure_window_proxy": "WITHIN_24_MONTH_PROXY_ONLY",
+          "event_period": null,
+          "event_chronology_verified": false,
+          "anchors": [
+            {
+              "anchor_id": "r2a_012b64de543cf1418af7",
+              "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+              "block_id": "r2b_f13a0582ee860827fce4bc15",
+              "locator": "第 5 頁 · block 7",
+              "block_sha256": "3e5905c161c0be4fe0d2ae579ad77981b1d2138907bc20394d79c449cfd76dd5",
+              "start": 392,
+              "end": 461,
+              "quote": "helped us achieve meaningful cost \nsavings within our core operations"
+            }
+          ],
+          "formal_pair": false
+        }
+      ],
+      "formal_eligible": false,
+      "positive_value_signal": null,
+      "review_status": "AI_ASSISTED_EXPLORATORY_NOT_INDEPENDENT",
+      "limitations": [
+        "Four shared-source AI use cases may be one parent programme; independence unresolved. AI CoE has enterprise AI oversight, but commitment-specific governance not established."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+      "issuer_id": "US_Bancorp",
+      "scope": "AI-supported software development and testing",
+      "reason": "Listed as distinct intended AI implementation use case in shared paragraph; provisional sub-scope, not adjudicated independent commitment.",
+      "source_type": "ANNUAL_REPORT",
+      "source_url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/disclosures/usbank-annual-report-2024.pdf",
+      "source_date_proxy": "2025-03-05",
+      "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "coding": {
+        "specificity": {
+          "value": 1,
+          "status": "STATED",
+          "rationale": "Identifiable implementation action; bounded delivery scope or measurable target not established.",
+          "anchor_ids": [
+            "baseline_12f70e593a6f765054a30c6e"
+          ]
+        },
+        "success_metric": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "timeframe": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "rollout": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "governance": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "tracking": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        }
+      },
+      "baseline_anchors": [
+        {
+          "anchor_id": "r2a_a46982613ce9835c7f24",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 987,
+          "end": 1060,
+          "quote": "increase developer productivity with faster code development and \ntesting"
+        },
+        {
+          "anchor_id": "baseline_12f70e593a6f765054a30c6e",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 0,
+          "end": 1174,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. "
+        }
+      ],
+      "followups": [
+        {
+          "fact_id": "r2f_9ea92674a000781f7db6",
+          "assessment": "PARTIAL_REPORTED_VALUE",
+          "reason": "Later report describes faster code writing/review, but no measured testing productivity or specific event chronology.",
+          "fact_kind": "ADOPTION",
+          "modality": "OBSERVED",
+          "source_type": "ANNUAL_REPORT",
+          "source_date_proxy": "2026-03-10",
+          "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+          "source_support": "REPORTED_ALL_QUOTE_MATCHES",
+          "disclosure_window_proxy": "WITHIN_24_MONTH_PROXY_ONLY",
+          "event_period": null,
+          "event_chronology_verified": false,
+          "anchors": [
+            {
+              "anchor_id": "r2a_ef5954cc8e134a0b8d1e",
+              "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+              "block_id": "r2b_d14213c37d6df607175dd3f8",
+              "locator": "第 13 頁 · block 3",
+              "block_sha256": "ac1c17993806d464393ec7364d8571a5d59da2946e4f66b7d039f8087e672f7b",
+              "start": 2,
+              "end": 89,
+              "quote": "Our engineers use AI tools to write and review code faster  \nand to automate processes."
+            }
+          ],
+          "formal_pair": false
+        }
+      ],
+      "formal_eligible": false,
+      "positive_value_signal": null,
+      "review_status": "AI_ASSISTED_EXPLORATORY_NOT_INDEPENDENT",
+      "limitations": [
+        "Four shared-source AI use cases may be one parent programme; independence unresolved. AI CoE has enterprise AI oversight, but commitment-specific governance not established."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_7e4f91ad71007f98e37c",
+      "issuer_id": "US_Bancorp",
+      "scope": "AI-supported marketing personalization",
+      "reason": "Listed as distinct intended AI implementation use case in shared paragraph; provisional sub-scope, not adjudicated independent commitment.",
+      "source_type": "ANNUAL_REPORT",
+      "source_url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/disclosures/usbank-annual-report-2024.pdf",
+      "source_date_proxy": "2025-03-05",
+      "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "coding": {
+        "specificity": {
+          "value": 1,
+          "status": "STATED",
+          "rationale": "Identifiable implementation action; bounded delivery scope or measurable target not established.",
+          "anchor_ids": [
+            "baseline_12f70e593a6f765054a30c6e"
+          ]
+        },
+        "success_metric": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "timeframe": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "rollout": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "governance": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "tracking": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        }
+      },
+      "baseline_anchors": [
+        {
+          "anchor_id": "r2a_9df92d9f1d52d183e7bf",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 1062,
+          "end": 1119,
+          "quote": "improve marketing performance with scaled personalization"
+        },
+        {
+          "anchor_id": "baseline_12f70e593a6f765054a30c6e",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 0,
+          "end": 1174,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. "
+        }
+      ],
+      "followups": [],
+      "formal_eligible": false,
+      "positive_value_signal": null,
+      "review_status": "AI_ASSISTED_EXPLORATORY_NOT_INDEPENDENT",
+      "limitations": [
+        "Four shared-source AI use cases may be one parent programme; independence unresolved. AI CoE has enterprise AI oversight, but commitment-specific governance not established."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_878c915f067935e4b265",
+      "issuer_id": "US_Bancorp",
+      "scope": "AI-supported fraud identification",
+      "reason": "Listed as distinct intended AI implementation use case in shared paragraph; provisional sub-scope, not adjudicated independent commitment.",
+      "source_type": "ANNUAL_REPORT",
+      "source_url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/disclosures/usbank-annual-report-2024.pdf",
+      "source_date_proxy": "2025-03-05",
+      "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "coding": {
+        "specificity": {
+          "value": 1,
+          "status": "STATED",
+          "rationale": "Identifiable implementation action; bounded delivery scope or measurable target not established.",
+          "anchor_ids": [
+            "baseline_12f70e593a6f765054a30c6e"
+          ]
+        },
+        "success_metric": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "timeframe": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "rollout": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "governance": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "tracking": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        }
+      },
+      "baseline_anchors": [
+        {
+          "anchor_id": "r2a_1603b10afed1f2f22492",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 1125,
+          "end": 1172,
+          "quote": "reduce fraud with enhanced fraud identification"
+        },
+        {
+          "anchor_id": "baseline_12f70e593a6f765054a30c6e",
+          "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+          "block_id": "r2b_9211c92129d9f867c2456f6e",
+          "locator": "第 17 頁 · block 5",
+          "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+          "start": 0,
+          "end": 1174,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. "
+        }
+      ],
+      "followups": [
+        {
+          "fact_id": "r2f_5085876d267a194728ce",
+          "assessment": "BASELINE_OR_EARLIER",
+          "reason": "Same annual-report disclosure cannot constitute follow-up; establishes use, not realized fraud reduction.",
+          "fact_kind": "DEPLOYMENT",
+          "modality": "OBSERVED",
+          "source_type": "ANNUAL_REPORT",
+          "source_date_proxy": "2025-03-05",
+          "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+          "source_support": "REPORTED_ALL_QUOTE_MATCHES",
+          "disclosure_window_proxy": "NOT_LATER",
+          "event_period": null,
+          "event_chronology_verified": false,
+          "anchors": [
+            {
+              "anchor_id": "r2a_93b57eb09061222a0af5",
+              "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+              "block_id": "r2b_80cecab8baf07104fe866776",
+              "locator": "第 143 頁 · block 6",
+              "block_sha256": "e427d6fcacd16054ec45117e9032296bd33acad77b34cc4a18395934426c20e1",
+              "start": 480,
+              "end": 580,
+              "quote": "to automate certain business \ndecisions and risk management practices, such as fraud \nidentification"
+            }
+          ],
+          "formal_pair": false
+        }
+      ],
+      "formal_eligible": false,
+      "positive_value_signal": null,
+      "review_status": "AI_ASSISTED_EXPLORATORY_NOT_INDEPENDENT",
+      "limitations": [
+        "Four shared-source AI use cases may be one parent programme; independence unresolved. AI CoE has enterprise AI oversight, but commitment-specific governance not established."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_4c3321e4915cc592c052",
+      "issuer_id": "Wells_Fargo",
+      "scope": "Fargo customer rollout",
+      "reason": "Annual report explicitly plans customer rollout after employee access.",
+      "source_type": "ANNUAL_REPORT",
+      "source_url": "https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2022-annual-report.pdf",
+      "source_date_proxy": "2023-03-15",
+      "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "coding": {
+        "specificity": {
+          "value": 2,
+          "status": "STATED",
+          "rationale": "Named virtual assistant and customer delivery scope.",
+          "anchor_ids": [
+            "baseline_c6152c57f793658bdb05123d"
+          ]
+        },
+        "success_metric": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "timeframe": {
+          "value": 2,
+          "status": "STATED",
+          "rationale": "First half of this year is a bounded delivery window; absolute year conditional on date proxy.",
+          "anchor_ids": [
+            "baseline_c6152c57f793658bdb05123d"
+          ]
+        },
+        "rollout": {
+          "value": "PHASED",
+          "status": "STATED",
+          "rationale": "Explicit employee availability followed by customer rollout.",
+          "anchor_ids": [
+            "baseline_c6152c57f793658bdb05123d"
+          ]
+        },
+        "governance": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "tracking": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        }
+      },
+      "baseline_anchors": [
+        {
+          "anchor_id": "r2a_192a67bc9aef7222cc30",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "block_id": "r2b_00011759a62c6e5f599a16ed",
+          "locator": "第 7 頁 · block 31",
+          "block_sha256": "c3ba548924aef1acc68677db77ecd34c55b9598b58f39c883734116899443fef",
+          "start": 364,
+          "end": 437,
+          "quote": "set to begin rolling out to customers during the first half of \nthis year"
+        },
+        {
+          "anchor_id": "baseline_c6152c57f793658bdb05123d",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "block_id": "r2b_00011759a62c6e5f599a16ed",
+          "locator": "第 7 頁 · block 31",
+          "block_sha256": "c3ba548924aef1acc68677db77ecd34c55b9598b58f39c883734116899443fef",
+          "start": 0,
+          "end": 592,
+          "quote": "•  We rolled out our new consumer mobile app with a simpler, \nmore intuitive user experience which has improved customer \nsatisfaction. We also completed the development of Fargo, \nour new AI-powered virtual assistant, which provides a more \npersonalized, convenient, and simple consumer banking \nexperience. Fargo is currently live for eligible employees and is \nset to begin rolling out to customers during the first half of \nthis year. Providing such digitized services directly to our \ncustomers reduces operational complexity in our service \ncenters and increases customer satisfaction. "
+        }
+      ],
+      "followups": [
+        {
+          "fact_id": "r2f_314a1be78cd3bc3d5166",
+          "assessment": "PROGRESS",
+          "reason": "Later annual report describes April introduction; exact event-year and official source text pending.",
+          "fact_kind": "DEPLOYMENT",
+          "modality": "OBSERVED",
+          "source_type": "ANNUAL_REPORT",
+          "source_date_proxy": "2024-03-18",
+          "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+          "source_support": "UNLOCATED_OR_UNCHECKED",
+          "disclosure_window_proxy": "WITHIN_24_MONTH_PROXY_ONLY",
+          "event_period": null,
+          "event_chronology_verified": false,
+          "anchors": [
+            {
+              "anchor_id": "r2a_71438168ff22ac2e3656",
+              "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+              "block_id": "r2b_ace2c5022b944b22a49ef7d3",
+              "locator": "第 7 頁 · block 6",
+              "block_sha256": "932d83605365c8efce1f570e244782d3dfce3f51072e1e3f2319060439eb7acf",
+              "start": 0,
+              "end": 82,
+              "quote": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year"
+            }
+          ],
+          "formal_pair": false
+        },
+        {
+          "fact_id": "r2f_0dd9c8f1abe305643c56",
+          "assessment": "PROGRESS",
+          "reason": "Interactions are adoption, not positive realized value.",
+          "fact_kind": "ADOPTION",
+          "modality": "OBSERVED",
+          "source_type": "ANNUAL_REPORT",
+          "source_date_proxy": "2024-03-18",
+          "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+          "source_support": "UNLOCATED_OR_UNCHECKED",
+          "disclosure_window_proxy": "WITHIN_24_MONTH_PROXY_ONLY",
+          "event_period": null,
+          "event_chronology_verified": false,
+          "anchors": [
+            {
+              "anchor_id": "r2a_81b73974975d63ef72a2",
+              "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+              "block_id": "r2b_ace2c5022b944b22a49ef7d3",
+              "locator": "第 7 頁 · block 6",
+              "block_sha256": "932d83605365c8efce1f570e244782d3dfce3f51072e1e3f2319060439eb7acf",
+              "start": 196,
+              "end": 260,
+              "quote": "Consumers \ninteracted over 21 million times last year with Fargo"
+            }
+          ],
+          "formal_pair": false
+        }
+      ],
+      "formal_eligible": false,
+      "positive_value_signal": null,
+      "review_status": "AI_ASSISTED_EXPLORATORY_NOT_INDEPENDENT",
+      "limitations": [
+        "Earlier 2022-10-24 product announcement has a planned rollout; earliest origin pending. Investor-only annual-report baseline shown provisionally. Follow-up 2023 annual report source version has unresolved quotes."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_e20bf0ada6e0a1c61aec",
+      "issuer_id": "Wells_Fargo",
+      "scope": "Commercial Banking blockchain payment pilot",
+      "reason": "Explicit future pilot for cross-border payments.",
+      "source_type": "ANNUAL_REPORT",
+      "source_url": "https://www.wellsfargo.com/about/investor-relations/annual-reports/",
+      "source_date_proxy": "2026-03-18",
+      "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "coding": {
+        "specificity": {
+          "value": 2,
+          "status": "STATED",
+          "rationale": "Named use case, business segment and pilot deliverable.",
+          "anchor_ids": [
+            "baseline_12ad34b023a268c1a0fb8106"
+          ]
+        },
+        "success_metric": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "timeframe": {
+          "value": 2,
+          "status": "STATED",
+          "rationale": "This year is a bounded year-relative window, not a verified absolute delivery date.",
+          "anchor_ids": [
+            "baseline_12ad34b023a268c1a0fb8106"
+          ]
+        },
+        "rollout": {
+          "value": "PILOT_ONLY",
+          "status": "STATED",
+          "rationale": "Pilot is the stated deliverable, no explicit later stages.",
+          "anchor_ids": [
+            "baseline_12ad34b023a268c1a0fb8106"
+          ]
+        },
+        "governance": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "tracking": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        }
+      },
+      "baseline_anchors": [
+        {
+          "anchor_id": "r2a_5c7ec70aec7cc733198b",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_feabd59f122ad4b16aee6bfd",
+          "locator": "第 6 頁 · block 5",
+          "block_sha256": "7840b3d77c9f21bbec8590e5d3e8d46789a04c2b262614ee0facdda15aae9d35",
+          "start": 200,
+          "end": 250,
+          "quote": "pilot blockchain-based payment solutions this year"
+        },
+        {
+          "anchor_id": "baseline_12ad34b023a268c1a0fb8106",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_feabd59f122ad4b16aee6bfd",
+          "locator": "第 6 頁 · block 5",
+          "block_sha256": "7840b3d77c9f21bbec8590e5d3e8d46789a04c2b262614ee0facdda15aae9d35",
+          "start": 0,
+          "end": 315,
+          "quote": "We are also investing in building new digital tools for faster loan approvals and payments and are upgrading our lending systems, \ndigital client experiences, and payment infrastructure. We will also pilot blockchain-based payment solutions this year in \nCommercial Banking to streamline cross-border transactions. "
+        }
+      ],
+      "followups": [],
+      "formal_eligible": false,
+      "positive_value_signal": null,
+      "review_status": "AI_ASSISTED_EXPLORATORY_NOT_INDEPENDENT",
+      "limitations": [
+        "2026 filing-date proxy; 12-month horizon not elapsed."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_08a496ec9991d6e6dec2",
+      "issuer_id": "Wells_Fargo",
+      "scope": "Develop reserve-backed interoperable stablecoin with EWS",
+      "reason": "Explicit ongoing development with named collaborator and intended asset characteristics.",
+      "source_type": "ANNUAL_REPORT",
+      "source_url": "https://www.wellsfargo.com/about/investor-relations/annual-reports/",
+      "source_date_proxy": "2026-03-18",
+      "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "coding": {
+        "specificity": {
+          "value": 2,
+          "status": "STATED",
+          "rationale": "Specific asset, intended capabilities and collaboration scope.",
+          "anchor_ids": [
+            "baseline_93c0ab8f636f446f93d2526c"
+          ]
+        },
+        "success_metric": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "timeframe": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "rollout": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "governance": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "tracking": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        }
+      },
+      "baseline_anchors": [
+        {
+          "anchor_id": "r2a_dbaacb2e9e18243228c2",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_83f955127330d07757febc6d",
+          "locator": "第 8 頁 · block 12",
+          "block_sha256": "2dc26a635eb8465687d1bcdc6604af0dca95c1b3fa01dbba8835731d7266a948",
+          "start": 167,
+          "end": 211,
+          "quote": "actively involved in developing a stablecoin"
+        },
+        {
+          "anchor_id": "baseline_93c0ab8f636f446f93d2526c",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_83f955127330d07757febc6d",
+          "locator": "第 8 頁 · block 12",
+          "block_sha256": "2dc26a635eb8465687d1bcdc6604af0dca95c1b3fa01dbba8835731d7266a948",
+          "start": 0,
+          "end": 415,
+          "quote": "We are also working inside Wells Fargo and with others in the industry on stablecoins and tokenization. Through our collaboration \nwith Early Warning Services, we are actively involved in developing a stablecoin aimed at facilitating efficient, low-cost payments for \nretail and cross-border transactions. This stablecoin, backed by reserves and designed for interoperability, will leverage \nblockchain technology. "
+        }
+      ],
+      "followups": [],
+      "formal_eligible": false,
+      "positive_value_signal": null,
+      "review_status": "AI_ASSISTED_EXPLORATORY_NOT_INDEPENDENT",
+      "limitations": [
+        "Related blockchain payments pilot may share infrastructure; do not merge without evidence. 12-month horizon not elapsed."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_cd2220ba6b47576c7a55",
+      "issuer_id": "Wells_Fargo",
+      "scope": "Expand users of internal GenAI platform",
+      "reason": "Explicit future user expansion; existing 25,000 is a historical adoption count.",
+      "source_type": "ANNUAL_REPORT",
+      "source_url": "https://www.wellsfargo.com/about/investor-relations/annual-reports/",
+      "source_date_proxy": "2026-03-18",
+      "source_date_basis": "SEC_FILING_DATE_PROXY_NOT_FIRST_PUBLICATION",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "coding": {
+        "specificity": {
+          "value": 2,
+          "status": "STATED",
+          "rationale": "Specified internal platform and future expansion of users.",
+          "anchor_ids": [
+            "baseline_6e77ded5473ee2dd407fe022"
+          ]
+        },
+        "success_metric": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "timeframe": {
+          "value": 2,
+          "status": "STATED",
+          "rationale": "Throughout the year gives a bounded year-relative action window; no completion target.",
+          "anchor_ids": [
+            "baseline_6e77ded5473ee2dd407fe022"
+          ]
+        },
+        "rollout": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "governance": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        },
+        "tracking": {
+          "value": null,
+          "status": "UNASSESSABLE",
+          "rationale": "Insufficient reviewed contemporaneous scope-specific evidence; absence not established.",
+          "anchor_ids": []
+        }
+      },
+      "baseline_anchors": [
+        {
+          "anchor_id": "r2a_6ea8997ecf48b1e0b0f9",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_dd73e9c82f2b7718c02a2904",
+          "locator": "第 9 頁 · block 7",
+          "block_sha256": "25864d57d3ad5bc0233d0dc24c39d1386a8ca2480a884657e589cea826fd9210",
+          "start": 385,
+          "end": 434,
+          "quote": "we will continue adding users throughout the year"
+        },
+        {
+          "anchor_id": "baseline_6e77ded5473ee2dd407fe022",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_dd73e9c82f2b7718c02a2904",
+          "locator": "第 9 頁 · block 7",
+          "block_sha256": "25864d57d3ad5bc0233d0dc24c39d1386a8ca2480a884657e589cea826fd9210",
+          "start": 0,
+          "end": 436,
+          "quote": "We have developed an internal platform which gives employees access to tools from other technology providers and multiple \nmodels or Large Language Models. This platform provides access to both public and private data, in a secure and controlled \nenvironment, where employees can build and eventually deploy custom GenAI solutions and agents. We currently have about \n25,000 users and we will continue adding users throughout the year. "
+        }
+      ],
+      "followups": [],
+      "formal_eligible": false,
+      "positive_value_signal": null,
+      "review_status": "AI_ASSISTED_EXPLORATORY_NOT_INDEPENDENT",
+      "limitations": [
+        "No tracking process inferred from historical user count; no commitment-specific oversight inferred from secure access. 12-month horizon not elapsed."
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "citi-transformation",
+      "fact_ids": [
+        "r2f_5c9d21454506b46b2f8c",
+        "r2f_e65981a5e4c2bf864a1d",
+        "r2f_1d13a4ae921995ef94f3",
+        "r2f_c36d7362bede4dd4e7a3",
+        "r2f_83b0ac41dc323256439d",
+        "r2f_983a87cb0fae2c21fdc0",
+        "r2f_a2b85bdcdf5f9b9df5c4",
+        "r2f_63c7e0e634607dea9728"
+      ],
+      "reason": "Transformation investment, data quality and regulatory reporting recur. Distinguish programme funding, glossary, ongoing scope and renewed dated deliverables; not automatic equivalence."
+    },
+    {
+      "group_id": "wf-digital-channel",
+      "fact_ids": [
+        "r2f_2818d5a2359723492178",
+        "r2f_e120b3b111dcffb61644"
+      ],
+      "reason": "Repeated digital/mobile-channel strategy language; compare same underlying scope and reporting periods."
+    },
+    {
+      "group_id": "wf-remote-connectivity",
+      "fact_ids": [
+        "r2f_0a0854e1903926ca876e",
+        "r2f_f37b4e8fee2987797de6"
+      ],
+      "reason": "Repeated remote-connectivity development language; compare scope and substantive changes."
+    },
+    {
+      "group_id": "bofa-digital-capability",
+      "fact_ids": [
+        "r2f_a5e833cadfb95f8a0c98",
+        "r2f_bc1b27808dc6b00765c3",
+        "r2f_e347b131f8ec85e836e8",
+        "r2f_6a6ae6f5379fdd25a5d0",
+        "r2f_3d92fd40c18901022edb"
+      ],
+      "reason": "Broad recurring digital investments; distinct operational scopes and repeated passages need adjudication before counting."
+    }
+  ],
+  "reclassification": [
+    {
+      "fact_id": "r2f_19268bfb93637fbe920c",
+      "reason": "General employee operating responsibility; not itself a discrete future technology initiative.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_d7e59a4338434a8fff0e",
+      "reason": "Glossary definition of existing Transformation programme, not a new independent commitment.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_a0eb69a1f781c15f2020",
+      "reason": "Milestone and service vision, not itself a discrete future action.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_d8fb1054904f7448325e",
+      "reason": "Platform launch already announced; strategic investment purpose is not new prospective delivery.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_714852497f3e0a96f933",
+      "reason": "Expected cost reduction describes anticipated benefit; not an independent action or observed value.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_199643d7f30b9e3a2840",
+      "reason": "Partnership and service already announced; evidence is historical deployment/capability.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_19e398e15f30477f6867",
+      "reason": "Historical Microsoft collaboration with existing integrations; check for separate future action, do not count this as one automatically.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_3f2ce1c89ddd0e567520",
+      "reason": "Agreement already entered and solutions already available; deployment/capability evidence.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_13cd2a4c4d5af3c34a66",
+      "reason": "Risk disclosure of expenditure needed to adapt to technology, not a concrete prospective delivery commitment.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_158c922f87974adeaf36",
+      "reason": "Competitive risk and generic expenditure requirement, no identifiable future delivery action.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    }
+  ],
+  "dispositions": [
+    {
+      "fact_id": "r2f_93cde205030b3e190a20",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PILOT_CODED_EXPLORATORY"
+    },
+    {
+      "fact_id": "r2f_7c55ff8c3a4e8e5c44de",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_d69af27c4f0b3c836b07",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_e7285503bf1c05802cc7",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_850491df50b0b4a54beb",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_f809d000bc5fa7ab7a59",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_4370ef2a240b46516c0c",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_a5e833cadfb95f8a0c98",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "bofa-digital-capability"
+    },
+    {
+      "fact_id": "r2f_bc1b27808dc6b00765c3",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "bofa-digital-capability"
+    },
+    {
+      "fact_id": "r2f_e347b131f8ec85e836e8",
+      "prior_triage": "DUPLICATION_OR_CONTINUITY_CHECK",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "bofa-digital-capability"
+    },
+    {
+      "fact_id": "r2f_6a6ae6f5379fdd25a5d0",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "bofa-digital-capability"
+    },
+    {
+      "fact_id": "r2f_60dec07a40dcca5f74a1",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_5955ff3b76ecdc918d7b",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_7009b7cf07fe14bac2bb",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_3d92fd40c18901022edb",
+      "prior_triage": "DUPLICATION_OR_CONTINUITY_CHECK",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "bofa-digital-capability"
+    },
+    {
+      "fact_id": "r2f_19268bfb93637fbe920c",
+      "prior_triage": "RECLASSIFICATION_SUGGESTED",
+      "status": "RECLASSIFICATION_PROPOSED",
+      "reason": "General employee operating responsibility; not itself a discrete future technology initiative."
+    },
+    {
+      "fact_id": "r2f_dd88c24b3bb2054c33ad",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_613ce07d6c5c48823da0",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_ab4ce60f380984a26d7d",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_8c0a9f3267fe0f8bd6f9",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_30b59511e0b43e31da4c",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_fa4cd73324d377a1087e",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PILOT_CODED_EXPLORATORY"
+    },
+    {
+      "fact_id": "r2f_181985aceb0717d5932b",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_0a84a46a94745e468dff",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_64a39a1a05f328f09c2e",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_5c9d21454506b46b2f8c",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "citi-transformation"
+    },
+    {
+      "fact_id": "r2f_e65981a5e4c2bf864a1d",
+      "prior_triage": "DUPLICATION_OR_CONTINUITY_CHECK",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "citi-transformation"
+    },
+    {
+      "fact_id": "r2f_586eaa17b42c2fea0652",
+      "prior_triage": "DUPLICATION_OR_CONTINUITY_CHECK",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_1d13a4ae921995ef94f3",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "citi-transformation"
+    },
+    {
+      "fact_id": "r2f_c36d7362bede4dd4e7a3",
+      "prior_triage": "DUPLICATION_OR_CONTINUITY_CHECK",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "citi-transformation"
+    },
+    {
+      "fact_id": "r2f_83b0ac41dc323256439d",
+      "prior_triage": "DUPLICATION_OR_CONTINUITY_CHECK",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "citi-transformation"
+    },
+    {
+      "fact_id": "r2f_983a87cb0fae2c21fdc0",
+      "prior_triage": "DUPLICATION_OR_CONTINUITY_CHECK",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "citi-transformation"
+    },
+    {
+      "fact_id": "r2f_a2b85bdcdf5f9b9df5c4",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "citi-transformation"
+    },
+    {
+      "fact_id": "r2f_926e9fb27b326bd4e2de",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_d7e59a4338434a8fff0e",
+      "prior_triage": "RECLASSIFICATION_SUGGESTED",
+      "status": "RECLASSIFICATION_PROPOSED",
+      "reason": "Glossary definition of existing Transformation programme, not a new independent commitment."
+    },
+    {
+      "fact_id": "r2f_63c7e0e634607dea9728",
+      "prior_triage": "DUPLICATION_OR_CONTINUITY_CHECK",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "citi-transformation"
+    },
+    {
+      "fact_id": "r2f_702b95e583a2411971bb",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PILOT_CODED_EXPLORATORY"
+    },
+    {
+      "fact_id": "r2f_a0eb69a1f781c15f2020",
+      "prior_triage": "RECLASSIFICATION_SUGGESTED",
+      "status": "RECLASSIFICATION_PROPOSED",
+      "reason": "Milestone and service vision, not itself a discrete future action."
+    },
+    {
+      "fact_id": "r2f_d8fb1054904f7448325e",
+      "prior_triage": "RECLASSIFICATION_SUGGESTED",
+      "status": "RECLASSIFICATION_PROPOSED",
+      "reason": "Platform launch already announced; strategic investment purpose is not new prospective delivery."
+    },
+    {
+      "fact_id": "r2f_714852497f3e0a96f933",
+      "prior_triage": "RECLASSIFICATION_SUGGESTED",
+      "status": "RECLASSIFICATION_PROPOSED",
+      "reason": "Expected cost reduction describes anticipated benefit; not an independent action or observed value."
+    },
+    {
+      "fact_id": "r2f_199643d7f30b9e3a2840",
+      "prior_triage": "RECLASSIFICATION_SUGGESTED",
+      "status": "RECLASSIFICATION_PROPOSED",
+      "reason": "Partnership and service already announced; evidence is historical deployment/capability."
+    },
+    {
+      "fact_id": "r2f_19e398e15f30477f6867",
+      "prior_triage": "RECLASSIFICATION_SUGGESTED",
+      "status": "RECLASSIFICATION_PROPOSED",
+      "reason": "Historical Microsoft collaboration with existing integrations; check for separate future action, do not count this as one automatically."
+    },
+    {
+      "fact_id": "r2f_3f2ce1c89ddd0e567520",
+      "prior_triage": "RECLASSIFICATION_SUGGESTED",
+      "status": "RECLASSIFICATION_PROPOSED",
+      "reason": "Agreement already entered and solutions already available; deployment/capability evidence."
+    },
+    {
+      "fact_id": "r2f_567364dba958779dcd3c",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_f627cbac0b0aabaa0c23",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PILOT_CODED_EXPLORATORY"
+    },
+    {
+      "fact_id": "r2f_f459dc6304cdf7515c25",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PILOT_CODED_EXPLORATORY"
+    },
+    {
+      "fact_id": "r2f_7e4f91ad71007f98e37c",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PILOT_CODED_EXPLORATORY"
+    },
+    {
+      "fact_id": "r2f_878c915f067935e4b265",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PILOT_CODED_EXPLORATORY"
+    },
+    {
+      "fact_id": "r2f_1f9b45d27bf091ed4adc",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_13cd2a4c4d5af3c34a66",
+      "prior_triage": "RECLASSIFICATION_SUGGESTED",
+      "status": "RECLASSIFICATION_PROPOSED",
+      "reason": "Risk disclosure of expenditure needed to adapt to technology, not a concrete prospective delivery commitment."
+    },
+    {
+      "fact_id": "r2f_158c922f87974adeaf36",
+      "prior_triage": "RECLASSIFICATION_SUGGESTED",
+      "status": "RECLASSIFICATION_PROPOSED",
+      "reason": "Competitive risk and generic expenditure requirement, no identifiable future delivery action."
+    },
+    {
+      "fact_id": "r2f_3f5ce4e756552bc0ce30",
+      "prior_triage": "DUPLICATION_OR_CONTINUITY_CHECK",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_a00d629844bae1775d5b",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_704232fbc58d699d2496",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_0f85fbb3ca4aa10291a8",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_0f21df808eeed2ab02a0",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_4c3321e4915cc592c052",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PILOT_CODED_EXPLORATORY"
+    },
+    {
+      "fact_id": "r2f_b695518b68466c35d2c8",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_0472c149f240956f3d11",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_c18b06dc2a399e17e316",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_bda07aaa1cb333cb4431",
+      "prior_triage": "DUPLICATION_OR_CONTINUITY_CHECK",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_2104b0653441a339619b",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_a2b8c1105ffec347665e",
+      "prior_triage": "DUPLICATION_OR_CONTINUITY_CHECK",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_9af3f0cd527f7c14a5a7",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_01cda3ecf7c5787c0d15",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_b3667ecbf75e278e25f8",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_246b6420cb013e3b9d2d",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_36a2fad9f919456d1b60",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_2818d5a2359723492178",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "wf-digital-channel"
+    },
+    {
+      "fact_id": "r2f_0a0854e1903926ca876e",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "wf-remote-connectivity"
+    },
+    {
+      "fact_id": "r2f_e120b3b111dcffb61644",
+      "prior_triage": "DUPLICATION_OR_CONTINUITY_CHECK",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "wf-digital-channel"
+    },
+    {
+      "fact_id": "r2f_f37b4e8fee2987797de6",
+      "prior_triage": "DUPLICATION_OR_CONTINUITY_CHECK",
+      "status": "PENDING_GROUP_REVIEW",
+      "group_id": "wf-remote-connectivity"
+    },
+    {
+      "fact_id": "r2f_582d9a5169b1feba5c3d",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_e20bf0ada6e0a1c61aec",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PILOT_CODED_EXPLORATORY"
+    },
+    {
+      "fact_id": "r2f_fccc007c00ce308d8a18",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "fact_id": "r2f_08a496ec9991d6e6dec2",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PILOT_CODED_EXPLORATORY"
+    },
+    {
+      "fact_id": "r2f_cd2220ba6b47576c7a55",
+      "prior_triage": "RETAIN_FOR_DETAILED_REVIEW",
+      "status": "PILOT_CODED_EXPLORATORY"
+    },
+    {
+      "fact_id": "r2f_16f68fa1c44eea1f12ec",
+      "prior_triage": "SCOPE_OR_INTENT_PENDING",
+      "status": "PENDING_FULL_REVIEW"
+    }
+  ],
+  "summary": {
+    "pilot_rows": 11,
+    "stated_fields": 16,
+    "total_fields": 66,
+    "mature_12_month_proxy": 8,
+    "mature_24_month_proxy": 3,
+    "reviewed_links": 12,
+    "dispositions": {
+      "PILOT_CODED_EXPLORATORY": 11,
+      "PENDING_FULL_REVIEW": 40,
+      "PENDING_GROUP_REVIEW": 17,
+      "RECLASSIFICATION_PROPOSED": 10
+    },
+    "formal_rows": 0,
+    "new_model_calls": 0
+  },
+  "limitations": [
+    "Pilot selection for workflow development, not representative or independent validation. No confirmed independent commitments, formal dates, or search completeness.",
+    "Filing and local dateline proxies are not verified event dates. No binary outcomes or association estimates.",
+    "Prior source context does not enter coding without explicit temporal eligibility. All unassessed fields remain null."
+  ]
+}

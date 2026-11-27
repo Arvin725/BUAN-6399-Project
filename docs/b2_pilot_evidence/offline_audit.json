@@ -1,0 +1,224 @@
+{
+  "historical_citi_anchors_verified": 77,
+  "historical_citi_facts": 49,
+  "historical_citi_commitments": 3,
+  "historical_annual_revalidation": [
+    {
+      "attempt": 1,
+      "result": "REJECTED",
+      "reason": "Evidence phrase not exact/whitespace-equivalent and unique in source unit",
+      "raw_sha256": "7290356bb437a0d8f6a4e3f2d27ac833a9b7d8a2a5e2a0b1e8ab81c822a80853"
+    },
+    {
+      "attempt": 2,
+      "result": "REVALIDATED",
+      "candidate_count": 8,
+      "source_anchors": 9,
+      "raw_sha256": "4437229b4dd11f9c3221b70435b64ba0c692aa729a0494a94cce968d21dcc856"
+    },
+    {
+      "attempt": 5,
+      "result": "REVALIDATED",
+      "candidate_count": 3,
+      "source_anchors": 3,
+      "raw_sha256": "abb652baf13da98b3abe09d899478cfa859a8f0c5da4c327e6fd11909f975c01"
+    },
+    {
+      "attempt": 6,
+      "result": "REVALIDATED",
+      "candidate_count": 3,
+      "source_anchors": 3,
+      "raw_sha256": "40179fb458b13517ffb36694b382940093b86b6cae511e27184b58f3e0b2829e"
+    },
+    {
+      "attempt": 7,
+      "result": "REJECTED",
+      "reason": "Candidate must originate in its target partition",
+      "raw_sha256": "302b4123d75bef618b318a6cd847a9ca9a2f4277be515eb8e56687d7cd1e4e80"
+    },
+    {
+      "attempt": 8,
+      "result": "REVALIDATED",
+      "candidate_count": 5,
+      "source_anchors": 5,
+      "raw_sha256": "22f17ed8eaca365cd14c658b1bf01eaaa0cfc59c3ea9c8cf71bf15820e14498c"
+    }
+  ],
+  "annual_original_files_unchanged": 29,
+  "all_104_groups_compact_target_text_conserved": true,
+  "new_provider_attempts": 0,
+  "reference_probe_count": 7,
+  "fused_plan_tasks": [
+    {
+      "compact_input_bytes": 34003,
+      "group_id": "r2g_9b291fed69f654838ca9",
+      "group_number": 1,
+      "legacy_input_bytes": 44566,
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "payload_sha256": "22f1f36ce19469e7df500a2c918f906d988501dfac34d8741a8ff352d0267482",
+      "staged_payload_sha256": "da81fd0ef1eb33507204df2dcf40cf8b3c1cb849a827aaa53ec63af8359084d2",
+      "target_count": 81
+    },
+    {
+      "compact_input_bytes": 49914,
+      "group_id": "r2g_cf01c5627cc3cc087a87",
+      "group_number": 2,
+      "legacy_input_bytes": 65087,
+      "pages": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "payload_sha256": "be3da856ef2be6b6c405441d9afaeb0bef44d62ecd46a9e37bf028f0afb920c1",
+      "staged_payload_sha256": "f0c11448c49aba7c14ebda153ae5e3f55de27f2f702cbbcaf96a542cc997d08c",
+      "target_count": 81
+    },
+    {
+      "compact_input_bytes": 33411,
+      "group_id": "r2g_ab61d08cf8552242f0e1",
+      "group_number": 19,
+      "legacy_input_bytes": 37116,
+      "pages": [
+        61,
+        62,
+        63
+      ],
+      "payload_sha256": "6c8f06cc93cde3150cf47ad26f929c6a0ebce28b40975e50ec28d982fcbc642c",
+      "staged_payload_sha256": "2579e85c5a7295770c0508d13e4edf5d144bff25040b4161b81841623a1e4dc9",
+      "target_count": 22
+    },
+    {
+      "compact_input_bytes": 33467,
+      "group_id": "r2g_f827a5dbe948df71c6dd",
+      "group_number": 20,
+      "legacy_input_bytes": 37171,
+      "pages": [
+        63,
+        64,
+        65
+      ],
+      "payload_sha256": "f08813d37d89f398d274ce0fde475c9d96cdd3bc62af2286981da6bca77a66c6",
+      "staged_payload_sha256": "f7d095f98db4118af282a0f45f7f481fc60fa4e12ae83e09a4258383471889fa",
+      "target_count": 18
+    },
+    {
+      "compact_input_bytes": 58102,
+      "group_id": "r2g_fb61498214dc00acc73c",
+      "group_number": 79,
+      "legacy_input_bytes": 80447,
+      "pages": [
+        254,
+        255,
+        256,
+        257,
+        258
+      ],
+      "payload_sha256": "6ea9163b5b64fbcc8404db130dee90840f19e6134041e94b8122a17b253c986c",
+      "staged_payload_sha256": "27d5f7e7fd8f167fe6b90847be18c11acae3a7684a667db1947a5b64d0e2364e",
+      "target_count": 146
+    },
+    {
+      "compact_input_bytes": 38346,
+      "group_id": "r2g_5e58cc196d8120803416",
+      "group_number": 104,
+      "legacy_input_bytes": 54098,
+      "pages": [
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341
+      ],
+      "payload_sha256": "018e72662453f29f9d1a2438327736d8262426375c4889be383ee761c335122b",
+      "staged_payload_sha256": "fe246b2a94faa5d2b77dc7c4fd8dd5b023cc26af235415c849c36346384a0adf",
+      "target_count": 106
+    }
+  ],
+  "control_plan_tasks": [
+    {
+      "compact_input_bytes": 49914,
+      "group_id": "r2g_cf01c5627cc3cc087a87",
+      "group_number": 2,
+      "legacy_input_bytes": 65087,
+      "pages": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "payload_sha256": "be3da856ef2be6b6c405441d9afaeb0bef44d62ecd46a9e37bf028f0afb920c1",
+      "staged_payload_sha256": "f0c11448c49aba7c14ebda153ae5e3f55de27f2f702cbbcaf96a542cc997d08c",
+      "target_count": 81
+    },
+    {
+      "compact_input_bytes": 33411,
+      "group_id": "r2g_ab61d08cf8552242f0e1",
+      "group_number": 19,
+      "legacy_input_bytes": 37116,
+      "pages": [
+        61,
+        62,
+        63
+      ],
+      "payload_sha256": "6c8f06cc93cde3150cf47ad26f929c6a0ebce28b40975e50ec28d982fcbc642c",
+      "staged_payload_sha256": "2579e85c5a7295770c0508d13e4edf5d144bff25040b4161b81841623a1e4dc9",
+      "target_count": 22
+    },
+    {
+      "compact_input_bytes": 33467,
+      "group_id": "r2g_f827a5dbe948df71c6dd",
+      "group_number": 20,
+      "legacy_input_bytes": 37171,
+      "pages": [
+        63,
+        64,
+        65
+      ],
+      "payload_sha256": "f08813d37d89f398d274ce0fde475c9d96cdd3bc62af2286981da6bca77a66c6",
+      "staged_payload_sha256": "f7d095f98db4118af282a0f45f7f481fc60fa4e12ae83e09a4258383471889fa",
+      "target_count": 18
+    },
+    {
+      "compact_input_bytes": 58102,
+      "group_id": "r2g_fb61498214dc00acc73c",
+      "group_number": 79,
+      "legacy_input_bytes": 80447,
+      "pages": [
+        254,
+        255,
+        256,
+        257,
+        258
+      ],
+      "payload_sha256": "6ea9163b5b64fbcc8404db130dee90840f19e6134041e94b8122a17b253c986c",
+      "staged_payload_sha256": "27d5f7e7fd8f167fe6b90847be18c11acae3a7684a667db1947a5b64d0e2364e",
+      "target_count": 146
+    },
+    {
+      "compact_input_bytes": 38346,
+      "group_id": "r2g_5e58cc196d8120803416",
+      "group_number": 104,
+      "legacy_input_bytes": 54098,
+      "pages": [
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341
+      ],
+      "payload_sha256": "018e72662453f29f9d1a2438327736d8262426375c4889be383ee761c335122b",
+      "staged_payload_sha256": "fe246b2a94faa5d2b77dc7c4fd8dd5b023cc26af235415c849c36346384a0adf",
+      "target_count": 106
+    }
+  ]
+}

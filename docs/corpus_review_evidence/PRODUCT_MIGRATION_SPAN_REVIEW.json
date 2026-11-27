@@ -1,0 +1,18 @@
+{
+  "reviewer_type": "AI_DEVELOPER_SOURCE_REVIEW",
+  "preview_ledger_sha256": "d31a69573b334b5e5b528713dbf42e22372e16724c4590de9b6f14d4d673414e",
+  "claims": [
+    {
+      "detail_id": "new_59f193363215edebfaa98f64410013038e87c5e31d173100905354fe54b157b8",
+      "original_quote_sha256": "befbe78d8e7315d13c954fd6e819f5b14d3f82874881e7a8561585414d053e0c",
+      "quote": "More than 3 million Spanish‑speaking customers have used\nFargo",
+      "reason": "Explicit source review of distinct usage measures within the same sentence; original complete context remains traceable."
+    },
+    {
+      "detail_id": "new_86c45f1ed92021b319200e3ba409996393461d69d479255bd80ba11efe10017e",
+      "original_quote_sha256": "befbe78d8e7315d13c954fd6e819f5b14d3f82874881e7a8561585414d053e0c",
+      "quote": "engaging with the virtual assistant over 160 million times",
+      "reason": "Explicit source review of distinct usage measures within the same sentence; original complete context remains traceable."
+    }
+  ]
+}

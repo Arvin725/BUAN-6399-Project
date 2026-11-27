@@ -1,0 +1,46 @@
+{
+  "model": "gpt-6-luna",
+  "max_additional_calls": 400,
+  "documents": [
+    {
+      "path": "data/Bank_of_America/BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients _ Newsroom _ Bank of America.mhtml",
+      "sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0"
+    },
+    {
+      "path": "data/Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+      "sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c"
+    },
+    {
+      "path": "data/Citi/Citi Commercial Bank launches new digital client platform, CitiDirect® Commercial Banking.html",
+      "sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373"
+    },
+    {
+      "path": "data/Citi/Citi Continues Global Roll Out and Enhancements to CitiDirect® Commercial Banking Platform.html",
+      "sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290"
+    },
+    {
+      "path": "data/US_Bancorp/U-S--Bank-Avvance-Launches-Customized-Embedded-Financing-Offering-2025.pdf",
+      "sha256": "4e69e137bbad2ab913f0157400317315697e88576f0c1a2e015703fe0b4b5a4c"
+    },
+    {
+      "path": "data/US_Bancorp/U.S. Bank Launches Avvance Point of Sale Lending Solution _ News _ Elavon.mhtml",
+      "sha256": "140fd506ec4371859e9b5bc2705e2311265307bed9c9d8fbeeac68410eb062ea"
+    },
+    {
+      "path": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+      "sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775"
+    },
+    {
+      "path": "data/Citi/Citi_2022_Annual_Report.pdf",
+      "sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b"
+    },
+    {
+      "path": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89"
+    },
+    {
+      "path": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7"
+    }
+  ]
+}

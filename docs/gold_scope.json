@@ -1,0 +1,221 @@
+{
+  "version": "r6-quality-1",
+  "policy_version": "r1-gold-1",
+  "scope": "WHOLE_DOCUMENTS_TEXT_AND_VISUAL_REVIEW",
+  "documents": [
+    {
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "issuer_id": "Bank_of_America",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2022,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "issuer_id": "Bank_of_America",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2023,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "issuer_id": "Bank_of_America",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2024,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "issuer_id": "Bank_of_America",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2025,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "path": "data/Bank_of_America/BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients _ Newsroom _ Bank of America.mhtml",
+      "issuer_id": "Bank_of_America",
+      "source_type": "PRESS_RELEASE",
+      "fiscal_year": null,
+      "split": "DEVELOPMENT"
+    },
+    {
+      "sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+      "path": "data/Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+      "issuer_id": "Bank_of_America",
+      "source_type": "PRESS_RELEASE",
+      "fiscal_year": null,
+      "split": "DEVELOPMENT"
+    },
+    {
+      "sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "path": "data/Citi/Citi Commercial Bank launches new digital client platform, CitiDirect® Commercial Banking.html",
+      "issuer_id": "Citi",
+      "source_type": "PRESS_RELEASE",
+      "fiscal_year": null,
+      "split": "DEVELOPMENT"
+    },
+    {
+      "sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+      "path": "data/Citi/Citi Continues Global Roll Out and Enhancements to CitiDirect® Commercial Banking Platform.html",
+      "issuer_id": "Citi",
+      "source_type": "PRESS_RELEASE",
+      "fiscal_year": null,
+      "split": "DEVELOPMENT"
+    },
+    {
+      "sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+      "path": "data/Citi/Citi Develops New Digital Asset Capabilities for Institutional Clients.html",
+      "issuer_id": "Citi",
+      "source_type": "PRESS_RELEASE",
+      "fiscal_year": null,
+      "split": "DEVELOPMENT"
+    },
+    {
+      "sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+      "path": "data/Citi/Citi Token Services Marks New Milestone in Delivering Next Gen Transaction Banking Services to Institutional Clients.html",
+      "issuer_id": "Citi",
+      "source_type": "PRESS_RELEASE",
+      "fiscal_year": null,
+      "split": "DEVELOPMENT"
+    },
+    {
+      "sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "path": "data/Citi/Citi_2022_Annual_Report.pdf",
+      "issuer_id": "Citi",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2022,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "path": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "issuer_id": "Citi",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2023,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "issuer_id": "Citi",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2024,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "path": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "issuer_id": "Citi",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2025,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "4e69e137bbad2ab913f0157400317315697e88576f0c1a2e015703fe0b4b5a4c",
+      "path": "data/US_Bancorp/U-S--Bank-Avvance-Launches-Customized-Embedded-Financing-Offering-2025.pdf",
+      "issuer_id": "US_Bancorp",
+      "source_type": "PRESS_RELEASE",
+      "fiscal_year": null,
+      "split": "DEVELOPMENT"
+    },
+    {
+      "sha256": "140fd506ec4371859e9b5bc2705e2311265307bed9c9d8fbeeac68410eb062ea",
+      "path": "data/US_Bancorp/U.S. Bank Launches Avvance Point of Sale Lending Solution _ News _ Elavon.mhtml",
+      "issuer_id": "US_Bancorp",
+      "source_type": "PRESS_RELEASE",
+      "fiscal_year": null,
+      "split": "DEVELOPMENT"
+    },
+    {
+      "sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "path": "data/US_Bancorp/US_Bancorp_2022_Annual_Report.pdf",
+      "issuer_id": "US_Bancorp",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2022,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "path": "data/US_Bancorp/US_Bancorp_2023_Annual_Report.pdf",
+      "issuer_id": "US_Bancorp",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2023,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+      "issuer_id": "US_Bancorp",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2024,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "issuer_id": "US_Bancorp",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2025,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "path": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+      "issuer_id": "Wells_Fargo",
+      "source_type": "PRESS_RELEASE",
+      "fiscal_year": null,
+      "split": "DEVELOPMENT"
+    },
+    {
+      "sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+      "issuer_id": "Wells_Fargo",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2022,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+      "issuer_id": "Wells_Fargo",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2023,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+      "path": "data/Wells_Fargo/Wells_Fargo_2024_Annual_Report.pdf",
+      "issuer_id": "Wells_Fargo",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2024,
+      "split": "HELD_OUT_CANDIDATE"
+    },
+    {
+      "sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+      "issuer_id": "Wells_Fargo",
+      "source_type": "ANNUAL_REPORT",
+      "fiscal_year": 2025,
+      "split": "DEVELOPMENT"
+    }
+  ],
+  "historical_hashes": [
+    "140fd506ec4371859e9b5bc2705e2311265307bed9c9d8fbeeac68410eb062ea",
+    "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+    "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+    "4e69e137bbad2ab913f0157400317315697e88576f0c1a2e015703fe0b4b5a4c",
+    "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+    "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+    "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+    "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+    "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+    "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c"
+  ],
+  "heldout_status": "CANDIDATE_ONLY; freeze before model runs and certify prior exposure independently",
+  "sha256": "a42758144060b52cd46676b95723633fff9ea96b6cacf7969a72a3a6c1961772"
+}

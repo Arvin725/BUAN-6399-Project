@@ -1,0 +1,18 @@
+{
+  "origin": "Independent developer source reading before provider execution; never model input or product approval",
+  "reviewed_at_local_date": "2026-11-26",
+  "issuer": "US_Bancorp",
+  "source_url": "https://www.usbank.com/about-us-bank/news-and-stories/article-library/us-bank-launches-design-assistant-an-ai-solution-to-empower-designers-at-scale.html",
+  "source_title": "U.S. Bank launches Design Assistant, an AI solution to empower designers at scale",
+  "publication_date": null,
+  "source_limit": "Full official webpage body read via web; direct original download unavailable. Await user browser-print original PDF and independently recheck text and date. Do not assume crawling date is publication date.",
+  "novelty_check": "No Design Assistant phrase in current canonical source blocks; absent from original source registry and corpus manifest. Existing accepted U.S. Bancorp initiative: AI-assisted software development. Not a proof of exhaustive name variants.",
+  "reference_judgments": [
+    {"concept": "Distinct internal AI design quality tool", "source_location": "Bank-built AI tool benefits designers, engineers and clients", "expected": "Specific AI initiative, in-house U.S. Bank design and AI teams; do not conflate with existing coding assistant."},
+    {"concept": "Concrete capabilities without numeric outcomes", "source_location": "Bank-built AI tool / How it works", "expected": "Detect design, accessibility, brand and content standard issues, suggest compliant changes and enable one-click correction; integrated into design tools with human control. Preserve coherent functionality rather than count synonyms separately."},
+    {"concept": "Deployment and adoption", "source_location": "Bank-built AI tool benefits designers, engineers and clients", "expected": "Article reports rollout to all experience designers in December and daily-routine adoption. No exact year/date or employee count may be inferred from this paragraph. Not bank-wide adoption."},
+    {"concept": "Productivity and engineering effects", "source_location": "How it works / Enhancing team member and client experiences", "expected": "Qualitative productivity/quality claims and an estimate that compliant specs take one-third the time to qualify. Distinguish estimate from measured actual effect; not 67% realized savings or bank financial results."},
+    {"concept": "Negative and relationship cases", "source_location": "Building on the bank’s AI strategy / unrelated Latest News & Stories / disclosures", "expected": "Generic strategy, unrelated stories and footer are not distinct AI achievements. A broader vision for product development is not deployed Design Assistant functionality. Same-document descriptions are not independent cross-document follow-up; do not force link to prior coding initiative."}
+  ],
+  "success_definition": "Compare source-level coverage, scope, modality, identity, deduplication and evidence fidelity to the exact returned original; not a required number of cards. No approval based on format alone. No fabricated dates or measured effects."
+}

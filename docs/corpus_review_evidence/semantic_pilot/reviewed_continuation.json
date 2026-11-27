@@ -1,0 +1,176 @@
+{
+  "zip_sha256": "133313a1ff4c08e924b85d91b42fcfa9bc6f7e9de711a5b22aa1a094c28d3a08",
+  "response_id": "resp_04d640827a414761016b0865dfd9f887d191ed4bf35b76890d",
+  "request_id": "637370128f7304008104299fc71918d3fa9e1739c4205e18deff7d9f09132fc3",
+  "syntax_offset": 4176,
+  "syntax_deleted": "}",
+  "reviewed_response": {
+    "request_id": "637370128f7304008104299fc71918d3fa9e1739c4205e18deff7d9f09132fc3",
+    "decisions": [
+      {
+        "fact_id": "r2f_9530cb21a954b4aa2f82",
+        "action": "NEW_DETAIL",
+        "reason": "The source describes a specific global cash-management pilot within Citi Token Services, with client liquidity transfers between Citi branches. The paragraph identifies this as a digital-asset service using blockchain; this supports DIGITAL scope, not AI.",
+        "evidence": [
+          {
+            "ref": "R56b4aeaf7395482be750585b147b1e56",
+            "quote": "Citi Token Services has also been applied to a global cash management pilot, enabling clients to transfer liquidity between Citi branches on a 24/7 basis."
+          },
+          {
+            "ref": "R2ac0f0a1e2dc795742470666899f72fd",
+            "quote": "The service uses blockchain and smart contract technologies to deliver digital asset solutions for institutional clients."
+          }
+        ],
+        "initiative": {
+          "name": "Citi Token Services",
+          "reason": "The source names Citi Token Services as the service applied to the cash-management pilot; the accompanying service description identifies blockchain and smart contracts, supporting its digital scope.",
+          "scope": "DIGITAL",
+          "evidence": [
+            {
+              "ref": "R56b4aeaf7395482be750585b147b1e56",
+              "quote": "Citi Token Services has also been applied to a global cash management pilot, enabling clients to transfer liquidity between Citi branches on a 24/7 basis."
+            },
+            {
+              "ref": "R2ac0f0a1e2dc795742470666899f72fd",
+              "quote": "The service uses blockchain and smart contract technologies to deliver digital asset solutions for institutional clients."
+            }
+          ]
+        },
+        "feature": {
+          "name": "Citi Token Services for Cash",
+          "reason": "The source places the global cash-management pilot under the cash function of Citi Token Services.",
+          "evidence": [
+            {
+              "ref": "R02e4072265108f381c717a689793f9d7",
+              "quote": "Citi Token Services for Cash"
+            }
+          ]
+        },
+        "detail": {
+          "kind": "DEPLOYMENT",
+          "modality": "OBSERVED",
+          "statement": "Citi applied Citi Token Services for Cash to a global cash-management pilot enabling clients to transfer liquidity between Citi branches on a 24/7 basis.",
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null,
+          "measurement_basis": null,
+          "measurement_origin": null,
+          "measurement_grain": null,
+          "population": "Institutional clients",
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "classification_correction": null
+        }
+      },
+      {
+        "fact_id": "r2f_20144feae3c4d471a26c",
+        "action": "NEW_DETAIL",
+        "reason": "This is a later, concrete commercial deployment of the same Citi Token Services for Cash initiative established in the earlier pilot fact. The source states that it moved from pilot to live commercial solution and facilitated multimillion-dollar transactions for institutional clients.",
+        "evidence": [
+          {
+            "ref": "R42374ef9d451d12963689f06492c1d2c",
+            "quote": "Citi Token Services for Cash has moved from a pilot program to a live commercial solution, facilitating multimillion dollar transactions for institutional clients."
+          }
+        ],
+        "initiative": {
+          "existing_id": "local:r2f_9530cb21a954b4aa2f82"
+        },
+        "feature": {
+          "existing_id": "local:r2f_9530cb21a954b4aa2f82"
+        },
+        "detail": {
+          "kind": "DEPLOYMENT",
+          "modality": "OBSERVED",
+          "statement": "Citi Token Services for Cash moved from a pilot program to a live commercial solution, facilitating multimillion-dollar transactions for institutional clients.",
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null,
+          "measurement_basis": null,
+          "measurement_origin": null,
+          "measurement_grain": null,
+          "population": "Institutional clients",
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "classification_correction": null
+        }
+      },
+      {
+        "fact_id": "r2f_d21c2cb124be3eae2449",
+        "action": "SAME_EVENT",
+        "reason": "The annual-report bullet repeats the same Citi Token Services for Cash move from pilot to live commercial solution and the same multimillion-dollar institutional-client transactions described in the existing 2024 detail; it is not evidence of a separate event or period.",
+        "evidence": [
+          {
+            "ref": "R6b79696ac4a471a79f0be957159dd5fd",
+            "quote": "Elevated Citi Token Services for Cash from a \n\npilot program to a live commercial solution"
+          }
+        ],
+        "existing_detail_id": "local:r2f_20144feae3c4d471a26c"
+      },
+      {
+        "fact_id": "r2f_474b857e2f6e584d5e07",
+        "action": "NEW_DETAIL",
+        "reason": "This concerns Citi Token Services for Trade, a distinct trade function from the cash-management feature. The source identifies pilot transits as its first real-world use in global shipping and describes the process as digital and based on smart contracts.",
+        "evidence": [
+          {
+            "ref": "Ree8b4873b59504f3f56e973e075c954b",
+            "quote": "These pilot transits are the first real-world use of Citi Token Services for Trade in global shipping."
+          }
+        ],
+        "initiative": {
+          "existing_id": "local:r2f_9530cb21a954b4aa2f82"
+        },
+        "feature": {
+          "name": "Citi Token Services for Trade",
+          "reason": "The source names the Trade function separately from Cash and attributes the global-shipping pilot transits to it.",
+          "evidence": [
+            {
+              "ref": "R15d9629413f2901412293268068ca68a",
+              "quote": "Citi Token Services for Trade"
+            },
+            {
+              "ref": "Ree8b4873b59504f3f56e973e075c954b",
+              "quote": "These pilot transits are the first real-world use of Citi Token Services for Trade in global shipping."
+            }
+          ]
+        },
+        "detail": {
+          "kind": "DEPLOYMENT",
+          "modality": "OBSERVED",
+          "statement": "Pilot transits were the first real-world use of Citi Token Services for Trade in global shipping.",
+          "event_start": null,
+          "event_end": null,
+          "measurement_start": null,
+          "measurement_end": null,
+          "observation_start": null,
+          "observation_end": null,
+          "measurement_basis": null,
+          "measurement_origin": null,
+          "measurement_grain": null,
+          "population": null,
+          "metric": null,
+          "metric_definition": null,
+          "unit": null,
+          "value": null,
+          "classification_correction": null
+        }
+      }
+    ]
+  },
+  "actor": "Developer source-reviewed Citi derivative; not autonomous output or independent Gold",
+  "changes": [
+    "One extra closing brace removed at original character offset 4176; exact original response preserved.",
+    "2023 source explicitly identifies institutional clients in service introduction; normalize population with direct cited context, not a universal synonym rule.",
+    "Commercial transition statement retains qualitative multimillion-dollar transaction wording; no exact numeric measurement inferred.",
+    "Trade observed pilot evidence excludes adjacent future settlement statement."
+  ]
+}

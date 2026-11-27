@@ -1,0 +1,284 @@
+{
+  "status": "OFFLINE_LINUX_PLANNING_ONLY",
+  "sources": [
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "issuer": "Bank_of_America",
+      "fiscal_year": 2022,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "groups": 76,
+      "units": 3304,
+      "input_bytes": 3870417,
+      "local_parse_and_plan_seconds": 3.59
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "issuer": "Bank_of_America",
+      "fiscal_year": 2023,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "groups": 79,
+      "units": 3342,
+      "input_bytes": 3981659,
+      "local_parse_and_plan_seconds": 3.78
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "issuer": "Bank_of_America",
+      "fiscal_year": 2024,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "groups": 75,
+      "units": 3955,
+      "input_bytes": 3864472,
+      "local_parse_and_plan_seconds": 5.11
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "issuer": "Bank_of_America",
+      "fiscal_year": 2025,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "groups": 71,
+      "units": 3062,
+      "input_bytes": 3644118,
+      "local_parse_and_plan_seconds": 6.87
+    },
+    {
+      "path": "data/Bank_of_America/BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients _ Newsroom _ Bank of America.mhtml",
+      "issuer": "Bank_of_America",
+      "fiscal_year": null,
+      "source_type": "PRESS_RELEASE",
+      "source_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "groups": 2,
+      "units": 163,
+      "input_bytes": 31886,
+      "local_parse_and_plan_seconds": 0.07
+    },
+    {
+      "path": "data/Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+      "issuer": "Bank_of_America",
+      "fiscal_year": null,
+      "source_type": "PRESS_RELEASE",
+      "source_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+      "groups": 2,
+      "units": 169,
+      "input_bytes": 34107,
+      "local_parse_and_plan_seconds": 0.08
+    },
+    {
+      "path": "data/Citi/Citi Commercial Bank launches new digital client platform, CitiDirect® Commercial Banking.html",
+      "issuer": "Citi",
+      "fiscal_year": null,
+      "source_type": "PRESS_RELEASE",
+      "source_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "groups": 1,
+      "units": 37,
+      "input_bytes": 6283,
+      "local_parse_and_plan_seconds": 0.02
+    },
+    {
+      "path": "data/Citi/Citi Continues Global Roll Out and Enhancements to CitiDirect® Commercial Banking Platform.html",
+      "issuer": "Citi",
+      "fiscal_year": null,
+      "source_type": "PRESS_RELEASE",
+      "source_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+      "groups": 1,
+      "units": 51,
+      "input_bytes": 8588,
+      "local_parse_and_plan_seconds": 0.02
+    },
+    {
+      "path": "data/Citi/Citi Develops New Digital Asset Capabilities for Institutional Clients.html",
+      "issuer": "Citi",
+      "fiscal_year": null,
+      "source_type": "PRESS_RELEASE",
+      "source_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+      "groups": 1,
+      "units": 44,
+      "input_bytes": 7852,
+      "local_parse_and_plan_seconds": 0.02
+    },
+    {
+      "path": "data/Citi/Citi Token Services Marks New Milestone in Delivering Next Gen Transaction Banking Services to Institutional Clients.html",
+      "issuer": "Citi",
+      "fiscal_year": null,
+      "source_type": "PRESS_RELEASE",
+      "source_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+      "groups": 1,
+      "units": 41,
+      "input_bytes": 8178,
+      "local_parse_and_plan_seconds": 0.02
+    },
+    {
+      "path": "data/Citi/Citi_2022_Annual_Report.pdf",
+      "issuer": "Citi",
+      "fiscal_year": 2022,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "groups": 101,
+      "units": 8239,
+      "input_bytes": 5075405,
+      "local_parse_and_plan_seconds": 3.26
+    },
+    {
+      "path": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "issuer": "Citi",
+      "fiscal_year": 2023,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "groups": 103,
+      "units": 6420,
+      "input_bytes": 5055764,
+      "local_parse_and_plan_seconds": 3.32
+    },
+    {
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "issuer": "Citi",
+      "fiscal_year": 2024,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "groups": 105,
+      "units": 8558,
+      "input_bytes": 5160959,
+      "local_parse_and_plan_seconds": 3.91
+    },
+    {
+      "path": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "issuer": "Citi",
+      "fiscal_year": 2025,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "groups": 98,
+      "units": 8370,
+      "input_bytes": 4944028,
+      "local_parse_and_plan_seconds": 3.45
+    },
+    {
+      "path": "data/US_Bancorp/U-S--Bank-Avvance-Launches-Customized-Embedded-Financing-Offering-2025.pdf",
+      "issuer": "US_Bancorp",
+      "fiscal_year": null,
+      "source_type": "PRESS_RELEASE",
+      "source_sha256": "4e69e137bbad2ab913f0157400317315697e88576f0c1a2e015703fe0b4b5a4c",
+      "groups": 1,
+      "units": 24,
+      "input_bytes": 8583,
+      "local_parse_and_plan_seconds": 0.01
+    },
+    {
+      "path": "data/US_Bancorp/U.S. Bank Launches Avvance Point of Sale Lending Solution _ News _ Elavon.mhtml",
+      "issuer": "US_Bancorp",
+      "fiscal_year": null,
+      "source_type": "PRESS_RELEASE",
+      "source_sha256": "140fd506ec4371859e9b5bc2705e2311265307bed9c9d8fbeeac68410eb062ea",
+      "groups": 1,
+      "units": 68,
+      "input_bytes": 8123,
+      "local_parse_and_plan_seconds": 0.05
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2022_Annual_Report.pdf",
+      "issuer": "US_Bancorp",
+      "fiscal_year": 2022,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "groups": 65,
+      "units": 2963,
+      "input_bytes": 2628023,
+      "local_parse_and_plan_seconds": 3.51
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2023_Annual_Report.pdf",
+      "issuer": "US_Bancorp",
+      "fiscal_year": 2023,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "groups": 52,
+      "units": 3997,
+      "input_bytes": 2405687,
+      "local_parse_and_plan_seconds": 6.51
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+      "issuer": "US_Bancorp",
+      "fiscal_year": 2024,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "groups": 51,
+      "units": 3882,
+      "input_bytes": 2354690,
+      "local_parse_and_plan_seconds": 3.11
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "issuer": "US_Bancorp",
+      "fiscal_year": 2025,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "groups": 49,
+      "units": 3647,
+      "input_bytes": 2322687,
+      "local_parse_and_plan_seconds": 1.48
+    },
+    {
+      "path": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+      "issuer": "Wells_Fargo",
+      "fiscal_year": null,
+      "source_type": "PRESS_RELEASE",
+      "source_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "groups": 1,
+      "units": 76,
+      "input_bytes": 21046,
+      "local_parse_and_plan_seconds": 0.04
+    },
+    {
+      "path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+      "issuer": "Wells_Fargo",
+      "fiscal_year": 2022,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "groups": 78,
+      "units": 5873,
+      "input_bytes": 4416454,
+      "local_parse_and_plan_seconds": 4.43
+    },
+    {
+      "path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+      "issuer": "Wells_Fargo",
+      "fiscal_year": 2023,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "groups": 74,
+      "units": 6096,
+      "input_bytes": 3690388,
+      "local_parse_and_plan_seconds": 2.39
+    },
+    {
+      "path": "data/Wells_Fargo/Wells_Fargo_2024_Annual_Report.pdf",
+      "issuer": "Wells_Fargo",
+      "fiscal_year": 2024,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+      "groups": 69,
+      "units": 5634,
+      "input_bytes": 3409589,
+      "local_parse_and_plan_seconds": 6.44
+    },
+    {
+      "path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+      "issuer": "Wells_Fargo",
+      "fiscal_year": 2025,
+      "source_type": "ANNUAL_REPORT",
+      "source_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "groups": 68,
+      "units": 5518,
+      "input_bytes": 3329877,
+      "local_parse_and_plan_seconds": 2.55
+    }
+  ],
+  "limits": [
+    "Full registered source hashes matched original uploaded Windows archive. New parsing and grouping in Linux may differ from Windows. No calls or model quality test.",
+    "Do not treat groups or bytes as exact billing, time or sufficient study coverage."
+  ]
+}

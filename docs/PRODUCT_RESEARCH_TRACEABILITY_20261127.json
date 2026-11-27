@@ -1,0 +1,209 @@
+{
+  "status": "TRACEABILITY_ONLY_NOT_FORMAL_APPROVAL",
+  "inputs": {
+    "BankAI_Cross_Document_Source_Review_Result_20261127_010825_676.json": "78ff3fe4947fb4d3384a22b48701ed1f085432cd1954b97345254ac67115c7b3",
+    "BankAI_Cross_Document_Tracking_Audit_20261127_005757_483.json": "b31e8ecac15ffa24c0d69cd0b09b1c5ff9dcac906ae36243fdb52dcb787887ca",
+    "commitment_evidence_packets.json": "2c6af4381e80eaa7c07081f61b51b980a96e400f666a8dbdd1211c354dde3056",
+    "study_review_reconstructed_result.json": "49097fb30c04fd6a8692a6d46b9d8b9fbec82c05d35faa58da0433bf4b900d7d",
+    "eligibility_screen.json": "734249f8e8985bb39add92a6b0d725a5762918db7ecce81294a2fb46d8054738"
+  },
+  "method": "Exact same original file SHA-256 and exact stored quote only. No inferred semantic match, no new research observation, no outcome recoding. Unmatched does not imply novel or excluded.",
+  "metrics": {
+    "imported_documents": 29,
+    "initiatives": 7,
+    "details": 44,
+    "followed_initiatives": 5,
+    "followed_details": 7,
+    "source_documents": 14
+  },
+  "source_review": {
+    "status": "EXPLICIT_PRODUCT_REVIEW_NOT_FORMAL_RESEARCH",
+    "metadata_added": 7,
+    "relations_added": 1,
+    "source_hashes_verified": 5,
+    "before": {
+      "imported_documents": 29,
+      "initiatives": 7,
+      "details": 44,
+      "followed_initiatives": 5,
+      "followed_details": 7,
+      "source_documents": 14
+    },
+    "after": {
+      "imported_documents": 29,
+      "initiatives": 7,
+      "details": 44,
+      "followed_initiatives": 5,
+      "followed_details": 7,
+      "source_documents": 14
+    },
+    "paid_calls": 0,
+    "provider_receipts_unchanged": 17,
+    "total_relations": 22,
+    "strict_relations": 1,
+    "metadata_review_count": 7,
+    "review_packet_sha256": "7ae784c3f6b6537c3395a504501ba717fbbbc10ad3f488fc161b168122062c24"
+  },
+  "prior_study": {
+    "pilot_rows": 22,
+    "stated_fields": 34,
+    "total_fields": 132,
+    "mature_12_month_proxy": 15,
+    "mature_24_month_proxy": 10,
+    "reviewed_links": 12,
+    "dispositions": {
+      "PILOT_CODED_EXPLORATORY": 22,
+      "PENDING_FULL_REVIEW": 30,
+      "PENDING_GROUP_REVIEW": 16,
+      "RECLASSIFICATION_PROPOSED": 10
+    },
+    "formal_rows": 0,
+    "new_model_calls": 0
+  },
+  "eligibility_summary": {
+    "origin_rows": 78,
+    "new_pending_origin_screened": 46,
+    "new_dispositions": {
+      "SHARED_OR_CONTINUATION_LEAD": 15,
+      "RETAIN_ACTION_LEAD": 4,
+      "BROAD_OR_UNSPECIFIED": 20,
+      "NON_PROSPECTIVE_OR_OUT_OF_SCOPE_LEAD": 1,
+      "RISK_DISCLOSURE_NOT_DISTINCT_ACTION_LEAD": 6
+    },
+    "prior_22_retained": 22,
+    "prior_reclassification_retained": 10,
+    "origin_anchor_checks": 82,
+    "origin_anchor_raw_matches": 82,
+    "baseline_anchor_checks": 44,
+    "baseline_anchor_raw_matches": 44,
+    "followup_links": 12,
+    "followup_anchor_checks": 13,
+    "followup_anchor_raw_matches": 13,
+    "targeted_original_text_checks": 4,
+    "targeted_matches": 4,
+    "baseline_investor_tier_candidates": 19,
+    "stated_fields": 34,
+    "mature_12_proxy": 15,
+    "mature_24_proxy": 10,
+    "verified_publication": 0,
+    "formal_eligible": 0,
+    "approved_commitments": 0,
+    "approved_pairs": 0,
+    "model_calls": 0
+  },
+  "prospective_crosswalk": [
+    {
+      "detail_id": "new_0854c3d99e5eb70d18747ab2fc17d913876a311ff28a55218482813f537a631f",
+      "statement": "Citi planned dedicated employee training to support adoption of the upgraded tool.",
+      "kind": "COMMITMENT",
+      "exact_origin_matches": [],
+      "remaining_outgoing_pairs": 0
+    },
+    {
+      "detail_id": "new_e69b91cb47ca7a962f2746469c1467140ccf5ddf181866a206d9f22d5e6eedcc",
+      "statement": "A phased rollout was scheduled to start in September 2025 with early access for thousands of employees, followed by staged expansion.",
+      "kind": "DEPLOYMENT",
+      "exact_origin_matches": [],
+      "remaining_outgoing_pairs": 0
+    },
+    {
+      "detail_id": "detail_7bf925515c20948bf14bf9dae8d86a92",
+      "statement": "U.S. Bank was focused on using AI to increase developer productivity through faster code development and testing.",
+      "kind": "CAPABILITY",
+      "exact_origin_matches": [
+        {
+          "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+          "product_anchor_ids": [
+            "span_238a8a9159e42db45279c3219993fee6ac0a38727a03adfc4f0cf8a3f77b5265"
+          ],
+          "review_no": 46,
+          "in_existing_22": true,
+          "scope": "AI-supported software development and testing",
+          "publication_date_proxy": "2025-03-05",
+          "publication_verified": false,
+          "identity_disposition": "SHARED_PROGRAM_SUBSCOPE",
+          "formal_eligible_12": false,
+          "formal_eligible_24": false,
+          "outcome_assessment": "Code-writing and review outcomes narrower than full development/testing; comparison period unknown, disclosed beyond 12-month proxy.",
+          "followup_matches": [
+            {
+              "fact_id": "r2f_9ea92674a000781f7db6",
+              "assessment": "PARTIAL_REPORTED_VALUE",
+              "product_detail_ids": [
+                "detail_c2cee3726e5cabf6e1a9929834ac2d10"
+              ]
+            }
+          ]
+        }
+      ],
+      "remaining_outgoing_pairs": 0
+    },
+    {
+      "detail_id": "detail_244dc0853add6b75485f5379148835ee",
+      "statement": "AI Teammate will be available to financial advisors across all WIM advisor channels, including FiNet.",
+      "kind": "COMMITMENT",
+      "exact_origin_matches": [],
+      "remaining_outgoing_pairs": 0
+    },
+    {
+      "detail_id": "detail_56985bbdf9c9dfa65804b14852cd72db",
+      "statement": "AI Teammate capabilities will expand to help advisors uncover new opportunities, prepare for client conversations with personalized insights, and focus on actions that can strengthen client relationships and support practice growth.",
+      "kind": "CAPABILITY",
+      "exact_origin_matches": [],
+      "remaining_outgoing_pairs": 0
+    },
+    {
+      "detail_id": "detail_1b5c61005e2c2b0225f18edf9f8788c3",
+      "statement": "Fargo was set to begin rolling out to customers during the first half of the year.",
+      "kind": "COMMITMENT",
+      "exact_origin_matches": [
+        {
+          "origin_fact_id": "r2f_4c3321e4915cc592c052",
+          "product_anchor_ids": [
+            "span_fd9770bbb22761ef92104a321d0c5da8c58a0acea1d1272e9b0a47037cc8203f"
+          ],
+          "review_no": 57,
+          "in_existing_22": true,
+          "scope": "Fargo customer rollout",
+          "publication_date_proxy": "2023-03-15",
+          "publication_verified": false,
+          "identity_disposition": "EARLIER_ORIGIN_LEAD",
+          "formal_eligible_12": false,
+          "formal_eligible_24": false,
+          "outcome_assessment": "April 2023 introduction and Spanish expansion/21m interactions are deployment/adoption, not direct value; earlier origin must be adjudicated before resetting windows.",
+          "followup_matches": [
+            {
+              "fact_id": "r2f_314a1be78cd3bc3d5166",
+              "assessment": "PROGRESS",
+              "product_detail_ids": [
+                "detail_36db4765675fdf1cd181304a410b676d"
+              ]
+            },
+            {
+              "fact_id": "r2f_0dd9c8f1abe305643c56",
+              "assessment": "PROGRESS",
+              "product_detail_ids": [
+                "detail_0d69e0ecada483b8acc1558242bf9422"
+              ]
+            }
+          ]
+        }
+      ],
+      "remaining_outgoing_pairs": 5
+    },
+    {
+      "detail_id": "detail_34ea619f9ea08dd4b46489b1d5776635",
+      "statement": "Fargo will offer Spanish-language capabilities the following year.",
+      "kind": "CAPABILITY",
+      "exact_origin_matches": [],
+      "remaining_outgoing_pairs": 9
+    }
+  ],
+  "verified_runtime": "Returned Windows audit; no independent direct connection to Windows database. Current source audit asserts actual commit; UI launch truncated; browser UAT not provided.",
+  "paid_calls": 0,
+  "formal_rows_added": 0,
+  "archive_next": {
+    "BankAI_Cross_Document_Source_Review_Result_20261127_010825_676.json": "78ff3fe4947fb4d3384a22b48701ed1f085432cd1954b97345254ac67115c7b3",
+    "BankAI_Cross_Document_Source_Review_Update.zip": "b6dc6d313db7a23c2d66bb88ea48dcd58ce737c2bcf01a2f2e5b96630f97100e"
+  }
+}

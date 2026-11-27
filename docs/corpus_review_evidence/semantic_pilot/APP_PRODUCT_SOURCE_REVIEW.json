@@ -1,0 +1,94 @@
+{
+  "reviewer_type": "AI_DEVELOPER_SOURCE_REVIEW",
+  "historical_review_sha256": "babafa3753609a4b3b429079e29698c49b2ef019e1d3e32a9f5f37e6c8eecfee",
+  "documents": [
+    {
+      "file": "BankAI_New_Document_Refined_Results.zip",
+      "source_sha": "9561f7cd4647d8d13e3f54ab80777e4a8dd2a19ca170f50597a51e40d6e35e30",
+      "result_sha256": "f8af108d281c72b02ccfda6bb420cf22a34c87828be7cb83c5a4ef66248387e5",
+      "bank": "Wells_Fargo",
+      "program": "Fargo",
+      "details": [
+        {
+          "card_id": "new_65662aa0720938abd9312a8bedd141d64f8183d9bea8885dbd7e58b1866d7978",
+          "card_sha256": "d7bfcde546b05c18a337f3bba7c0be01a88198297785dc2c7416733c4984a0e5",
+          "statement_en": "Fargo had supported more than one billion customer interactions in less than three years since launch.",
+          "statement_zh": "Fargo 自推出後不到三年，已處理超過十億次客戶互動。",
+          "kind": "ADOPTION"
+        },
+        {
+          "card_id": "new_59f193363215edebfaa98f64410013038e87c5e31d173100905354fe54b157b8",
+          "card_sha256": "cada6c4c38b595316cf1e96a332e47b04e19a69e464540fc3e65f0a52f4061cf",
+          "statement_en": "More than three million Spanish-speaking customers have used Fargo.",
+          "statement_zh": "超過三百萬名西班牙語客戶使用過 Fargo。",
+          "kind": "ADOPTION"
+        },
+        {
+          "card_id": "new_86c45f1ed92021b319200e3ba409996393461d69d479255bd80ba11efe10017e",
+          "card_sha256": "990520515f943d262dbaafc66d7b8aa18251f3285ecd36cf049cae56b0ce5485",
+          "statement_en": "Spanish-speaking customers engaged with Fargo more than 160 million times; the language of every interaction is not stated.",
+          "statement_zh": "西班牙語客群與 Fargo 互動超過一億六千萬次；未證實每一次都使用西班牙語。",
+          "kind": "ADOPTION"
+        }
+      ],
+      "reason": "Same named customer virtual assistant. Separate cumulative metric and Spanish-speaking population metrics; factual additions only, no newly confirmed direct links."
+    },
+    {
+      "file": "BankAI_App_New_Document_Results.zip",
+      "source_sha": "d68285d5393cbd131d17da94a014deb40cef360a71939c7fec9e451a5d33ca09",
+      "result_sha256": "f3df43a3cfd8ded4fe532954f8009c542dc4fb46b93d39168c02b4c200aee988",
+      "bank": "Citi",
+      "program": "Citi Stylus Workspaces",
+      "details": [
+        {
+          "card_id": "new_c6d499372f71dc0bc80faab28af938b091a92b77fde280fa0c72debe5727c4f3",
+          "card_sha256": "5f2a698969a805cfa926227c493bcb433e61d99818576528199c50f83a1ec5e4",
+          "statement_en": "Citi announced the Agentic AI upgrade of its proprietary employee platform, Citi Stylus Workspaces.",
+          "statement_zh": "Citi 宣布旗下員工 AI 平台 Stylus Workspaces 的 Agentic AI 升級。",
+          "kind": "DEPLOYMENT"
+        },
+        {
+          "card_id": "new_135d4d50c7a7374b17d043e2aaf7d36bbba53c80a9a4e30d332dfc6c792935b9",
+          "card_sha256": "d896c1619bef947c6d2a6ea25ab0ba791b76b9234681258058a9778f8d2fd61b",
+          "statement_en": "The upgraded platform integrates internal data and project-management tools and supports web searches, analysis and multi-stage workflow automation.",
+          "statement_zh": "升級平台整合內部資料與專案管理工具，支援網路搜尋、分析及多階段工作流程自動化。",
+          "kind": "CAPABILITY"
+        },
+        {
+          "card_id": "new_d8bac232b643bd58b10b24c92b1816abb2aa4a7beff43af5978e145e67d403d1",
+          "card_sha256": "92454c2e24e0c38f87bacf07673e8c87acd3e8ea5d70bb90cdfa2fc5578671b1",
+          "statement_en": "The release gives a capability example: one prompt can identify the top five U.S. branded-card businesses, summarize their strategic goals and translate insights into Spanish.",
+          "statement_zh": "新聞稿舉例：一次提示即可辨識美國前五大品牌信用卡業者、整理策略目標並翻譯成西班牙語。",
+          "kind": "CAPABILITY"
+        },
+        {
+          "card_id": "new_e69b91cb47ca7a962f2746469c1467140ccf5ddf181866a206d9f22d5e6eedcc",
+          "card_sha256": "5cd65cd31750b134e65a75b05e38b20e0087e573f8499686a2604b6bbfcf3315",
+          "statement_en": "A phased rollout was scheduled to start in September 2025 with early access for thousands of employees, followed by staged expansion.",
+          "statement_zh": "計畫自 2025 年 9 月分批部署，先讓數千名員工取得使用權，再逐步擴大。",
+          "kind": "DEPLOYMENT"
+        },
+        {
+          "card_id": "new_0854c3d99e5eb70d18747ab2fc17d913876a311ff28a55218482813f537a631f",
+          "card_sha256": "bdc59f557d3f8dc390aa0d3f961c2b50f7deb2d55afdf8faa272adb1c8d02fa6",
+          "statement_en": "Citi planned dedicated employee training to support adoption of the upgraded tool.",
+          "statement_zh": "Citi 計畫提供員工專屬訓練，協助採用升級工具。",
+          "kind": "COMMITMENT"
+        }
+      ],
+      "excluded_metadata_cards": [
+        "new_496d47de33c3180fd5db4ce451ca4875e7b402f3ace3e869409c5218419cded7",
+        "new_707bfa9a09047a38290fa68b671d202f3c6071ff8a4996a9e5e49b8e1eb74e62",
+        "new_9b452421d02e6a04fab0a98dc96794068d1a3b29efc7379c7f7633cda4367e5d",
+        "new_d40197e0b5ab3b636c8bc5b2432e4999a673624cab422f3c8a0a20a827aa49c9"
+      ],
+      "reason": "One named platform in article body; main launch, system integration, explicit example capability, rollout plan and training plan. Repeated headlines and paraphrases omitted from reviewed subset; no later realized outcome established."
+    }
+  ],
+  "limitations": [
+    "Developer source review, not independent human or autonomous model approval.",
+    "Historical reviewed subset is incomplete. New facts do not count as direct follow-up.",
+    "Citi employee tool historical alias remains unconfirmed.",
+    "Neither production statistics nor formal research modified."
+  ]
+}

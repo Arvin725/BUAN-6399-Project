@@ -1,0 +1,32 @@
+{
+  "source_url": "https://www.citigroup.com/global/news/press-release/2025/citi-unveils-citi-stylus-workspaces-agentic-ai-turbocharging-productivity",
+  "title": "Citi Unveils Citi Stylus Workspaces with Agentic AI, Turbocharging Productivity at Citi",
+  "published": "2025-09-22",
+  "issuer": "Citi",
+  "status": "DEVELOPER_REFERENCE_FROM_OFFICIAL_WEB_PAGE_NOT_MODEL_INPUT",
+  "expected": [
+    {
+      "topic": "agentic AI upgrade of Citi Stylus Workspaces",
+      "check": "Concrete employee-facing AI platform upgrade; not client-facing digital banking."
+    },
+    {
+      "topic": "integration with select internal systems",
+      "check": "Preserve actual capability separately from broad efficiency claims."
+    },
+    {
+      "topic": "phased rollout and early access",
+      "check": "Thousands of employees described as early access; later staged expansion and training are not proof of full deployment or realized productivity."
+    },
+    {
+      "topic": "claimed efficiency",
+      "check": "Qualitative capability or objective; no measured productivity savings in this release."
+    },
+    {
+      "topic": "history",
+      "check": "Compare with prior Citi employee tools only if specific product, population and scope align; no automatic cross-tool merge."
+    }
+  ],
+  "limitations": [
+    "Official page read by developer; actual original file not downloaded in this environment. User will save complete PDF. Not independent human Gold or exhaustive reference."
+  ]
+}

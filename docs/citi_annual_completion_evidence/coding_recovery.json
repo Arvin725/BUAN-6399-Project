@@ -1,0 +1,452 @@
+{
+  "source_archive_sha256": "d85ae366f73cf6e4f5bc085017b4fbb287b08f8c93b0926025164286b76c64cf",
+  "source_snapshot_sha256": "1645f1024c55178e27b393be68310ec307b00a40fe14c5e6d395b973ae602f3c",
+  "replay": {
+    "attempts": 144,
+    "new_calls": 0,
+    "checked": {
+      "candidate_snapshot.json": true,
+      "combined_candidate_snapshot.json": true,
+      "candidate_records.json": true,
+      "candidate_provenance.json": true,
+      "review_queue.json": true,
+      "candidate_rankings.json": true,
+      "audit.json": false
+    },
+    "annual_anchor_count": 134,
+    "reference_anchor_count": 77
+  },
+  "records": [
+    {
+      "attempt": 21,
+      "fact_id": "r2f_926e9fb27b326bd4e2de",
+      "original_request_sha256": "1c77cb8637cef96b4764cdfed39f2cf5ed3c1c4375b69812022b1f9a6166743e",
+      "original_receipt_sha256": "775ce4d7ad05b9598f999e410c24b1c88f6a142f68f441bbd2563955035b7880",
+      "changes": [
+        {
+          "field": "stated_goal",
+          "original": "deepen client relationships",
+          "restored": "deepen \nclient relationships",
+          "anchor_id": "r2a_9e4adc7c788a2496bcb3"
+        }
+      ],
+      "issues": [],
+      "status": "MECHANICALLY_RECOVERED_PENDING_SEMANTIC_REVIEW",
+      "commitment": {
+        "commitment_id": "r2commit_f379c868a6f52f18fadf",
+        "issuer_id": "Citi",
+        "initiative_id": "r2i_60ae8d7b92a84714bee5",
+        "origin_fact_ids": [
+          "r2f_926e9fb27b326bd4e2de"
+        ],
+        "baseline_anchor_ids": [
+          "r2a_8a75b4870226663b3d39",
+          "r2a_9e4adc7c788a2496bcb3"
+        ],
+        "scope_type": "DIGITAL",
+        "investment_type": "enhancing our technology",
+        "stated_goal": "deepen \nclient relationships",
+        "delivery_timeframe": null,
+        "delivery_period": null,
+        "field_anchor_ids": {
+          "scope_type": [
+            "r2a_8a75b4870226663b3d39"
+          ],
+          "investment_type": [
+            "r2a_8a75b4870226663b3d39"
+          ],
+          "stated_goal": [
+            "r2a_9e4adc7c788a2496bcb3"
+          ],
+          "delivery_timeframe": []
+        },
+        "coding": {
+          "specificity": {
+            "value": 1,
+            "status": "STATED",
+            "rationale": "Enhancing technology is an identifiable action, but no measurable or bounded target is stated.",
+            "anchor_ids": [
+              "r2a_8a75b4870226663b3d39"
+            ]
+          },
+          "success_metric": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "The supplied evidence does not explicitly identify a future success metric for this commitment.",
+            "anchor_ids": []
+          },
+          "timeframe": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "No delivery timeframe for this commitment is explicitly supported by the supplied evidence.",
+            "anchor_ids": []
+          },
+          "rollout": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "The supplied evidence does not explicitly describe a rollout approach for this commitment.",
+            "anchor_ids": []
+          },
+          "governance": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "The supplied evidence does not explicitly identify governance arrangements for this commitment.",
+            "anchor_ids": []
+          },
+          "tracking": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "The supplied evidence does not explicitly identify tracking for this commitment.",
+            "anchor_ids": []
+          }
+        },
+        "review_status": "CANDIDATE"
+      }
+    },
+    {
+      "attempt": 141,
+      "fact_id": "r2f_983a87cb0fae2c21fdc0",
+      "original_request_sha256": "ba6cb0158ee3d44e8d2d02572018974cd56d8d6d1df34c24b2a62bea5151ec1d",
+      "original_receipt_sha256": "2da449b32212e3d222012dfbdc33d3526da43928f63a245239c9aa42e3f49e39",
+      "changes": [],
+      "issues": [
+        {
+          "field": "stated_goal",
+          "reason": "Not uniquely whitespace-equivalent",
+          "value": "automating regulatory processes and remediating data quality issues, particularly related to regulatory reporting, and further strengthening stress testing and resolution and recovery capabilities"
+        }
+      ],
+      "status": "REJECTED"
+    },
+    {
+      "attempt": 142,
+      "fact_id": "r2f_a2b85bdcdf5f9b9df5c4",
+      "original_request_sha256": "026a76739e0f6fb86cbddab14fb77c55d05ea45e60248acfa440a6af701259d0",
+      "original_receipt_sha256": "346642c7e8393d84e5cd26ef40d307686bcdac2fd3efcb4b0a9e1989ac782f3d",
+      "changes": [
+        {
+          "field": "stated_goal",
+          "original": "automating regulatory processes and remediating data quality issues",
+          "restored": "automating regulatory processes and remediating data quality \nissues",
+          "anchor_id": "r2a_552b8eb6774e265d39f3"
+        }
+      ],
+      "issues": [],
+      "status": "MECHANICALLY_RECOVERED_PENDING_SEMANTIC_REVIEW",
+      "commitment": {
+        "commitment_id": "r2commit_3a275d070fe6430f553a",
+        "issuer_id": "Citi",
+        "initiative_id": "r2i_2a7eeb096e164de2a50e",
+        "origin_fact_ids": [
+          "r2f_a2b85bdcdf5f9b9df5c4"
+        ],
+        "baseline_anchor_ids": [
+          "r2a_d844bfc975bee98d0a40",
+          "r2a_552b8eb6774e265d39f3"
+        ],
+        "scope_type": "DIGITAL",
+        "investment_type": "significant investments",
+        "stated_goal": "automating regulatory processes and remediating data quality \nissues",
+        "delivery_timeframe": "in 2025",
+        "delivery_period": null,
+        "field_anchor_ids": {
+          "scope_type": [
+            "r2a_d844bfc975bee98d0a40",
+            "r2a_552b8eb6774e265d39f3"
+          ],
+          "investment_type": [
+            "r2a_552b8eb6774e265d39f3"
+          ],
+          "stated_goal": [
+            "r2a_d844bfc975bee98d0a40",
+            "r2a_552b8eb6774e265d39f3"
+          ],
+          "delivery_timeframe": [
+            "r2a_552b8eb6774e265d39f3"
+          ]
+        },
+        "coding": {
+          "specificity": {
+            "value": 1,
+            "status": "STATED",
+            "rationale": "The actions are identifiable, but no measurable or bounded outcome is specified.",
+            "anchor_ids": [
+              "r2a_d844bfc975bee98d0a40"
+            ]
+          },
+          "success_metric": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "The supplied evidence does not explicitly support a success metric for this commitment.",
+            "anchor_ids": []
+          },
+          "timeframe": {
+            "value": 2,
+            "status": "STATED",
+            "rationale": "The focus is explicitly stated to continue in 2025.",
+            "anchor_ids": [
+              "r2a_552b8eb6774e265d39f3"
+            ]
+          },
+          "rollout": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "The supplied evidence does not explicitly support a rollout approach for this commitment.",
+            "anchor_ids": []
+          },
+          "governance": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "The supplied evidence does not explicitly support a governance feature for this commitment.",
+            "anchor_ids": []
+          },
+          "tracking": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "The supplied evidence does not explicitly support a tracking feature for this commitment.",
+            "anchor_ids": []
+          }
+        },
+        "review_status": "CANDIDATE"
+      }
+    },
+    {
+      "attempt": 143,
+      "fact_id": "r2f_63c7e0e634607dea9728",
+      "original_request_sha256": "1d56f5f81497e189a069a0e1c387bda5b13c0921695d601ccc690b186d647cee",
+      "original_receipt_sha256": "129c348da5f11422fd26bf094a587cc041d137cbc006224ebbcb37fc4471cf8c",
+      "changes": [
+        {
+          "field": "investment_type",
+          "original": "technology and other investments",
+          "restored": "technology \nand other investments",
+          "anchor_id": "r2a_2e20ae8486c898393b80"
+        }
+      ],
+      "issues": [],
+      "status": "MECHANICALLY_RECOVERED_PENDING_SEMANTIC_REVIEW",
+      "commitment": {
+        "commitment_id": "r2commit_0f7c076d1f9a9b3275cb",
+        "issuer_id": "Citi",
+        "initiative_id": "r2i_8f8bb675b2d4d67bb784",
+        "origin_fact_ids": [
+          "r2f_63c7e0e634607dea9728"
+        ],
+        "baseline_anchor_ids": [
+          "r2a_2e20ae8486c898393b80"
+        ],
+        "scope_type": "DIGITAL",
+        "investment_type": "technology \nand other investments",
+        "stated_goal": null,
+        "delivery_timeframe": "continued",
+        "delivery_period": null,
+        "field_anchor_ids": {
+          "scope_type": [
+            "r2a_2e20ae8486c898393b80"
+          ],
+          "investment_type": [
+            "r2a_2e20ae8486c898393b80"
+          ],
+          "stated_goal": [],
+          "delivery_timeframe": [
+            "r2a_2e20ae8486c898393b80"
+          ]
+        },
+        "coding": {
+          "specificity": {
+            "value": 1,
+            "status": "STATED",
+            "rationale": "Technology investments are an identifiable action, but no measurable or bounded target is given.",
+            "anchor_ids": [
+              "r2a_2e20ae8486c898393b80"
+            ]
+          },
+          "success_metric": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "The evidence does not explicitly support a success metric for this commitment.",
+            "anchor_ids": []
+          },
+          "timeframe": {
+            "value": 1,
+            "status": "STATED",
+            "rationale": "“Continued” indicates an ongoing commitment but gives no specific delivery window.",
+            "anchor_ids": [
+              "r2a_2e20ae8486c898393b80"
+            ]
+          },
+          "rollout": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "The evidence does not explicitly specify a rollout approach.",
+            "anchor_ids": []
+          },
+          "governance": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "The evidence does not explicitly support a governance feature for this commitment.",
+            "anchor_ids": []
+          },
+          "tracking": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "The evidence does not explicitly support a tracking feature for this commitment.",
+            "anchor_ids": []
+          }
+        },
+        "review_status": "CANDIDATE"
+      }
+    },
+    {
+      "attempt": 144,
+      "fact_id": "r2f_d7e59a4338434a8fff0e",
+      "original_request_sha256": "33375f37a71702ea86ffb080fafdca49a9b21701a6e4b891247320ca8eb7fdd8",
+      "original_receipt_sha256": "fe91f4c8e06c70e974a717e0cf2252ed94fbc0f8103880012cb6d6617ea041e2",
+      "changes": [
+        {
+          "field": "stated_goal",
+          "original": "change Citi’s business and operating models such that they simultaneously strengthen risk and controls and improve Citi’s value to customers, clients and shareholders",
+          "restored": "change Citi’s \nbusiness and operating models such that they simultaneously \nstrengthen risk and controls and improve Citi’s value to \ncustomers, clients and shareholders",
+          "anchor_id": "r2a_d63b82e21e771c495cc7"
+        }
+      ],
+      "issues": [],
+      "status": "MECHANICALLY_RECOVERED_PENDING_SEMANTIC_REVIEW",
+      "commitment": {
+        "commitment_id": "r2commit_c1f68a0b279c11509534",
+        "issuer_id": "Citi",
+        "initiative_id": "r2i_a25c85f803cca853ddee",
+        "origin_fact_ids": [
+          "r2f_d7e59a4338434a8fff0e"
+        ],
+        "baseline_anchor_ids": [
+          "r2a_d63b82e21e771c495cc7"
+        ],
+        "scope_type": "UNDETERMINED",
+        "investment_type": null,
+        "stated_goal": "change Citi’s \nbusiness and operating models such that they simultaneously \nstrengthen risk and controls and improve Citi’s value to \ncustomers, clients and shareholders",
+        "delivery_timeframe": "multiyear",
+        "delivery_period": null,
+        "field_anchor_ids": {
+          "scope_type": [
+            "r2a_d63b82e21e771c495cc7"
+          ],
+          "investment_type": [],
+          "stated_goal": [
+            "r2a_d63b82e21e771c495cc7"
+          ],
+          "delivery_timeframe": [
+            "r2a_d63b82e21e771c495cc7"
+          ]
+        },
+        "coding": {
+          "specificity": {
+            "value": 1,
+            "status": "STATED",
+            "rationale": "Identifies an action: changing Citi’s business and operating models, with qualitative intended outcomes.",
+            "anchor_ids": [
+              "r2a_d63b82e21e771c495cc7"
+            ]
+          },
+          "success_metric": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "The disclosure states qualitative outcomes but gives no explicit success measure or target.",
+            "anchor_ids": []
+          },
+          "timeframe": {
+            "value": 1,
+            "status": "STATED",
+            "rationale": "The transformation is described as multiyear, a broad delivery window.",
+            "anchor_ids": [
+              "r2a_d63b82e21e771c495cc7"
+            ]
+          },
+          "rollout": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "No rollout approach is explicitly stated.",
+            "anchor_ids": []
+          },
+          "governance": {
+            "value": 1,
+            "status": "STATED",
+            "rationale": "The stated target outcome explicitly includes strengthening risk and controls.",
+            "anchor_ids": [
+              "r2a_d63b82e21e771c495cc7"
+            ]
+          },
+          "tracking": {
+            "value": null,
+            "status": "UNASSESSABLE",
+            "rationale": "No tracking or monitoring approach is explicitly stated.",
+            "anchor_ids": []
+          }
+        },
+        "review_status": "CANDIDATE"
+      }
+    }
+  ],
+  "supporting_anchors": [
+    {
+      "anchor_id": "r2a_8a75b4870226663b3d39",
+      "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "block_id": "r2b_7a155012a697fff2d75080d6",
+      "locator": "第 3 頁 · block 16",
+      "block_sha256": "120a83ef99df0dd2557651b41de0b1422e7bd8390bc2f67be9e60e94410232ec",
+      "start": 382,
+      "end": 406,
+      "quote": "enhancing our technology"
+    },
+    {
+      "anchor_id": "r2a_9e4adc7c788a2496bcb3",
+      "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "block_id": "r2b_7a155012a697fff2d75080d6",
+      "locator": "第 3 頁 · block 16",
+      "block_sha256": "120a83ef99df0dd2557651b41de0b1422e7bd8390bc2f67be9e60e94410232ec",
+      "start": 0,
+      "end": 595,
+      "quote": "Services continued to outperform the competition, delivering \nanother year of record revenue as a result of new mandates \nand our emphasis on fee growth. For the full year, revenues \nfor the business grew 9%, with both Treasury & Trade \nSolutions and Securities Services continuing to gain market \nshare. Our focus in the business remains on investing in the \nclient experience and enhancing our technology to deepen \nclient relationships. In 2024, we expanded our position as \nthe leading global bank for cross-border payments as we \nconnected our network with Mastercard’s vast debit network. "
+    },
+    {
+      "anchor_id": "r2a_d844bfc975bee98d0a40",
+      "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "block_id": "r2b_542b4f44c029f0bf429ac7a3",
+      "locator": "第 18 頁 · block 9",
+      "block_sha256": "7de1076d7ee228eaa686921882c1992f605850bb4a829a68901c0e1c6fd5c82c",
+      "start": 181,
+      "end": 249,
+      "quote": "automating regulatory processes and remediating data quality \nissues"
+    },
+    {
+      "anchor_id": "r2a_552b8eb6774e265d39f3",
+      "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "block_id": "r2b_542b4f44c029f0bf429ac7a3",
+      "locator": "第 18 頁 · block 9",
+      "block_sha256": "7de1076d7ee228eaa686921882c1992f605850bb4a829a68901c0e1c6fd5c82c",
+      "start": 0,
+      "end": 386,
+      "quote": "Citi’s transformation initiatives will continue to entail \nsignificant investments during 2025 and beyond. Citi’s \ntransformation initiatives in 2025 will continue to focus on (i) \nautomating regulatory processes and remediating data quality \nissues, particularly related to regulatory reporting, and (ii) \nfurther strengthening stress testing and resolution and recovery \ncapabilities."
+    },
+    {
+      "anchor_id": "r2a_2e20ae8486c898393b80",
+      "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "block_id": "r2b_94162ace1c2444f19f237dc6",
+      "locator": "第 69 頁 · block 5",
+      "block_sha256": "4150fd82a011ef3ad461eb136db37fa185d3a4683aaad3e42afc7f459d741d5a",
+      "start": 438,
+      "end": 493,
+      "quote": "continued substantial technology \nand other investments"
+    },
+    {
+      "anchor_id": "r2a_d63b82e21e771c495cc7",
+      "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "block_id": "r2b_59e74d64d63413d4051b8fff",
+      "locator": "第 333 頁 · block 18",
+      "block_sha256": "01f50d42f14c6567b61541b8b7f75b2130386603be41d71f7f8ac308368aa37d",
+      "start": 0,
+      "end": 264,
+      "quote": "Transformation: Citi has embarked on a multiyear \ntransformation, with the target outcome to change Citi’s \nbusiness and operating models such that they simultaneously \nstrengthen risk and controls and improve Citi’s value to \ncustomers, clients and shareholders. "
+    }
+  ]
+}

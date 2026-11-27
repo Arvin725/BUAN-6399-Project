@@ -1,0 +1,137 @@
+{
+  "note": "Developer review of real source-backed proposals, not independent Gold or approval. No new paid calls. All 80 new receipt/request hashes checked and all 773 returned anchor spans replayed; not a full semantic replay of 80 responses.",
+  "banks": {
+    "US_Bancorp_Refined": {
+      "sha256": "4aaf47698285d61639257843ee766e0536ab1d2d2682dbc9fe9968d5cc2b9fec",
+      "status": "PROPOSALS_PROCESSED_NOT_APPROVED",
+      "new_attempts": 8,
+      "input_tokens": 72909,
+      "output_tokens": 24540,
+      "seconds": 160.43800000005285,
+      "reading": {
+        "KEEP": 107,
+        "EXCLUDE": 51,
+        "QUARANTINED": 11
+      },
+      "gap_cards": 20,
+      "anchors_verified": 301,
+      "metrics_provisional": {
+        "AI": {
+          "imported_documents": 6,
+          "initiatives": 8,
+          "details": 14,
+          "followed_initiatives": 1,
+          "followed_details": 1
+        },
+        "DIGITAL": {
+          "imported_documents": 6,
+          "initiatives": 42,
+          "details": 74,
+          "followed_initiatives": 0,
+          "followed_details": 0
+        }
+      },
+      "metrics_excluding_pending_duplicates": {
+        "AI": {
+          "initiatives": 6,
+          "details": 10,
+          "followed_initiatives": 0,
+          "followed_details": 0
+        },
+        "DIGITAL": {
+          "initiatives": 42,
+          "details": 71,
+          "followed_initiatives": 0,
+          "followed_details": 0
+        }
+      }
+    },
+    "Citi": {
+      "sha256": "523c79661d0ce321dc704dd205b4ef9c0bd309d6b9344d9a17c1ebb927051170",
+      "status": "PROPOSALS_PROCESSED_NOT_APPROVED",
+      "new_attempts": 72,
+      "input_tokens": 905937,
+      "output_tokens": 193549,
+      "seconds": 1244.6040000000212,
+      "reading": {
+        "KEEP": 145,
+        "EXCLUDE": 135,
+        "QUARANTINED": 23,
+        "UNCERTAIN": 2
+      },
+      "gap_cards": 30,
+      "anchors_verified": 472,
+      "metrics_provisional": {
+        "AI": {
+          "imported_documents": 8,
+          "initiatives": 16,
+          "details": 18,
+          "followed_initiatives": 0,
+          "followed_details": 0
+        },
+        "DIGITAL": {
+          "imported_documents": 8,
+          "initiatives": 35,
+          "details": 100,
+          "followed_initiatives": 3,
+          "followed_details": 5
+        }
+      },
+      "metrics_excluding_pending_duplicates": {
+        "AI": {
+          "initiatives": 16,
+          "details": 18,
+          "followed_initiatives": 0,
+          "followed_details": 0
+        },
+        "DIGITAL": {
+          "initiatives": 33,
+          "details": 88,
+          "followed_initiatives": 3,
+          "followed_details": 5
+        }
+      }
+    }
+  },
+  "observations": [
+    {
+      "bank": "US_Bancorp",
+      "source": "2025 Annual Report PDF p13",
+      "evidence": "Our bilingual U.S. Bank Smart Assistant® is used 2.5 million times monthly through our website and mobile app",
+      "assessment": "Recovered in new result. Separate from employee contact center assistance."
+    },
+    {
+      "bank": "US_Bancorp",
+      "source": "2024 and 2025 annual reports; 2025 PDF p13",
+      "evidence": "Our GenAI-powered code-review assistant reduces review time by 75%",
+      "assessment": "Source supports measured review-time benefit. Model did not link 2024 internal code development/developer focus because it treated population wording as insufficient; review same use case without asserting all developers and engineers identical or exact causal change."
+    },
+    {
+      "bank": "US_Bancorp",
+      "assessment": "Annual-status contact center progress accepted by model and local checks, but both endpoints pending duplicate review. Provisional 1; excluding pending duplicates 0. Preserve, not approved."
+    },
+    {
+      "bank": "Citi",
+      "source": "2024 annual report PDF pp4,6; 2025 PDF p11",
+      "evidence": [
+        "Rolled out generative AI tools for more than 140,000 employees",
+        "Empowered more than 182,000 employees with proprietary AI tools"
+      ],
+      "assessment": "Concrete disclosed employee rollout/use scale; model assigned separate identities and neither was sent together for tracking. Review actual scope, not automatic merge or comparable growth. 2024 two platforms may be same rollout; broad enterprise AI not automatically equivalent."
+    },
+    {
+      "bank": "Citi",
+      "source": "2025 annual report PDF p22",
+      "evidence": "retiring or replacing 548 applications during 2025 (representing 9% of all applications)",
+      "assessment": "Accepted links from regulatory reporting/data remediation plans to broad applications retired are not supported as specific outcomes by this evidence alone. Hold for review. No approval."
+    }
+  ],
+  "next": {
+    "bank": "Bank_of_America",
+    "facts": 382,
+    "read_batches": 64,
+    "gap_batches": 12,
+    "max_new_calls": 120,
+    "ai_identity_review": "Separate second pass on explicit AI and already associated unverified source cards; prior labels are hints; Python rebuilds partition. No hard-coded product answers. All prior bank proposals unchanged. After return reconcile across years within each bank using paid records, review exclusions/duplicates and rejected or overbroad links, consolidate into one isolated store before App."
+  }
+}

@@ -1,0 +1,1341 @@
+{
+  "study_sha256": "49097fb30c04fd6a8692a6d46b9d8b9fbec82c05d35faa58da0433bf4b900d7d",
+  "snapshot_sha256": "b8fa86935e620fd0d9ef55efd2400563c0a5f9b39e97c9f7a6f93d482161bb92",
+  "metadata_zip_sha256": "aa83b4147d41df805d5d0b282c801c6f126ae9edd5e14907ba8e819200314763",
+  "metadata_sha256": {
+    "metadata/CIK0000036104.json": "10701edf7453775280308aa4d5826c9271fad4d98157fc2a257ceae71cf0ddc8",
+    "metadata/CIK0000070858-submissions-001.json": "852228d798d49845023153e884094bafade247cc895f73405eb3a2258fcd14f7",
+    "metadata/CIK0000070858-submissions-002.json": "480c897ba382bf64897d3c800163d0bed4bfed5e54ea765db2d4b4663beb4771",
+    "metadata/CIK0000070858-submissions-003.json": "3042c7ec8972e9c64b75715df6baffe5be66006058b68a5d249c3dc5192be2d9",
+    "metadata/CIK0000070858-submissions-004.json": "b453c58fe99bb2ed0add9179bf8863c9fbcd6a8a8056d0fbcbfbce62937e66bf",
+    "metadata/CIK0000070858-submissions-005.json": "f386c5c1141b10f4f2d0e80e49c2d704f4cd4713f9b4f1219681346599fca092",
+    "metadata/CIK0000070858-submissions-006.json": "89f1c6c2bd22b449802d31c777ecb66480e6df761cd36fd9a333aa1b41e63727",
+    "metadata/CIK0000070858-submissions-007.json": "d97e40820d1e9eaca150dba4763df939f39fb514ba458154fb0c64ff5ff1e5c7",
+    "metadata/CIK0000070858-submissions-008.json": "c7b092af6aaa1225d918e46bd678e9a723ebda3b3aea11762a44969911266ae5",
+    "metadata/CIK0000070858-submissions-009.json": "4ce922ad2df00986b8e37d048d9c52c092508924377a5c6a078602c79a1d33dc",
+    "metadata/CIK0000070858-submissions-010.json": "76e8d9a357cddff8627fdae394d8a416f1f9921f3acbd3f56a43a2e8aa6c0851",
+    "metadata/CIK0000070858-submissions-011.json": "9fed1150e69abf0aa31a7268c702d00ccb2457491b42a3c8d3ad679a213fc04d",
+    "metadata/CIK0000070858.json": "c4394d71dc575d1a144d00c99c23d2fc471d1dbcfc5f8f25c6eb98e110ed0091",
+    "metadata/CIK0000072971-submissions-001.json": "2bdde620205cf130c66f804b1ac13027eb9ff38d7fadb5d3dc080ce112f4c278",
+    "metadata/CIK0000072971.json": "452bf4962d6dbe0bad1918c3832cf349eeee94304dfe79c76ccf6a5c161dc786",
+    "metadata/CIK0000831001-submissions-001.json": "6525341cae255b7e6c227894619b217fdc9dc15d0d6d05cb832096fcb0df6f2f",
+    "metadata/CIK0000831001-submissions-002.json": "2e217b9c3a915efbc4f5bc2ab81e28797d932331f2c25d5474dc46b52244ee0f",
+    "metadata/CIK0000831001-submissions-003.json": "44f658576488d152a4461bd7dc60849574148b23bf3d6754a3909fadb4f72490",
+    "metadata/CIK0000831001-submissions-004.json": "ff741bc40b11753f6f46bf64aea8619480e32ce69c1f69a44bce509b856a5f55",
+    "metadata/CIK0000831001-submissions-005.json": "270a072ce489efd1fdfa0a79f23f4d5c9dc776cce3c0941db2d575241214d5f0",
+    "metadata/CIK0000831001-submissions-006.json": "c5a654aa075cb47088adbbd84948281ba926f7e829b0a803f14753b8246cf162",
+    "metadata/CIK0000831001-submissions-007.json": "5b9f6493d458eae0c2d861bb1002bf6acbc343f82a97c70c153d31ada09f05e5",
+    "metadata/CIK0000831001-submissions-008.json": "2b0fa0e5b9a18849fede30e71f32f85776541495f7e1729b2ab6005917ebc025",
+    "metadata/CIK0000831001-submissions-009.json": "b63bdbe9070481da81d3478b179294a77ba16df906e47dd19f57d37aa41c83f2",
+    "metadata/CIK0000831001-submissions-010.json": "0ef50071c0860cbd8c171d31e2d6a7432cfb496be3e8c30fe310e2ebe93c596c",
+    "metadata/CIK0000831001-submissions-011.json": "290a783abd4c3d76a6125cb4f769fa85fb99844c646258a8a00ddaf84e9fdb2c",
+    "metadata/CIK0000831001-submissions-012.json": "fe3fb2c8c6ec53b098ad8b2bf842ac8511816975caf93f8fba43470a96919f69",
+    "metadata/CIK0000831001-submissions-013.json": "26aefbc8a607dfce7b7159d3db160728346b8ff6ae1eaa51f0a3cd13db7ffe55",
+    "metadata/CIK0000831001-submissions-014.json": "012b90bb63645ca115e8e9cf1696498c2966443c6a47196bf7feba5a8788100e",
+    "metadata/CIK0000831001-submissions-015.json": "07afbf4f8a8bf8c55b77b7ea2c688fa0a9a5a53a718a05e75b30bca58c5d10b0",
+    "metadata/CIK0000831001-submissions-016.json": "5f54a326d700bfbadc157fc5bb07cd44f75b4a8f45d531060eb24e219f8ed95f",
+    "metadata/CIK0000831001.json": "19e56df8503fa949b2a46e08a8c12937f429c71e295ceb936e54d68410d8f3b5"
+  },
+  "records": [
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-23-000142",
+      "form": "10-Q",
+      "filing_date": "2023-05-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085823000142/bac-20230331.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_93cde205030b3e190a20",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-23-000176",
+      "form": "10-Q",
+      "filing_date": "2023-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085823000176/bac-20230630.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_93cde205030b3e190a20",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-23-000272",
+      "form": "10-Q",
+      "filing_date": "2023-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085823000272/bac-20230930.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_93cde205030b3e190a20",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_64a39a1a05f328f09c2e",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-24-000122",
+      "form": "10-K",
+      "filing_date": "2024-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000122/bac-20231231.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_93cde205030b3e190a20",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_64a39a1a05f328f09c2e",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-24-000156",
+      "form": "10-Q",
+      "filing_date": "2024-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000156/bac-20240331.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_93cde205030b3e190a20",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_64a39a1a05f328f09c2e",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-24-000208",
+      "form": "10-Q",
+      "filing_date": "2024-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000208/bac-20240630.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_93cde205030b3e190a20",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_64a39a1a05f328f09c2e",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-24-000280",
+      "form": "10-Q",
+      "filing_date": "2024-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000280/bac-20240930.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_93cde205030b3e190a20",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_64a39a1a05f328f09c2e",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-25-000139",
+      "form": "10-K",
+      "filing_date": "2025-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000139/bac-20241231.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_93cde205030b3e190a20",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_64a39a1a05f328f09c2e",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-25-000200",
+      "form": "10-Q",
+      "filing_date": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000200/bac-20250331.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_64a39a1a05f328f09c2e",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-25-000268",
+      "form": "10-Q",
+      "filing_date": "2025-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000268/bac-20250630.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_64a39a1a05f328f09c2e",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-25-000405",
+      "form": "10-Q",
+      "filing_date": "2025-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000405/bac-20250930.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_fa4cd73324d377a1087e",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-26-000157",
+      "form": "10-K",
+      "filing_date": "2026-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_fa4cd73324d377a1087e",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-26-000249",
+      "form": "10-Q",
+      "filing_date": "2026-05-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000249/bac-20260331.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_fa4cd73324d377a1087e",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_8c0a9f3267fe0f8bd6f9",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_30b59511e0b43e31da4c",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-26-000394",
+      "form": "10-Q",
+      "filing_date": "2026-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000394/bac-20260630.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_fa4cd73324d377a1087e",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_8c0a9f3267fe0f8bd6f9",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_30b59511e0b43e31da4c",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-26-000548",
+      "form": "10-Q",
+      "filing_date": "2026-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000548/bac-20260930.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_fa4cd73324d377a1087e",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_8c0a9f3267fe0f8bd6f9",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_30b59511e0b43e31da4c",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0000831001-23-000132",
+      "form": "10-Q",
+      "filing_date": "2023-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100123000132/c-20230930.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_702b95e583a2411971bb",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0000831001-24-000033",
+      "form": "10-K",
+      "filing_date": "2024-02-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000033/c-20231231.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_702b95e583a2411971bb",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0000831001-24-000051",
+      "form": "10-Q",
+      "filing_date": "2024-05-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000051/c-20240331.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_702b95e583a2411971bb",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_1d13a4ae921995ef94f3",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0000831001-24-000100",
+      "form": "10-Q",
+      "filing_date": "2024-08-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000100/c-20240630.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_702b95e583a2411971bb",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_1d13a4ae921995ef94f3",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0000831001-24-000134",
+      "form": "10-Q",
+      "filing_date": "2024-11-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000134/c-20240930.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_702b95e583a2411971bb",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_1d13a4ae921995ef94f3",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0000831001-25-000067",
+      "form": "10-K",
+      "filing_date": "2025-02-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000067/c-20241231.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_702b95e583a2411971bb",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_1d13a4ae921995ef94f3",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0000831001-25-000086",
+      "form": "10-Q",
+      "filing_date": "2025-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000086/c-20250331.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_702b95e583a2411971bb",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_1d13a4ae921995ef94f3",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0000831001-25-000131",
+      "form": "10-Q",
+      "filing_date": "2025-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000131/c-20250630.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_702b95e583a2411971bb",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_1d13a4ae921995ef94f3",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0000831001-25-000154",
+      "form": "10-Q",
+      "filing_date": "2025-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000154/c-20250930.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_1d13a4ae921995ef94f3",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0000831001-26-000011",
+      "form": "10-K",
+      "filing_date": "2026-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_1d13a4ae921995ef94f3",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "US_Bancorp",
+      "accession": "0000036104-25-000028",
+      "form": "10-Q",
+      "filing_date": "2025-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610425000028/usb-20250331.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_f627cbac0b0aabaa0c23",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_7e4f91ad71007f98e37c",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_878c915f067935e4b265",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "US_Bancorp",
+      "accession": "0000036104-25-000055",
+      "form": "10-Q",
+      "filing_date": "2025-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610425000055/usb-20250630.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_f627cbac0b0aabaa0c23",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_7e4f91ad71007f98e37c",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_878c915f067935e4b265",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "US_Bancorp",
+      "accession": "0000036104-25-000064",
+      "form": "10-Q",
+      "filing_date": "2025-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610425000064/usb-20250930.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_f627cbac0b0aabaa0c23",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_7e4f91ad71007f98e37c",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_878c915f067935e4b265",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "US_Bancorp",
+      "accession": "0000036104-26-000011",
+      "form": "10-K",
+      "filing_date": "2026-02-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000011/usb-20251231.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_f627cbac0b0aabaa0c23",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_7e4f91ad71007f98e37c",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_878c915f067935e4b265",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "US_Bancorp",
+      "accession": "0000036104-26-000024",
+      "form": "10-Q",
+      "filing_date": "2026-05-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000024/usb-20260331.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_f627cbac0b0aabaa0c23",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_7e4f91ad71007f98e37c",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_878c915f067935e4b265",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_a00d629844bae1775d5b",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "US_Bancorp",
+      "accession": "0000036104-26-000044",
+      "form": "10-Q",
+      "filing_date": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000044/usb-20260630.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_f627cbac0b0aabaa0c23",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_7e4f91ad71007f98e37c",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_878c915f067935e4b265",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_a00d629844bae1775d5b",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "US_Bancorp",
+      "accession": "0000036104-26-000058",
+      "form": "10-Q",
+      "filing_date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000058/usb-20260930.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_f627cbac0b0aabaa0c23",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_7e4f91ad71007f98e37c",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_878c915f067935e4b265",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_a00d629844bae1775d5b",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-23-000102",
+      "form": "10-Q",
+      "filing_date": "2023-05-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297123000102/wfc-20230331.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_4c3321e4915cc592c052",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b695518b68466c35d2c8",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-23-000138",
+      "form": "10-Q",
+      "filing_date": "2023-08-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297123000138/wfc-20230630.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_4c3321e4915cc592c052",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b695518b68466c35d2c8",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-23-000142",
+      "form": "10-Q/A",
+      "filing_date": "2023-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297123000142/wfc-20230630.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_4c3321e4915cc592c052",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b695518b68466c35d2c8",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-23-000170",
+      "form": "10-Q",
+      "filing_date": "2023-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297123000170/wfc-20230930.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_4c3321e4915cc592c052",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b695518b68466c35d2c8",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-24-000064",
+      "form": "10-K",
+      "filing_date": "2024-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000064/wfc-20231231.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_4c3321e4915cc592c052",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b695518b68466c35d2c8",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-24-000129",
+      "form": "10-Q",
+      "filing_date": "2024-05-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000129/wfc-20240331.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_4c3321e4915cc592c052",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b695518b68466c35d2c8",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_01cda3ecf7c5787c0d15",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_9af3f0cd527f7c14a5a7",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_36a2fad9f919456d1b60",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b3667ecbf75e278e25f8",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-24-000185",
+      "form": "10-Q",
+      "filing_date": "2024-08-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000185/wfc-20240630.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_4c3321e4915cc592c052",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b695518b68466c35d2c8",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_01cda3ecf7c5787c0d15",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_9af3f0cd527f7c14a5a7",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_36a2fad9f919456d1b60",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b3667ecbf75e278e25f8",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-24-000243",
+      "form": "10-Q",
+      "filing_date": "2024-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000243/wfc-20240930.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_4c3321e4915cc592c052",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b695518b68466c35d2c8",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_01cda3ecf7c5787c0d15",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_9af3f0cd527f7c14a5a7",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_36a2fad9f919456d1b60",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b3667ecbf75e278e25f8",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-25-000066",
+      "form": "10-K",
+      "filing_date": "2025-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297125000066/wfc-20241231.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_4c3321e4915cc592c052",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b695518b68466c35d2c8",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_01cda3ecf7c5787c0d15",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_9af3f0cd527f7c14a5a7",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_36a2fad9f919456d1b60",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b3667ecbf75e278e25f8",
+          "within_12": true,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-25-000129",
+      "form": "10-Q",
+      "filing_date": "2025-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297125000129/wfc-20250331.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_01cda3ecf7c5787c0d15",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_9af3f0cd527f7c14a5a7",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_36a2fad9f919456d1b60",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b3667ecbf75e278e25f8",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-25-000201",
+      "form": "10-Q",
+      "filing_date": "2025-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297125000201/wfc-20250630.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_01cda3ecf7c5787c0d15",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_9af3f0cd527f7c14a5a7",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_36a2fad9f919456d1b60",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b3667ecbf75e278e25f8",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-25-000253",
+      "form": "10-Q",
+      "filing_date": "2025-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297125000253/wfc-20250930.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_01cda3ecf7c5787c0d15",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_9af3f0cd527f7c14a5a7",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_36a2fad9f919456d1b60",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b3667ecbf75e278e25f8",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-26-000133",
+      "form": "10-K",
+      "filing_date": "2026-02-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/wfc-20251231_d2.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_01cda3ecf7c5787c0d15",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_9af3f0cd527f7c14a5a7",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_36a2fad9f919456d1b60",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        },
+        {
+          "origin_fact_id": "r2f_b3667ecbf75e278e25f8",
+          "within_12": false,
+          "mature_12": true,
+          "mature_24": true
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-26-000217",
+      "form": "10-Q",
+      "filing_date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000217/wfc-20260331.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_e20bf0ada6e0a1c61aec",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_08a496ec9991d6e6dec2",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_cd2220ba6b47576c7a55",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_fccc007c00ce308d8a18",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-26-000302",
+      "form": "10-Q",
+      "filing_date": "2026-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000302/wfc-20260630.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_e20bf0ada6e0a1c61aec",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_08a496ec9991d6e6dec2",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_cd2220ba6b47576c7a55",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_fccc007c00ce308d8a18",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-26-000327",
+      "form": "10-Q",
+      "filing_date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000327/wfc-20260930.htm",
+      "cases": [
+        {
+          "origin_fact_id": "r2f_e20bf0ada6e0a1c61aec",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_08a496ec9991d6e6dec2",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_cd2220ba6b47576c7a55",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        },
+        {
+          "origin_fact_id": "r2f_fccc007c00ce308d8a18",
+          "within_12": true,
+          "mature_12": false,
+          "mature_24": false
+        }
+      ],
+      "status": "METADATA_ONLY_CONTENT_NOT_ACQUIRED"
+    }
+  ],
+  "limitations": [
+    "Filing dates are proxy values, not original event dates.",
+    "Metadata only; possible duplication with ARS, not comprehensive calendar."
+  ]
+}

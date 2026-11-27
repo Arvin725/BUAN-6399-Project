@@ -1,0 +1,21 @@
+test_coding_absence_and_unknown_refs_rejected (test_b2.ContractTests.test_coding_absence_and_unknown_refs_rejected) ... ok
+test_coding_context_separate_from_origin (test_b2.ContractTests.test_coding_context_separate_from_origin) ... ok
+test_context_origin_rejected (test_b2.ContractTests.test_context_origin_rejected) ... ok
+test_duplicates_dedup_and_distinct_facts_preserved (test_b2.ContractTests.test_duplicates_dedup_and_distinct_facts_preserved) ... ok
+test_exact_narrow_phrase_and_no_offsets (test_b2.ContractTests.test_exact_narrow_phrase_and_no_offsets) ... ok
+test_one_bad_row_retains_other_fact_and_unresolved_coverage (test_b2.ContractTests.test_one_bad_row_retains_other_fact_and_unresolved_coverage) ... ok
+test_source_mapping_preserves_text_and_exact_anchor (test_b2.ContractTests.test_source_mapping_preserves_text_and_exact_anchor) ... ok
+test_strict_json (test_b2.ContractTests.test_strict_json) ... ok
+test_unresolved_accounting_does_not_discard_valid_rows (test_b2.ContractTests.test_unresolved_accounting_does_not_discard_valid_rows) ... ok
+test_wrong_value_direction_and_unsupported_metric_rejected (test_b2.ContractTests.test_wrong_value_direction_and_unsupported_metric_rejected) ... ok
+test_malformed_response_preserved_no_retry (test_b2.LedgerTests.test_malformed_response_preserved_no_retry) ... ok
+test_missing_receipt_no_automatic_repay (test_b2.LedgerTests.test_missing_receipt_no_automatic_repay) ... ok
+test_staged_control_and_frozen_requests (test_b2.LedgerTests.test_staged_control_and_frozen_requests) ... ok
+test_tampered_request_refuses_new_calls (test_b2.LedgerTests.test_tampered_request_refuses_new_calls) ... ok
+test_tampered_source_refuses_new_calls (test_b2.LedgerTests.test_tampered_source_refuses_new_calls) ... ok
+test_zero_budget_and_resume_and_separate_test_receipts (test_b2.LedgerTests.test_zero_budget_and_resume_and_separate_test_receipts) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.114s
+
+OK

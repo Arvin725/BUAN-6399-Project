@@ -1,0 +1,13 @@
+{
+  "status": "RECONSTRUCTED_CANDIDATE_ONLY",
+  "files": {
+    "combined_candidate_review.json": "b8fa86935e620fd0d9ef55efd2400563c0a5f9b39e97c9f7a6f93d482161bb92",
+    "baseline_context.json": "5ea51f595b31db9ed1f83a5a229c1a8d91b92477db9b654ea0a7ebcdcbfd1089",
+    "source_qualification_return.json": "125cb5254b776441a8da113dd921c964b4696e8b0f71d3ba62f73724cb34281c",
+    "source_qualification_return_review.json": "d68778cf99c7cd8c1fd6951983080de0c8648af12f8546c71d7e7a4c7f7ed360",
+    "study_review_reconstructed_plan.json": "f89c26df4c3a88f14b1f1cfa53026891d9e3d834f3e57c5bfc96c4fe7feea02a",
+    "study_review_reconstructed_result.json": "49097fb30c04fd6a8692a6d46b9d8b9fbec82c05d35faa58da0433bf4b900d7d",
+    "study_outcome_reconstructed.json": "a20c93c03a1dde5feed47cc93c888aa9ba95f04b364e420ad9510542d0238795",
+    "study_periodic_gaps_reconstructed.json": "7efbc0a97a6a8b8c897bc70b611e7527de8ecb75fb41b17db4ca087644aeda94"
+  }
+}

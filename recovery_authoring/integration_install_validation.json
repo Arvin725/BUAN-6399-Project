@@ -1,0 +1,14 @@
+{
+  "mode": "Linux isolated installation from original and historical update packages",
+  "preflight_originals": 25,
+  "frozen_contract_files": 6,
+  "applicable_payload_files_at_test": 135,
+  "changed_files_at_test": 65,
+  "protected_file_hashes": 6,
+  "duplicate_run_blocked": true,
+  "injected_copy_failure_rollback": true,
+  "live_windows": false,
+  "live_streamlit": false,
+  "live_http": false,
+  "new_model_calls": 0
+}

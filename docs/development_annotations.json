@@ -1,0 +1,646 @@
+{
+  "status": "DRAFT_NOT_GOLD",
+  "facts": [
+    {
+      "id": "draft_001",
+      "initiative": "CashPro Chat",
+      "aliases": [],
+      "kind": "ADOPTION",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "Client use of CashPro Chat has increased announcement twenty one percent 21% year-over-year"
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "issuer_id": "Bank_of_America"
+    },
+    {
+      "id": "draft_002",
+      "initiative": "CashPro Search",
+      "aliases": [],
+      "kind": "ADOPTION",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "CashPro Search, launched in February twenty twenty three 2023 , has surpassed 18 million searches"
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "issuer_id": "Bank_of_America"
+    },
+    {
+      "id": "draft_003",
+      "initiative": "CashPro Search",
+      "aliases": [],
+      "kind": "OPERATIONAL_VALUE",
+      "modality": "OBSERVED",
+      "direction": "POSITIVE",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "Reduced phone/email inquiries by announcement twenty percent 20% among early adopters."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Reported reduction among early adopters only; do not generalize.",
+      "document_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "issuer_id": "Bank_of_America"
+    },
+    {
+      "id": "draft_004",
+      "initiative": "CashPro Chat",
+      "aliases": [],
+      "kind": "COMMITMENT",
+      "modality": "PROSPECTIVE",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "Upcoming enhancements include support for credit inquiries through CashPro Chat"
+        }
+      ],
+      "coding": {
+        "specificity": null,
+        "success_metric": null,
+        "timeframe": null,
+        "rollout": null,
+        "governance": null,
+        "tracking": null
+      },
+      "fields": {
+        "investment_type": null,
+        "stated_goal": null,
+        "delivery_timeframe": null
+      },
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "issuer_id": "Bank_of_America"
+    },
+    {
+      "id": "draft_005",
+      "initiative": "CashPro Chat",
+      "aliases": [],
+      "kind": "DEPLOYMENT",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "CashPro Chat now includes the same proprietary artificial intelligence (AI) and machine learning capabilities behind Erica"
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+      "issuer_id": "Bank_of_America"
+    },
+    {
+      "id": "draft_006",
+      "initiative": "CashPro Chat",
+      "aliases": [],
+      "kind": "ADOPTION",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "Since launch, chat volume increased by 41% compared to the 2023 weekly average."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+      "issuer_id": "Bank_of_America"
+    },
+    {
+      "id": "draft_007",
+      "initiative": "CashPro Forecasting",
+      "aliases": [],
+      "kind": "ADOPTION",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "From first half 2022 to first half 2023, new client enrollments have soared 141%; the number of active users has increased by 105%, and total sign-ins amongst those users have increased by 375%."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+      "issuer_id": "Bank_of_America"
+    },
+    {
+      "id": "draft_008",
+      "initiative": "CashPro Search",
+      "aliases": [],
+      "kind": "COMMITMENT",
+      "modality": "PROSPECTIVE",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "more robust functionality added to CashPro Search, including the ability to initiate and track investigations."
+        }
+      ],
+      "coding": {
+        "specificity": null,
+        "success_metric": null,
+        "timeframe": null,
+        "rollout": null,
+        "governance": null,
+        "tracking": null
+      },
+      "fields": {
+        "investment_type": null,
+        "stated_goal": null,
+        "delivery_timeframe": null
+      },
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+      "issuer_id": "Bank_of_America"
+    },
+    {
+      "id": "draft_009",
+      "initiative": "CitiDirect Commercial Banking",
+      "aliases": [],
+      "kind": "DEPLOYMENT",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "The platform is currently live in the U.S."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_010",
+      "initiative": "CitiDirect Commercial Banking",
+      "aliases": [],
+      "kind": "ADOPTION",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "over two thirds of our U.S. client base actively using the platform"
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_011",
+      "initiative": "CitiDirect Commercial Banking",
+      "aliases": [],
+      "kind": "COMMITMENT",
+      "modality": "PROSPECTIVE",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "CCB plans to pilot it in the second half of 2023 across Hong Kong, India, Singapore, and the U.K."
+        }
+      ],
+      "coding": {
+        "specificity": null,
+        "success_metric": null,
+        "timeframe": null,
+        "rollout": null,
+        "governance": null,
+        "tracking": null
+      },
+      "fields": {
+        "investment_type": null,
+        "stated_goal": null,
+        "delivery_timeframe": null
+      },
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "d430bd97850d5797625c20e9ecc892f2652462af3e4d4d000857dca731d00373",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_012",
+      "initiative": "CitiDirect Commercial Banking",
+      "aliases": [],
+      "kind": "DEPLOYMENT",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "is live in the U.S., Hong Kong, India, Singapore, the U.K., Canada, Australia and Brazil."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_013",
+      "initiative": "CitiDirect Commercial Banking",
+      "aliases": [],
+      "kind": "ADOPTION",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "the platform now supports more than 57% of Citi’s total commercial banking client base, globally."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_014",
+      "initiative": "CitiDirect Commercial Banking",
+      "aliases": [],
+      "kind": "OPERATIONAL_VALUE",
+      "modality": "OBSERVED",
+      "direction": "POSITIVE",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "Client feedback on the platform indicates an improved client experience as well as higher rates of satisfaction for ease of use and effectiveness, based on over 10,000 in-platform survey responses."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Self-reported client survey; no causal claim or financial benefit.",
+      "document_sha256": "dab794f524e56c9e6ef9bf10e7f7fce35edf79cbd1fe0aee96ddd8df56a8d290",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_015",
+      "initiative": "Citi Token Services",
+      "aliases": [],
+      "kind": "COMMITMENT",
+      "modality": "PROSPECTIVE",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "Citi Token Services will integrate tokenized deposits and smart contracts into Citi’s global network"
+        }
+      ],
+      "coding": {
+        "specificity": null,
+        "success_metric": null,
+        "timeframe": null,
+        "rollout": null,
+        "governance": null,
+        "tracking": null
+      },
+      "fields": {
+        "investment_type": null,
+        "stated_goal": null,
+        "delivery_timeframe": null
+      },
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_016",
+      "initiative": "Citi Token Services",
+      "aliases": [],
+      "kind": "COMMITMENT",
+      "modality": "PROSPECTIVE",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "Citi Token Services will provide cross-border payments, liquidity, and automated trade finance solutions on a 24/7 basis."
+        }
+      ],
+      "coding": {
+        "specificity": null,
+        "success_metric": null,
+        "timeframe": null,
+        "rollout": null,
+        "governance": null,
+        "tracking": null
+      },
+      "fields": {
+        "investment_type": null,
+        "stated_goal": null,
+        "delivery_timeframe": null
+      },
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_017",
+      "initiative": "Citi Token Services for Trade",
+      "aliases": [],
+      "kind": "DEPLOYMENT",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "The pilot demonstrated programmable transfer of tokenized deposits that provided instant payments to service providers via smart contracts."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_018",
+      "initiative": "Citi Token Services for Trade",
+      "aliases": [],
+      "kind": "OPERATIONAL_VALUE",
+      "modality": "PROSPECTIVE",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "The technology used in the pilot provided a completely digital process to both buyers and sellers with instant payment capabilities, which is expected to reduce transaction processing times from days to minutes."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Expected reduction, not a realized outcome.",
+      "document_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_019",
+      "initiative": "Citi Token Services for Cash",
+      "aliases": [],
+      "kind": "DEPLOYMENT",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "Citi Token Services has also been applied to a global cash management pilot, enabling clients to transfer liquidity between Citi branches on a 24/7 basis."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_020",
+      "initiative": "Citi Token Services for Cash",
+      "aliases": [],
+      "kind": "DEPLOYMENT",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "Citi Token Services for Cash has moved from a pilot program to a live commercial solution"
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_021",
+      "initiative": "Citi Token Services for Cash",
+      "aliases": [],
+      "kind": "OPERATIONAL_VALUE",
+      "modality": "OBSERVED",
+      "direction": "POSITIVE",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "This solution has enabled us to initiate and program instant payments and liquidity movement between our Citi accounts, reducing the friction caused by cutoff times and streamline our transactions by tokenizing cash."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Client testimonial, not independently measured financial outcome.",
+      "document_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_022",
+      "initiative": "Citi Token Services for Trade",
+      "aliases": [],
+      "kind": "ADOPTION",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "For the first time, CB Fenton and GAC Panama Shipping have utilized Citi Token Services for transit operations to streamline payments."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_023",
+      "initiative": "Citi Token Services for Trade",
+      "aliases": [],
+      "kind": "OPERATIONAL_VALUE",
+      "modality": "PROSPECTIVE",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "This technology will significantly reduce transaction processing times from days to minutes."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Expected future effect, not observed value.",
+      "document_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+      "issuer_id": "Citi"
+    },
+    {
+      "id": "draft_024",
+      "initiative": "Avvance developer portal",
+      "aliases": [],
+      "kind": "DEPLOYMENT",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": 1,
+          "quote": "MINNEAPOLIS--(BUSINESS WIRE)-- Financial institutions and fintechs are now able to offer their customers simple, flexible embedded financing options that are tailored to their brand and experience thanks to the new U.S. Bank Avvance developer portal experience."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "4e69e137bbad2ab913f0157400317315697e88576f0c1a2e015703fe0b4b5a4c",
+      "issuer_id": "US_Bancorp"
+    },
+    {
+      "id": "draft_025",
+      "initiative": "Avvance developer portal",
+      "aliases": [],
+      "kind": "ADOPTION",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": 1,
+          "quote": "One of the first integrated partners to leverage this capability is LendPro, a leading waterfall-based consumer finance platform for retailers. This early adoption supports LendPro’s commitment to delivering seamless, embedded financing experiences for merchants and consumers alike."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Specific integrated partner, not evidence of broad financial outcomes.",
+      "document_sha256": "4e69e137bbad2ab913f0157400317315697e88576f0c1a2e015703fe0b4b5a4c",
+      "issuer_id": "US_Bancorp"
+    },
+    {
+      "id": "draft_026",
+      "initiative": "Avvance",
+      "aliases": [],
+      "kind": "DEPLOYMENT",
+      "modality": "OBSERVED",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": null,
+          "quote": "announces today the launch of Avvance, an embedded, multi-channel point of sale lending solution."
+        }
+      ],
+      "coding": null,
+      "fields": null,
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "140fd506ec4371859e9b5bc2705e2311265307bed9c9d8fbeeac68410eb062ea",
+      "issuer_id": "US_Bancorp"
+    },
+    {
+      "id": "draft_027",
+      "initiative": "Fargo",
+      "aliases": [],
+      "kind": "COMMITMENT",
+      "modality": "PROSPECTIVE",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": 1,
+          "quote": "At launch, Fargo will provide customers with a simple, intuitive means of servicing their accounts."
+        }
+      ],
+      "coding": {
+        "specificity": null,
+        "success_metric": null,
+        "timeframe": null,
+        "rollout": null,
+        "governance": null,
+        "tracking": null
+      },
+      "fields": {
+        "investment_type": null,
+        "stated_goal": null,
+        "delivery_timeframe": null
+      },
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "issuer_id": "Wells_Fargo"
+    },
+    {
+      "id": "draft_028",
+      "initiative": "Fargo",
+      "aliases": [],
+      "kind": "COMMITMENT",
+      "modality": "PROSPECTIVE",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": 1,
+          "quote": "Next year, Fargo will offer Spanish language capabilities."
+        }
+      ],
+      "coding": {
+        "specificity": null,
+        "success_metric": null,
+        "timeframe": null,
+        "rollout": null,
+        "governance": null,
+        "tracking": null
+      },
+      "fields": {
+        "investment_type": null,
+        "stated_goal": null,
+        "delivery_timeframe": null
+      },
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "issuer_id": "Wells_Fargo"
+    },
+    {
+      "id": "draft_029",
+      "initiative": "Fargo",
+      "aliases": [],
+      "kind": "COMMITMENT",
+      "modality": "PROSPECTIVE",
+      "direction": "UNKNOWN",
+      "anchors": [
+        {
+          "page": 1,
+          "quote": "Fargo will be built on Dialogflow, Google Cloud's conversational AI platform"
+        }
+      ],
+      "coding": {
+        "specificity": null,
+        "success_metric": null,
+        "timeframe": null,
+        "rollout": null,
+        "governance": null,
+        "tracking": null
+      },
+      "fields": {
+        "investment_type": null,
+        "stated_goal": null,
+        "delivery_timeframe": null
+      },
+      "rationale": "Source explicitly states this fact; preliminary label for development only.",
+      "document_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "issuer_id": "Wells_Fargo"
+    }
+  ],
+  "note": "AI-assisted source-only draft. Not complete labels, not independent human review. Null draft codes not adjudicated.",
+  "sha256": "e544425f87593d4b16981277df3da4f369ddfedc5da0626b220bcca08aee9167"
+}

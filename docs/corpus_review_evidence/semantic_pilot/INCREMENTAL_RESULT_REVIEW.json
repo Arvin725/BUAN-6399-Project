@@ -1,0 +1,42 @@
+{
+  "prior_sha256": "5c8355bff96c46f360f0b884756e7eb1f3b95feda7dcccf6c3c601fe12f551df",
+  "source": "original.pdf in original result ZIP",
+  "review_basis": "actual supplied PDF and raw receipts; developer source review, not model result or approved gold",
+  "calls": 13,
+  "usage": {
+    "input": 35634,
+    "output": 16162
+  },
+  "total_semantic_receipts": 379,
+  "raw_blocks": 53,
+  "read_status": {
+    "KEEP": 4,
+    "EXCLUDE": 47,
+    "PARTIAL": 1,
+    "UNRESOLVED": 1
+  },
+  "cards": 5,
+  "relations": {
+    "total": 28,
+    "structurally_valid": 19,
+    "unresolved": 9,
+    "direct_detail_followup": 0
+  },
+  "findings": [
+    "PDF page 1 blocks 14–15 split the Spanish-speaking customer population from the named product and 160 million interactions; 3 million users omitted, population lost on the interaction card.",
+    "Blocks 12–13 split the feature list; blocks 5–6 split the mobile count time qualifier.",
+    "One billion cumulative interactions correctly retained and duplicate event recognized. Mobile 33 million is DIGITAL, not Fargo AI.",
+    "2025 annual 600 million and 2026 cumulative one billion are not a comparable series."
+  ],
+  "repair": "geometry-based conservative same-page continuation, original span mapping; reuse unchanged decisions; new candidate retrieval includes earlier prospective and capability candidates; no approval or production DB writes",
+  "local_test": {
+    "raw_blocks": 53,
+    "reading_units": 43,
+    "reused_units": 34,
+    "changed_units": 9,
+    "planned_read_calls": 3,
+    "targeted_tests_passed": 5,
+    "real_provider_calls": 0,
+    "archive_verified_on_copies": true
+  }
+}

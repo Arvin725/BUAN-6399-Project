@@ -1,0 +1,612 @@
+{
+  "version": "exploratory-qualification-review-1",
+  "cutoff": "2026-11-25",
+  "review_method": "AI_ASSISTED_SCOPED_IDENTITY_AND_ATTRIBUTION_REVIEW_NOT_INDEPENDENT",
+  "input_hashes": {
+    "combined_candidate_review.json": "b8fa86935e620fd0d9ef55efd2400563c0a5f9b39e97c9f7a6f93d482161bb92",
+    "study_review_reconstructed_result.json": "49097fb30c04fd6a8692a6d46b9d8b9fbec82c05d35faa58da0433bf4b900d7d",
+    "study_outcome_reconstructed.json": "a20c93c03a1dde5feed47cc93c888aa9ba95f04b364e420ad9510542d0238795",
+    "periodic_followup_review.json": "3f8188f6afccfedd0d553a685b57dd297f3c29b21f5715792998b5c0e1ff0823"
+  },
+  "raw_source_checks": {
+    "fargo_prior": {
+      "source_file": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+      "file_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "source_url": null,
+      "page": 1,
+      "quote": "today announced that Fargo, a new virtual assistant set to roll out to customers in the coming months",
+      "method": "DIRECT_LOCAL_PDF_TEXT_LITERAL_MATCH"
+    },
+    "fargo_prior_date": {
+      "source_file": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+      "file_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "source_url": null,
+      "page": 1,
+      "quote": "10/24/2022",
+      "method": "DIRECT_LOCAL_PDF_TEXT_LITERAL_MATCH"
+    },
+    "fargo_spanish": {
+      "source_file": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+      "file_sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "source_url": null,
+      "page": 1,
+      "quote": "Next year, Fargo will offer Spanish language capabilities.",
+      "method": "DIRECT_LOCAL_PDF_TEXT_LITERAL_MATCH"
+    },
+    "fargo_followup": {
+      "source_file": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+      "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "source_url": "https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2023-annual-report.pdf",
+      "page": 7,
+      "quote": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year, and in the third quarter we expanded its capabilities to allow customers to communicate with Fargo in Spanish. Consumers interacted over 21 million times last year with Fargo.",
+      "method": "DIRECT_LOCAL_PDF_TEXT_LITERAL_MATCH"
+    },
+    "vantage_prior": {
+      "source_file": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+      "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "source_url": "https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2022-annual-report.pdf",
+      "page": 8,
+      "quote": "In December we announced Vantage, an enhanced digital experience for our commercial and corporate clients.",
+      "method": "DIRECT_LOCAL_PDF_TEXT_LITERAL_MATCH"
+    },
+    "vantage_followup": {
+      "source_file": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+      "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "source_url": "https://www.wellsfargo.com/about/investor-relations/annual-reports/",
+      "page": 8,
+      "quote": "the modernization of our Wells Fargo Vantage portal, which serves as a one-stop shop for corporate clients to manage accounts, move money, and automate payments.",
+      "method": "DIRECT_LOCAL_PDF_TEXT_LITERAL_MATCH"
+    },
+    "cashpro_prospective": {
+      "source_file": "data/Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+      "file_sha256": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+      "source_url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2023/09/enhancements-to-bofa-s-cashpro--chat-create-greater-efficiencies.html",
+      "heading": "Coming soon to CashPro",
+      "quote": "Further enhancements to CashPro Forecasting and more robust functionality added to CashPro Search, including the ability to initiate and track investigations.",
+      "method": "DIRECT_LOCAL_MHTML_SECTION_CONTEXT"
+    }
+  },
+  "shared_context_groups": {
+    "USB_AI_2024": [
+      "r2f_f627cbac0b0aabaa0c23",
+      "r2f_f459dc6304cdf7515c25",
+      "r2f_7e4f91ad71007f98e37c",
+      "r2f_878c915f067935e4b265"
+    ],
+    "BOFA_MARKETS_2025": [
+      "r2f_8c0a9f3267fe0f8bd6f9",
+      "r2f_30b59511e0b43e31da4c"
+    ],
+    "CITI_REGULATORY_2024": {
+      "source": "periodic_followup_review.json",
+      "note": "seven adverse passages, one event cluster; deployment and progress not endpoint"
+    }
+  },
+  "rows": [
+    {
+      "origin_fact_id": "r2f_93cde205030b3e190a20",
+      "issuer_id": "Bank_of_America",
+      "scope": "Introduce digital account-opening features",
+      "baseline_anchor_ids": [
+        "r2a_b6094634e31271b73483",
+        "baseline_43fb6b6d0899689f9da93b01"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2023-03-07",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "proposed_identity_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "identity_reason": "Digital account opening is a concrete prospective action; the adjacent launched features and 86% digital activity precede it.",
+      "outcome_assessment": "No reviewed scope-specific subsequent value; baseline segment and prior origin require review.",
+      "reference_keys": [],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_fa4cd73324d377a1087e",
+      "issuer_id": "Bank_of_America",
+      "scope": "Enable credit inquiries in CashPro Chat",
+      "baseline_anchor_ids": [
+        "r2a_7068093d650a9e8f9ec7",
+        "baseline_19261bb711ec5af081b97289"
+      ],
+      "source_type": "PRESS_RELEASE",
+      "source_date_proxy": "2025-10-27",
+      "origin_source_support": "NON_ANNUAL_NOT_CHECKED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "proposed_identity_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "identity_reason": "Credit inquiry support is distinct from generic Chat rollout; do not merge with investigation functionality merely because both use CashPro.",
+      "outcome_assessment": "Earlier Erica rollout and later generic CashPro use are not credit-inquiry outcome.",
+      "reference_keys": [],
+      "followup_fact_ids": [
+        "r2f_87c2e9a3aeb655e36423",
+        "r2f_19c64aa34dab1a568f5f"
+      ],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_702b95e583a2411971bb",
+      "issuer_id": "Citi",
+      "scope": "Integrate tokenized deposits and smart contracts for cash management and trade finance",
+      "baseline_anchor_ids": [
+        "r2a_e5e9b154fe0c29d4f78d",
+        "baseline_8300d6505b045f2f9a71e27b"
+      ],
+      "source_type": "PRESS_RELEASE",
+      "source_date_proxy": "2023-09-18",
+      "origin_source_support": "NON_ANNUAL_NOT_CHECKED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "proposed_identity_disposition": "RETAIN_MULTI_SCOPE_CANDIDATE",
+      "identity_reason": "One prospective integration spans cash and trade; separate applications are not independent commitments without a split decision.",
+      "outcome_assessment": "Cash commercial rollout and trade pilot are progress, two testimonial facts one customer-side qualitative event; outside 12-month proxy, supplementary-only baseline.",
+      "reference_keys": [],
+      "followup_fact_ids": [
+        "r2f_20144feae3c4d471a26c",
+        "r2f_d21c2cb124be3eae2449",
+        "r2f_e2e219ea3d5a88084130",
+        "r2f_e4159651a8f7fdb23580",
+        "r2f_9673a42b24a802752431"
+      ],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_f627cbac0b0aabaa0c23",
+      "issuer_id": "US_Bancorp",
+      "scope": "AI use in call-center operations",
+      "baseline_anchor_ids": [
+        "r2a_55bf9b0ba5b5ba026b05",
+        "baseline_12f70e593a6f765054a30c6e"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2025-03-05",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "proposed_identity_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "identity_reason": "Call-center use is a distinct possible operational scope within the four-use-case paragraph; CoE is shared.",
+      "outcome_assessment": "Later qualitative faster assistance is narrower than call-center handling time and disclosed beyond 12-month proxy.",
+      "reference_keys": [
+        "USB_AI_2024"
+      ],
+      "followup_fact_ids": [
+        "r2f_9286445e91fe28fd8d84"
+      ],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+      "issuer_id": "US_Bancorp",
+      "scope": "AI-supported software development and testing",
+      "baseline_anchor_ids": [
+        "r2a_a46982613ce9835c7f24",
+        "baseline_12f70e593a6f765054a30c6e"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2025-03-05",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "proposed_identity_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "identity_reason": "Development/testing is a possible separate scope, but CoE is shared.",
+      "outcome_assessment": "Code-writing and review outcomes narrower than full development/testing; comparison period unknown, disclosed beyond 12-month proxy.",
+      "reference_keys": [
+        "USB_AI_2024"
+      ],
+      "followup_fact_ids": [
+        "r2f_9ea92674a000781f7db6"
+      ],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_7e4f91ad71007f98e37c",
+      "issuer_id": "US_Bancorp",
+      "scope": "AI-supported marketing personalization",
+      "baseline_anchor_ids": [
+        "r2a_9df92d9f1d52d183e7bf",
+        "baseline_12f70e593a6f765054a30c6e"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2025-03-05",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "proposed_identity_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "identity_reason": "Marketing personalization listed as a use case, not an independently dated or governed commitment.",
+      "outcome_assessment": "No reviewed attributable value for marketing performance.",
+      "reference_keys": [
+        "USB_AI_2024"
+      ],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_878c915f067935e4b265",
+      "issuer_id": "US_Bancorp",
+      "scope": "AI-supported fraud identification",
+      "baseline_anchor_ids": [
+        "r2a_1603b10afed1f2f22492",
+        "baseline_12f70e593a6f765054a30c6e"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2025-03-05",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": false,
+      "proposed_identity_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "identity_reason": "Fraud identification listed as a use case, shared CoE.",
+      "outcome_assessment": "Same baseline fraud use is not subsequent observed fraud reduction.",
+      "reference_keys": [
+        "USB_AI_2024"
+      ],
+      "followup_fact_ids": [
+        "r2f_5085876d267a194728ce"
+      ],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_4c3321e4915cc592c052",
+      "issuer_id": "Wells_Fargo",
+      "scope": "Fargo customer rollout",
+      "baseline_anchor_ids": [
+        "r2a_192a67bc9aef7222cc30",
+        "baseline_c6152c57f793658bdb05123d"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2023-03-15",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "proposed_identity_disposition": "EARLIER_ORIGIN_LEAD",
+      "identity_reason": "Local October 2022 newsroom record already announces customer rollout; 2022 annual report may refine timing, not a new commitment.",
+      "outcome_assessment": "April 2023 introduction and Spanish expansion/21m interactions are deployment/adoption, not direct value; earlier origin must be adjudicated before resetting windows.",
+      "reference_keys": [
+        "fargo_prior",
+        "fargo_prior_date",
+        "fargo_spanish",
+        "fargo_followup"
+      ],
+      "followup_fact_ids": [
+        "r2f_314a1be78cd3bc3d5166",
+        "r2f_0dd9c8f1abe305643c56"
+      ],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_e20bf0ada6e0a1c61aec",
+      "issuer_id": "Wells_Fargo",
+      "scope": "Commercial Banking blockchain payment pilot",
+      "baseline_anchor_ids": [
+        "r2a_5c7ec70aec7cc733198b",
+        "baseline_12ad34b023a268c1a0fb8106"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2026-03-18",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "proposed_identity_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "identity_reason": "Commercial banking blockchain payment pilot specifies pilot and segment; purpose overlaps stablecoin but mechanism and scope not established identical.",
+      "outcome_assessment": "Immature at cutoff under filing proxy; no later source in original corpus.",
+      "reference_keys": [],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_08a496ec9991d6e6dec2",
+      "issuer_id": "Wells_Fargo",
+      "scope": "Develop reserve-backed interoperable stablecoin with EWS",
+      "baseline_anchor_ids": [
+        "r2a_dbaacb2e9e18243228c2",
+        "baseline_93c0ab8f636f446f93d2526c"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2026-03-18",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "proposed_identity_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "identity_reason": "EWS stablecoin development specifies reserve backing and interoperability; potential related program to payments pilot, not proven same.",
+      "outcome_assessment": "Immature; intended low cost is not realized value.",
+      "reference_keys": [],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_cd2220ba6b47576c7a55",
+      "issuer_id": "Wells_Fargo",
+      "scope": "Expand users of internal GenAI platform",
+      "baseline_anchor_ids": [
+        "r2a_6ea8997ecf48b1e0b0f9",
+        "baseline_6e77ded5473ee2dd407fe022"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2026-03-18",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "proposed_identity_disposition": "CONTINUATION_OR_INCREMENT",
+      "identity_reason": "Existing internal platform and 25,000 users predate intended further users; evaluate expansion as incremental scope, not original deployment.",
+      "outcome_assessment": "Immature; user count is baseline adoption.",
+      "reference_keys": [],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_8c0a9f3267fe0f8bd6f9",
+      "issuer_id": "Bank_of_America",
+      "scope": "Scale Global Markets automation",
+      "baseline_anchor_ids": [
+        "r2a_cb2634cbc607fac9fd47",
+        "baseline_e595f5a5705e3b45a27f5f5f"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2026-03-23",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "proposed_identity_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "identity_reason": "Scaling automation and expanding algorithmic execution in same Global Markets forward-looking sentence; independent scope unclear.",
+      "outcome_assessment": "Immature; prior automation described as ongoing.",
+      "reference_keys": [
+        "BOFA_MARKETS_2025"
+      ],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_30b59511e0b43e31da4c",
+      "issuer_id": "Bank_of_America",
+      "scope": "Expand algorithmic execution",
+      "baseline_anchor_ids": [
+        "r2a_cfa6fb434455c95c433e",
+        "baseline_e595f5a5705e3b45a27f5f5f"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2026-03-23",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "proposed_identity_disposition": "SHARED_PROGRAM_SUBSCOPE",
+      "identity_reason": "Algorithmic execution expansion may be separable, but same Global Markets forward-looking program and baseline.",
+      "outcome_assessment": "Immature; no distinct outcome observed.",
+      "reference_keys": [
+        "BOFA_MARKETS_2025"
+      ],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_64a39a1a05f328f09c2e",
+      "issuer_id": "Bank_of_America",
+      "scope": "CashPro Search investigation functionality",
+      "baseline_anchor_ids": [
+        "r2a_c7120822a3a5e838888f",
+        "baseline_5bd0c920211b8602f7a2d727"
+      ],
+      "source_type": "PRESS_RELEASE",
+      "source_date_proxy": "2023-09-18",
+      "origin_source_support": "NON_ANNUAL_NOT_CHECKED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "proposed_identity_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "identity_reason": "Original section heading explicitly marks this as coming soon; investigation capability is separate from current Search.",
+      "outcome_assessment": "Existing Search and Chat metrics cannot be attributed to later investigation functionality.",
+      "reference_keys": [
+        "cashpro_prospective"
+      ],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_1d13a4ae921995ef94f3",
+      "issuer_id": "Citi",
+      "scope": "Strengthen regulatory reporting and data remediation",
+      "baseline_anchor_ids": [
+        "r2a_d6965194a80e4f6c03dc",
+        "baseline_55b661e5e97b681093b61d14"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2024-03-19",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "proposed_identity_disposition": "CONTINUATION_OR_INCREMENT",
+      "identity_reason": "Accelerating regulatory reporting and data remediation explicitly builds on progress; origin of underlying remediation predates this wording.",
+      "outcome_assessment": "2024 adverse regulatory event and later platform/data onboarding are scope-related; no causal or binary endpoint.",
+      "reference_keys": [
+        "CITI_REGULATORY_2024"
+      ],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_a00d629844bae1775d5b",
+      "issuer_id": "US_Bancorp",
+      "scope": "Continue AI and automation productivity programme into 2026",
+      "baseline_anchor_ids": [
+        "r2a_7393091f50e0dae39491",
+        "baseline_47618fbf6c5865bd31de7e38"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2026-03-10",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "proposed_identity_disposition": "CONTINUATION_OR_INCREMENT",
+      "identity_reason": "Four signature productivity programs will continue into 2026; AI and automation is one of four, not a newly established independent program.",
+      "outcome_assessment": "Immature; aggregate savings are prior and multi-factor.",
+      "reference_keys": [],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_b695518b68466c35d2c8",
+      "issuer_id": "Wells_Fargo",
+      "scope": "Strengthen fraud prevention technology",
+      "baseline_anchor_ids": [
+        "r2a_ec0f59d716abbfe58996",
+        "baseline_27e14d089c633508b05b0803"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2023-03-15",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "proposed_identity_disposition": "SCOPE_TOO_BROAD_PENDING",
+      "identity_reason": "Strengthening fraud prevention capabilities names a domain but no bounded initiative or independent origin.",
+      "outcome_assessment": "No reviewed attributable fraud loss reduction.",
+      "reference_keys": [],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_01cda3ecf7c5787c0d15",
+      "issuer_id": "Wells_Fargo",
+      "scope": "Refresh auto-lending decisioning platform",
+      "baseline_anchor_ids": [
+        "r2a_acac379a05e55225f5f4",
+        "baseline_e1fdc88f63e30c508e40ac5b"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2024-03-18",
+      "origin_source_support": "UNLOCATED_OR_UNCHECKED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "proposed_identity_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "identity_reason": "Refreshing specific auto-lending decisioning platform is distinguishable from general lending digitization, but earlier origin and source support pending.",
+      "outcome_assessment": "Generic loan results cannot establish decisioning platform impact.",
+      "reference_keys": [],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_9af3f0cd527f7c14a5a7",
+      "issuer_id": "Wells_Fargo",
+      "scope": "Bring digital onboarding into branches",
+      "baseline_anchor_ids": [
+        "r2a_745b1277871419e7ee0d",
+        "baseline_9a9d9ff0b57bfa5538d5ea13"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2024-03-18",
+      "origin_source_support": "UNLOCATED_OR_UNCHECKED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "proposed_identity_disposition": "RETAIN_DISTINCT_ACTION_CANDIDATE",
+      "identity_reason": "Extending digital onboarding to branches is a specific rollout scope; not initial digital onboarding launch.",
+      "outcome_assessment": "Source support pending; no reviewed attributable branch outcome.",
+      "reference_keys": [],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_36a2fad9f919456d1b60",
+      "issuer_id": "Wells_Fargo",
+      "scope": "Launch Vantage for commercial clients",
+      "baseline_anchor_ids": [
+        "r2a_cf4cfa035674d461c1de",
+        "baseline_561f53327929d67e2dddde3b"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2024-03-18",
+      "origin_source_support": "UNLOCATED_OR_UNCHECKED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "proposed_identity_disposition": "EARLIER_ORIGIN_LEAD",
+      "identity_reason": "2022 annual report already mentions December Vantage announcement; 2023 annual wording may describe delivery or rollout of same channel, not first commitment.",
+      "outcome_assessment": "2025 annual modernization describes ongoing platform; not evidence of original launch date or value.",
+      "reference_keys": [
+        "vantage_prior",
+        "vantage_followup"
+      ],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_fccc007c00ce308d8a18",
+      "issuer_id": "Wells_Fargo",
+      "scope": "Support Paze rollout and expansion",
+      "baseline_anchor_ids": [
+        "r2a_1ecc792b95731515d7d2",
+        "baseline_90ad2eb3dfbe6ea06617dfd5"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2026-03-18",
+      "origin_source_support": "ANNUAL_ORIGIN_TEXT_SUPPORTED_REPORTED",
+      "mature_12_month_proxy": false,
+      "mature_24_month_proxy": false,
+      "proposed_identity_disposition": "CONTINUATION_OR_INCREMENT",
+      "identity_reason": "Supporting rollout and expansion with EWS is ongoing partner activity, not necessarily new commitment origin.",
+      "outcome_assessment": "Immature; convenience/security describe intended capability, not realized value.",
+      "reference_keys": [],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    },
+    {
+      "origin_fact_id": "r2f_b3667ecbf75e278e25f8",
+      "issuer_id": "Wells_Fargo",
+      "scope": "Digitize business lending origination and servicing",
+      "baseline_anchor_ids": [
+        "r2a_49873c2664f6ea9ef13d",
+        "baseline_3bfcefc16bcca39cc6c00cb9"
+      ],
+      "source_type": "ANNUAL_REPORT",
+      "source_date_proxy": "2024-03-18",
+      "origin_source_support": "UNLOCATED_OR_UNCHECKED",
+      "mature_12_month_proxy": true,
+      "mature_24_month_proxy": true,
+      "proposed_identity_disposition": "CONTINUATION_OR_INCREMENT",
+      "identity_reason": "Explicit continued work across multiple lending segments; cannot assume new independent origin.",
+      "outcome_assessment": "Source support pending; broad loan figures not attributable to this initiative.",
+      "reference_keys": [],
+      "followup_fact_ids": [],
+      "formal_eligible": false,
+      "positive_value_signal": null
+    }
+  ],
+  "summary": {
+    "reviewed": 22,
+    "identity_dispositions": {
+      "RETAIN_DISTINCT_ACTION_CANDIDATE": 7,
+      "RETAIN_MULTI_SCOPE_CANDIDATE": 1,
+      "SHARED_PROGRAM_SUBSCOPE": 6,
+      "EARLIER_ORIGIN_LEAD": 2,
+      "CONTINUATION_OR_INCREMENT": 5,
+      "SCOPE_TOO_BROAD_PENDING": 1
+    },
+    "prior_fact_links_checked": 12,
+    "raw_source_checks": 7,
+    "formal_approved": 0,
+    "formal_outcomes": 0,
+    "new_model_calls": 0
+  },
+  "limitations": [
+    "Only selected 22 origins and existing links reviewed, not a full earlier-origin search or adjudication of all 78.",
+    "Local source bytes and literal text do not establish independent official publication provenance. No date changed.",
+    "Shared context is dependence risk, not a final merge. Proposed categories do not change frozen research rows, coding or endpoint."
+  ]
+}

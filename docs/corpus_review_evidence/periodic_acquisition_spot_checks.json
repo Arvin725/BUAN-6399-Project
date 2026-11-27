@@ -1,0 +1,28 @@
+{
+  "status": "SPOT_CHECK_NOT_FULL_CONTENT_VALIDATION",
+  "observations": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297123000142/wfc-20230630.htm",
+      "location": "Explanatory Note",
+      "finding": "Correction limited to common share count on cover, new certifications; original filing retained; no other disclosure updated.",
+      "decision": "Exclude amendment from new outcome acquisition; preserve scope rationale."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000011/usb-20251231.htm",
+      "location": "Human Capital — Talent Strategy",
+      "finding": "Discloses an AI training channel. Company-wide training hours not AI-specific; not a code-review outcome. Browser text searches for code-review and generative AI did not return matches.",
+      "decision": "Do not infer equivalence or absence; acquire full filing uniformly."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000067/c-20241231.htm",
+      "location": "Risk Factors — Operational Risks, printed p.56",
+      "finding": "Discloses employee availability of generative AI, potential wider use and policy/risk considerations; not a specific realized outcome. Browser searches for 140,000 and Token Services did not return matches.",
+      "decision": "Do not infer equivalence or absence; acquire full filing uniformly."
+    }
+  ],
+  "raw_html_acquired": 0,
+  "model_calls": 0,
+  "limitations": [
+    "Browser excerpts only; not full content overlap test. Raw SEC HTML direct download failed DNS resolution in current execution environment."
+  ]
+}

@@ -1,0 +1,19 @@
+--- a/demo/bankai.py
++++ b/demo/bankai.py
+@@ -13,6 +13,7 @@
+ from jobs import DEFAULT_DB, AppError
+ from ui_pages import R5_ROUTES, _r5_snapshot_picker
+ from workspace import Workspace
++from compact_ui import render_route as compact_analyze_route
+ 
+ 
+ def main():
+@@ -41,7 +42,7 @@
+         st.caption(t('新版研究工作區 · 本機模式','R5 research workspace · Local mode'))
+     # The current selection is a versioned R1–R4 revision, not the old SQLite.
+     cutoff=st.session_state.get('m4_cutoff_saved',date.today()).isoformat()
+-    try:R5_ROUTES[page](st,lang,DEFAULT_DB,ROOT,cutoff)
++    try:({**R5_ROUTES,'analyze':compact_analyze_route})[page](st,lang,DEFAULT_DB,ROOT,cutoff)
+     except (ValueError,OSError,sqlite3.Error,AppError,RuntimeError,ImportError,KeyError) as exc:st.error(t('無法完成目前操作：','Unable to complete this operation: ')+str(exc))
+ 
+ if __name__=='__main__':main()

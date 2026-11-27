@@ -1,0 +1,1247 @@
+{
+  "status": "AI_ASSISTED_PRESENTATION_ONLY",
+  "study_sha256": "49097fb30c04fd6a8692a6d46b9d8b9fbec82c05d35faa58da0433bf4b900d7d",
+  "outcome_sha256": "a20c93c03a1dde5feed47cc93c888aa9ba95f04b364e420ad9510542d0238795",
+  "rows": [
+    {
+      "origin_fact_id": "r2f_93cde205030b3e190a20",
+      "source_scope": "Introduce digital account-opening features",
+      "title_zh": "Private Bank 數位開戶功能",
+      "baseline_zh": "Private Bank 計畫新增數位開戶功能，方便客戶申辦。",
+      "baseline_en": "Private Bank planned additional digital account-opening features for its clients.",
+      "followup_zh": "Private Bank 在 2025 年獲數位開戶與客戶申辦體驗相關獎項，2026 年也披露前一年投資包含數位開戶。尚未公布原承諾功能的上線日期、採用率或節省時間。",
+      "followup_en": "Private Bank received a digital account-opening/onboarding award in 2025 and disclosed in 2026 that its 2025 investments included digital account opening. The launch date, adoption and time savings of the promised features remain unknown.",
+      "display_scope": "DIGITAL",
+      "display_scope_reason": "Baseline describes a digital service or infrastructure; AI use for this particular commitment is not established.",
+      "external_leads": [
+        {
+          "issuer_id": "Bank_of_America",
+          "assessment": "RELATED_NOT_ATTRIBUTABLE",
+          "title_zh": "Bank of America Private Bank · 官方獲獎資訊",
+          "title_en": "Bank of America Private Bank · official awards",
+          "date_label": "2025",
+          "url": "https://www.privatebank.bankofamerica.com/about/awards.html",
+          "locator": "2025 awards section; specific publication day not given",
+          "excerpt": "Best Digital CX for Account Opening and Customer Onboarding",
+          "excerpt_sha256": "fc263cefaa00837439185205c6b9cf6247fa07d844b8639b3e264511d8c7c1e4",
+          "reason_zh": "獲獎與原業務範圍一致，但非功能交付或量化效益。",
+          "reason_en": "Scope-aligned award; not proof of feature delivery or measurable benefit.",
+          "retrieved_date": "2026-11-26",
+          "source_status": "WEB_TEXT_REVIEWED_NOT_ARCHIVED",
+          "formal_pair": false
+        },
+        {
+          "issuer_id": "Bank_of_America",
+          "assessment": "RELATED_NOT_ATTRIBUTABLE",
+          "title_zh": "Bank of America Private Bank · 官方獲獎資訊",
+          "title_en": "Bank of America Private Bank · official awards",
+          "date_label": "2026-04-24",
+          "url": "https://www.privatebank.bankofamerica.com/about/awards.html",
+          "locator": "2026 awards, April 24 entry",
+          "excerpt": "spanning digital account opening, next‑generation portfolio construction, and expanded eDelivery and eSign functionality.",
+          "excerpt_sha256": "11fa0791eddf7af8954367d1ff62d53103ec1ebb4615bf1bcd5dbf12227767e8",
+          "reason_zh": "2025 年多項投資包含開戶，不應將總投資歸於開戶。超過原24月代理期。",
+          "reason_en": "2025 multi-initiative investment includes account opening; total spending is not attributable to it. Outside the 24-month proxy window.",
+          "retrieved_date": "2026-11-26",
+          "source_status": "WEB_TEXT_REVIEWED_NOT_ARCHIVED",
+          "formal_pair": false
+        }
+      ],
+      "title_en": "Private Bank digital account opening"
+    },
+    {
+      "origin_fact_id": "r2f_fa4cd73324d377a1087e",
+      "source_scope": "Enable credit inquiries in CashPro Chat",
+      "title_zh": "CashPro Chat 信用查詢功能",
+      "baseline_zh": "規劃讓企業客戶可透過 CashPro Chat 進行信用查詢。",
+      "baseline_en": "Upcoming CashPro enhancements include credit inquiries through CashPro Chat.",
+      "followup_zh": "較早的 Erica 整合與後續 CashPro 整體使用量，不能證明信用查詢功能已部署或帶來效益。",
+      "followup_en": "Earlier Erica integration and later generic CashPro usage do not establish delivery or value of the credit-inquiry feature.",
+      "display_scope": "DIGITAL",
+      "display_scope_reason": "Baseline describes a digital service or infrastructure; AI use for this particular commitment is not established."
+    },
+    {
+      "origin_fact_id": "r2f_702b95e583a2411971bb",
+      "source_scope": "Integrate tokenized deposits and smart contracts for cash management and trade finance",
+      "title_zh": "代幣化存款與智慧合約整合",
+      "baseline_zh": "規劃整合代幣化存款與智慧合約，改善現金管理及貿易融資服務。",
+      "baseline_en": "Tokenized deposits and smart contracts are planned for integration into cash management and trade finance.",
+      "followup_zh": "現金管理服務已從試行轉為商業營運；貿易融資仍有試行紀錄。尚無銀行本身的量化效益，不能認定兩項服務均已全面完成。",
+      "followup_en": "Cash management moved from pilot to live commercial service; trade finance has pilot evidence. Bank-level benefits have not been quantified, and full delivery of both services is not established.",
+      "display_scope": "DIGITAL",
+      "display_scope_reason": "Baseline describes a digital service or infrastructure; AI use for this particular commitment is not established."
+    },
+    {
+      "origin_fact_id": "r2f_f627cbac0b0aabaa0c23",
+      "source_scope": "AI use in call-center operations",
+      "title_zh": "AI 輔助客服營運",
+      "baseline_zh": "將 AI 應用於客服營運，以縮短客服中心處理時間。",
+      "baseline_en": "The stated AI use case aims to reduce call-center times.",
+      "followup_zh": "已導入生成式 AI 客服助手，協助客服人員更快處理客戶需求。尚未公布客服處理時間縮短幅度；整體成本節省不能全歸因於此計畫。",
+      "followup_en": "A generative AI assistant helps contact-center agents respond faster. No handling-time reduction was quantified, and broader cost savings cannot be attributed to this initiative.",
+      "display_scope": "AI",
+      "display_scope_reason": "Baseline passage explicitly connects the initiative to AI/GenAI. Not an eligibility judgment."
+    },
+    {
+      "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+      "source_scope": "AI-supported software development and testing",
+      "title_zh": "AI 輔助軟體開發與測試",
+      "baseline_zh": "以更快速的程式開發與測試提升開發人員生產力。",
+      "baseline_en": "The stated aim is higher developer productivity through faster coding and testing.",
+      "followup_zh": "銀行表示 AI 程式碼審查助手將審查時間縮短 75%。比較基準與期間未確認，且此數字不能代表整體開發與測試效率。",
+      "followup_en": "The bank reports a 75% reduction in code-review time with its AI review assistant. The comparator and measurement period remain unclear; this does not measure overall development or testing productivity.",
+      "display_scope": "AI",
+      "display_scope_reason": "Baseline passage explicitly connects the initiative to AI/GenAI. Not an eligibility judgment."
+    },
+    {
+      "origin_fact_id": "r2f_7e4f91ad71007f98e37c",
+      "source_scope": "AI-supported marketing personalization",
+      "title_zh": "AI 輔助行銷個人化",
+      "baseline_zh": "擬透過規模化個人化改善行銷表現。",
+      "baseline_en": "The stated aim is better marketing performance through scaled personalization.",
+      "followup_zh": "未找到可確認此計畫的後續成效。",
+      "followup_en": "No subsequent outcome specific to this initiative was established.",
+      "display_scope": "AI",
+      "display_scope_reason": "Baseline passage explicitly connects the initiative to AI/GenAI. Not an eligibility judgment.",
+      "targeted_review_note_zh": "後續行銷 AI 報導涉及素材或市場研究效率，不能證明客戶個人化功能或行銷轉換率改善。",
+      "targeted_review_note_en": "Later AI marketing reports concern creative or research efficiency; they do not establish customer personalization delivery or conversion improvement."
+    },
+    {
+      "origin_fact_id": "r2f_878c915f067935e4b265",
+      "source_scope": "AI-supported fraud identification",
+      "title_zh": "AI 輔助詐欺辨識",
+      "baseline_zh": "擬強化詐欺辨識以降低詐欺。",
+      "baseline_en": "The stated aim is to reduce fraud through enhanced fraud identification.",
+      "followup_zh": "未找到可確認此計畫的後續成效。",
+      "followup_en": "No subsequent outcome specific to this initiative was established.",
+      "display_scope": "AI",
+      "display_scope_reason": "Baseline passage explicitly connects the initiative to AI/GenAI. Not an eligibility judgment.",
+      "targeted_review_note_zh": "已查後續年報及申報資料；一般防詐說明與 AI 使用政策不足以證明此計畫降低詐欺損失。",
+      "targeted_review_note_en": "Later annual reports and filing text were checked; general fraud guidance and AI-use policies do not establish reduced fraud losses from this initiative."
+    },
+    {
+      "origin_fact_id": "r2f_4c3321e4915cc592c052",
+      "source_scope": "Fargo customer rollout",
+      "title_zh": "Fargo 向客戶推出",
+      "baseline_zh": "當時已向符合資格的員工提供，計畫於該年上半年向客戶推出。",
+      "baseline_en": "Available to eligible employees at baseline, with customer rollout planned for the first half of the stated year.",
+      "followup_zh": "2023 年報記載 4 月推出、全年互動超過 2,100 萬次；2025 年報記載當年近 6 億次自主互動。這是使用量，並非財務效益；2025 年揭露超出原 24 個月代理期。",
+      "followup_en": "The 2023 report describes an April launch and over 21 million interactions; the 2025 report describes nearly 600 million autonomous interactions. These are usage, not financial benefit; the later disclosure falls outside the original 24-month proxy window.",
+      "display_scope": "AI",
+      "display_scope_reason": "Baseline passage explicitly connects the initiative to AI/GenAI. Not an eligibility judgment.",
+      "supplemental_evidence": [
+        {
+          "assessment": "PROGRESS",
+          "anchor_id": "r2a_4cd531e1e2e3f0782051",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_fb6759eb64f7f038a22fce70",
+          "locator": "第 8 頁 · block 15",
+          "block_sha256": "7d3519d19d06d87115db9f1ea959e50a2c9fc8550388b57d66f95149ccb3ae7c",
+          "start": 0,
+          "end": 409,
+          "quote": "We have been using AI across our business for years. AI models are embedded in our risk and marketing analytics, our relationship \nmanagement systems providing client insights, and our virtual assistant Fargo, which handled nearly 600 million autonomous \ncustomer interactions in 2025, enhancing personalization and efficiency. But opportunities to use AI today go far beyond what we \nhave done historically. "
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_e20bf0ada6e0a1c61aec",
+      "source_scope": "Commercial Banking blockchain payment pilot",
+      "title_zh": "企業銀行區塊鏈支付試行",
+      "baseline_zh": "計畫於該年在企業銀行業務試行區塊鏈支付，以簡化跨境交易。",
+      "baseline_en": "Commercial Banking plans to pilot blockchain payments that year to streamline cross-border transactions.",
+      "followup_zh": "此重建版本尚無已審查的後續關聯；不代表沒有成果。",
+      "followup_en": "No reviewed follow-up link in this reconstructed version; this is not evidence of no outcome.",
+      "display_scope": "DIGITAL",
+      "display_scope_reason": "Baseline describes a digital service or infrastructure; AI use for this particular commitment is not established."
+    },
+    {
+      "origin_fact_id": "r2f_08a496ec9991d6e6dec2",
+      "source_scope": "Develop reserve-backed interoperable stablecoin with EWS",
+      "title_zh": "與 EWS 開發有儲備支持的互通穩定幣",
+      "baseline_zh": "與 EWS 合作開發具儲備支持及互通性的穩定幣，以促進低成本零售與跨境支付。",
+      "baseline_en": "A reserve-backed interoperable stablecoin is being developed with EWS, targeting efficient low-cost retail and cross-border payments.",
+      "followup_zh": "此重建版本尚無已審查的後續關聯；不代表沒有成果。",
+      "followup_en": "No reviewed follow-up link in this reconstructed version; this is not evidence of no outcome.",
+      "display_scope": "DIGITAL",
+      "display_scope_reason": "Baseline describes a digital service or infrastructure; AI use for this particular commitment is not established."
+    },
+    {
+      "origin_fact_id": "r2f_cd2220ba6b47576c7a55",
+      "source_scope": "Expand users of internal GenAI platform",
+      "title_zh": "擴大內部生成式 AI 平台使用者",
+      "baseline_zh": "計畫於該年持續增加內部生成式 AI 平台使用者。",
+      "baseline_en": "The institution plans to continue adding users to its internal GenAI platform throughout the stated year.",
+      "followup_zh": "此重建版本尚無已審查的後續關聯；不代表沒有成果。",
+      "followup_en": "No reviewed follow-up link in this reconstructed version; this is not evidence of no outcome.",
+      "display_scope": "AI",
+      "display_scope_reason": "Baseline passage explicitly connects the initiative to AI/GenAI. Not an eligibility judgment."
+    },
+    {
+      "origin_fact_id": "r2f_8c0a9f3267fe0f8bd6f9",
+      "source_scope": "Scale Global Markets automation",
+      "title_zh": "擴大全球市場業務自動化",
+      "baseline_zh": "規劃擴大 Global Markets 的自動化應用，具體獨立範圍仍待確認。",
+      "baseline_en": "Global Markets plans to scale automation; the independent scope remains under review.",
+      "followup_zh": "此重建版本尚無已審查的後續關聯；不代表沒有成果。",
+      "followup_en": "No reviewed follow-up link in this reconstructed version; this is not evidence of no outcome.",
+      "display_scope": "UNCERTAIN",
+      "display_scope_reason": "The baseline describes automation, technology or modernization, but the AI link or specific digital scope is insufficiently clear."
+    },
+    {
+      "origin_fact_id": "r2f_30b59511e0b43e31da4c",
+      "source_scope": "Expand algorithmic execution",
+      "title_zh": "擴大演算法交易執行",
+      "baseline_zh": "規劃擴大演算法交易執行，與同段自動化承諾的獨立性仍待確認。",
+      "baseline_en": "The institution plans to expand algorithmic execution; independence from the adjacent automation commitment remains under review.",
+      "followup_zh": "此重建版本尚無已審查的後續關聯；不代表沒有成果。",
+      "followup_en": "No reviewed follow-up link in this reconstructed version; this is not evidence of no outcome.",
+      "display_scope": "UNCERTAIN",
+      "display_scope_reason": "The baseline describes automation, technology or modernization, but the AI link or specific digital scope is insufficiently clear."
+    },
+    {
+      "origin_fact_id": "r2f_64a39a1a05f328f09c2e",
+      "source_scope": "CashPro Search investigation functionality",
+      "title_zh": "CashPro Search 調查功能",
+      "baseline_zh": "規劃強化 CashPro Search，包含啟動及追蹤調查的功能。",
+      "baseline_en": "Planned CashPro Search enhancements include initiating and tracking investigations.",
+      "followup_zh": "2025 年新聞稿表示 CashPro Search 累計超過 1,800 萬次搜尋。這是整體搜尋功能使用量，不能證明調查功能的上線或效益，且揭露超出原 24 個月代理期。",
+      "followup_en": "The 2025 release reports over 18 million CashPro Search queries. This is overall product usage, not investigation-feature delivery or benefit, and is outside the original 24-month proxy window.",
+      "display_scope": "DIGITAL",
+      "display_scope_reason": "Baseline describes a digital service or infrastructure; AI use for this particular commitment is not established.",
+      "supplemental_evidence": [
+        {
+          "assessment": "RELATED_NOT_ATTRIBUTABLE",
+          "anchor_id": "r2a_11dd9f41861762b27e20",
+          "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+          "block_id": "r2b_4ff26db0fb38e6ecad088b0e",
+          "locator": "HTML block 30 · p",
+          "block_sha256": "7f624ae3c73bdacba9bf13a76e5766c6c969ae63418aa562e6c882cba38ac4d8",
+          "start": 0,
+          "end": 623,
+          "quote": "CashPro is the banking platform used by thousands of companies around the globe to manage and monitor their payments, deposits, loans and trade transactions. Client use of CashPro Chat has increased announcement twenty one percent 21% year-over-year, with nearly announcement seventy percent 70% of corporate clients using this tool to access account information, for transaction tracking and service resolution. Additionally, CashPro Search, launched in February twenty twenty three 2023 , has surpassed 18 million searches, including nearly 2.4 million searches in Q three twenty twenty five Q3 2025 , a quarterly record."
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_1d13a4ae921995ef94f3",
+      "source_scope": "Strengthen regulatory reporting and data remediation",
+      "title_zh": "強化監管報告與資料改善",
+      "baseline_zh": "將加速強化監管報告與資料改善列為優先事項。",
+      "baseline_en": "Accelerating regulatory reporting and data remediation is stated as a priority.",
+      "followup_zh": "已推出新監管報告平台，但銀行同時表示資料品質與監管報告改善不足，部分工作延誤。尚無整體完成或量化效益證據。",
+      "followup_en": "A new regulatory reporting platform was introduced, but the bank also reported insufficient data-quality and regulatory-reporting progress and delays. Overall delivery and quantified benefits remain unconfirmed.",
+      "display_scope": "DIGITAL",
+      "display_scope_reason": "The later annual report documents a regulatory reporting platform; AI use is not established.",
+      "supplemental_evidence": [
+        {
+          "assessment": "PROGRESS",
+          "anchor_id": "r2a_03849577aa5010e7d597",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_4c406211b5f1fdadbd9d855e",
+          "locator": "第 18 頁 · block 15",
+          "block_sha256": "2dfc9eba21a737d8e2c3491f18743824ac7b16ac1536c70a589d043b1af76a97",
+          "start": 0,
+          "end": 198,
+          "quote": "   \n•\nRetired or replaced 714 legacy applications in 2024 with \nnew, modern applications\n•\nLaunched a new regulatory reporting platform with \nadvanced capabilities to improve quality and efficiency "
+        },
+        {
+          "assessment": "PROGRESS_SHORTFALL",
+          "anchor_id": "r2a_03350e84fa74d3398d73",
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "block_id": "r2b_d4c27a62d7ecfa56058d96cd",
+          "locator": "第 4 頁 · block 47",
+          "block_sha256": "5954802310a2b32e3de42933f3c451f0644a3c09dad42987ec84e8ef7f77029c",
+          "start": 0,
+          "end": 532,
+          "quote": "While we advanced key areas of the Transformation in 2024, \nnot all our deliverables were completed on time, as the July \nregulatory enforcement actions reinforced. Specifically, \nwe did not make enough progress in our data quality \nmanagement and in other areas such as regulatory reporting. \nThese events led to a meaningful reduction in the third and \nfinal tranche of our Transformation bonus program, which \nwas designed to incentivize collective accountability for \nimproving the firm’s risk management, controls and culture. "
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_a00d629844bae1775d5b",
+      "source_scope": "Continue AI and automation productivity programme into 2026",
+      "title_zh": "AI 與自動化生產力計畫延續至 2026 年",
+      "baseline_zh": "四項生產力計畫之一為 AI 與自動化，原文表示這些計畫將延續至 2026 年。",
+      "baseline_en": "AI and automation is one of four productivity programs that the disclosure says will continue into 2026.",
+      "followup_zh": "此重建版本尚無已審查的後續關聯；不代表沒有成果。",
+      "followup_en": "No reviewed follow-up link in this reconstructed version; this is not evidence of no outcome.",
+      "display_scope": "AI",
+      "display_scope_reason": "Baseline passage explicitly connects the initiative to AI/GenAI. Not an eligibility judgment."
+    },
+    {
+      "origin_fact_id": "r2f_b695518b68466c35d2c8",
+      "source_scope": "Strengthen fraud prevention technology",
+      "title_zh": "強化防詐技術",
+      "baseline_zh": "提出強化防詐技術能力，具體獨立行動範圍尚待確認。",
+      "baseline_en": "The disclosure proposes strengthening fraud-prevention technology; the independent action scope needs review.",
+      "followup_zh": "2025 年投資計畫仍列出強化消費貸款防詐能力，尚未確認原承諾的技術交付或防詐成效。",
+      "followup_en": "The 2025 investment plan still lists stronger consumer-lending fraud capabilities. Delivery and fraud outcomes of the original commitment remain unconfirmed.",
+      "display_scope": "UNCERTAIN",
+      "display_scope_reason": "The baseline describes automation, technology or modernization, but the AI link or specific digital scope is insufficiently clear.",
+      "external_leads": [
+        {
+          "issuer_id": "Wells_Fargo",
+          "assessment": "CONTINUATION",
+          "title_zh": "Wells Fargo · 2024 年第 4 季財報簡報 · 第 20 頁",
+          "title_en": "Wells Fargo · 4Q24 Financial Results · slide 20",
+          "date_label": "2025-01",
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297125000007/ex993-wellsfargo4q24pres.htm",
+          "locator": "Slide 20, Consumer Lending",
+          "excerpt": "Improve pricing models, enhance credit decisioning and strengthen fraud capabilities",
+          "excerpt_sha256": "31afc981e20ccb351231a1ba056bc6e01d07c4ddd64943d9fa7b3ce5325d5eaa",
+          "reason_zh": "後續計畫涵蓋消費貸款，原承諾業務範圍較廣；不是已部署或降低損失。",
+          "reason_en": "Later consumer-lending plan is narrower than the original scope; not delivery or loss reduction.",
+          "retrieved_date": "2026-11-26",
+          "source_status": "WEB_TEXT_REVIEWED_NOT_ARCHIVED",
+          "formal_pair": false
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_01cda3ecf7c5787c0d15",
+      "source_scope": "Refresh auto-lending decisioning platform",
+      "title_zh": "更新汽車貸款決策平台",
+      "baseline_zh": "提出更新汽車貸款決策平台。",
+      "baseline_en": "The disclosure identifies a refresh of the auto-lending decisioning platform.",
+      "followup_zh": "2026 年仍規劃強化汽車貸款定價與決策能力。可確認計畫延續，但無法確認原決策平台何時完成或改善核貸效率。",
+      "followup_en": "The 2026 plan still calls for improving auto-loan pricing and decisioning. It supports continuation, not completion of the original platform or improved decision efficiency.",
+      "display_scope": "UNCERTAIN",
+      "display_scope_reason": "The baseline describes automation, technology or modernization, but the AI link or specific digital scope is insufficiently clear.",
+      "external_leads": [
+        {
+          "issuer_id": "Wells_Fargo",
+          "assessment": "CONTINUATION",
+          "title_zh": "Wells Fargo · 2025 年第 4 季財報簡報 · PDF 第 19 頁",
+          "title_en": "Wells Fargo · 4Q25 Financial Results · PDF page 19",
+          "date_label": "2026-01",
+          "url": "https://www.wellsfargo.com/assets/pdf/about/investor-relations/earnings/fourth-quarter-2025-financial-results.pdf",
+          "locator": "PDF page 19, Consumer Lending",
+          "excerpt": "Grow auto loan originations and returns by enhancing pricing and decisioning capabilities",
+          "excerpt_sha256": "10c3bc7d30656267c28026e38b88be9bd6ff413364b3ad3ea4a113ba1d4b2d5c",
+          "reason_zh": "投資焦點為前瞻計畫，不是原平台交付。",
+          "reason_en": "Forward-looking investment focus, not delivery of original platform.",
+          "retrieved_date": "2026-11-26",
+          "source_status": "WEB_TEXT_REVIEWED_NOT_ARCHIVED",
+          "formal_pair": false
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_9af3f0cd527f7c14a5a7",
+      "source_scope": "Bring digital onboarding into branches",
+      "title_zh": "將數位客戶申辦體驗導入分行",
+      "baseline_zh": "計畫將數位客戶申辦體驗導入實體分行，讓客戶更快速、便利地完成程序。",
+      "baseline_en": "The stated action brings digital onboarding into branches for a faster and easier customer experience.",
+      "followup_zh": "2025 年 12 月，分行轉型主管表示已推出分行數位開戶，客戶可用手機完成流程。2026 年委託書披露 2025 年約 50% 消費者支票帳戶透過數位方式開立；此比例並非分行專屬，尚無分行處理時間改善數值。",
+      "followup_en": "In December 2025 the branch transformation head reported an in-branch digital account-opening rollout using customers’ phones. The 2026 proxy says about 50% of consumer checking accounts in 2025 were opened digitally; that is not branch-specific, and no branch processing-time measure was established.",
+      "display_scope": "DIGITAL",
+      "display_scope_reason": "Baseline describes a digital service or infrastructure; AI use for this particular commitment is not established.",
+      "external_leads": [
+        {
+          "issuer_id": "Wells_Fargo",
+          "assessment": "PROGRESS",
+          "title_zh": "Banking Dive · Wells Fargo 分行轉型主管訪談",
+          "title_en": "Banking Dive · interview with Wells Fargo branch transformation head",
+          "date_label": "2025-12-15",
+          "url": "https://www.bankingdive.com/news/wells-fargo-branch-refresh-digital-banking-ai/807915/",
+          "locator": "Interview, response to benefits question",
+          "excerpt": "We’ve rolled out a digital account opening experience inside the branch",
+          "excerpt_sha256": "0ae0d257f488a44784a5902b58b9bda56ef0c2e745cd89c6c08bc1d390ac67c0",
+          "reason_zh": "具名主管接受媒體訪問，非銀行正式申報；未說明覆蓋多少分行。",
+          "reason_en": "Named executive interview, not official filing; branch coverage unspecified.",
+          "retrieved_date": "2026-11-26",
+          "source_status": "WEB_TEXT_REVIEWED_NOT_ARCHIVED",
+          "formal_pair": false
+        },
+        {
+          "issuer_id": "Wells_Fargo",
+          "assessment": "RELATED_NOT_ATTRIBUTABLE",
+          "title_zh": "Wells Fargo · 2026 年委託書（DEF 14A）",
+          "title_en": "Wells Fargo · 2026 Proxy Statement (DEF 14A)",
+          "date_label": "2026-03-18",
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm",
+          "locator": "Executive compensation, Strategy, Technology & Innovation",
+          "excerpt": "approximately 50% of consumer checking accounts opened digitally",
+          "excerpt_sha256": "1dd4e64e864893136facb88b4a83d8d632ab15c12be5a5af0c21c5f61b1f4618",
+          "reason_zh": "全消費者支票帳戶採用量，不是分行開戶專屬成效。代理24月邊界日期需核實。",
+          "reason_en": "Overall consumer checking adoption, not branch-specific performance. Proxy 24-month boundary date requires verification.",
+          "retrieved_date": "2026-11-26",
+          "source_status": "WEB_TEXT_REVIEWED_NOT_ARCHIVED",
+          "formal_pair": false
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_36a2fad9f919456d1b60",
+      "source_scope": "Launch Vantage for commercial clients",
+      "title_zh": "向企業客戶推出 Vantage",
+      "baseline_zh": "正在推動 Vantage 數位管道上線，涵蓋即時支付、ACH、貸款服務及外匯交易。",
+      "baseline_en": "Vantage is being launched as a digital channel for real-time payments, ACH, lending servicing and FX transactions.",
+      "followup_zh": "2025 年報描述 Vantage 入口網站更新及現有功能。2022 年報已確認平台使用 AI／機器學習；各項原定功能的上線時間、使用量及效益仍未確認。",
+      "followup_en": "The 2025 annual report describes Vantage portal modernization and existing features. Its 2022 report already identifies AI/ML use. Launch timing, usage and benefits of each promised feature remain unconfirmed.",
+      "display_scope": "AI",
+      "display_scope_reason": "The 2022 annual report explicitly describes AI/ML in the same named Vantage platform. AI use in each later promised function remains unverified.",
+      "supplemental_evidence": [
+        {
+          "assessment": "BASELINE_OR_EARLIER",
+          "anchor_id": "r2a_5271850ead782e769838",
+          "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+          "block_id": "r2b_60d7179153052d6daebb8378",
+          "locator": "第 8 頁 · block 7",
+          "block_sha256": "e8d98e192172d8a1d04b5f441623577e96d151c85b26216d1807f7f93415e147",
+          "start": 0,
+          "end": 255,
+          "quote": "•  In December we announced Vantage, an enhanced digital \nexperience for our commercial and corporate clients. Vantage \nuses artificial intelligence and machine learning to provide a \ntailored and intuitive platform based on our clients’ specific \nneeds. "
+        },
+        {
+          "assessment": "RELATED_NOT_ATTRIBUTABLE",
+          "anchor_id": "r2a_25d08d046cbe57924c0a",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_32eb518078921081718797e2",
+          "locator": "第 8 頁 · block 8",
+          "block_sha256": "196d384edd1f65bc9ac1e39fb0ce62b7af1c417e691540616c044a0935a2153e",
+          "start": 0,
+          "end": 455,
+          "quote": "Payments are one such place where significant competition has emerged and we believe being the primary provider of payments for \nour clients remains critical for building a broader relationship. In our wholesale businesses, we accelerated investments in digital \npayment solutions, including the modernization of our Wells Fargo Vantage portal, which serves as a one-stop shop for corporate \nclients to manage accounts, move money, and automate payments. "
+        }
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_fccc007c00ce308d8a18",
+      "source_scope": "Support Paze rollout and expansion",
+      "title_zh": "支援 Paze 上線與擴展",
+      "baseline_zh": "與 EWS 合作支援線上結帳方案 Paze 的推出與擴展。",
+      "baseline_en": "The institution is working with EWS to support the rollout and expansion of the Paze online checkout solution.",
+      "followup_zh": "此重建版本尚無已審查的後續關聯；不代表沒有成果。",
+      "followup_en": "No reviewed follow-up link in this reconstructed version; this is not evidence of no outcome.",
+      "display_scope": "DIGITAL",
+      "display_scope_reason": "Baseline describes a digital service or infrastructure; AI use for this particular commitment is not established."
+    },
+    {
+      "origin_fact_id": "r2f_b3667ecbf75e278e25f8",
+      "source_scope": "Digitize business lending origination and servicing",
+      "title_zh": "企業貸款申辦與服務數位化",
+      "baseline_zh": "持續推動小型企業、企業銀行及企業與投資銀行客戶的貸款申辦與服務平台數位化。",
+      "baseline_en": "The institution describes continued work to digitize loan origination and servicing platforms for business and CIB clients.",
+      "followup_zh": "2025 年報顯示仍投資加快核貸的數位工具及更新貸款系統；2026 年商業銀行投資計畫也持續推動貸款平台現代化。尚未確認原本涵蓋各業務的功能全部交付或效率改善幅度。",
+      "followup_en": "The 2025 annual report describes continuing investment in digital tools for faster loan approvals and system upgrades. The 2026 Commercial Banking plan continues lending-platform modernization. Delivery across the original business units and efficiency gains remain unconfirmed.",
+      "display_scope": "DIGITAL",
+      "display_scope_reason": "Baseline describes a digital service or infrastructure; AI use for this particular commitment is not established.",
+      "external_leads": [
+        {
+          "issuer_id": "Wells_Fargo",
+          "assessment": "CONTINUATION",
+          "title_zh": "Wells Fargo · 2025 年第 4 季財報簡報 · PDF 第 19 頁",
+          "title_en": "Wells Fargo · 4Q25 Financial Results · PDF page 19",
+          "date_label": "2026-01",
+          "url": "https://www.wellsfargo.com/assets/pdf/about/investor-relations/earnings/fourth-quarter-2025-financial-results.pdf",
+          "locator": "PDF page 19, Commercial Banking",
+          "excerpt": "Continue lending platform modernization to improve efficiency and automation",
+          "excerpt_sha256": "06db360fc8c3123b8f4bab96fe73716f637c3d8091dbbb5871b534b2e1e656de",
+          "reason_zh": "明確屬商業銀行持續投資，不能外推小型企業及CIB。",
+          "reason_en": "Commercial Banking continuation only; not proof of delivery across Small Business and CIB.",
+          "retrieved_date": "2026-11-26",
+          "source_status": "WEB_TEXT_REVIEWED_NOT_ARCHIVED",
+          "formal_pair": false
+        }
+      ],
+      "supplemental_evidence": [
+        {
+          "anchor_id": "r2a_0e70da5e8dcabc9f8210",
+          "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+          "block_id": "r2b_feabd59f122ad4b16aee6bfd",
+          "locator": "第 6 頁 · block 5",
+          "block_sha256": "7840b3d77c9f21bbec8590e5d3e8d46789a04c2b262614ee0facdda15aae9d35",
+          "start": 0,
+          "end": 315,
+          "quote": "We are also investing in building new digital tools for faster loan approvals and payments and are upgrading our lending systems, \ndigital client experiences, and payment infrastructure. We will also pilot blockchain-based payment solutions this year in \nCommercial Banking to streamline cross-border transactions. ",
+          "assessment": "RELATED_NOT_ATTRIBUTABLE"
+        }
+      ]
+    }
+  ],
+  "targeted_followup_review": {
+    "date": "2026-11-26",
+    "scope": "Seven proxy-mature missing-lead cases; bounded keyword and selected-context search; no paid model, no independent approval; external web excerpts not raw archives",
+    "local_search_inventory": [
+      {
+        "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+        "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+        "mode": "PDF text keyword scan, not visual or full semantic review",
+        "page_count": 236,
+        "hits": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            45,
+            1
+          ],
+          [
+            49,
+            1
+          ],
+          [
+            57,
+            1
+          ],
+          [
+            67,
+            1
+          ],
+          [
+            75,
+            1
+          ]
+        ],
+        "pattern": "account.open|open.{0,40}account|onboarding"
+      },
+      {
+        "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+        "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+        "mode": "PDF text keyword scan, not visual or full semantic review",
+        "page_count": 113,
+        "hits": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            33,
+            1
+          ]
+        ],
+        "pattern": "account.open|open.{0,40}account|onboarding"
+      },
+      {
+        "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+        "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+        "mode": "PDF text keyword scan, not visual or full semantic review",
+        "page_count": 224,
+        "hits": [
+          [
+            40,
+            1
+          ],
+          [
+            48,
+            1
+          ],
+          [
+            49,
+            1
+          ],
+          [
+            63,
+            1
+          ]
+        ],
+        "pattern": "account.open|open.{0,40}account|onboarding"
+      },
+      {
+        "path": "data/US_Bancorp/US_Bancorp_2023_Annual_Report.pdf",
+        "sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+        "mode": "PDF text keyword scan, not visual or full semantic review",
+        "page_count": 162,
+        "hits": [
+          [
+            4,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            38,
+            1
+          ],
+          [
+            50,
+            1
+          ],
+          [
+            59,
+            1
+          ],
+          [
+            68,
+            2
+          ],
+          [
+            72,
+            1
+          ],
+          [
+            79,
+            2
+          ],
+          [
+            80,
+            1
+          ],
+          [
+            99,
+            1
+          ],
+          [
+            135,
+            1
+          ],
+          [
+            144,
+            5
+          ],
+          [
+            145,
+            1
+          ],
+          [
+            146,
+            3
+          ],
+          [
+            158,
+            3
+          ],
+          [
+            160,
+            1
+          ]
+        ],
+        "pattern": "personali[sz]|fraud|marketing"
+      },
+      {
+        "path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+        "sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+        "mode": "PDF text keyword scan, not visual or full semantic review",
+        "page_count": 158,
+        "hits": [
+          [
+            15,
+            1
+          ],
+          [
+            17,
+            4
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            29,
+            2
+          ],
+          [
+            36,
+            1
+          ],
+          [
+            47,
+            1
+          ],
+          [
+            66,
+            2
+          ],
+          [
+            70,
+            1
+          ],
+          [
+            77,
+            2
+          ],
+          [
+            78,
+            1
+          ],
+          [
+            95,
+            1
+          ],
+          [
+            130,
+            1
+          ],
+          [
+            132,
+            1
+          ],
+          [
+            140,
+            3
+          ],
+          [
+            141,
+            3
+          ],
+          [
+            142,
+            2
+          ],
+          [
+            143,
+            3
+          ],
+          [
+            156,
+            1
+          ]
+        ],
+        "pattern": "personali[sz]|fraud|marketing"
+      },
+      {
+        "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+        "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+        "mode": "PDF text keyword scan, not visual or full semantic review",
+        "page_count": 157,
+        "hits": [
+          [
+            10,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            29,
+            2
+          ],
+          [
+            33,
+            1
+          ],
+          [
+            46,
+            1
+          ],
+          [
+            55,
+            1
+          ],
+          [
+            64,
+            2
+          ],
+          [
+            68,
+            1
+          ],
+          [
+            75,
+            2
+          ],
+          [
+            76,
+            1
+          ],
+          [
+            131,
+            1
+          ],
+          [
+            139,
+            4
+          ],
+          [
+            140,
+            4
+          ],
+          [
+            141,
+            2
+          ],
+          [
+            142,
+            1
+          ],
+          [
+            155,
+            1
+          ]
+        ],
+        "pattern": "personali[sz]|fraud|marketing"
+      },
+      {
+        "path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+        "sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+        "mode": "PDF text keyword scan, not visual or full semantic review",
+        "page_count": 206,
+        "hits": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            37,
+            1
+          ],
+          [
+            41,
+            2
+          ],
+          [
+            44,
+            1
+          ],
+          [
+            56,
+            2
+          ],
+          [
+            84,
+            4
+          ],
+          [
+            85,
+            2
+          ],
+          [
+            104,
+            1
+          ],
+          [
+            105,
+            1
+          ],
+          [
+            129,
+            2
+          ],
+          [
+            132,
+            1
+          ],
+          [
+            147,
+            2
+          ],
+          [
+            181,
+            1
+          ],
+          [
+            197,
+            2
+          ]
+        ],
+        "pattern": "fraud|auto.loan|auto.lend|decisioning|onboarding|account.open|lending.{0,30}(platform|system)|loan.approval|origination and servicing"
+      },
+      {
+        "path": "data/Wells_Fargo/Wells_Fargo_2024_Annual_Report.pdf",
+        "sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+        "mode": "PDF text keyword scan, not visual or full semantic review",
+        "page_count": 197,
+        "hits": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            34,
+            1
+          ],
+          [
+            39,
+            2
+          ],
+          [
+            42,
+            1
+          ],
+          [
+            53,
+            2
+          ],
+          [
+            79,
+            4
+          ],
+          [
+            80,
+            2
+          ],
+          [
+            97,
+            1
+          ],
+          [
+            98,
+            1
+          ],
+          [
+            122,
+            2
+          ],
+          [
+            125,
+            1
+          ],
+          [
+            139,
+            2
+          ],
+          [
+            174,
+            1
+          ],
+          [
+            188,
+            2
+          ]
+        ],
+        "pattern": "fraud|auto.loan|auto.lend|decisioning|onboarding|account.open|lending.{0,30}(platform|system)|loan.approval|origination and servicing"
+      },
+      {
+        "path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+        "sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+        "mode": "PDF text keyword scan, not visual or full semantic review",
+        "page_count": 200,
+        "hits": [
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            27,
+            3
+          ],
+          [
+            43,
+            2
+          ],
+          [
+            46,
+            1
+          ],
+          [
+            54,
+            1
+          ],
+          [
+            57,
+            2
+          ],
+          [
+            83,
+            5
+          ],
+          [
+            84,
+            2
+          ],
+          [
+            101,
+            1
+          ],
+          [
+            103,
+            1
+          ],
+          [
+            116,
+            1
+          ],
+          [
+            122,
+            2
+          ],
+          [
+            125,
+            1
+          ],
+          [
+            140,
+            2
+          ],
+          [
+            175,
+            1
+          ],
+          [
+            190,
+            2
+          ]
+        ],
+        "pattern": "fraud|auto.loan|auto.lend|decisioning|onboarding|account.open|lending.{0,30}(platform|system)|loan.approval|origination and servicing"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-23-000142.html",
+        "sha256": "ce8a749a76bc1b53394f1f7882bea3d40da74e3c89da96a5084c7dae243afee5",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 0,
+        "pattern": "account.open|open.{0,40}account|onboarding"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-23-000176.html",
+        "sha256": "420ce305494e194c3b8f5160d98299a0578de69d569980302c1ddd6da3438483",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 0,
+        "pattern": "account.open|open.{0,40}account|onboarding"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-23-000272.html",
+        "sha256": "a7757cbf18c066ca7514c2037b97a9242287bc45b202a4a9e8a9d972c10ae2cd",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 0,
+        "pattern": "account.open|open.{0,40}account|onboarding"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-24-000122.html",
+        "sha256": "65425b5561223ef98b273761ba9cb88e3cc44869c916317ab3b7afa31c7d2484",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 0,
+        "pattern": "account.open|open.{0,40}account|onboarding"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-24-000156.html",
+        "sha256": "da8f120317fbbb47c740be51035e29aed0fbe83dba130133878cafb374d8a86d",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 0,
+        "pattern": "account.open|open.{0,40}account|onboarding"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-24-000208.html",
+        "sha256": "29552822def50044c5a9c40aa2d03423ec4ab4196ba832f65952fdd91682c75e",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 0,
+        "pattern": "account.open|open.{0,40}account|onboarding"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-25-000405.html",
+        "sha256": "b12054b2d33a546a9afe7a62a4dfeddaccb017e92f67012d50dcd373eecf06f0",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 0,
+        "pattern": "account.open|open.{0,40}account|onboarding"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-26-000157.html",
+        "sha256": "d1277ed764f851d6cfb57b4c10d0e799ea1ca96440c7aa2afea2452d495acecf",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 1,
+        "pattern": "account.open|open.{0,40}account|onboarding"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-26-000249.html",
+        "sha256": "b02885bc3eb649cadaa86e5cc86b9c8ebe2bae3441f622fea7dc89254efe4dd3",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 0,
+        "pattern": "account.open|open.{0,40}account|onboarding"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Bank_of_America_0000070858-26-000394.html",
+        "sha256": "a4e871bbc00096b60bb06bd1d74be38f40b4f21000f32f387482f8da1bf0ee64",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 0,
+        "pattern": "account.open|open.{0,40}account|onboarding"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/US_Bancorp_0000036104-25-000028.html",
+        "sha256": "5a2038475c92854505bfb83d1b83f0944640ad5f29abafbcccc3ab463fea75d3",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 9,
+        "pattern": "personali[sz]|fraud|marketing"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/US_Bancorp_0000036104-25-000055.html",
+        "sha256": "0d4de50c9f48b616a955095c6399225b5ffe484e14665aa41d00f28434ed4ca4",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 10,
+        "pattern": "personali[sz]|fraud|marketing"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/US_Bancorp_0000036104-25-000064.html",
+        "sha256": "08b8ed74f6a6606e97c69d1191d792fa4bd1a64495d67c1b050c30f5a2281eff",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 10,
+        "pattern": "personali[sz]|fraud|marketing"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/US_Bancorp_0000036104-26-000011.html",
+        "sha256": "3a9e5fc1aff0e3711d2cb0049f809f5102c29b2f859ebca2105364ba761c752a",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 5,
+        "pattern": "personali[sz]|fraud|marketing"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-23-000102.html",
+        "sha256": "d2324df95d0bb8d712e3cb9848c4cb437c8528a9c62ee94efb8f8f8893364a22",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 15,
+        "pattern": "fraud|auto.loan|auto.lend|decisioning|onboarding|account.open|lending.{0,30}(platform|system)|loan.approval|origination and servicing"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-23-000138.html",
+        "sha256": "356bcfb09bcf73870a265903bc0b1009a5e674a24e47ec4bc506455211f66ac7",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 12,
+        "pattern": "fraud|auto.loan|auto.lend|decisioning|onboarding|account.open|lending.{0,30}(platform|system)|loan.approval|origination and servicing"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-23-000170.html",
+        "sha256": "840f19ce6b71f79be4d97668fe61d897d9c4eb07feec3c876e31be8c908639cc",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 16,
+        "pattern": "fraud|auto.loan|auto.lend|decisioning|onboarding|account.open|lending.{0,30}(platform|system)|loan.approval|origination and servicing"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-24-000064.html",
+        "sha256": "20ab2f11703ee81b4736b71831099aeb4fa291858ae1fac9e5bdd1ecf29fce11",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 0,
+        "pattern": "fraud|auto.loan|auto.lend|decisioning|onboarding|account.open|lending.{0,30}(platform|system)|loan.approval|origination and servicing"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-24-000129.html",
+        "sha256": "12817dbfeb418fbc0716e8f784b7c8b5aafa42dd809dae9464d6f6f7d1bae643",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 15,
+        "pattern": "fraud|auto.loan|auto.lend|decisioning|onboarding|account.open|lending.{0,30}(platform|system)|loan.approval|origination and servicing"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-24-000185.html",
+        "sha256": "5d9c65200308d5481f82e7aa48db73f13ce2ac43cb596396dd3152bd0fac57ec",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 16,
+        "pattern": "fraud|auto.loan|auto.lend|decisioning|onboarding|account.open|lending.{0,30}(platform|system)|loan.approval|origination and servicing"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-24-000243.html",
+        "sha256": "e9d12dd2a57bdd1ffff00b9fa33c09d0ea846108bd6c6a34eaabba47c3b9fe7f",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 15,
+        "pattern": "fraud|auto.loan|auto.lend|decisioning|onboarding|account.open|lending.{0,30}(platform|system)|loan.approval|origination and servicing"
+      },
+      {
+        "path": "output/research/periodic_acquisition/filings/Wells_Fargo_0000072971-25-000066.html",
+        "sha256": "9987f76563e62760d75a2bcbe74d933b529d47a2911aa4b54b11f41351ab1283",
+        "mode": "HTML text keyword scan, not complete semantic review",
+        "matches": 1,
+        "pattern": "fraud|auto.loan|auto.lend|decisioning|onboarding|account.open|lending.{0,30}(platform|system)|loan.approval|origination and servicing"
+      }
+    ],
+    "seven_case_ids": [
+      "r2f_93cde205030b3e190a20",
+      "r2f_7e4f91ad71007f98e37c",
+      "r2f_878c915f067935e4b265",
+      "r2f_b695518b68466c35d2c8",
+      "r2f_01cda3ecf7c5787c0d15",
+      "r2f_9af3f0cd527f7c14a5a7",
+      "r2f_b3667ecbf75e278e25f8"
+    ],
+    "unaccepted_web_leads": [
+      {
+        "case": "r2f_7e4f91ad71007f98e37c",
+        "url": "https://www.ana.net/miccontent/show/id/er-2026-09-mfm-sep26-brooke-brown",
+        "date": "2026-09-29",
+        "reason": "Public intro describes marketing transformation and creative output, not the specific personalization commitment; full article member-only."
+      },
+      {
+        "case": "r2f_878c915f067935e4b265",
+        "url": "https://www.usbank.com/about-us-bank/privacy/security.html",
+        "date": "2026-09",
+        "reason": "Privacy policy describes possible AI uses, not a dated deployment or attributable fraud loss reduction."
+      },
+      {
+        "case": "r2f_93cde205030b3e190a20",
+        "reason": "2023 annual report Merrill Digital Onboarding 72% (PDF p9) relates to Merrill not Private Bank; not a valid match."
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "model": "gpt-6-luna",
+  "max_additional_calls": 400,
+  "documents": [
+    {
+      "path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+      "sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34"
+    },
+    {
+      "path": "data/Wells_Fargo/Wells_Fargo_2023_Annual_Report.pdf",
+      "sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46"
+    },
+    {
+      "path": "data/Wells_Fargo/Wells_Fargo_2024_Annual_Report.pdf",
+      "sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c"
+    },
+    {
+      "path": "data/Wells_Fargo/Wells_Fargo_2025_Annual_Report.pdf",
+      "sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "cutoff": "2026-11-25",
+  "method": "Offline reconciliation of frozen JSON, private CSV and aggregate CSV; no independent semantic review, no provider calls",
+  "sponsor_spec": {
+    "name": "Arivue Student Project Fall 2026 R1 (1).docx",
+    "library_version": "1",
+    "full_text_pages_read": 2,
+    "raw_bytes_available": false,
+    "prior_documented_sha256": "ae8e30e43054e14f0ba00117f203a6bfe3c64ba664a5e974c7120251ea6a4d3d",
+    "scope": "Original 15\u201320 companies; local requirements record instructor-approved four-bank scope; not independently confirmed with sponsor",
+    "trend_path": "Sponsor permits relevant financial/productivity trends; R1 secondary path remains unestimated; no change to endpoint"
+  },
+  "inputs": {
+    "combined_candidate_review.json": "b8fa86935e620fd0d9ef55efd2400563c0a5f9b39e97c9f7a6f93d482161bb92",
+    "baseline_context.json": "5ea51f595b31db9ed1f83a5a229c1a8d91b92477db9b654ea0a7ebcdcbfd1089",
+    "source_qualification_return.json": "125cb5254b776441a8da113dd921c964b4696e8b0f71d3ba62f73724cb34281c",
+    "source_qualification_return_review.json": "d68778cf99c7cd8c1fd6951983080de0c8648af12f8546c71d7e7a4c7f7ed360",
+    "study_review_reconstructed_plan.json": "f89c26df4c3a88f14b1f1cfa53026891d9e3d834f3e57c5bfc96c4fe7feea02a",
+    "study_review_reconstructed_result.json": "49097fb30c04fd6a8692a6d46b9d8b9fbec82c05d35faa58da0433bf4b900d7d",
+    "study_outcome_reconstructed.json": "a20c93c03a1dde5feed47cc93c888aa9ba95f04b364e420ad9510542d0238795",
+    "study_periodic_gaps_reconstructed.json": "7efbc0a97a6a8b8c897bc70b611e7527de8ecb75fb41b17db4ca087644aeda94",
+    "eligibility_screen.json": "734249f8e8985bb39add92a6b0d725a5762918db7ecce81294a2fb46d8054738",
+    "targeted_qualification_review.json": "bf43284155f6b58f3fc318e286a74a4b90f4fa2a2b94c2e0cfd5541506e79883",
+    "exploratory_coded_dataset.csv": "f722a4f7924d79a81167742d5ccb800537d34f0c14704ded71ae93d8588fd99e",
+    "final_scan_summary.json": "7716226bf5247160ffabf6d828bb4ac7121b3e6f3a61f65322ee027ef12b79b4"
+  },
+  "aggregate_csv_sha256": "6dd62a0e6fbb9aa8f2abcedd6c808e45108977950938c3fc15ef3e8843e70540",
+  "results": {
+    "candidate_facts": 1021,
+    "origin_candidates": 78,
+    "coded_candidates": 58,
+    "exploratory_rows": 22,
+    "feature_nonmissing": {
+      "specificity": 22,
+      "success_metric": 2,
+      "timeframe": 4,
+      "rollout": 2,
+      "governance": 4,
+      "tracking": 0
+    },
+    "feature_cells": 132,
+    "missing_cells": 98,
+    "proxy_maturity": {
+      "12": 15,
+      "24": 10
+    },
+    "formal_eligible_by_horizon": {
+      "12": 0,
+      "24": 0
+    },
+    "complete_case_by_horizon": {
+      "12": {
+        "specificity": 0,
+        "success_metric": 0,
+        "timeframe": 0,
+        "rollout": 0,
+        "governance": 0,
+        "tracking": 0
+      },
+      "24": {
+        "specificity": 0,
+        "success_metric": 0,
+        "timeframe": 0,
+        "rollout": 0,
+        "governance": 0,
+        "tracking": 0
+      }
+    },
+    "reviewed_link_dispositions": {
+      "BASELINE_OR_EARLIER": 2,
+      "RELATED_NOT_ATTRIBUTABLE": 2,
+      "PROGRESS": 5,
+      "PARTIAL_REPORTED_VALUE": 3
+    },
+    "aggregate_rows_verified": 28,
+    "frozen_manifest_hashes_verified": 8,
+    "private_rows_verified": 22,
+    "protected_file_count": 5035,
+    "sqlite_quick_check": "ok",
+    "new_provider_calls": 0
+  }
+}

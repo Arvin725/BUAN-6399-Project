@@ -1,0 +1,733 @@
+{
+  "status": "DEVELOPER_SOURCE_COMPARISON_NOT_INDEPENDENT_GOLD",
+  "quality_sha": "aecc81db3b05465040f624a455a545146f8f9e382b7e8a0785fa686b9a6b0077",
+  "notes": "Source-bound references inspected in verified source blocks; not sent to model. Candidate IDs are evidence-specific, not production rules.",
+  "cases": [
+    {
+      "candidate_id": 370,
+      "judgment": "SUPPORTED_QUALITATIVE_PROGRESS",
+      "reason": "Same Fargo Spanish-language capability, prospective statement followed by actual expansion. No precise event date inferred from annual report.",
+      "left": {
+        "id": "detail_34ea619f9ea08dd4b46489b1d5776635",
+        "bank": "Wells_Fargo",
+        "group": "initiative_658bf84c25b354366add5c3f1280713a",
+        "name": "Fargo virtual assistant",
+        "statement": "Fargo will offer Spanish-language capabilities the following year.",
+        "kind": "CAPABILITY",
+        "modality": "PROSPECTIVE",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "第 1 頁 · block 10",
+                "text": "At launch, Fargo will provide customers with a simple, intuitive means of servicing their accounts. From turning on/off debit cards and checking\ncredit limits, to searching for specific transactions by date, amount, or type, users will be able to ask Fargo instead of hunting for the answer on"
+              },
+              {
+                "locator": "第 1 頁 · block 11",
+                "text": "their own. If Fargo cannot address an inquiry, it will seamlessly connect customers to a live agent."
+              },
+              {
+                "locator": "第 1 頁 · block 13",
+                "text": "leveraging predictive analytics to enable meaningful conversations that learn and adapt to each individual customer. Fargo will greet users with a\nhighly curated set of actionable tips and insights, including:"
+              },
+              {
+                "locator": "第 1 頁 · block 14",
+                "text": "Spotlighting the unexpected, such as an increase in a recurring subscription or a spike in spending at a particular merchant\nSimplifying budgeting, by calculating how much someone can safely spend, while still covering their bills and hitting their savings targets"
+              }
+            ],
+            "document": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+            "source": "Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+            "locator": "第 1 頁 · block 12",
+            "fiscal_year": null,
+            "publication": {
+              "anchor_ids": [
+                "r2a_c31026fde2954807d8d9"
+              ],
+              "earliest": "2022-10-24",
+              "latest": "2022-10-24"
+            },
+            "quote": "Next year, Fargo will offer Spanish language capabilities.",
+            "context": "Next year, Fargo will offer Spanish language capabilities. It will also take a more proactive role in guiding customers toward financial wellness by"
+          }
+        ]
+      },
+      "right": {
+        "id": "detail_2a14204480f3da15584539a599705ffe",
+        "bank": "Wells_Fargo",
+        "group": "initiative_658bf84c25b354366add5c3f1280713a",
+        "name": "Fargo virtual assistant",
+        "statement": "Fargo's capabilities were expanded to allow customers to communicate with it in Spanish.",
+        "kind": "CAPABILITY",
+        "modality": "OBSERVED",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "第 7 頁 · block 4",
+                "text": "Digital "
+              },
+              {
+                "locator": "第 7 頁 · block 5",
+                "text": "We continued to enhance our consumer banking mobile app in 2023, which is driving mobile adoption \nmomentum. We added 1.6 million mobile active customers in 2023 and increased mobile logins 11% from \na year ago.  "
+              },
+              {
+                "locator": "第 7 頁 · block 7",
+                "text": "We expect our digital interactions to grow further this year, as we continue to help our customers utilize \nbanking services in a quicker, more accessible way than they have in the past. "
+              },
+              {
+                "locator": "第 7 頁 · block 8",
+                "text": "Branch network "
+              }
+            ],
+            "document": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+            "source": "Wells_Fargo_2023_Annual_Report.pdf",
+            "locator": "第 7 頁 · block 6",
+            "fiscal_year": 2023,
+            "publication": null,
+            "quote": "we expanded its capabilities to allow customers to communicate with Fargo in Spanish",
+            "context": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year, and in the third quarter \nwe expanded its capabilities to allow customers to communicate with Fargo in Spanish. Consumers \ninteracted over 21 million times last year with Fargo. "
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": 371,
+      "judgment": "SUPPORTED_QUALITATIVE_USAGE",
+      "reason": "Fargo introduction followed by 2025 actual customer interactions; not comparable numerical growth or causal effect.",
+      "left": {
+        "id": "detail_36db4765675fdf1cd181304a410b676d",
+        "bank": "Wells_Fargo",
+        "group": "initiative_658bf84c25b354366add5c3f1280713a",
+        "name": "Fargo virtual assistant",
+        "statement": "Wells Fargo introduced Fargo in April 2023.",
+        "kind": "DEPLOYMENT",
+        "modality": "OBSERVED",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "第 7 頁 · block 4",
+                "text": "Digital "
+              },
+              {
+                "locator": "第 7 頁 · block 5",
+                "text": "We continued to enhance our consumer banking mobile app in 2023, which is driving mobile adoption \nmomentum. We added 1.6 million mobile active customers in 2023 and increased mobile logins 11% from \na year ago.  "
+              },
+              {
+                "locator": "第 7 頁 · block 7",
+                "text": "We expect our digital interactions to grow further this year, as we continue to help our customers utilize \nbanking services in a quicker, more accessible way than they have in the past. "
+              },
+              {
+                "locator": "第 7 頁 · block 8",
+                "text": "Branch network "
+              }
+            ],
+            "document": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+            "source": "Wells_Fargo_2023_Annual_Report.pdf",
+            "locator": "第 7 頁 · block 6",
+            "fiscal_year": 2023,
+            "publication": null,
+            "quote": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year",
+            "context": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year, and in the third quarter \nwe expanded its capabilities to allow customers to communicate with Fargo in Spanish. Consumers \ninteracted over 21 million times last year with Fargo. "
+          }
+        ]
+      },
+      "right": {
+        "id": "detail_a18e188d29ea366e43e0c35efead2688",
+        "bank": "Wells_Fargo",
+        "group": "initiative_658bf84c25b354366add5c3f1280713a",
+        "name": "Fargo virtual assistant",
+        "statement": "Fargo handled nearly 600 million autonomous customer interactions in 2025.",
+        "kind": "ADOPTION",
+        "modality": "OBSERVED",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "第 8 頁 · block 13",
+                "text": "Beyond stablecoins, we expanded our tokenization efforts, including deposits and other pilots for tokenizing real-world assets such \nas bonds and treasuries, which streamline trading and reduce settlement times. This work, supported by our compliance and risk \nframework, which is required of regulated institutions such as ours, reflects our commitment to responsibly integrating digital \nassets into our ecosystem for long-term value creation. "
+              },
+              {
+                "locator": "第 8 頁 · block 14",
+                "text": "Artificial Intelligence "
+              },
+              {
+                "locator": "第 8 頁 · block 16",
+                "text": "vi "
+              },
+              {
+                "locator": "第 8 頁 · block 17",
+                "text": "2. The special award varied in select international locations and for select employee classifications. "
+              }
+            ],
+            "document": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+            "source": "Wells_Fargo_2025_Annual_Report.pdf",
+            "locator": "第 8 頁 · block 15",
+            "fiscal_year": 2025,
+            "publication": null,
+            "quote": "handled nearly 600 million autonomous \ncustomer interactions in 2025",
+            "context": "We have been using AI across our business for years. AI models are embedded in our risk and marketing analytics, our relationship \nmanagement systems providing client insights, and our virtual assistant Fargo, which handled nearly 600 million autonomous \ncustomer interactions in 2025, enhancing personalization and efficiency. But opportunities to use AI today go far beyond what we \nhave done historically. "
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": 352,
+      "judgment": "REVIEW_SAME_USE_CASE",
+      "reason": "2024 engineering productivity via code development/testing vs 2025 code-review assistant benefit. Same broad engineering purpose; narrower specific assistant must not be attributed to all engineering or causal effect of original plan.",
+      "left": {
+        "id": "detail_7bf925515c20948bf14bf9dae8d86a92",
+        "bank": "US_Bancorp",
+        "group": "initiative_187871ec261197167aff888e748a374b",
+        "name": "AI for engineering code development and review",
+        "statement": "U.S. Bank was focused on using AI to increase developer productivity through faster code development and testing.",
+        "kind": "CAPABILITY",
+        "modality": "PROSPECTIVE",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "第 17 頁 · block 3",
+                "text": "We’re in an era where technology is reshaping every aspect of the financial industry \nand changing the expectations of our customers and clients. To stay a step ahead, \nwe must anticipate what’s ahead. We’re focused on harnessing the power of these \nadvancements to help us operate with more efficiency, enhance the experience  \nour clients have and ensure we’re continually ready for what’s next. At the heart  \nof investing for the future is our investment in our people. Powering their potential \npowers our potential."
+              },
+              {
+                "locator": "第 17 頁 · block 4",
+                "text": "Building AI and digital capabilities of the future "
+              },
+              {
+                "locator": "第 17 頁 · block 6",
+                "text": "  Best-in-class smart assistant – Corporate Insight 20241 "
+              },
+              {
+                "locator": "第 17 頁 · block 7",
+                "text": "  #1 mobile and online banking – Javelin Strategy & Research 20242 "
+              }
+            ],
+            "document": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+            "source": "US_Bancorp_2024_Annual_Report.pdf",
+            "locator": "第 17 頁 · block 5",
+            "fiscal_year": 2024,
+            "publication": null,
+            "quote": "increase developer productivity with faster code development and \ntesting",
+            "context": " a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. "
+          }
+        ]
+      },
+      "right": {
+        "id": "detail_54a99e0ca610731edd7601243b9644a4",
+        "bank": "US_Bancorp",
+        "group": "initiative_02d0efec35a37873ddd49b08b5837e9e",
+        "name": "GenAI-powered code-review assistant",
+        "statement": "The GenAI-powered code-review assistant reduced review time by 75%.",
+        "kind": "OPERATIONAL_VALUE",
+        "modality": "OBSERVED",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "第 13 頁 · block 1",
+                "text": "AI: Increasing productivity,  \nimproving client experiences  "
+              },
+              {
+                "locator": "第 13 頁 · block 2",
+                "text": "We've increased efficiency and enhanced client experiences by  \ninvesting in AI and machine learning. For example: "
+              },
+              {
+                "locator": "第 13 頁 · block 4",
+                "text": "• Our bilingual U.S. Bank Smart Assistant® is used 2.5 million times \nmonthly through our website and mobile app and leverages  \nadvanced machine learning and conversational AI for seamless  \nclient experiences, including checking balances, tracking credit \nscores, and locking cards."
+              },
+              {
+                "locator": "第 13 頁 · block 5",
+                "text": "• A GenAI-powered assistant helps our contact center agents  \nprovide better and faster assistance when a client calls. "
+              }
+            ],
+            "document": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+            "source": "US_Bancorp_2025_Annual_Report.pdf",
+            "locator": "第 13 頁 · block 3",
+            "fiscal_year": 2025,
+            "publication": null,
+            "quote": "Our GenAI-powered code-review \nassistant reduces review time by 75%, so our engineers can  \nfocus on higher-value work.",
+            "context": "• Our engineers use AI tools to write and review code faster  \nand to automate processes. Our GenAI-powered code-review \nassistant reduces review time by 75%, so our engineers can  \nfocus on higher-value work."
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": 262,
+      "judgment": "REVIEW_SCOPE_UNCERTAIN",
+      "reason": "Employee GenAI rollout vs proprietary AI tools. Related rollout plausible; tool coverage and population comparability not established. No direct growth calculation.",
+      "left": {
+        "id": "detail_a98c85324c933b23c393bf59b56721d3",
+        "bank": "Citi",
+        "group": "initiative_55499dd3c342e49f328a9843549d2b2e",
+        "name": "Generative AI tools for Citi employees",
+        "statement": "Citi rolled out generative AI tools for more than 140,000 employees.",
+        "kind": "DEPLOYMENT",
+        "modality": "OBSERVED",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "第 6 頁 · block 3",
+                "text": "•\t \u0007Entered a strategic, multiyear alliance \nwith Google Cloud to modernize our \ntechnology infrastructure and fuel \nfirmwide innovation with AI."
+              },
+              {
+                "locator": "第 6 頁 · block 4",
+                "text": "•\t \u0007Kicked off the largest branch \ninvestment and expansion in \ndecades, starting in Chicago and \nWashington, D.C."
+              },
+              {
+                "locator": "第 6 頁 · block 6",
+                "text": "•\t \u0007Implemented a more systematic \napproach to compliance \nand continued to automate \nmanual controls as part of the \nTransformation initiative. "
+              },
+              {
+                "locator": "第 6 頁 · block 7",
+                "text": "•\t \u0007Increased investment in data \ngovernance and quality to transform \nthe bank’s vast amount of data into a \ncompetitive resource."
+              }
+            ],
+            "document": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+            "source": "Citi_2024_Annual_Report.pdf",
+            "locator": "第 6 頁 · block 5",
+            "fiscal_year": 2024,
+            "publication": null,
+            "quote": "Rolled out generative AI tools for \nmore than 140,000 employees to \nincrease productivity and improve \nhow we serve clients",
+            "context": "•\t \u0007Rolled out generative AI tools for \nmore than 140,000 employees to \nincrease productivity and improve \nhow we serve clients."
+          }
+        ]
+      },
+      "right": {
+        "id": "detail_71e4f322a47f2455268e8fbe5210f193",
+        "bank": "Citi",
+        "group": "initiative_260be4d84b88ee32493f23095f310fdc",
+        "name": "Firmwide proprietary AI tools",
+        "statement": "Citi empowered more than 182,000 employees with proprietary AI tools.",
+        "kind": "ADOPTION",
+        "modality": "OBSERVED",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "第 11 頁 · block 2",
+                "text": "Accelerated software development\nProvided 30,000 developers with AI tools that improved quality and generated \napproximately 100,000 hours of weekly capacity. "
+              },
+              {
+                "locator": "第 11 頁 · block 3",
+                "text": "Modernized wholesale lending\nTransitioned to a unified platform, Loan IQ, that automates processes and brings speed \nand consistency to loan servicing at scale.  "
+              }
+            ],
+            "document": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+            "source": "Citi_2025_Annual_Report.pdf",
+            "locator": "第 11 頁 · block 1",
+            "fiscal_year": 2025,
+            "publication": null,
+            "quote": "Empowered more than 182,000 employees with proprietary AI tools to increase \nproductivity and improve decision-making.",
+            "context": "Scaled AI across the firm\nEmpowered more than 182,000 employees with proprietary AI tools to increase \nproductivity and improve decision-making.  "
+          },
+          {
+            "nearby_context": [
+              {
+                "locator": "第 6 頁 · block 9",
+                "text": "At the same time, AI is driving one of the most significant \ninvestment cycles in a generation. The demand for advanced \ncomputing, data infrastructure and energy is reshaping capital \ninvestment and industrial policy across the world. The U.S. \ncontinues to benefit from deep capital markets and entrepreneurial \ndynamism. China is advancing in industrial and robotics \napplications. Other regions are making deliberate choices about \nwhere to build and where to protect existing strengths. Those \ndecisions will shape capital flows and competitive dynamics for \nyears to come."
+              },
+              {
+                "locator": "第 6 頁 · block 10",
+                "text": "Citi is playing an important role supporting that growth. From \nfinancing data centers and energy infrastructure to helping \ncompanies raise capital and manage risk, we are working with \nclients across the ecosystem, building the next generation of digital \ninfrastructure. As investment accelerates, our global network and \ncapital markets capabilities allow us to connect to companies \ndeploying AI, the investors funding it and the markets where it is \nscaling. "
+              },
+              {
+                "locator": "第 6 頁 · block 12",
+                "text": "tools that are creating approximately 100,000 hours of capacity \neach week, allowing them to concentrate on higher-value \ninnovation. The results are already visible across the bank. \nServices is deploying our CitiService Agent Assist tool to deliver \nfaster, more accurate responses to client inquiries, and Markets \nis using AI to automate trade confirmations, transforming a \ndocument-heavy and time-sensitive process. In Wealth, tools \nsuch as Advisor Insights and AskWealth deliver personalized \nengagement at scale, improve research and reduce operational \nfriction — unlocking more time for advisors to focus on clients \nand growth. And in consumer banking, AI-driven controls have \nimproved data quality and effectiveness while cutting processing \ntimes. We are also applying AI to some of th"
+              },
+              {
+                "locator": "第 6 頁 · block 13",
+                "text": "The investments we are making in digital infrastructure and \nartificial intelligence are reshaping how our bank operates. They \nare also ensuring that as markets modernize and the \nexpectations of clients evolve, Citi remains essential to how \ncapital is mobilized and how risk is managed. "
+              }
+            ],
+            "document": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+            "source": "Citi_2025_Annual_Report.pdf",
+            "locator": "第 6 頁 · block 11",
+            "fiscal_year": 2025,
+            "publication": null,
+            "quote": "put proprietary AI tools directly in the hands of the vast majority of \nour employees",
+            "context": "Within Citi, we are applying AI to radically improve how we manage \nrisk, make decisions and serve clients at speed and scale. We have \nput proprietary AI tools directly in the hands of the vast majority of \nour employees, and our developers are using AI-assisted coding "
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": 278,
+      "judgment": "REVIEW_SCOPE_UNCERTAIN",
+      "reason": "Two platforms in 2024 vs proprietary AI tools in 2025; need proof same tools and rollout before treating as same specific program.",
+      "left": {
+        "id": "detail_76428725aa21a7e9ee4aebe1ec24ca0e",
+        "bank": "Citi",
+        "group": "initiative_7f199232ba1070a601569c55f9d483b6",
+        "name": "Two AI platforms for Citi colleagues",
+        "statement": "Citi launched two AI platforms that are boosting efficiency for more than 140,000 colleagues.",
+        "kind": "DEPLOYMENT",
+        "modality": "OBSERVED",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "第 4 頁 · block 32",
+                "text": "U.S. Personal Banking continued to experience strong \nmomentum, with the demand for borrowing driving strong \nrevenue growth across both cards businesses. For the \nfull year, revenues rose 6%. We launched several exciting \nproducts in Branded Cards, including the enhanced Citi \nStrata Premier Card and Citi Shop browser. We also extended \nand expanded our iconic co-branded partnership with \nAmerican Airlines for another decade. In Retail Services, we \nsuccessfully launched a private label Dillard’s credit card \nand a co-branded Dillard’s Mastercard. Additionally, we \nconverted four million customers to our Simplified Banking \nplatform in the U.S., demonstrating our commitment to \nproviding more seamless experiences for our customers."
+              },
+              {
+                "locator": "第 4 頁 · block 33",
+                "text": "Modernizing how we operate \nOur strategy is producing results, but we are not standing still. \nWe are driving the next wave of innovation to ensure Citi stays \nahead of what our clients need from their banking partner."
+              },
+              {
+                "locator": "第 4 頁 · block 35",
+                "text": "At the same time, we are modernizing Citi’s infrastructure for the \nlong term. This includes enhancing and automating controls, \ndigitizing processes, streamlining our tech platforms and \nstrengthening risk management. Our firm’s number one priority \nis our Transformation. But it is not just about remediating the \n2020 Consent Orders — it is about addressing decades of \nunderinvestment, strengthening our foundations, and ensuring \nCiti is resilient and ready to lead in a digital-first world. "
+              },
+              {
+                "locator": "第 4 頁 · block 36",
+                "text": "While we advanced key areas of the Transformation in 2024, \nnot all our deliverables were completed on time, as the July \nregulatory enforcement actions reinforced. Specifically, \nwe did not make enough progress in our data quality \nmanagement and in other areas such as regulatory reporting. \nThese events led to a meaningful reduction in the third and \nfinal tranche of our Transformation bonus program, which \nwas designed to incentivize collective accountability for \nimproving the firm’s risk management, controls and culture. "
+              }
+            ],
+            "document": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+            "source": "Citi_2024_Annual_Report.pdf",
+            "locator": "第 4 頁 · block 34",
+            "fiscal_year": 2024,
+            "publication": null,
+            "quote": "launched two AI \nplatforms that are boosting efficiency for more than 140,000 \nof our colleagues.",
+            "context": "We believe generative AI can drive a fundamental shift \nin how we work. We have equipped our developers with \nsophisticated tools to write code and launched two AI \nplatforms that are boosting efficiency for more than 140,000 \nof our colleagues. We are also integrating AI directly into \nour business operations to help us make smarter decisions, \ndeliver insights even faster and improve client experiences. \nWe are determined to build one of the industry’s first AI-\nready workforces, and we are well on our way. "
+          }
+        ]
+      },
+      "right": {
+        "id": "detail_71e4f322a47f2455268e8fbe5210f193",
+        "bank": "Citi",
+        "group": "initiative_260be4d84b88ee32493f23095f310fdc",
+        "name": "Firmwide proprietary AI tools",
+        "statement": "Citi empowered more than 182,000 employees with proprietary AI tools.",
+        "kind": "ADOPTION",
+        "modality": "OBSERVED",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "第 11 頁 · block 2",
+                "text": "Accelerated software development\nProvided 30,000 developers with AI tools that improved quality and generated \napproximately 100,000 hours of weekly capacity. "
+              },
+              {
+                "locator": "第 11 頁 · block 3",
+                "text": "Modernized wholesale lending\nTransitioned to a unified platform, Loan IQ, that automates processes and brings speed \nand consistency to loan servicing at scale.  "
+              }
+            ],
+            "document": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+            "source": "Citi_2025_Annual_Report.pdf",
+            "locator": "第 11 頁 · block 1",
+            "fiscal_year": 2025,
+            "publication": null,
+            "quote": "Empowered more than 182,000 employees with proprietary AI tools to increase \nproductivity and improve decision-making.",
+            "context": "Scaled AI across the firm\nEmpowered more than 182,000 employees with proprietary AI tools to increase \nproductivity and improve decision-making.  "
+          },
+          {
+            "nearby_context": [
+              {
+                "locator": "第 6 頁 · block 9",
+                "text": "At the same time, AI is driving one of the most significant \ninvestment cycles in a generation. The demand for advanced \ncomputing, data infrastructure and energy is reshaping capital \ninvestment and industrial policy across the world. The U.S. \ncontinues to benefit from deep capital markets and entrepreneurial \ndynamism. China is advancing in industrial and robotics \napplications. Other regions are making deliberate choices about \nwhere to build and where to protect existing strengths. Those \ndecisions will shape capital flows and competitive dynamics for \nyears to come."
+              },
+              {
+                "locator": "第 6 頁 · block 10",
+                "text": "Citi is playing an important role supporting that growth. From \nfinancing data centers and energy infrastructure to helping \ncompanies raise capital and manage risk, we are working with \nclients across the ecosystem, building the next generation of digital \ninfrastructure. As investment accelerates, our global network and \ncapital markets capabilities allow us to connect to companies \ndeploying AI, the investors funding it and the markets where it is \nscaling. "
+              },
+              {
+                "locator": "第 6 頁 · block 12",
+                "text": "tools that are creating approximately 100,000 hours of capacity \neach week, allowing them to concentrate on higher-value \ninnovation. The results are already visible across the bank. \nServices is deploying our CitiService Agent Assist tool to deliver \nfaster, more accurate responses to client inquiries, and Markets \nis using AI to automate trade confirmations, transforming a \ndocument-heavy and time-sensitive process. In Wealth, tools \nsuch as Advisor Insights and AskWealth deliver personalized \nengagement at scale, improve research and reduce operational \nfriction — unlocking more time for advisors to focus on clients \nand growth. And in consumer banking, AI-driven controls have \nimproved data quality and effectiveness while cutting processing \ntimes. We are also applying AI to some of th"
+              },
+              {
+                "locator": "第 6 頁 · block 13",
+                "text": "The investments we are making in digital infrastructure and \nartificial intelligence are reshaping how our bank operates. They \nare also ensuring that as markets modernize and the \nexpectations of clients evolve, Citi remains essential to how \ncapital is mobilized and how risk is managed. "
+              }
+            ],
+            "document": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+            "source": "Citi_2025_Annual_Report.pdf",
+            "locator": "第 6 頁 · block 11",
+            "fiscal_year": 2025,
+            "publication": null,
+            "quote": "put proprietary AI tools directly in the hands of the vast majority of \nour employees",
+            "context": "Within Citi, we are applying AI to radically improve how we manage \nrisk, make decisions and serve clients at speed and scale. We have \nput proprietary AI tools directly in the hands of the vast majority of \nour employees, and our developers are using AI-assisted coding "
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": 409,
+      "judgment": "REJECT_PROGRESS",
+      "reason": "Earlier eligible employee use versus later consumer interaction count; distinct populations. Cannot treat consumer use as follow-up to employee trial.",
+      "left": {
+        "id": "detail_04fbe48cbbcc140e5081af1a1160768a",
+        "bank": "Wells_Fargo",
+        "group": "initiative_658bf84c25b354366add5c3f1280713a",
+        "name": "Fargo virtual assistant",
+        "statement": "Fargo was live for eligible employees.",
+        "kind": "DEPLOYMENT",
+        "modality": "OBSERVED",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "第 7 頁 · block 29",
+                "text": "Each of our businesses is working to transform how we serve our \ncustomers by offering focused, innovative products and \nsolutions. Many of the initiatives underway reduce risk in the \ncompany and we evaluate new initiatives to consider the \npotential impact on our control environment. Some examples \nare below. "
+              },
+              {
+                "locator": "第 7 頁 · block 30",
+                "text": "Our Consumer Businesses: Consumer and Small Business \nBanking, Consumer Lending, and Wealth and Investment \nManagement "
+              },
+              {
+                "locator": "第 7 頁 · block 32",
+                "text": "•  We continued to improve our credit card offerings including \nlaunching two new cards – Wells Fargo Autograph and BILT. \nWhile we describe these as new products, these are actually \nupdated products in a business we have been in for many \nyears. "
+              },
+              {
+                "locator": "第 7 頁 · block 33",
+                "text": "•  We launched Wells Fargo Premier, our new offering dedicated \nto the financial needs of affluent clients by bringing together \nour branch-based and wealth-based businesses to provide a \nmore comprehensive, relevant, and integrated offering for \nour clients. "
+              }
+            ],
+            "document": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+            "source": "Wells_Fargo_2022_Annual_Report.pdf",
+            "locator": "第 7 頁 · block 31",
+            "fiscal_year": 2022,
+            "publication": null,
+            "quote": "Fargo is currently live for eligible employees",
+            "context": "•  We rolled out our new consumer mobile app with a simpler, \nmore intuitive user experience which has improved customer \nsatisfaction. We also completed the development of Fargo, \nour new AI-powered virtual assistant, which provides a more \npersonalized, convenient, and simple consumer banking \nexperience. Fargo is currently live for eligible employees and is \nset to begin rolling out to customers during the first half of \nthis year. Providing such digitized services directly to our \ncustomers reduces operational complexity in our service \ncenters and increases customer satisfaction. "
+          }
+        ]
+      },
+      "right": {
+        "id": "detail_0d69e0ecada483b8acc1558242bf9422",
+        "bank": "Wells_Fargo",
+        "group": "initiative_658bf84c25b354366add5c3f1280713a",
+        "name": "Fargo virtual assistant",
+        "statement": "Consumers interacted with Fargo over 21 million times in 2023.",
+        "kind": "ADOPTION",
+        "modality": "OBSERVED",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "第 7 頁 · block 4",
+                "text": "Digital "
+              },
+              {
+                "locator": "第 7 頁 · block 5",
+                "text": "We continued to enhance our consumer banking mobile app in 2023, which is driving mobile adoption \nmomentum. We added 1.6 million mobile active customers in 2023 and increased mobile logins 11% from \na year ago.  "
+              },
+              {
+                "locator": "第 7 頁 · block 7",
+                "text": "We expect our digital interactions to grow further this year, as we continue to help our customers utilize \nbanking services in a quicker, more accessible way than they have in the past. "
+              },
+              {
+                "locator": "第 7 頁 · block 8",
+                "text": "Branch network "
+              }
+            ],
+            "document": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+            "source": "Wells_Fargo_2023_Annual_Report.pdf",
+            "locator": "第 7 頁 · block 6",
+            "fiscal_year": 2023,
+            "publication": null,
+            "quote": "Consumers \ninteracted over 21 million times last year with Fargo",
+            "context": "We introduced FargoTM, our new AI-powered virtual assistant, in April of last year, and in the third quarter \nwe expanded its capabilities to allow customers to communicate with Fargo in Spanish. Consumers \ninteracted over 21 million times last year with Fargo. "
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": 149,
+      "judgment": "REJECT_PROGRESS_WITHOUT_SCOPE",
+      "reason": "CashPro Search launch versus later CashPro Chat containment metric. Distinct functions; source context must establish which metric belongs to which. No Search attribution.",
+      "left": {
+        "id": "detail_9c9d84ef8c8765b938075c560e39ff6a",
+        "bank": "Bank_of_America",
+        "group": "initiative_4369fc367894476fc61b58cf2c14a728",
+        "name": "AI-driven CashPro Chat and transaction search",
+        "statement": "CashPro Search was launched and enables clients to find a specific transaction across potentially hundreds of bank accounts using keywords across multiple data sets.",
+        "kind": "DEPLOYMENT",
+        "modality": "OBSERVED",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "HTML block 31 · p",
+                "text": "CashPro Chat now includes the same proprietary artificial intelligence (AI) and machine learning capabilities behind Erica – the company’s popular virtual financial assistant that’s been used by more than 38 million individuals to access account information, transfer funds, send money to friends and family, and more. Business clients can now experience the power of this advanced virtual assistant to quickly view transactions, find information about their accounts and navigate CashPro functionality. As needed, the virtual advisor will route more complex requests to specialized service teams to resolve."
+              },
+              {
+                "locator": "HTML block 32 · p",
+                "text": "“Finance teams today need access to information quickly, at any time of day, and from any location. Whatever we can do to eliminate friction will help them respond better and faster to real-time events and demands,” said Tom Durkin, Global Product Head of CashPro in Global Transaction Services (GTS) at Bank of America. “This latest enhancement to CashPro Chat is a great demonstration of how we’re doing just that.”"
+              },
+              {
+                "locator": "HTML block 34 · p",
+                "text": "“CashPro Chat has become one of the most heavily used service functions on our banking platform thanks to the efficiency it creates for our clients,” said Sue Caras, head of Global Commercial Banking for GTS at Bank of America. “Through the integration of Erica, our virtual service advisor will become smarter and more sophisticated the more our clients use it.”"
+              },
+              {
+                "locator": "HTML block 35 · p",
+                "text": "“Bank of America’s ability to innovate owes much to the company’s internal collaboration where best practices and cutting-edge technology can be leveraged across business lines,” said Patricia Hines, Head of Banking and Payments at Celent, a leading research and advisory firm focused on technology for financial institutions globally. “The Erica technology distinguishes the CashPro platform from its peers, giving the bank’s clients a best-in-class experience offered by a financial assistant.”"
+              }
+            ],
+            "document": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c",
+            "source": "Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+            "locator": "HTML block 33 · p",
+            "fiscal_year": null,
+            "publication": {
+              "anchor_ids": [
+                "r2a_69d355ded6206f73922d"
+              ],
+              "earliest": "2023-09-18",
+              "latest": "2023-09-18"
+            },
+            "quote": "CashPro Chat supplements the CashPro Search feature, launched in May, that enables clients to easily find a specific transaction from potentially hundreds of bank accounts. This time-saving function acts like an online search engine that can locate information across multiple data sets using keywords.",
+            "context": "CashPro Chat supplements the CashPro Search feature, launched in May, that enables clients to easily find a specific transaction from potentially hundreds of bank accounts. This time-saving function acts like an online search engine that can locate information across multiple data sets using keywords."
+          }
+        ]
+      },
+      "right": {
+        "id": "detail_006bebf52d18efcda2bb58ad047b0127",
+        "bank": "Bank_of_America",
+        "group": "initiative_4369fc367894476fc61b58cf2c14a728",
+        "name": "AI-driven CashPro Chat and transaction search",
+        "statement": "The Q3 2025 containment rate was 43%.",
+        "kind": "OPERATIONAL_VALUE",
+        "modality": "OBSERVED",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "HTML block 33 · li",
+                "text": "announcement twenty four hours a day seven days a week 24/7 support complemented by intelligent advisor routing, which has live experts available announcement twenty four hours a day five days a week 24/5 ; average response times under 30 seconds."
+              },
+              {
+                "locator": "HTML block 34 · li",
+                "text": "Top inquiries focus on payment processing, transaction status, authentication and access management."
+              },
+              {
+                "locator": "HTML block 36 · h2",
+                "text": "CashPro Search: Visibility Across Transactions"
+              },
+              {
+                "locator": "HTML block 37 · li",
+                "text": "Validates payment status across wires, A C H ACH , R T P RTP , F X FX and loan proceeds."
+              }
+            ],
+            "document": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+            "source": "BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients _ Newsroom _ Bank of America.mhtml",
+            "locator": "HTML block 35 · li",
+            "fiscal_year": null,
+            "publication": {
+              "anchor_ids": [
+                "r2a_4603069f46386e736590"
+              ],
+              "earliest": "2025-10-27",
+              "latest": "2025-10-27"
+            },
+            "quote": "Q three twenty twenty five Q3 2025 containment rate: announcement forty three percent 43% .",
+            "context": "Q three twenty twenty five Q3 2025 containment rate: announcement forty three percent 43% ."
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": 218,
+      "judgment": "REVIEW_SCOPE",
+      "reason": "Erica added to CashPro vs later containment metric. Check exact Chat function and population in nearby context; not an automatic numerical comparison.",
+      "left": {
+        "id": "detail_3c4c4228f3dccc01073829a01c5edd3c",
+        "bank": "Bank_of_America",
+        "group": "initiative_31542b1b82adf5bfd77c156498ea4fac",
+        "name": "CashPro Chat integration of Erica",
+        "statement": "Erica was added to CashPro.",
+        "kind": "DEPLOYMENT",
+        "modality": "OBSERVED",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "第 9 頁 · block 6",
+                "text": "• Merrill now has 80% of households enrolled in information eDelivery. "
+              },
+              {
+                "locator": "第 9 頁 · block 7",
+                "text": "• 72% of eligible Merrill bank and brokerage accounts were  \nopened through Digital Onboarding in fourth-quarter 2023,  \nup from 39% a year ago. "
+              },
+              {
+                "locator": "第 9 頁 · block 9",
+                "text": "Bank of America also knows that in addition to high-tech, many \nclients will need a level of high-touch service, where they can \nreceive in-person expert support and guidance. Our digital savings \nallow us to invest here. To make that possible in 2023, we opened \n50 new ﬁnancial centers, and renovated 911 more. Since 2018, we \nhave invested more than $3 billion in capital in our branch system. \nWe plan to continue to invest a like amount over the next several \nyears. We ended the year with 3,845 ﬁnancial centers and 15,168 \nATMs. This network also includes our phone, oﬃce, and chat \ncapabilities. We also are planning to expand into Omaha, Louisville, \nBoise, Birmingham, Madison, New Orleans, Milwaukee, Dayton, and \nHuntsville. This growth of our footprint will help us to better serve \nour "
+              },
+              {
+                "locator": "第 9 頁 · block 10",
+                "text": "Working together for our clients, Bank of America’s combined \nhigh-tech and high-touch client service continued to result in \nrecord-high levels of Consumer customer satisfaction, which, in \nturn, drives Responsible Growth as clients seek to do more of their \nﬁnancial business with us."
+              }
+            ],
+            "document": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+            "source": "Bank_of_America_2023_Annual_Report.pdf",
+            "locator": "第 9 頁 · block 8",
+            "fiscal_year": 2023,
+            "publication": null,
+            "quote": "Erica has been added to CashPro  \nand is oﬀ to a great start.",
+            "context": "s. Seventy-ﬁve \npercent of those clients are digitally active on the platforms, as of \nfourth-quarter 2023. Our easy-to-use CashPro app also continues \nto save our commercial clients time, including an ever-increasing \npercentage of credit documents uploaded digitally. CashPro app  \nengagement in the fourth quarter of 2023 saw active users \nincreasing 21% and sign-ins increasing 24%, in turn driving a  \n35% increase in quarterly CashPro app payment approvals for a \nrecord value of $245 billion. Erica has been added to CashPro  \nand is oﬀ to a great start."
+          }
+        ]
+      },
+      "right": {
+        "id": "detail_006bebf52d18efcda2bb58ad047b0127",
+        "bank": "Bank_of_America",
+        "group": "initiative_4369fc367894476fc61b58cf2c14a728",
+        "name": "AI-driven CashPro Chat and transaction search",
+        "statement": "The Q3 2025 containment rate was 43%.",
+        "kind": "OPERATIONAL_VALUE",
+        "modality": "OBSERVED",
+        "pending": false,
+        "evidence": [
+          {
+            "nearby_context": [
+              {
+                "locator": "HTML block 33 · li",
+                "text": "announcement twenty four hours a day seven days a week 24/7 support complemented by intelligent advisor routing, which has live experts available announcement twenty four hours a day five days a week 24/5 ; average response times under 30 seconds."
+              },
+              {
+                "locator": "HTML block 34 · li",
+                "text": "Top inquiries focus on payment processing, transaction status, authentication and access management."
+              },
+              {
+                "locator": "HTML block 36 · h2",
+                "text": "CashPro Search: Visibility Across Transactions"
+              },
+              {
+                "locator": "HTML block 37 · li",
+                "text": "Validates payment status across wires, A C H ACH , R T P RTP , F X FX and loan proceeds."
+              }
+            ],
+            "document": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+            "source": "BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients _ Newsroom _ Bank of America.mhtml",
+            "locator": "HTML block 35 · li",
+            "fiscal_year": null,
+            "publication": {
+              "anchor_ids": [
+                "r2a_4603069f46386e736590"
+              ],
+              "earliest": "2025-10-27",
+              "latest": "2025-10-27"
+            },
+            "quote": "Q three twenty twenty five Q3 2025 containment rate: announcement forty three percent 43% .",
+            "context": "Q three twenty twenty five Q3 2025 containment rate: announcement forty three percent 43% ."
+          }
+        ]
+      }
+    }
+  ]
+}

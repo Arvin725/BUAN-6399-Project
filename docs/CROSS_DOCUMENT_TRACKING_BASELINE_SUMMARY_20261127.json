@@ -1,0 +1,107 @@
+{
+  "status": "READ_ONLY_REVIEW_INPUT_NOT_APPROVAL",
+  "metrics": {
+    "imported_documents": 27,
+    "initiatives": 6,
+    "details": 39,
+    "followed_initiatives": 5,
+    "followed_details": 7,
+    "source_documents": 13
+  },
+  "by_bank": {
+    "Bank_of_America": {
+      "imported_documents": 6,
+      "initiatives": 3,
+      "details": 18,
+      "followed_initiatives": 3,
+      "followed_details": 2,
+      "source_documents": 5
+    },
+    "Citi": {
+      "imported_documents": 9,
+      "initiatives": 1,
+      "details": 5,
+      "followed_initiatives": 0,
+      "followed_details": 0,
+      "source_documents": 1
+    },
+    "US_Bancorp": {
+      "imported_documents": 6,
+      "initiatives": 1,
+      "details": 4,
+      "followed_initiatives": 1,
+      "followed_details": 1,
+      "source_documents": 2
+    },
+    "Wells_Fargo": {
+      "imported_documents": 6,
+      "initiatives": 1,
+      "details": 12,
+      "followed_initiatives": 1,
+      "followed_details": 4,
+      "source_documents": 5
+    }
+  },
+  "historical_pair_count": 478,
+  "historical_receipt_count": 29,
+  "matched_endpoint_pairs": 36,
+  "same_initiative_pairs": 28,
+  "matched_current_planned_pairs": 5,
+  "current_planned_pairs": 172,
+  "current_pairs_without_exact_historical_direction": 167,
+  "historical_evaluation_counts": {
+    "FOLLOWUP_DISCLOSURE": 23,
+    "UNRESOLVED": 3,
+    "RELATED_NOT_SAME": 8,
+    "SAME_PROGRAM_DISTINCT": 2
+  },
+  "both_quotes_bound": 33,
+  "report_order_hints": {
+    "EARLIER_REPORT_FIRST": 52,
+    "UNRESOLVED": 58,
+    "LATER_REPORT_FIRST": 62
+  },
+  "details_without_any_start": 39,
+  "registry_preview": {
+    "ALL": {
+      "documents": 13,
+      "programs": 6,
+      "followed_programs": 5,
+      "details": 39,
+      "followed_details": 7,
+      "analyzed": 27
+    },
+    "Bank_of_America": {
+      "documents": 5,
+      "programs": 3,
+      "followed_programs": 3,
+      "details": 18,
+      "followed_details": 2,
+      "analyzed": 6
+    },
+    "Citi": {
+      "documents": 1,
+      "programs": 1,
+      "followed_programs": 0,
+      "details": 5,
+      "followed_details": 0,
+      "analyzed": 9
+    },
+    "US_Bancorp": {
+      "documents": 2,
+      "programs": 1,
+      "followed_programs": 1,
+      "details": 4,
+      "followed_details": 1,
+      "analyzed": 6
+    },
+    "Wells_Fargo": {
+      "documents": 5,
+      "programs": 1,
+      "followed_programs": 1,
+      "details": 12,
+      "followed_details": 4,
+      "analyzed": 6
+    }
+  }
+}

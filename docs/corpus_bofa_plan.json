@@ -1,0 +1,22 @@
+{
+  "model": "gpt-6-luna",
+  "max_additional_calls": 400,
+  "documents": [
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d"
+    }
+  ]
+}

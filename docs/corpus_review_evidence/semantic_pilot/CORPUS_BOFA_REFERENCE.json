@@ -1,0 +1,40 @@
+{
+  "note": "Developer source-based pre-review; not supplied to LLM; not independent Gold. PDF page is one-based.",
+  "cases": [
+    {
+      "file": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "pdf_page": 10,
+      "quote": "We deployed an AI agent (Erica®) in 2018; 20 million people used it in the fourth quarter of 2025 nearly 200 million times.",
+      "expected": "Concrete original deployment and quarterly use; preserve nearly qualifier; separate people from interactions.",
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d"
+    },
+    {
+      "file": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "pdf_page": 22,
+      "quote": "interacting with our virtual financial assistant Erica® more than 693 million times",
+      "expected": "2025 annual interaction evidence; do not equate with quarterly or cumulative values.",
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d"
+    },
+    {
+      "file": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "pdf_page": 20,
+      "quote": "2.5B+ Erica® interactions since launch in 2018",
+      "expected": "Cumulative since launch, not annual count or precisely dated observation; do not merge with annual value.",
+      "source_sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350"
+    },
+    {
+      "file": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "pdf_page": 9,
+      "quote": "Erica has been added to CashPro and is oﬀ to a great start.",
+      "expected": "Specific business platform context; not evidence that all CashPro App transaction volumes are AI results.",
+      "source_sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6"
+    },
+    {
+      "file": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "pdf_page": 10,
+      "quote": "$4B+ spent on new technology initiatives in 2025",
+      "expected": "Technology investment aggregate; not solely AI or a concrete AI plan.",
+      "source_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d"
+    }
+  ]
+}

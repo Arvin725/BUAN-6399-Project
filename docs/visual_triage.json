@@ -1,0 +1,1388 @@
+{
+  "status": "THUMBNAIL_TRIAGE_ONLY",
+  "pages": [
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 1,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 2,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 3,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 4,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 7,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 16,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 19,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 21,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 22,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 25,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 27,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 29,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 31,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 32,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 34,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 35,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 36,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 38,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 40,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 44,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 45,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 47,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 49,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 50,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 53,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 86,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 96,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2022_Annual_Report.pdf",
+      "sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "page": 126,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 1,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 4,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 7,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 8,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 13,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 14,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 18,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 20,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 22,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 24,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 26,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 28,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 30,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 32,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 34,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 36,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 37,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 39,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 40,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 41,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 42,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 44,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 48,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 50,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 51,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 54,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 55,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 56,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 90,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 101,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 131,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2023_Annual_Report.pdf",
+      "sha256": "4a1696188b6e5d030df77409eb406463b3a1043807cccac4d046445a28d0d4e6",
+      "page": 133,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 1,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 3,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 4,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 5,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 6,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 7,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 8,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 9,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 11,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 14,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 17,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 18,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 19,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 20,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 21,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 23,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 24,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 25,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 26,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 27,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 29,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 41,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2024_Annual_Report.pdf",
+      "sha256": "7b4171243e28aacea0a03c6fd1b811be495d2b9616c129d3dadb223a96f25350",
+      "page": 113,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 2,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 3,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 4,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 5,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 8,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 9,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 10,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 12,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 18,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 19,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 20,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 21,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 22,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 23,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 24,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 25,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 26,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 27,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 28,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 29,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 30,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 31,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 32,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 33,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 35,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 36,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 37,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 38,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 39,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 40,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 41,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 42,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 43,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 44,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 45,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 46,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 47,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 48,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 49,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 50,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 77,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 87,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 118,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Bank_of_America/Bank_of_America_2025_Annual_Report.pdf",
+      "sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "page": 120,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2022_Annual_Report.pdf",
+      "sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "page": 1,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2022_Annual_Report.pdf",
+      "sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "page": 3,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2022_Annual_Report.pdf",
+      "sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "page": 4,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2022_Annual_Report.pdf",
+      "sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "page": 73,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2022_Annual_Report.pdf",
+      "sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "page": 109,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2022_Annual_Report.pdf",
+      "sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "page": 116,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2022_Annual_Report.pdf",
+      "sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "page": 119,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2022_Annual_Report.pdf",
+      "sha256": "379e6d149b54bab7ad91967b3f5b74848124a3748f35746a0f1327340b639e3b",
+      "page": 345,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "page": 2,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "page": 3,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "page": 4,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "page": 7,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "page": 12,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "page": 78,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "page": 114,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "page": 121,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "page": 124,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "page": 1,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "page": 2,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "page": 3,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "page": 6,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "page": 13,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "page": 80,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "page": 115,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "page": 121,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "page": 124,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "page": 341,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "page": 4,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "page": 5,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "page": 10,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "page": 11,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "page": 18,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "page": 19,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "page": 79,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "page": 114,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "page": 120,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7",
+      "page": 123,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2022_Annual_Report.pdf",
+      "sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "page": 9,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2022_Annual_Report.pdf",
+      "sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "page": 11,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2022_Annual_Report.pdf",
+      "sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "page": 12,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2022_Annual_Report.pdf",
+      "sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "page": 13,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2022_Annual_Report.pdf",
+      "sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "page": 15,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2022_Annual_Report.pdf",
+      "sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016",
+      "page": 19,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2023_Annual_Report.pdf",
+      "sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "page": 10,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2023_Annual_Report.pdf",
+      "sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "page": 11,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2023_Annual_Report.pdf",
+      "sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "page": 12,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2023_Annual_Report.pdf",
+      "sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "page": 13,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2023_Annual_Report.pdf",
+      "sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3",
+      "page": 19,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+      "sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "page": 12,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "page": 1,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "page": 2,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "page": 3,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "page": 4,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "page": 9,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "page": 12,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "page": 14,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "page": 16,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "page": 18,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "page": 20,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "page": 21,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "page": 157,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+      "sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "page": 1,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+      "sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "page": 2,
+      "triage": "PENDING_DETAIL_REVIEW",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+      "sha256": "bb71610aa5ef72f080354f8f414d5d5ed17b036220fb97c4dc550e89e82c4775",
+      "page": 3,
+      "triage": "PRIORITY_FULL_RESOLUTION",
+      "status": "PENDING_FULL_REVIEW"
+    }
+  ],
+  "note": "All pages still pending full-resolution evidence review. Threshold detects large embedded images only, not all vector or small graphics.",
+  "additional_layout_review_pages": [
+    {
+      "path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+      "sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "page": 18,
+      "triage": "LAYOUT_FALLBACK",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+      "sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "page": 21,
+      "triage": "LAYOUT_FALLBACK",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+      "sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "page": 32,
+      "triage": "LAYOUT_FALLBACK",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+      "sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "page": 47,
+      "triage": "LAYOUT_FALLBACK",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Wells_Fargo/Wells_Fargo_2022_Annual_Report.pdf",
+      "sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "page": 48,
+      "triage": "LAYOUT_FALLBACK",
+      "status": "PENDING_FULL_REVIEW"
+    },
+    {
+      "path": "data/Wells_Fargo/Wells_Fargo_2024_Annual_Report.pdf",
+      "sha256": "2e6f248c7e2fb4078aa0a09a3cb6cd027406da4057acd2b543869d831f1b093c",
+      "page": 196,
+      "triage": "LAYOUT_FALLBACK",
+      "status": "PENDING_FULL_REVIEW"
+    }
+  ],
+  "sha256": "57a62fb813a58490d61556a87a1cb705fad627ffe36c70a347c4e7cd5e95b6e2"
+}

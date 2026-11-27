@@ -1,0 +1,36 @@
+{
+  "engine": "fused",
+  "invocation_wall_seconds": 0.3039379540000482,
+  "dispatch_blocked": false,
+  "planned_groups": 6,
+  "total_document_groups": 104,
+  "facts": 0,
+  "coded_candidates": 0,
+  "ranked_pairs": 0,
+  "formal_approvals": 0,
+  "provider_attempts": 0,
+  "injected_attempts": 0,
+  "new_attempts_this_invocation": 0,
+  "candidate_snapshot_sha256": "5cc864f48f405ec22bfb15522f8fdf4d4e637ff86aa3c5e3a35e19230491c4a5",
+  "accepted_extraction_groups": 0,
+  "provider_elapsed_seconds": null,
+  "provider_usage": {
+    "input_tokens": {
+      "reported_sum": null,
+      "reported_count": 0
+    },
+    "output_tokens": {
+      "reported_sum": null,
+      "reported_count": 0
+    },
+    "total_tokens": {
+      "reported_sum": null,
+      "reported_count": 0
+    }
+  },
+  "limitations": [
+    "Development pilot, not full-document coverage or independent benchmark.",
+    "Existing R2 partitions retained for comparability; no token estimate or optimized chunk size established.",
+    "No automatic approval or cross-document baseline grouping."
+  ]
+}

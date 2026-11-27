@@ -1,0 +1,114 @@
+{
+  "snapshots": [
+    {
+      "archive": "BankAI_Compact_Analysis_Results(2).zip",
+      "path": "citi_annual\\combined_candidate_snapshot.json",
+      "sha256": "2a36ca6a0bd96a3b9a0f0808a62a08be81f5dd1b8f65bb2ff876ea8a78268660"
+    },
+    {
+      "archive": "BankAI_Corpus_Analysis_Results(1).zip",
+      "path": "batch/document_01/candidate_snapshot.json",
+      "sha256": "c785738b0a476bea0cad52b35e64be0a0a0ff8c67d3787e942eb22284b31a737"
+    },
+    {
+      "archive": "BankAI_Corpus_Analysis_Results(1).zip",
+      "path": "batch/document_02/candidate_snapshot.json",
+      "sha256": "d2893bd13a04df27de39cc878db27e0fd99279b3e28956a6c4202f90bbb983a3"
+    },
+    {
+      "archive": "BankAI_Corpus_Analysis_Results(1).zip",
+      "path": "batch/document_03/candidate_snapshot.json",
+      "sha256": "9dfdcbcf33e6a41a288ff3c2556d7df43a5a23746406b3db40dadb67085f83f2"
+    },
+    {
+      "archive": "BankAI_Corpus_Analysis_Results(1).zip",
+      "path": "batch/document_04/candidate_snapshot.json",
+      "sha256": "cc41bd731d64ad745b1bd4639bbe5004a8e9d867615f351dcb5dd52feb106f25"
+    },
+    {
+      "archive": "BankAI_Corpus_Analysis_Results(1).zip",
+      "path": "batch/document_05/candidate_snapshot.json",
+      "sha256": "c0ab4f6564a989fefbce8a116fdd57a70c92e5664ebf5644e35549f178a19759"
+    },
+    {
+      "archive": "BankAI_Corpus_Analysis_Results(1).zip",
+      "path": "batch/document_06/candidate_snapshot.json",
+      "sha256": "fe8ac8468f3f9520c88c533e2016e76cddaf198b214c77be07cc407ad631d04b"
+    },
+    {
+      "archive": "BankAI_Corpus_Analysis_Results(1).zip",
+      "path": "batch/document_07/candidate_snapshot.json",
+      "sha256": "835c972500bf9bc872bf43582232ee34e8428f81672a9247d2bad6c40f617b5b"
+    },
+    {
+      "archive": "BankAI_Corpus_Analysis_Results(1).zip",
+      "path": "batch/document_08/candidate_snapshot.json",
+      "sha256": "a45959d15f8c1e0ec424a48f1dd296529019af9817040615bb899ce1acc69fae"
+    },
+    {
+      "archive": "BankAI_Corpus_Analysis_Results(1).zip",
+      "path": "batch/document_09/candidate_snapshot.json",
+      "sha256": "bab195e0f1eb3d47b049fc86e263838ec8a28e08cb299060241c4c3a5d44523c"
+    },
+    {
+      "archive": "BankAI_Corpus_Analysis_Results(1).zip",
+      "path": "batch/document_10/candidate_snapshot.json",
+      "sha256": "22c55dcec79eed24ff8323f28dbcf21309ac531983399b2aea14cded540e0f22"
+    }
+  ],
+  "recovered_codes": [
+    {
+      "commitment_id": "r2commit_f379c868a6f52f18fadf",
+      "fact_id": "r2f_926e9fb27b326bd4e2de",
+      "source": "prior Citi annual mechanical review",
+      "attempt": 21,
+      "status": "MECHANICALLY_RECOVERED_PENDING_SEMANTIC_REVIEW"
+    },
+    {
+      "commitment_id": "r2commit_3a275d070fe6430f553a",
+      "fact_id": "r2f_a2b85bdcdf5f9b9df5c4",
+      "source": "prior Citi annual mechanical review",
+      "attempt": 142,
+      "status": "MECHANICALLY_RECOVERED_PENDING_SEMANTIC_REVIEW"
+    },
+    {
+      "commitment_id": "r2commit_0f7c076d1f9a9b3275cb",
+      "fact_id": "r2f_63c7e0e634607dea9728",
+      "source": "prior Citi annual mechanical review",
+      "attempt": 143,
+      "status": "MECHANICALLY_RECOVERED_PENDING_SEMANTIC_REVIEW"
+    },
+    {
+      "commitment_id": "r2commit_c1f68a0b279c11509534",
+      "fact_id": "r2f_d7e59a4338434a8fff0e",
+      "source": "prior Citi annual mechanical review",
+      "attempt": 144,
+      "status": "MECHANICALLY_RECOVERED_PENDING_SEMANTIC_REVIEW"
+    },
+    {
+      "commitment_id": "r2commit_e449c69d5a248a0aa18c",
+      "fact_id": "r2f_5c9d21454506b46b2f8c",
+      "source": "batch/document_08/coding_review.json",
+      "attempt": 97,
+      "status": "RECOVERED_PENDING_SEMANTIC_REVIEW"
+    },
+    {
+      "commitment_id": "r2commit_c8eafd27c13370d7caa5",
+      "fact_id": "r2f_586eaa17b42c2fea0652",
+      "source": "batch/document_09/coding_review.json",
+      "attempt": 98,
+      "status": "RECOVERED_PENDING_SEMANTIC_REVIEW"
+    },
+    {
+      "commitment_id": "r2commit_ab5dcf9b1e94bd125798",
+      "fact_id": "r2f_83b0ac41dc323256439d",
+      "source": "batch/document_09/coding_review.json",
+      "attempt": 130,
+      "status": "RECOVERED_PENDING_SEMANTIC_REVIEW"
+    }
+  ],
+  "limitations": [
+    "Candidate-only, not independent semantic review or formal research data.",
+    "Recovered code entries from previously validated sidecars, not new source validation in this merge."
+  ]
+}

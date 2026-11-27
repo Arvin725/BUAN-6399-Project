@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "reviewer_type": "AI_DEVELOPER_SOURCE_REVIEW",
+  "source_sha256": "8e1a7af8ecaddbcceeaa9907cc53fd172a0c425825d3f3a674d97471bf1d142a",
+  "decisions": [
+    {
+      "candidate_id": 1,
+      "verdict": "PROGRAM_HISTORY",
+      "program": "Erica (consumer assistant)",
+      "reason": "The later engagement observation is real but does not measure the specific information-delivery capability."
+    },
+    {
+      "candidate_id": 2,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Original model decision failed endpoint evidence or ordering validation; preserve it, do not repair by borrowing context or promoting it."
+    },
+    {
+      "candidate_id": 18,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Original model decision failed endpoint evidence or ordering validation; preserve it, do not repair by borrowing context or promoting it."
+    },
+    {
+      "candidate_id": 19,
+      "verdict": "DETAIL_FOLLOWUP",
+      "program": "Erica (consumer assistant)",
+      "reason": "Both excerpts explicitly concern cumulative client interactions since launch. Later cumulative use is supported; no exact cutoff or growth rate is inferred."
+    },
+    {
+      "candidate_id": 20,
+      "verdict": "PROGRAM_HISTORY",
+      "program": "Erica (consumer assistant)",
+      "reason": "Quarterly interactions and engagement growth are different measures; retain as separate observations."
+    },
+    {
+      "candidate_id": 28,
+      "verdict": "PROGRAM_HISTORY",
+      "program": "Erica (consumer assistant)",
+      "reason": "Annual interactions and client count describe different measures of the same consumer assistant."
+    },
+    {
+      "candidate_id": 29,
+      "verdict": "PROGRAM_HISTORY",
+      "program": "Erica (consumer assistant)",
+      "reason": "Annual and lifetime interactions are separate measurement bases; retain in program history, not as a like-for-like result."
+    },
+    {
+      "candidate_id": 57,
+      "verdict": "PROGRAM_HISTORY",
+      "program": "CashPro Chat",
+      "reason": "Live-agent chat decline and response time are distinct operational metrics; no evidence the former changed further."
+    },
+    {
+      "candidate_id": 58,
+      "verdict": "PROGRAM_HISTORY",
+      "program": "CashPro Chat",
+      "reason": "Chat volume growth and response time are distinct measures, not evidence of further volume growth."
+    },
+    {
+      "candidate_id": 60,
+      "verdict": "PROGRAM_HISTORY",
+      "program": "Erica (consumer assistant)",
+      "reason": "Year-over-year percentage and annual count are different measures, not a comparable series."
+    },
+    {
+      "candidate_id": 62,
+      "verdict": "PROGRAM_PROGRESS",
+      "program": "CashPro Chat",
+      "reason": "2023 treasury chat integration and 2025 client use of the same chat service support actual product adoption; not evidence specifically of FAQ/navigation usage."
+    },
+    {
+      "candidate_id": 70,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Original model decision failed endpoint evidence or ordering validation; preserve it, do not repair by borrowing context or promoting it."
+    },
+    {
+      "candidate_id": 75,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Original model decision failed endpoint evidence or ordering validation; preserve it, do not repair by borrowing context or promoting it."
+    },
+    {
+      "candidate_id": 83,
+      "verdict": "PROGRAM_HISTORY",
+      "program": "Erica (consumer assistant)",
+      "reason": "Earlier percentage growth and later annual count support product history only."
+    },
+    {
+      "candidate_id": 87,
+      "verdict": "DETAIL_FOLLOWUP",
+      "program": "AI-assisted software development",
+      "reason": "2023 explicitly pilots AI in internal coding; 2025 explicitly reports actual use by Global Technology staff and reported core-work savings. No proof of same tool or causal ROI."
+    },
+    {
+      "candidate_id": 101,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Original model decision failed endpoint evidence or ordering validation; preserve it, do not repair by borrowing context or promoting it."
+    },
+    {
+      "candidate_id": 121,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Later endpoint jointly describes Chat and Search. Keep as unresolved compound claim rather than attach it to either product alone."
+    },
+    {
+      "candidate_id": 125,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Earlier CashPro context and later combined Chat/Search claim do not establish a distinct Chat endpoint; defer."
+    },
+    {
+      "candidate_id": 136,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Original model decision failed endpoint evidence or ordering validation; preserve it, do not repair by borrowing context or promoting it."
+    },
+    {
+      "candidate_id": 140,
+      "verdict": "PROGRAM_HISTORY",
+      "program": "Erica (consumer assistant)",
+      "reason": "Lifetime interactions and later quarterly use are different measurement bases."
+    },
+    {
+      "candidate_id": 153,
+      "verdict": "NOT_SUPPORTED",
+      "program": null,
+      "reason": "Generic strategic-value quotation about evolving AI tools does not show a specific outcome of the earlier chat deployment."
+    },
+    {
+      "candidate_id": 164,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Combined Chat/Search adoption statement is not an individual Search metric; 2023 and 2025 source descriptions also give different launch months. Do not infer a resolved chronology."
+    },
+    {
+      "candidate_id": 171,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Shared Erica technology and broad Global Payments Solutions client base do not establish the exact same CashPro Chat use case."
+    },
+    {
+      "candidate_id": 176,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Headline combines Chat and Search and cannot be attached as an atomic Chat detail."
+    },
+    {
+      "candidate_id": 192,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Headline jointly refers to Chat and Search; neither a separate Chat claim nor proof of an Erica-specific outcome."
+    },
+    {
+      "candidate_id": 218,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Original model decision failed endpoint evidence or ordering validation; preserve it, do not repair by borrowing context or promoting it."
+    },
+    {
+      "candidate_id": 269,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Original model decision failed endpoint evidence or ordering validation; preserve it, do not repair by borrowing context or promoting it."
+    },
+    {
+      "candidate_id": 336,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Original model decision failed endpoint evidence or ordering validation; preserve it, do not repair by borrowing context or promoting it."
+    },
+    {
+      "candidate_id": 338,
+      "verdict": "DETAIL_FOLLOWUP",
+      "program": "AI-assisted software development",
+      "reason": "2024 identifies faster development/testing as an AI implementation focus; 2025 explicitly describes engineers writing and reviewing code with AI. Supports the coding portion, not proof of testing improvements."
+    },
+    {
+      "candidate_id": 344,
+      "verdict": "PROGRAM_HISTORY",
+      "program": "AI-assisted software development",
+      "reason": "2024 risk disclosure describes broad existing use for development and testing; 2025 code-review time is narrower. Retain separate context; do not duplicate the earlier focus or count a second outcome."
+    },
+    {
+      "candidate_id": 349,
+      "verdict": "DEFER",
+      "program": null,
+      "reason": "Original model decision failed endpoint evidence or ordering validation; preserve it, do not repair by borrowing context or promoting it."
+    },
+    {
+      "candidate_id": 352,
+      "verdict": "DETAIL_FOLLOWUP",
+      "program": "AI-assisted software development",
+      "reason": "2024 development/testing objective and 2025 code-review assistant 75% time reduction support reported progress in code review only. Same earlier detail as 338; no testing result or independent causal ROI."
+    },
+    {
+      "candidate_id": 370,
+      "verdict": "DETAIL_FOLLOWUP",
+      "program": "Fargo",
+      "reason": "2022 announcement promises Spanish support; 2023 annual report explicitly confirms Spanish capability was expanded for customers."
+    },
+    {
+      "candidate_id": 371,
+      "verdict": "DETAIL_FOLLOWUP",
+      "program": "Fargo",
+      "reason": "2023 report confirms Fargo introduction; 2025 explicitly reports nearly 600 million autonomous customer interactions of Fargo. Actual adoption after deployment, not comparable numerical growth."
+    },
+    {
+      "candidate_id": 390,
+      "verdict": "NOT_SUPPORTED",
+      "program": null,
+      "reason": "Total customer interactions do not demonstrate Spanish-language feature use; separate Spanish implementation evidence belongs to candidate 370."
+    },
+    {
+      "candidate_id": 391,
+      "verdict": "NOT_SUPPORTED",
+      "program": null,
+      "reason": "Product introduction alone does not establish Spanish feature realization; use the actual Spanish claim rather than nearby unrelated endpoint."
+    },
+    {
+      "candidate_id": 400,
+      "verdict": "DETAIL_FOLLOWUP",
+      "program": "Fargo",
+      "reason": "2022 annual report states development completed; 2023 annual report states actual introduction. Ordered reports support rollout progression, without inventing publication dates."
+    },
+    {
+      "candidate_id": 402,
+      "verdict": "NOT_SUPPORTED",
+      "program": null,
+      "reason": "Total autonomous customer interactions do not confirm the planned predictive personalization function."
+    },
+    {
+      "candidate_id": 409,
+      "verdict": "PROGRAM_PROGRESS",
+      "program": "Fargo",
+      "reason": "The earlier employee availability and planned customer rollout are described together. Later consumer use demonstrates product rollout progression, not employee adoption or the same population metric."
+    },
+    {
+      "candidate_id": 410,
+      "verdict": "DETAIL_FOLLOWUP",
+      "program": "Fargo",
+      "reason": "Earlier explicitly planned customer rollout and later reported actual customer interactions support realization of customer rollout; not a precise event date."
+    },
+    {
+      "candidate_id": 411,
+      "verdict": "PROGRAM_HISTORY",
+      "program": "Fargo",
+      "reason": "Overall interaction count is not a measure of personalized, convenient or simple experience."
+    },
+    {
+      "candidate_id": 465,
+      "verdict": "NOT_SUPPORTED",
+      "program": null,
+      "reason": "Total customer use does not prove the specific investment-goal insight feature was delivered."
+    },
+    {
+      "candidate_id": 466,
+      "verdict": "NOT_SUPPORTED",
+      "program": null,
+      "reason": "Total customer use does not prove the specific debt-consolidation insight feature was delivered."
+    }
+  ],
+  "scope": "All 33 structurally accepted followup proposals and 10 unresolved raw followup proposals; not all 478 semantic decisions."
+}

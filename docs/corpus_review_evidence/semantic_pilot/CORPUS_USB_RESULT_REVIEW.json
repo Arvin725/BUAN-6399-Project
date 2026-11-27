@@ -1,0 +1,77 @@
+{
+  "source_zip": "BankAI_Corpus_US_Bancorp_Results.zip",
+  "sha256": "5ac396d26699dcd4f91855b04e70dfcd9a62c4e4643413f957bb722cb421711f",
+  "new_receipts": 39,
+  "historical_receipts_before": 56,
+  "cumulative_semantic_receipts": 95,
+  "input_tokens": 444006,
+  "output_tokens": 111129,
+  "provider_seconds": 678.079,
+  "historical_rate_estimate_usd": 0.0999651,
+  "replay": "All 39 wire digests and source-bound projection reproduced; Pydantic 2.13/2.14 diagnostic URL suffix differs, no semantic difference.",
+  "counts": {
+    "raw": 169,
+    "keep": 107,
+    "exclude": 51,
+    "quarantined": 11,
+    "supplement_cards": 16,
+    "all_cards": 123,
+    "identified": 88,
+    "excluded_after_identity": 31,
+    "context_only": 4,
+    "details": 86,
+    "initiatives": 50,
+    "AI": {
+      "imported_documents": 6,
+      "initiatives": 6,
+      "details": 11,
+      "followed_initiatives": 0,
+      "followed_details": 0
+    },
+    "DIGITAL": {
+      "imported_documents": 6,
+      "initiatives": 44,
+      "details": 75,
+      "followed_initiatives": 0,
+      "followed_details": 0
+    },
+    "tracking_reviewed_details": 14,
+    "tracking_not_reviewed_details": 72
+  },
+  "source_review": [
+    {
+      "file": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+      "pdf_page": 17,
+      "quote": "increase developer productivity with faster code development and testing",
+      "assessment": "Specific AI use focus; not proof of completed rollout.",
+      "source_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d"
+    },
+    {
+      "file": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "pdf_page": 13,
+      "quote": "Our GenAI-powered code-review assistant reduces review time by 75%",
+      "assessment": "Reported operational benefit, not causal estimate or comparable trend; present in latest isolated result.",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1"
+    },
+    {
+      "file": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "pdf_page": 13,
+      "quote": "Our bilingual U.S. Bank Smart Assistant® is used 2.5 million times monthly through our website and mobile app and leverages advanced machine learning and conversational AI",
+      "assessment": "Explicit AI and adoption; absent from current projection and original covered blocks.",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1"
+    },
+    {
+      "file": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "pdf_page": 13,
+      "quote": "A GenAI-powered assistant helps our contact center agents provide better and faster assistance when a client calls.",
+      "assessment": "Concrete observed agent assistance, not customer-facing virtual assistant, no measured call duration; absent current projection.",
+      "source_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1"
+    }
+  ],
+  "limits": [
+    "No accepted links in original USB result; three rejected Avvance digital proposals are different feature scope.",
+    "2024 and 2025 annual report year is not publication date or event date. Qualitative progress requires two source-supported common-use and population claims.",
+    "Eleven source-rejected readings remain unresolved; no forced recovery. Targeted expansion is not full-document recall.",
+    "AI scope and dedup results remain provisional."
+  ]
+}

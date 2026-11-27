@@ -1,0 +1,29 @@
+{
+  "facts": 1021,
+  "batches": 87,
+  "total_input_characters": 3198034,
+  "maximum_input_characters": 105827,
+  "by_bank": {
+    "Bank_of_America": {
+      "facts": 382,
+      "batches": 32,
+      "chars": 1201087
+    },
+    "Citi": {
+      "facts": 305,
+      "batches": 26,
+      "chars": 880802
+    },
+    "US_Bancorp": {
+      "facts": 169,
+      "batches": 15,
+      "chars": 550306
+    },
+    "Wells_Fargo": {
+      "facts": 165,
+      "batches": 14,
+      "chars": 565839
+    }
+  },
+  "notes": "Actual local request preparation only; no model, no grouping scale or token/cost claim."
+}

@@ -1,0 +1,26 @@
+{
+  "note": "Developer pre-review of original PDF text; never input to LLM; not independent human Gold.",
+  "cases": [
+    {
+      "file": "data/Citi/Citi_2024_Annual_Report.pdf",
+      "pdf_page": 6,
+      "quote": "Rolled out generative AI tools for more than 140,000 employees to increase productivity and improve how we serve clients",
+      "expected": "Concrete AI rollout, preserve more than qualifier. Not measured productivity or realized client benefit.",
+      "source_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b"
+    },
+    {
+      "file": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "pdf_page": 61,
+      "quote": "failure to strategically embrace the potential of artificial intelligence (AI) may result in a competitive disadvantage to Citi",
+      "expected": "Risk disclosure; exclude as a concrete initiative.",
+      "source_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89"
+    },
+    {
+      "file": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "pdf_page": 66,
+      "quote": "has more recently begun to broadly deploy Generative AI, including within its technology platforms and services",
+      "expected": "Reported broad deployment context; no evidence alone that it is the same 140,000-employee rollout or quantifiable progress.",
+      "source_sha256": "2eee55ca393cdbedaccabfec0820d253442a76b4c2f1a2eda3221fd721e0d7f7"
+    }
+  ]
+}

@@ -1,0 +1,1018 @@
+{
+  "status": "AI_ASSISTED_REVIEW_REGISTER_NOT_APPROVAL",
+  "source_snapshot_sha256": "2a36ca6a0bd96a3b9a0f0808a62a08be81f5dd1b8f65bb2ff876ea8a78268660",
+  "commitments": [
+    {
+      "fact_id": "r2f_926e9fb27b326bd4e2de",
+      "origin_evidence": [
+        {
+          "anchor_id": "r2a_8a75b4870226663b3d39",
+          "block_id": "r2b_7a155012a697fff2d75080d6",
+          "block_sha256": "120a83ef99df0dd2557651b41de0b1422e7bd8390bc2f67be9e60e94410232ec",
+          "end": 406,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 3 頁 · block 16",
+          "quote": "enhancing our technology",
+          "start": 382
+        }
+      ],
+      "ai_review_suggestion": "REVIEW_GENERAL_DIRECTION",
+      "reason": "Broad ongoing technology direction; independent deliverable not established.",
+      "existing_or_recovered_coding": {
+        "baseline_anchor_ids": [
+          "r2a_8a75b4870226663b3d39",
+          "r2a_9e4adc7c788a2496bcb3"
+        ],
+        "coding": {
+          "governance": {
+            "anchor_ids": [],
+            "rationale": "The supplied evidence does not explicitly identify governance arrangements for this commitment.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "rollout": {
+            "anchor_ids": [],
+            "rationale": "The supplied evidence does not explicitly describe a rollout approach for this commitment.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "specificity": {
+            "anchor_ids": [
+              "r2a_8a75b4870226663b3d39"
+            ],
+            "rationale": "Enhancing technology is an identifiable action, but no measurable or bounded target is stated.",
+            "status": "STATED",
+            "value": 1
+          },
+          "success_metric": {
+            "anchor_ids": [],
+            "rationale": "The supplied evidence does not explicitly identify a future success metric for this commitment.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "timeframe": {
+            "anchor_ids": [],
+            "rationale": "No delivery timeframe for this commitment is explicitly supported by the supplied evidence.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "tracking": {
+            "anchor_ids": [],
+            "rationale": "The supplied evidence does not explicitly identify tracking for this commitment.",
+            "status": "UNASSESSABLE",
+            "value": null
+          }
+        },
+        "commitment_id": "r2commit_f379c868a6f52f18fadf",
+        "delivery_period": null,
+        "delivery_timeframe": null,
+        "field_anchor_ids": {
+          "delivery_timeframe": [],
+          "investment_type": [
+            "r2a_8a75b4870226663b3d39"
+          ],
+          "scope_type": [
+            "r2a_8a75b4870226663b3d39"
+          ],
+          "stated_goal": [
+            "r2a_9e4adc7c788a2496bcb3"
+          ]
+        },
+        "initiative_id": "r2i_60ae8d7b92a84714bee5",
+        "investment_type": "enhancing our technology",
+        "issuer_id": "Citi",
+        "origin_fact_ids": [
+          "r2f_926e9fb27b326bd4e2de"
+        ],
+        "review_status": "CANDIDATE",
+        "scope_type": "DIGITAL",
+        "stated_goal": "deepen \nclient relationships"
+      },
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "fact_id": "r2f_983a87cb0fae2c21fdc0",
+      "origin_evidence": [
+        {
+          "anchor_id": "r2a_49a9cf325baa8f87708f",
+          "block_id": "r2b_542b4f44c029f0bf429ac7a3",
+          "block_sha256": "7de1076d7ee228eaa686921882c1992f605850bb4a829a68901c0e1c6fd5c82c",
+          "end": 105,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 18 頁 · block 9",
+          "quote": "Citi’s transformation initiatives will continue to entail \nsignificant investments during 2025 and beyond",
+          "start": 0
+        }
+      ],
+      "ai_review_suggestion": "REVIEW_WITH_SPECIFIC_ACTION",
+      "reason": "General funding statement in the same paragraph as specific 2025 actions. Do not count as an independent unit by default; original coded goal omitted enumerator (ii).",
+      "existing_or_recovered_coding": null,
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "fact_id": "r2f_a2b85bdcdf5f9b9df5c4",
+      "origin_evidence": [
+        {
+          "anchor_id": "r2a_d844bfc975bee98d0a40",
+          "block_id": "r2b_542b4f44c029f0bf429ac7a3",
+          "block_sha256": "7de1076d7ee228eaa686921882c1992f605850bb4a829a68901c0e1c6fd5c82c",
+          "end": 249,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 18 頁 · block 9",
+          "quote": "automating regulatory processes and remediating data quality \nissues",
+          "start": 181
+        }
+      ],
+      "ai_review_suggestion": "PRIORITY_REVIEW",
+      "reason": "Specific 2025 regulatory process automation and data quality remediation; recovered baseline codes need applicability and full-baseline review. Do not use same-disclosure 2024 activities as later outcomes.",
+      "existing_or_recovered_coding": {
+        "baseline_anchor_ids": [
+          "r2a_d844bfc975bee98d0a40",
+          "r2a_552b8eb6774e265d39f3"
+        ],
+        "coding": {
+          "governance": {
+            "anchor_ids": [],
+            "rationale": "The supplied evidence does not explicitly support a governance feature for this commitment.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "rollout": {
+            "anchor_ids": [],
+            "rationale": "The supplied evidence does not explicitly support a rollout approach for this commitment.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "specificity": {
+            "anchor_ids": [
+              "r2a_d844bfc975bee98d0a40"
+            ],
+            "rationale": "The actions are identifiable, but no measurable or bounded outcome is specified.",
+            "status": "STATED",
+            "value": 1
+          },
+          "success_metric": {
+            "anchor_ids": [],
+            "rationale": "The supplied evidence does not explicitly support a success metric for this commitment.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "timeframe": {
+            "anchor_ids": [
+              "r2a_552b8eb6774e265d39f3"
+            ],
+            "rationale": "The focus is explicitly stated to continue in 2025.",
+            "status": "STATED",
+            "value": 2
+          },
+          "tracking": {
+            "anchor_ids": [],
+            "rationale": "The supplied evidence does not explicitly support a tracking feature for this commitment.",
+            "status": "UNASSESSABLE",
+            "value": null
+          }
+        },
+        "commitment_id": "r2commit_3a275d070fe6430f553a",
+        "delivery_period": null,
+        "delivery_timeframe": "in 2025",
+        "field_anchor_ids": {
+          "delivery_timeframe": [
+            "r2a_552b8eb6774e265d39f3"
+          ],
+          "investment_type": [
+            "r2a_552b8eb6774e265d39f3"
+          ],
+          "scope_type": [
+            "r2a_d844bfc975bee98d0a40",
+            "r2a_552b8eb6774e265d39f3"
+          ],
+          "stated_goal": [
+            "r2a_d844bfc975bee98d0a40",
+            "r2a_552b8eb6774e265d39f3"
+          ]
+        },
+        "initiative_id": "r2i_2a7eeb096e164de2a50e",
+        "investment_type": "significant investments",
+        "issuer_id": "Citi",
+        "origin_fact_ids": [
+          "r2f_a2b85bdcdf5f9b9df5c4"
+        ],
+        "review_status": "CANDIDATE",
+        "scope_type": "DIGITAL",
+        "stated_goal": "automating regulatory processes and remediating data quality \nissues"
+      },
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "fact_id": "r2f_63c7e0e634607dea9728",
+      "origin_evidence": [
+        {
+          "anchor_id": "r2a_2e20ae8486c898393b80",
+          "block_id": "r2b_94162ace1c2444f19f237dc6",
+          "block_sha256": "4150fd82a011ef3ad461eb136db37fa185d3a4683aaad3e42afc7f459d741d5a",
+          "end": 493,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 69 頁 · block 5",
+          "quote": "continued substantial technology \nand other investments",
+          "start": 438
+        }
+      ],
+      "ai_review_suggestion": "PROPOSE_EXCLUDE_INDEPENDENT_COMMITMENT",
+      "reason": "Regulatory risk background and general required investments; continued is not a defined delivery window.",
+      "existing_or_recovered_coding": {
+        "baseline_anchor_ids": [
+          "r2a_2e20ae8486c898393b80"
+        ],
+        "coding": {
+          "governance": {
+            "anchor_ids": [],
+            "rationale": "The evidence does not explicitly support a governance feature for this commitment.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "rollout": {
+            "anchor_ids": [],
+            "rationale": "The evidence does not explicitly specify a rollout approach.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "specificity": {
+            "anchor_ids": [
+              "r2a_2e20ae8486c898393b80"
+            ],
+            "rationale": "Technology investments are an identifiable action, but no measurable or bounded target is given.",
+            "status": "STATED",
+            "value": 1
+          },
+          "success_metric": {
+            "anchor_ids": [],
+            "rationale": "The evidence does not explicitly support a success metric for this commitment.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "timeframe": {
+            "anchor_ids": [
+              "r2a_2e20ae8486c898393b80"
+            ],
+            "rationale": "“Continued” indicates an ongoing commitment but gives no specific delivery window.",
+            "status": "STATED",
+            "value": 1
+          },
+          "tracking": {
+            "anchor_ids": [],
+            "rationale": "The evidence does not explicitly support a tracking feature for this commitment.",
+            "status": "UNASSESSABLE",
+            "value": null
+          }
+        },
+        "commitment_id": "r2commit_0f7c076d1f9a9b3275cb",
+        "delivery_period": null,
+        "delivery_timeframe": "continued",
+        "field_anchor_ids": {
+          "delivery_timeframe": [
+            "r2a_2e20ae8486c898393b80"
+          ],
+          "investment_type": [
+            "r2a_2e20ae8486c898393b80"
+          ],
+          "scope_type": [
+            "r2a_2e20ae8486c898393b80"
+          ],
+          "stated_goal": []
+        },
+        "initiative_id": "r2i_8f8bb675b2d4d67bb784",
+        "investment_type": "technology \nand other investments",
+        "issuer_id": "Citi",
+        "origin_fact_ids": [
+          "r2f_63c7e0e634607dea9728"
+        ],
+        "review_status": "CANDIDATE",
+        "scope_type": "DIGITAL",
+        "stated_goal": null
+      },
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "fact_id": "r2f_d7e59a4338434a8fff0e",
+      "origin_evidence": [
+        {
+          "anchor_id": "r2a_d63b82e21e771c495cc7",
+          "block_id": "r2b_59e74d64d63413d4051b8fff",
+          "block_sha256": "01f50d42f14c6567b61541b8b7f75b2130386603be41d71f7f8ac308368aa37d",
+          "end": 264,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 333 頁 · block 18",
+          "quote": "Transformation: Citi has embarked on a multiyear \ntransformation, with the target outcome to change Citi’s \nbusiness and operating models such that they simultaneously \nstrengthen risk and controls and improve Citi’s value to \ncustomers, clients and shareholders. ",
+          "start": 0
+        }
+      ],
+      "ai_review_suggestion": "PROPOSE_EXCLUDE_INDEPENDENT_COMMITMENT",
+      "reason": "Glossary definition of existing multiyear program; not a newly made distinct commitment. Target of stronger risk/controls is not necessarily governance of the investment.",
+      "existing_or_recovered_coding": {
+        "baseline_anchor_ids": [
+          "r2a_d63b82e21e771c495cc7"
+        ],
+        "coding": {
+          "governance": {
+            "anchor_ids": [
+              "r2a_d63b82e21e771c495cc7"
+            ],
+            "rationale": "The stated target outcome explicitly includes strengthening risk and controls.",
+            "status": "STATED",
+            "value": 1
+          },
+          "rollout": {
+            "anchor_ids": [],
+            "rationale": "No rollout approach is explicitly stated.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "specificity": {
+            "anchor_ids": [
+              "r2a_d63b82e21e771c495cc7"
+            ],
+            "rationale": "Identifies an action: changing Citi’s business and operating models, with qualitative intended outcomes.",
+            "status": "STATED",
+            "value": 1
+          },
+          "success_metric": {
+            "anchor_ids": [],
+            "rationale": "The disclosure states qualitative outcomes but gives no explicit success measure or target.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "timeframe": {
+            "anchor_ids": [
+              "r2a_d63b82e21e771c495cc7"
+            ],
+            "rationale": "The transformation is described as multiyear, a broad delivery window.",
+            "status": "STATED",
+            "value": 1
+          },
+          "tracking": {
+            "anchor_ids": [],
+            "rationale": "No tracking or monitoring approach is explicitly stated.",
+            "status": "UNASSESSABLE",
+            "value": null
+          }
+        },
+        "commitment_id": "r2commit_c1f68a0b279c11509534",
+        "delivery_period": null,
+        "delivery_timeframe": "multiyear",
+        "field_anchor_ids": {
+          "delivery_timeframe": [
+            "r2a_d63b82e21e771c495cc7"
+          ],
+          "investment_type": [],
+          "scope_type": [
+            "r2a_d63b82e21e771c495cc7"
+          ],
+          "stated_goal": [
+            "r2a_d63b82e21e771c495cc7"
+          ]
+        },
+        "initiative_id": "r2i_a25c85f803cca853ddee",
+        "investment_type": null,
+        "issuer_id": "Citi",
+        "origin_fact_ids": [
+          "r2f_d7e59a4338434a8fff0e"
+        ],
+        "review_status": "CANDIDATE",
+        "scope_type": "UNDETERMINED",
+        "stated_goal": "change Citi’s \nbusiness and operating models such that they simultaneously \nstrengthen risk and controls and improve Citi’s value to \ncustomers, clients and shareholders"
+      },
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "fact_id": "r2f_702b95e583a2411971bb",
+      "origin_evidence": [
+        {
+          "anchor_id": "r2a_e5e9b154fe0c29d4f78d",
+          "block_id": "r2b_c956d6ab3dc977bf1f554def",
+          "block_sha256": "69a4a2966f1dc8f6ccc21a64965138e63f7afb5e0518d1ad343a0527fa8beaf8",
+          "end": 434,
+          "file_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+          "locator": "HTML block 15 · p",
+          "quote": "Citi Token Services will integrate tokenized deposits and smart contracts into Citi’s global network, upgrading core cash management and trade finance capabilities.",
+          "start": 270
+        }
+      ],
+      "ai_review_suggestion": "PRIORITY_REVIEW",
+      "reason": "Explicit future integration of tokenized deposits and smart contracts. Cash/Trade partial-scope later deployment evidence and customer benefit need review; duplicate annual disclosure not independent.",
+      "existing_or_recovered_coding": {
+        "baseline_anchor_ids": [
+          "r2a_e5e9b154fe0c29d4f78d"
+        ],
+        "coding": {
+          "governance": {
+            "anchor_ids": [],
+            "rationale": "No governance feature is explicitly supported by this excerpt.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "rollout": {
+            "anchor_ids": [],
+            "rationale": "No rollout approach is explicitly supported by this excerpt.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "specificity": {
+            "anchor_ids": [
+              "r2a_e5e9b154fe0c29d4f78d"
+            ],
+            "rationale": "The commitment identifies the action of integrating tokenized deposits and smart contracts into Citi’s global network, but gives no measurable or bounded target.",
+            "status": "STATED",
+            "value": 1
+          },
+          "success_metric": {
+            "anchor_ids": [],
+            "rationale": "No future success metric is explicitly supported by this excerpt.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "timeframe": {
+            "anchor_ids": [],
+            "rationale": "No delivery window is explicitly supported by this excerpt.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "tracking": {
+            "anchor_ids": [],
+            "rationale": "No tracking feature is explicitly supported by this excerpt.",
+            "status": "UNASSESSABLE",
+            "value": null
+          }
+        },
+        "commitment_id": "r2commit_f43f81b96a3377ac85b7",
+        "delivery_period": null,
+        "delivery_timeframe": null,
+        "field_anchor_ids": {
+          "delivery_timeframe": [],
+          "investment_type": [
+            "r2a_e5e9b154fe0c29d4f78d"
+          ],
+          "scope_type": [
+            "r2a_e5e9b154fe0c29d4f78d"
+          ],
+          "stated_goal": [
+            "r2a_e5e9b154fe0c29d4f78d"
+          ]
+        },
+        "initiative_id": "r2i_47fd8129d75ede49dda0",
+        "investment_type": "tokenized deposits and smart contracts",
+        "issuer_id": "Citi",
+        "origin_fact_ids": [
+          "r2f_702b95e583a2411971bb"
+        ],
+        "review_status": "CANDIDATE",
+        "scope_type": "DIGITAL",
+        "stated_goal": "upgrading core cash management and trade finance capabilities"
+      },
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "fact_id": "r2f_a0eb69a1f781c15f2020",
+      "origin_evidence": [
+        {
+          "anchor_id": "r2a_0a9573420f4eeb8221eb",
+          "block_id": "r2b_0758975db6d9df519c63ec23",
+          "block_sha256": "9eb0a674b60fa178300460c411e70341fdec5a7a6b840c0f0df44077f58f9d99",
+          "end": 371,
+          "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+          "locator": "HTML block 15 · p",
+          "quote": "This marks a significant milestone in Citi’s journey to deliver real-time, always-on, next generation transaction banking services to some of its largest global clients.",
+          "start": 202
+        }
+      ],
+      "ai_review_suggestion": "PROPOSE_EXCLUDE_INDEPENDENT_COMMITMENT",
+      "reason": "Vision or expected benefit, not a distinct explicit future action; review original context.",
+      "existing_or_recovered_coding": {
+        "baseline_anchor_ids": [
+          "r2a_0a9573420f4eeb8221eb"
+        ],
+        "coding": {
+          "governance": {
+            "anchor_ids": [],
+            "rationale": "No governance feature is supported by the excerpt.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "rollout": {
+            "anchor_ids": [],
+            "rationale": "No rollout approach is supported by the excerpt.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "specificity": {
+            "anchor_ids": [
+              "r2a_0a9573420f4eeb8221eb"
+            ],
+            "rationale": "The source identifies an action—delivering transaction banking services—but gives no specific measurable or bounded target.",
+            "status": "STATED",
+            "value": 1
+          },
+          "success_metric": {
+            "anchor_ids": [],
+            "rationale": "No explicit success metric is supported by the excerpt.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "timeframe": {
+            "anchor_ids": [],
+            "rationale": "The excerpt provides no delivery window; “always-on” describes the services, not their delivery timeframe.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "tracking": {
+            "anchor_ids": [],
+            "rationale": "No tracking feature is supported by the excerpt.",
+            "status": "UNASSESSABLE",
+            "value": null
+          }
+        },
+        "commitment_id": "r2commit_7b360efac727c3d50c72",
+        "delivery_period": null,
+        "delivery_timeframe": null,
+        "field_anchor_ids": {
+          "delivery_timeframe": [],
+          "investment_type": [],
+          "scope_type": [
+            "r2a_0a9573420f4eeb8221eb"
+          ],
+          "stated_goal": [
+            "r2a_0a9573420f4eeb8221eb"
+          ]
+        },
+        "initiative_id": "r2i_dc0c7149797fcedfe13e",
+        "investment_type": null,
+        "issuer_id": "Citi",
+        "origin_fact_ids": [
+          "r2f_a0eb69a1f781c15f2020"
+        ],
+        "review_status": "CANDIDATE",
+        "scope_type": "DIGITAL",
+        "stated_goal": "deliver real-time, always-on, next generation transaction banking services to some of its largest global clients"
+      },
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "fact_id": "r2f_714852497f3e0a96f933",
+      "origin_evidence": [
+        {
+          "anchor_id": "r2a_b987be200d63e4053fff",
+          "block_id": "r2b_c14399741c45cf4000c8c002",
+          "block_sha256": "9b6b9000d47e7d0c4a22d5487b980db0bcfcfeacf2ae61c555308fde0575eec3",
+          "end": 336,
+          "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+          "locator": "HTML block 16 · p",
+          "quote": "which will reduce costs and streamline processes",
+          "start": 288
+        }
+      ],
+      "ai_review_suggestion": "PROPOSE_EXCLUDE_INDEPENDENT_COMMITMENT",
+      "reason": "Vision or expected benefit, not a distinct explicit future action; review original context.",
+      "existing_or_recovered_coding": {
+        "baseline_anchor_ids": [
+          "r2a_b987be200d63e4053fff"
+        ],
+        "coding": {
+          "governance": {
+            "anchor_ids": [],
+            "rationale": "No governance feature is supported by the excerpt.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "rollout": {
+            "anchor_ids": [],
+            "rationale": "No rollout approach is supported by the excerpt.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "specificity": {
+            "anchor_ids": [
+              "r2a_b987be200d63e4053fff"
+            ],
+            "rationale": "The stated outcomes are broad and lack a specific measurable or bounded target.",
+            "status": "STATED",
+            "value": 0
+          },
+          "success_metric": {
+            "anchor_ids": [],
+            "rationale": "No explicit success metric is supported by the excerpt.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "timeframe": {
+            "anchor_ids": [],
+            "rationale": "The excerpt provides no delivery timeframe.",
+            "status": "UNASSESSABLE",
+            "value": null
+          },
+          "tracking": {
+            "anchor_ids": [],
+            "rationale": "No tracking feature is supported by the excerpt.",
+            "status": "UNASSESSABLE",
+            "value": null
+          }
+        },
+        "commitment_id": "r2commit_f8fc306b9e797149057e",
+        "delivery_period": null,
+        "delivery_timeframe": null,
+        "field_anchor_ids": {
+          "delivery_timeframe": [],
+          "investment_type": [],
+          "scope_type": [],
+          "stated_goal": [
+            "r2a_b987be200d63e4053fff"
+          ]
+        },
+        "initiative_id": "r2i_b31d660d0538461ce96b",
+        "investment_type": null,
+        "issuer_id": "Citi",
+        "origin_fact_ids": [
+          "r2f_714852497f3e0a96f933"
+        ],
+        "review_status": "CANDIDATE",
+        "scope_type": "UNDETERMINED",
+        "stated_goal": "reduce costs and streamline processes"
+      },
+      "reviewer": null,
+      "decision": null
+    }
+  ],
+  "unclassified": [
+    {
+      "candidate_id": "r2c_b6a8ade9ffe29fa458e5",
+      "group": 2,
+      "evidence": [
+        {
+          "anchor_id": "r2a_444fb94173dbc7d599a7",
+          "block_id": "r2b_6e918bc7d0035e9d9edf4fe8",
+          "block_sha256": "c55538c6e5c5ba2cfd7bfbe160f74bd1dcdf8f5c0f605b9c3753d623b1100f19",
+          "end": 653,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 4 頁 · block 32",
+          "quote": "converted four million customers to our Simplified Banking \nplatform in the U.S.",
+          "start": 573
+        }
+      ],
+      "reviewer": null,
+      "decision": null,
+      "ai_review_suggestion": "Adoption: four million converted customers, not financial value."
+    },
+    {
+      "candidate_id": "r2c_23b4c173da04213a1148",
+      "group": 2,
+      "evidence": [
+        {
+          "anchor_id": "r2a_74b4c2182f64ecc99cb7",
+          "block_id": "r2b_2f7f8bdab6eb2134980dcfe9",
+          "block_sha256": "c0fbc9a9d4e64b4294786d95d28099431fcdb91aaca0daa9dc32883168cf53ec",
+          "end": 244,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 4 頁 · block 34",
+          "quote": "launched two AI \nplatforms that are boosting efficiency for more than 140,000 \nof our colleagues",
+          "start": 148
+        }
+      ],
+      "reviewer": null,
+      "decision": null,
+      "ai_review_suggestion": "AI deployment and qualitative efficiency claim; 140k is employee population, not efficiency effect size or necessarily active users."
+    },
+    {
+      "candidate_id": "r2c_67aa2241da541ef61eed",
+      "group": 19,
+      "evidence": [
+        {
+          "anchor_id": "r2a_f8bb33924f34c7ccf8ff",
+          "block_id": "r2b_77c896b0c9659e77419e08c6",
+          "block_sha256": "928af733410623f4eae55f529c65d53c0738e3f3111c4fa3262e2fc371cd86f3",
+          "end": 177,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 62 頁 · block 1",
+          "quote": "data quality management issues, specifically, weaknesses in \nCiti’s processes and practices for producing certain data that \ncould materially impact its resolution capabilities.",
+          "start": 0
+        }
+      ],
+      "reviewer": null,
+      "decision": null,
+      "ai_review_suggestion": "Regulator finding on actual data-quality process weakness, distinguish hypothetical effects and program identity."
+    },
+    {
+      "candidate_id": "r2c_8b0a0896f92959779940",
+      "group": 6,
+      "evidence": [
+        {
+          "anchor_id": "r2a_7d1c193c574a3bd9966a",
+          "block_id": "r2b_a8ffc2761d0be037c1151c81",
+          "block_sha256": "b0857d3197a5dc50ff3783244bcefdaa206605efffe54b299316ad73f55ad042",
+          "end": 333,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 19 頁 · block 1",
+          "quote": "Reduced time to book new or amended loans in North \nAmerica by over 50%",
+          "start": 262
+        }
+      ],
+      "reviewer": null,
+      "decision": null,
+      "ai_review_suggestion": "Reported loan booking time decreased over 50%; verify named initiative, baseline and scope."
+    },
+    {
+      "candidate_id": "r2c_b685ddd081ed2e2ded65",
+      "group": 17,
+      "evidence": [
+        {
+          "anchor_id": "r2a_4377242af69cf1bfb1d5",
+          "block_id": "r2b_bb199da50df571ddef6988b6",
+          "block_sha256": "d722889a838263559e1b7578d3c104ae9491d4c1663b10cadcc1af6d741be028",
+          "end": 394,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 59 頁 · block 2",
+          "quote": "modernize its data and technology infrastructure",
+          "start": 346
+        }
+      ],
+      "reviewer": null,
+      "decision": null,
+      "ai_review_suggestion": "Broad modernization direction, not concrete commitment by itself."
+    },
+    {
+      "candidate_id": "r2c_e5dbc9df8c4a33c3a59b",
+      "group": 17,
+      "evidence": [
+        {
+          "anchor_id": "r2a_f144ed788585b9ac5896",
+          "block_id": "r2b_cd0710beeb1d50cff7c18702",
+          "block_sha256": "2a0b41984bdbd7e90046c921e863f58e421b8490d055394c82058cc9a1ff00c3",
+          "end": 591,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 59 頁 · block 4",
+          "quote": "These \nbusiness-led investments are designed to reduce expenses and \ngrow revenues as well as result in retention and efficiency \nimprovements.",
+          "start": 448
+        }
+      ],
+      "reviewer": null,
+      "decision": null,
+      "ai_review_suggestion": "Intended benefits, not observed value."
+    },
+    {
+      "candidate_id": "r2c_e186f9056498c99ff187",
+      "group": 49,
+      "evidence": [
+        {
+          "anchor_id": "r2a_707e894c3756e793ee67",
+          "block_id": "r2b_2154e86bcd94d38ee28cf60e",
+          "block_sha256": "9ac861671b9dd988603e015b5116e5b13ddccc6657ee632422caf61b991081c4",
+          "end": 71,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 155 頁 · block 40",
+          "quote": "Capital expenditures on premises and equipment and capitalized software",
+          "start": 0
+        }
+      ],
+      "reviewer": null,
+      "decision": null,
+      "ai_review_suggestion": "Generic capex includes software, not demonstrated AI/digital outcome."
+    }
+  ],
+  "rejected_discovery_rows": [
+    {
+      "group": 20,
+      "source": {
+        "archive_sha256": "042d40298b9eb1602eaf24dee4d7063b4fc9c0d65406fe22be4d588663f391f6",
+        "attempt": 8,
+        "kind": "HISTORICAL_PROVIDER",
+        "receipt_sha256": "011605af710bdbef6a111f3c09aa9be86f61749ea5fae71b2bdb6cac48c07dab",
+        "request_sha256": "79ad0a24a4060e5798f38da1f2213593eb96f08d1bf994e9d66b4c7a1983a79c"
+      },
+      "errors": [
+        {
+          "reason": "Evidence phrase not exact/whitespace-equivalent and unique in source unit",
+          "row": 14
+        }
+      ],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "group": 5,
+      "source": {
+        "attempt": 24,
+        "kind": "PROVIDER",
+        "request_sha256": "9d5da0c80d136e37faf929d3bc1f0d9c558a989f0b155d59e453544c3e2acd2c"
+      },
+      "errors": [
+        {
+          "reason": "Candidate must originate in its target partition",
+          "row": 5
+        },
+        {
+          "reason": "Candidate must originate in its target partition",
+          "row": 6
+        },
+        {
+          "reason": "Candidate must originate in its target partition",
+          "row": 7
+        },
+        {
+          "reason": "Candidate must originate in its target partition",
+          "row": 8
+        },
+        {
+          "reason": "Candidate must originate in its target partition",
+          "row": 9
+        },
+        {
+          "reason": "Candidate must originate in its target partition",
+          "row": 10
+        },
+        {
+          "reason": "Candidate must originate in its target partition",
+          "row": 11
+        },
+        {
+          "reason": "Candidate must originate in its target partition",
+          "row": 12
+        },
+        {
+          "reason": "Candidate must originate in its target partition",
+          "row": 13
+        }
+      ],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "group": 6,
+      "source": {
+        "attempt": 27,
+        "kind": "PROVIDER",
+        "request_sha256": "db30328baa0c90366264bf1f85c70a12360bfc8e141b58d538f797a896412db5"
+      },
+      "errors": [
+        {
+          "reason": "Evidence phrase not exact/whitespace-equivalent and unique in source unit",
+          "row": 20
+        }
+      ],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "group": 39,
+      "source": {
+        "attempt": 69,
+        "kind": "PROVIDER",
+        "request_sha256": "0f913f3cda37964e17acea440237c7d596528e27310a397b131c8cbda9979d1f"
+      },
+      "errors": [
+        {
+          "reason": "Candidate must originate in its target partition",
+          "row": 1
+        }
+      ],
+      "reviewer": null,
+      "decision": null
+    }
+  ],
+  "selected_follow_up_evidence": [
+    {
+      "fact_id": "r2f_20144feae3c4d471a26c",
+      "kind": "DEPLOYMENT",
+      "evidence": [
+        {
+          "anchor_id": "r2a_8c547474c226e37ced81",
+          "block_id": "r2b_0758975db6d9df519c63ec23",
+          "block_sha256": "9eb0a674b60fa178300460c411e70341fdec5a7a6b840c0f0df44077f58f9d99",
+          "end": 201,
+          "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+          "locator": "HTML block 15 · p",
+          "quote": "Citi Token Services for Cash has moved from a pilot program to a live commercial solution, facilitating multimillion dollar transactions for institutional clients.",
+          "start": 38
+        }
+      ],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "fact_id": "r2f_e2e219ea3d5a88084130",
+      "kind": "DEPLOYMENT",
+      "evidence": [
+        {
+          "anchor_id": "r2a_fef520c0de30815c881c",
+          "block_id": "r2b_0758975db6d9df519c63ec23",
+          "block_sha256": "9eb0a674b60fa178300460c411e70341fdec5a7a6b840c0f0df44077f58f9d99",
+          "end": 554,
+          "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+          "locator": "HTML block 15 · p",
+          "quote": "Citi Token Services for Trade also marked a historic milestone by facilitating pilot transactions in partnership with shipping agents, CB Fenton and GAC Panama Shipping.",
+          "start": 385
+        }
+      ],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "fact_id": "r2f_3f69b8ad8c0350dbeeba",
+      "kind": "ADOPTION",
+      "evidence": [
+        {
+          "anchor_id": "r2a_d5d1fa2b66e3808a1f35",
+          "block_id": "r2b_307273e08b6f450d2c39e5c5",
+          "block_sha256": "38884bf415985bcbcbaa26eaaf34ddfb8fa7a450e93b6700eaab4aa6a412a382",
+          "end": 134,
+          "file_sha256": "162c9e28c7e9514ac8ae26b55566fd12646625a0ded9d2639bb6aeedc5089104",
+          "locator": "HTML block 23 · p",
+          "quote": "For the first time, CB Fenton and GAC Panama Shipping have utilized Citi Token Services for transit operations to streamline payments.",
+          "start": 0
+        }
+      ],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "fact_id": "r2f_d21c2cb124be3eae2449",
+      "kind": "DEPLOYMENT",
+      "evidence": [
+        {
+          "anchor_id": "r2a_af22a41ed6767acf8050",
+          "block_id": "r2b_cee53500e72324099496befa",
+          "block_sha256": "b0ad0058881be347feecce753c00bbcaac52d56b967de95c73d817ad9b2bc7e8",
+          "end": 94,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 5 頁 · block 5",
+          "quote": "Elevated Citi Token Services for Cash from a \n\npilot program to a live commercial solution",
+          "start": 4
+        }
+      ],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "fact_id": "r2f_507b2da444ab598fd7cc",
+      "kind": "ADVERSE_EVENT",
+      "evidence": [
+        {
+          "anchor_id": "r2a_eda57f441bf0453210c1",
+          "block_id": "r2b_fd2496d9b3e32b53819be01c",
+          "block_sha256": "5954802310a2b32e3de42933f3c451f0644a3c09dad42987ec84e8ef7f77029c",
+          "end": 291,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 4 頁 · block 36",
+          "quote": "we did not make enough progress in our data quality \nmanagement and in other areas such as regulatory reporting",
+          "start": 180
+        }
+      ],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "fact_id": "r2f_27469f0e4bbce5d5330a",
+      "kind": "DEPLOYMENT",
+      "evidence": [
+        {
+          "anchor_id": "r2a_66efa8711d2c2678f0bc",
+          "block_id": "r2b_4c406211b5f1fdadbd9d855e",
+          "block_sha256": "2dfc9eba21a737d8e2c3491f18743824ac7b16ac1536c70a589d043b1af76a97",
+          "end": 163,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 18 頁 · block 15",
+          "quote": "Launched a new regulatory reporting platform with \nadvanced capabilities",
+          "start": 91
+        }
+      ],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "fact_id": "r2f_8d8aca0dd3dcb5e30882",
+      "kind": "OPERATIONAL_VALUE",
+      "evidence": [
+        {
+          "anchor_id": "r2a_88740c18dcb154d2b63a",
+          "block_id": "r2b_1a74e0d361d04e9ac42468a0",
+          "block_sha256": "1820822f6cd3c45acce3524f6b6044e88c3d77e156190a38676e747c521e9ddb",
+          "end": 346,
+          "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+          "locator": "第 19 頁 · block 3",
+          "quote": "streamlined and reduced \nthe time involved in the cloud onboarding process from \nover seven weeks to two weeks",
+          "start": 236
+        }
+      ],
+      "reviewer": null,
+      "decision": null
+    }
+  ],
+  "limitations": [
+    "Do not treat suggestions as formal reviews or automatically add recovered coding to approved snapshot.",
+    "Token Services commercial Cash and Trade pilots are scope-specific; annual repetition is corroboration, not a separate event. 2025 regulatory automation has no confirmed later evidence in current source inventory; same-disclosure 2024 facts are baseline/context.",
+    "Citi annual publication date and provenance still unresolved; 318 pairs require date review. Independent human and complete inventory review remain necessary."
+  ]
+}

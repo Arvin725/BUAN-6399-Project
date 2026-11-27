@@ -1,0 +1,163 @@
+{
+  "source_archive_sha256": "3d9043b9030f4c05ac127b7d3be8a4277e593f9a7eb85fee47777ba783c21259",
+  "documents": [
+    {
+      "key": "document_01",
+      "path": "data/Bank_of_America/BofA’s AI-Driven CashPro Chat and Transaction Search Capabilities Reach Record Usage by Corporate Clients _ Newsroom _ Bank of America.mhtml",
+      "groups": 2,
+      "sent": 2,
+      "accounted": 1,
+      "attempts": 8,
+      "facts": 13,
+      "unclassified": 2,
+      "coded": 2,
+      "mechanical_recoveries": 0
+    },
+    {
+      "key": "document_02",
+      "path": "data/Bank_of_America/Enhancements to BofA’s CashPro® Chat Create Greater Efficiencies for Business Clients _ Newsroom _ Bank of America.mhtml",
+      "groups": 2,
+      "sent": 2,
+      "accounted": 2,
+      "attempts": 8,
+      "facts": 16,
+      "unclassified": 0,
+      "coded": 1,
+      "mechanical_recoveries": 0
+    },
+    {
+      "key": "document_03",
+      "path": "data/Citi/Citi Commercial Bank launches new digital client platform, CitiDirect® Commercial Banking.html",
+      "groups": 1,
+      "sent": 1,
+      "accounted": 0,
+      "attempts": 6,
+      "facts": 6,
+      "unclassified": 6,
+      "coded": 1,
+      "mechanical_recoveries": 0
+    },
+    {
+      "key": "document_04",
+      "path": "data/Citi/Citi Continues Global Roll Out and Enhancements to CitiDirect® Commercial Banking Platform.html",
+      "groups": 1,
+      "sent": 1,
+      "accounted": 0,
+      "attempts": 5,
+      "facts": 10,
+      "unclassified": 4,
+      "coded": 0,
+      "mechanical_recoveries": 0
+    },
+    {
+      "key": "document_05",
+      "path": "data/US_Bancorp/U-S--Bank-Avvance-Launches-Customized-Embedded-Financing-Offering-2025.pdf",
+      "groups": 1,
+      "sent": 1,
+      "accounted": 0,
+      "attempts": 2,
+      "facts": 3,
+      "unclassified": 1,
+      "coded": 0,
+      "mechanical_recoveries": 0
+    },
+    {
+      "key": "document_06",
+      "path": "data/US_Bancorp/U.S. Bank Launches Avvance Point of Sale Lending Solution _ News _ Elavon.mhtml",
+      "groups": 1,
+      "sent": 1,
+      "accounted": 1,
+      "attempts": 2,
+      "facts": 1,
+      "unclassified": 0,
+      "coded": 0,
+      "mechanical_recoveries": 0
+    },
+    {
+      "key": "document_07",
+      "path": "data/Wells_Fargo/Wells Fargo Newsroom - Wells Fargo’s New Virtual Assistant, Fargo, to Be Powered by Google Cloud AI.pdf",
+      "groups": 1,
+      "sent": 1,
+      "accounted": 0,
+      "attempts": 5,
+      "facts": 10,
+      "unclassified": 1,
+      "coded": 0,
+      "mechanical_recoveries": 0
+    },
+    {
+      "key": "document_08",
+      "path": "data/Citi/Citi_2022_Annual_Report.pdf",
+      "groups": 101,
+      "sent": 80,
+      "accounted": 76,
+      "attempts": 97,
+      "facts": 32,
+      "unclassified": 4,
+      "coded": 0,
+      "mechanical_recoveries": 1
+    },
+    {
+      "key": "document_09",
+      "path": "data/Citi/Citi_2023_Annual_Report.pdf",
+      "groups": 102,
+      "sent": 102,
+      "accounted": 95,
+      "attempts": 130,
+      "facts": 44,
+      "unclassified": 6,
+      "coded": 1,
+      "mechanical_recoveries": 2
+    },
+    {
+      "key": "document_10",
+      "path": "data/Citi/Citi_2025_Annual_Report.pdf",
+      "groups": 98,
+      "sent": 70,
+      "accounted": 63,
+      "attempts": 96,
+      "facts": 58,
+      "unclassified": 7,
+      "coded": 0,
+      "mechanical_recoveries": 0
+    }
+  ],
+  "verified_request_receipt_hashes": 718,
+  "verified_snapshot_hashes": 20,
+  "prior_actual_calls": 200,
+  "new_actual_calls": 359,
+  "total_actual_calls": 559,
+  "new_tokens": 5214433,
+  "wall_seconds": 1228.4524474999926,
+  "stage_calls": {
+    "discover": 261,
+    "classify": 86,
+    "code": 12
+  },
+  "zero_budget_replay": [
+    {
+      "document": "document_08",
+      "original_attempts": 97,
+      "snapshot_equal": true,
+      "new_calls": 0
+    },
+    {
+      "document": "document_10",
+      "original_attempts": 96,
+      "snapshot_equal": true,
+      "new_calls": 0
+    }
+  ],
+  "tests": {
+    "dispatch": 6,
+    "pipeline": 10,
+    "review": 6,
+    "failed": 0
+  },
+  "limitations": [
+    "No provider dispatch during review",
+    "Windows live resume not yet verified",
+    "No formal approvals or semantic benchmark",
+    "No complete cross-document baseline or research workspace integration"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "audits": 23,
+  "coverage": {
+    "cohort_originals_complete": false,
+    "registered_issuers": 4,
+    "registered_originals": 25,
+    "reviewed_originals": 0,
+    "scanned_issuers": 2,
+    "scanned_originals": 2
+  },
+  "null_outcomes": 156,
+  "rows": 156,
+  "rejected_review_rows": 26,
+  "formal_sample": 0,
+  "elapsed_seconds": 18.662997245788574,
+  "export_files": [
+    "aggregate_primary_rates.csv",
+    "aggregate_statistics.json",
+    "private_commitments.csv",
+    "private_dataset.json"
+  ]
+}

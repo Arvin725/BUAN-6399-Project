@@ -1,5 +1,67 @@
+# BankAI — credentials and machine-local configuration
 .env
 .env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Python / tooling: recreate environment with uv sync --locked
 .venv/
+venv/
 __pycache__/
-PDF_data/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+node_modules/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# BankAI local research corpus, databases, receipts and resumable jobs.
+# IMPORTANT: keep these on the local filesystem; they are NOT disposable.
+/data/
+/output/
+/PDF_data/
+/SomeFiles/
+/BankAI_Archive/
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Local handoffs, inventories, downloaded evidence archives and audit returns.
+# Preserve docs/ review packets (JSON/CSV/MD) and source code for reproducibility.
+*.zip
+*.log
+/BankAI_Folder_Inventory.json
+/BankAI_*_Result_*.json
+/BankAI_*_Audit_*.json
+/BankAI_Git_Migration_Audit.json
+/Wells_Fargo_2026_Digital_Milestones.pdf
+/新增資料夾*/
+
+# Do track code/, demo/, test/, docs/, recovery_authoring/,
+# .streamlit/config.toml, pyproject.toml, uv.lock, .python-version,
+# and AGENTS.md / reviewed project-scoped skills after Codex handoff.

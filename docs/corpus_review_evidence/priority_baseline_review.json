@@ -1,0 +1,1167 @@
+{
+  "version": "priority-baseline-review-1",
+  "baseline_context_sha256": "5ea51f595b31db9ed1f83a5a229c1a8d91b92477db9b654ea0a7ebcdcbfd1089",
+  "records": [
+    {
+      "review_no": 1,
+      "fact_id": "r2f_93cde205030b3e190a20",
+      "issuer_id": "Bank_of_America",
+      "origin_file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "disposition": "KEEP_ACTION_SCOPE_PENDING",
+      "rationale": "Digital account opening is a prospective capability; money movement in the same sentence may be a separate action. Compare before counting twice.",
+      "existing_commitment_id": "r2commit_03360595d35ebea2d390",
+      "suggested_field_reviews": [],
+      "coding_context": {
+        "fact_id": "r2f_93cde205030b3e190a20",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_b6094634e31271b73483",
+            "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+            "block_id": "r2b_934697e037add8d9d6bf8bdb",
+            "locator": "第 24 頁 · block 6",
+            "block_sha256": "7b2c08a80dd40cd74789f14f1efc85c5d3b237e80b52ca8ec8aa15e438eb76e4",
+            "start": 434,
+            "end": 508,
+            "quote": "working to introduce new features \nto help clients digitally open accounts"
+          }
+        ],
+        "scope_suggestions": [],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 3,
+      "fact_id": "r2f_d69af27c4f0b3c836b07",
+      "issuer_id": "Bank_of_America",
+      "origin_file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+      "disposition": "KEEP_SCOPE_PENDING",
+      "rationale": "Service platform modernization is an ongoing action but no bounded deliverable is specified; compare broader digital platform commitments.",
+      "existing_commitment_id": null,
+      "suggested_field_reviews": [],
+      "coding_context": {
+        "fact_id": "r2f_d69af27c4f0b3c836b07",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_ff91111640fda4dd92dd",
+            "file_sha256": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a",
+            "block_id": "r2b_934697e037add8d9d6bf8bdb",
+            "locator": "第 24 頁 · block 6",
+            "block_sha256": "7b2c08a80dd40cd74789f14f1efc85c5d3b237e80b52ca8ec8aa15e438eb76e4",
+            "start": 551,
+            "end": 618,
+            "quote": "continue to invest in technology to \nmodernize our service platform"
+          }
+        ],
+        "scope_suggestions": [],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 20,
+      "fact_id": "r2f_8c0a9f3267fe0f8bd6f9",
+      "issuer_id": "Bank_of_America",
+      "origin_file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "disposition": "KEEP_SCOPE_PENDING",
+      "rationale": "Future automation scaling is explicit; distinguish the scope of client workflows from algorithmic execution and settlement work.",
+      "existing_commitment_id": "r2commit_c31fb4d91a346e5085f2",
+      "suggested_field_reviews": [],
+      "coding_context": {
+        "fact_id": "r2f_8c0a9f3267fe0f8bd6f9",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_cb2634cbc607fac9fd47",
+            "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+            "block_id": "r2b_31ac0f7e195cc8a4e5cffcb3",
+            "locator": "第 29 頁 · block 4",
+            "block_sha256": "2c9a433b90a31529510f63e0e3498a18f1cd398cd0309924f15caf816251c528",
+            "start": 386,
+            "end": 410,
+            "quote": "we will scale automation"
+          }
+        ],
+        "scope_suggestions": [],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 21,
+      "fact_id": "r2f_30b59511e0b43e31da4c",
+      "issuer_id": "Bank_of_America",
+      "origin_file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+      "disposition": "KEEP_SCOPE_PENDING",
+      "rationale": "Future expansion of algorithmic execution is explicit but target/market is not defined; review separateness from automation.",
+      "existing_commitment_id": "r2commit_9f71a3cdb4c990cea70b",
+      "suggested_field_reviews": [],
+      "coding_context": {
+        "fact_id": "r2f_30b59511e0b43e31da4c",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_cfa6fb434455c95c433e",
+            "file_sha256": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d",
+            "block_id": "r2b_31ac0f7e195cc8a4e5cffcb3",
+            "locator": "第 29 頁 · block 4",
+            "block_sha256": "2c9a433b90a31529510f63e0e3498a18f1cd398cd0309924f15caf816251c528",
+            "start": 412,
+            "end": 440,
+            "quote": "expand algorithmic execution"
+          }
+        ],
+        "scope_suggestions": [],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 22,
+      "fact_id": "r2f_fa4cd73324d377a1087e",
+      "issuer_id": "Bank_of_America",
+      "origin_file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "disposition": "KEEP_ACTION_SCOPE_PENDING",
+      "rationale": "What’s next heading and upcoming enhancements establish prospective named CashPro Chat credit inquiry functionality. Existing transaction search and Chat adoption cannot establish delivery of the new feature.",
+      "existing_commitment_id": "r2commit_ea499509022182a543fd",
+      "suggested_field_reviews": [
+        {
+          "field": "specificity",
+          "prior_value": 1,
+          "suggested_value": 2,
+          "suggested_status": "STATED",
+          "rationale": "Named product and explicitly identified new function; stronger than generic action.",
+          "supporting_review_anchor_id": "baseline_3933b086cb6900929630c043"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_fa4cd73324d377a1087e",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_7068093d650a9e8f9ec7",
+            "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+            "block_id": "r2b_727f128aec75322ea4f6ed9a",
+            "locator": "HTML block 42 · p",
+            "block_sha256": "7cd7adc069e2ee58d7f774d7cb5499b7d8fa7d1735f6a07d8f042a6f68704b5f",
+            "start": 122,
+            "end": 171,
+            "quote": "support for credit inquiries through CashPro Chat"
+          },
+          {
+            "anchor_id": "baseline_3933b086cb6900929630c043",
+            "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+            "block_id": "r2b_727f128aec75322ea4f6ed9a",
+            "locator": "HTML block 42 · p",
+            "block_sha256": "7cd7adc069e2ee58d7f774d7cb5499b7d8fa7d1735f6a07d8f042a6f68704b5f",
+            "start": 122,
+            "end": 171,
+            "quote": "support for credit inquiries through CashPro Chat"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_3933b086cb6900929630c043",
+            "scope_rationale": "Named product and explicitly identified new function; stronger than generic action."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 23,
+      "fact_id": "r2f_181985aceb0717d5932b",
+      "issuer_id": "Bank_of_America",
+      "origin_file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+      "disposition": "KEEP_SCOPE_PENDING",
+      "rationale": "Upcoming treasury workflow enhancements are prospective, but scope and distinctness from the named Chat feature need review.",
+      "existing_commitment_id": "r2commit_8471c6992fc2f50edb60",
+      "suggested_field_reviews": [
+        {
+          "field": "timeframe",
+          "prior_value": 1,
+          "suggested_value": null,
+          "suggested_status": "UNASSESSABLE",
+          "rationale": "Upcoming alone does not define a meaningful bounded delivery window; defer rather than infer.",
+          "supporting_review_anchor_id": "baseline_196562c8efeb017e3b347715"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_181985aceb0717d5932b",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_23f66f26382f1b913c9e",
+            "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+            "block_id": "r2b_727f128aec75322ea4f6ed9a",
+            "locator": "HTML block 42 · p",
+            "block_sha256": "7cd7adc069e2ee58d7f774d7cb5499b7d8fa7d1735f6a07d8f042a6f68704b5f",
+            "start": 176,
+            "end": 224,
+            "quote": "streamlined workflows for routine treasury tasks"
+          },
+          {
+            "anchor_id": "baseline_196562c8efeb017e3b347715",
+            "file_sha256": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0",
+            "block_id": "r2b_727f128aec75322ea4f6ed9a",
+            "locator": "HTML block 42 · p",
+            "block_sha256": "7cd7adc069e2ee58d7f774d7cb5499b7d8fa7d1735f6a07d8f042a6f68704b5f",
+            "start": 92,
+            "end": 224,
+            "quote": "Upcoming enhancements include support for credit inquiries through CashPro Chat and streamlined workflows for routine treasury tasks"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_196562c8efeb017e3b347715",
+            "scope_rationale": "Upcoming alone does not define a meaningful bounded delivery window; defer rather than infer."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 29,
+      "fact_id": "r2f_1d13a4ae921995ef94f3",
+      "issuer_id": "Citi",
+      "origin_file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+      "disposition": "DEDUPLICATION_REQUIRED",
+      "rationale": "Regulatory reporting and data remediation are explicit priorities; prior Transformation commitments and subsequent renewal may be the same underlying promise.",
+      "existing_commitment_id": null,
+      "suggested_field_reviews": [],
+      "coding_context": {
+        "fact_id": "r2f_1d13a4ae921995ef94f3",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_d6965194a80e4f6c03dc",
+            "file_sha256": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89",
+            "block_id": "r2b_25241cc52fa04c1191e7850f",
+            "locator": "第 5 頁 · block 65",
+            "block_sha256": "d868717d33e1fbca4a61764862d17daeca5142613192969489fa25e5663bfe28",
+            "start": 31,
+            "end": 113,
+            "quote": "accelerating our work to strengthen \nour regulatory reporting and data remediation"
+          }
+        ],
+        "scope_suggestions": [],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 33,
+      "fact_id": "r2f_a2b85bdcdf5f9b9df5c4",
+      "issuer_id": "Citi",
+      "origin_file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+      "disposition": "DEDUPLICATION_REQUIRED",
+      "rationale": "2025 regulatory automation/data-quality remediation is explicit; compare earlier annual priorities. Do not treat overall 2024 programme expenditure or adverse findings as a coding characteristic of this new action.",
+      "existing_commitment_id": "r2commit_3a275d070fe6430f553a",
+      "suggested_field_reviews": [
+        {
+          "field": "timeframe",
+          "prior_value": 2,
+          "suggested_value": 2,
+          "suggested_status": "STATED",
+          "rationale": "Explicit annual implementation focus; does not promise completion by year-end.",
+          "supporting_review_anchor_id": "baseline_d7d448b51075b0e0e8ffd8bc"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_a2b85bdcdf5f9b9df5c4",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_d844bfc975bee98d0a40",
+            "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+            "block_id": "r2b_542b4f44c029f0bf429ac7a3",
+            "locator": "第 18 頁 · block 9",
+            "block_sha256": "7de1076d7ee228eaa686921882c1992f605850bb4a829a68901c0e1c6fd5c82c",
+            "start": 181,
+            "end": 249,
+            "quote": "automating regulatory processes and remediating data quality \nissues"
+          },
+          {
+            "anchor_id": "baseline_d7d448b51075b0e0e8ffd8bc",
+            "file_sha256": "c3aa3536367a3e00437303ba43bbb5785a63909348477a59aa5879b0f4ae440b",
+            "block_id": "r2b_542b4f44c029f0bf429ac7a3",
+            "locator": "第 18 頁 · block 9",
+            "block_sha256": "7de1076d7ee228eaa686921882c1992f605850bb4a829a68901c0e1c6fd5c82c",
+            "start": 107,
+            "end": 175,
+            "quote": "Citi’s \ntransformation initiatives in 2025 will continue to focus on"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_d7d448b51075b0e0e8ffd8bc",
+            "scope_rationale": "Explicit annual implementation focus; does not promise completion by year-end."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 37,
+      "fact_id": "r2f_702b95e583a2411971bb",
+      "issuer_id": "Citi",
+      "origin_file_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+      "disposition": "KEEP_ACTION_SCOPE_PENDING",
+      "rationale": "Explicit future integration of tokenized deposits and smart contracts. Existing Cash and Trade pilots are distinct scope evidence; do not equate commercial Cash launch with completed Trade delivery. News-release baseline is supplementary only.",
+      "existing_commitment_id": "r2commit_f43f81b96a3377ac85b7",
+      "suggested_field_reviews": [
+        {
+          "field": "specificity",
+          "prior_value": 1,
+          "suggested_value": 2,
+          "suggested_status": "STATED",
+          "rationale": "Concrete integration deliverable and scope; do not treat current pilots as evidence of fulfilled integration.",
+          "supporting_review_anchor_id": "baseline_6760de4cf8feea1f2a5c2dbc"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_702b95e583a2411971bb",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_e5e9b154fe0c29d4f78d",
+            "file_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+            "block_id": "r2b_c956d6ab3dc977bf1f554def",
+            "locator": "HTML block 15 · p",
+            "block_sha256": "69a4a2966f1dc8f6ccc21a64965138e63f7afb5e0518d1ad343a0527fa8beaf8",
+            "start": 270,
+            "end": 434,
+            "quote": "Citi Token Services will integrate tokenized deposits and smart contracts into Citi’s global network, upgrading core cash management and trade finance capabilities."
+          },
+          {
+            "anchor_id": "baseline_6760de4cf8feea1f2a5c2dbc",
+            "file_sha256": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd",
+            "block_id": "r2b_c956d6ab3dc977bf1f554def",
+            "locator": "HTML block 15 · p",
+            "block_sha256": "69a4a2966f1dc8f6ccc21a64965138e63f7afb5e0518d1ad343a0527fa8beaf8",
+            "start": 270,
+            "end": 370,
+            "quote": "Citi Token Services will integrate tokenized deposits and smart contracts into Citi’s global network"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_6760de4cf8feea1f2a5c2dbc",
+            "scope_rationale": "Concrete integration deliverable and scope; do not treat current pilots as evidence of fulfilled integration."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 45,
+      "fact_id": "r2f_f627cbac0b0aabaa0c23",
+      "issuer_id": "US_Bancorp",
+      "origin_file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "disposition": "KEEP_SCOPE_PENDING",
+      "rationale": "AI call-center time reduction is a stated implementation focus, not a realized time saving. CoE evidence is shared AI-specific governance context; commitment-specific applicability needs adjudication.",
+      "existing_commitment_id": "r2commit_ffb4cad33ff7b30b9739",
+      "suggested_field_reviews": [
+        {
+          "field": "governance",
+          "prior_value": null,
+          "suggested_value": null,
+          "suggested_status": "UNASSESSABLE",
+          "rationale": "Potential AI-specific oversight, but individual use-case applicability must be reviewed before coding 1.",
+          "supporting_review_anchor_id": "baseline_015cdff525ed21578dca885d"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_f627cbac0b0aabaa0c23",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_55bf9b0ba5b5ba026b05",
+            "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+            "block_id": "r2b_9211c92129d9f867c2456f6e",
+            "locator": "第 17 頁 · block 5",
+            "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+            "start": 913,
+            "end": 984,
+            "quote": "using artificial intelligence in operations to reduce call center times"
+          },
+          {
+            "anchor_id": "baseline_015cdff525ed21578dca885d",
+            "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+            "block_id": "r2b_9211c92129d9f867c2456f6e",
+            "locator": "第 17 頁 · block 5",
+            "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+            "start": 354,
+            "end": 464,
+            "quote": "intelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_015cdff525ed21578dca885d",
+            "scope_rationale": "Potential AI-specific oversight, but individual use-case applicability must be reviewed before coding 1."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 46,
+      "fact_id": "r2f_f459dc6304cdf7515c25",
+      "issuer_id": "US_Bancorp",
+      "origin_file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "disposition": "KEEP_SCOPE_PENDING",
+      "rationale": "AI-enabled development/testing productivity is a separate intended use case; CoE has bank-wide AI oversight, but specific oversight of this use case needs review.",
+      "existing_commitment_id": "r2commit_c0e8ada89d352c9e1bf5",
+      "suggested_field_reviews": [
+        {
+          "field": "governance",
+          "prior_value": 1,
+          "suggested_value": null,
+          "suggested_status": "UNASSESSABLE",
+          "rationale": "Existing 1 should be reviewed for commitment-specific oversight, not generalized across all use cases automatically.",
+          "supporting_review_anchor_id": "baseline_015cdff525ed21578dca885d"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_f459dc6304cdf7515c25",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_a46982613ce9835c7f24",
+            "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+            "block_id": "r2b_9211c92129d9f867c2456f6e",
+            "locator": "第 17 頁 · block 5",
+            "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+            "start": 987,
+            "end": 1060,
+            "quote": "increase developer productivity with faster code development and \ntesting"
+          },
+          {
+            "anchor_id": "baseline_015cdff525ed21578dca885d",
+            "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+            "block_id": "r2b_9211c92129d9f867c2456f6e",
+            "locator": "第 17 頁 · block 5",
+            "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+            "start": 354,
+            "end": 464,
+            "quote": "intelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_015cdff525ed21578dca885d",
+            "scope_rationale": "Existing 1 should be reviewed for commitment-specific oversight, not generalized across all use cases automatically."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 47,
+      "fact_id": "r2f_7e4f91ad71007f98e37c",
+      "issuer_id": "US_Bancorp",
+      "origin_file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "disposition": "KEEP_SCOPE_PENDING",
+      "rationale": "Scaled marketing personalization is a stated AI implementation focus; needs distinct deliverable scope and baseline coding.",
+      "existing_commitment_id": null,
+      "suggested_field_reviews": [
+        {
+          "field": "specificity",
+          "prior_value": null,
+          "suggested_value": 1,
+          "suggested_status": "STATED",
+          "rationale": "Identifiable intended action, without a bounded target. First code suggestion only.",
+          "supporting_review_anchor_id": "baseline_d8e8ac4374b14d6777c4a2a5"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_7e4f91ad71007f98e37c",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_9df92d9f1d52d183e7bf",
+            "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+            "block_id": "r2b_9211c92129d9f867c2456f6e",
+            "locator": "第 17 頁 · block 5",
+            "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+            "start": 1062,
+            "end": 1119,
+            "quote": "improve marketing performance with scaled personalization"
+          },
+          {
+            "anchor_id": "baseline_d8e8ac4374b14d6777c4a2a5",
+            "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+            "block_id": "r2b_9211c92129d9f867c2456f6e",
+            "locator": "第 17 頁 · block 5",
+            "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+            "start": 1062,
+            "end": 1119,
+            "quote": "improve marketing performance with scaled personalization"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_d8e8ac4374b14d6777c4a2a5",
+            "scope_rationale": "Identifiable intended action, without a bounded target. First code suggestion only."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 48,
+      "fact_id": "r2f_878c915f067935e4b265",
+      "issuer_id": "US_Bancorp",
+      "origin_file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+      "disposition": "KEEP_SCOPE_PENDING",
+      "rationale": "Enhanced fraud identification is a stated AI implementation focus; needs distinct deliverable scope and baseline coding.",
+      "existing_commitment_id": "r2commit_3fd771a76953577129eb",
+      "suggested_field_reviews": [
+        {
+          "field": "governance",
+          "prior_value": null,
+          "suggested_value": null,
+          "suggested_status": "UNASSESSABLE",
+          "rationale": "Shared AI-specific context is not a confirmed oversight assignment for the fraud use case.",
+          "supporting_review_anchor_id": "baseline_015cdff525ed21578dca885d"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_878c915f067935e4b265",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_1603b10afed1f2f22492",
+            "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+            "block_id": "r2b_9211c92129d9f867c2456f6e",
+            "locator": "第 17 頁 · block 5",
+            "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+            "start": 1125,
+            "end": 1172,
+            "quote": "reduce fraud with enhanced fraud identification"
+          },
+          {
+            "anchor_id": "baseline_015cdff525ed21578dca885d",
+            "file_sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d",
+            "block_id": "r2b_9211c92129d9f867c2456f6e",
+            "locator": "第 17 頁 · block 5",
+            "block_sha256": "b6a8305fc9eb39f1d9eb2ccf8fcbb7a797c83f9ad552a2c964ee3b797cfdbc20",
+            "start": 354,
+            "end": 464,
+            "quote": "intelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_015cdff525ed21578dca885d",
+            "scope_rationale": "Shared AI-specific context is not a confirmed oversight assignment for the fraud use case."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 53,
+      "fact_id": "r2f_a00d629844bae1775d5b",
+      "issuer_id": "US_Bancorp",
+      "origin_file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+      "disposition": "DEDUPLICATION_REQUIRED",
+      "rationale": "Four productivity programmes continue into 2026; only AI and automation is in scope. Separate it from real estate, location and organizational simplicity. The historical cost-saving disclosure is bundled and cannot automatically be attributed to AI.",
+      "existing_commitment_id": "r2commit_ccbfcf423aa1ad5deaba",
+      "suggested_field_reviews": [
+        {
+          "field": "timeframe",
+          "prior_value": 2,
+          "suggested_value": null,
+          "suggested_status": "UNASSESSABLE",
+          "rationale": "Continuation of a bundle of programmes is not a specific AI delivery deadline; isolate AI programme before assigning the timeframe.",
+          "supporting_review_anchor_id": "baseline_43dc04a99f1f94152d9d4ef4"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_a00d629844bae1775d5b",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_7393091f50e0dae39491",
+            "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+            "block_id": "r2b_f13a0582ee860827fce4bc15",
+            "locator": "第 5 頁 · block 7",
+            "block_sha256": "3e5905c161c0be4fe0d2ae579ad77981b1d2138907bc20394d79c449cfd76dd5",
+            "start": 811,
+            "end": 835,
+            "quote": "will \ncontinue into 2026"
+          },
+          {
+            "anchor_id": "baseline_43dc04a99f1f94152d9d4ef4",
+            "file_sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1",
+            "block_id": "r2b_f13a0582ee860827fce4bc15",
+            "locator": "第 5 頁 · block 7",
+            "block_sha256": "3e5905c161c0be4fe0d2ae579ad77981b1d2138907bc20394d79c449cfd76dd5",
+            "start": 772,
+            "end": 835,
+            "quote": "These programs have further runway and will \ncontinue into 2026"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_43dc04a99f1f94152d9d4ef4",
+            "scope_rationale": "Continuation of a bundle of programmes is not a specific AI delivery deadline; isolate AI programme before assigning the timeframe."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 57,
+      "fact_id": "r2f_4c3321e4915cc592c052",
+      "issuer_id": "Wells_Fargo",
+      "origin_file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+      "disposition": "KEEP_ACTION_SCOPE_PENDING",
+      "rationale": "Employees have access and customer rollout is planned for the first half of the disclosure year. Distinguish existing employee availability from later customer delivery; compare original Fargo product announcement and earliest origin.",
+      "existing_commitment_id": "r2commit_6628b329248fce4af7c3",
+      "suggested_field_reviews": [
+        {
+          "field": "rollout",
+          "prior_value": "PHASED",
+          "suggested_value": "PHASED",
+          "suggested_status": "STATED",
+          "rationale": "Explicit employee availability followed by planned customer rollout; retain only if earliest commitment baseline adjudication confirms this source.",
+          "supporting_review_anchor_id": "baseline_cd3c89008a30a385b76fe8af"
+        },
+        {
+          "field": "timeframe",
+          "prior_value": 2,
+          "suggested_value": 2,
+          "suggested_status": "STATED",
+          "rationale": "Bounded half-year relative wording; source date still needed for absolute interval.",
+          "supporting_review_anchor_id": "baseline_0ea4e64ce46727e4b27049b5"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_4c3321e4915cc592c052",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_192a67bc9aef7222cc30",
+            "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+            "block_id": "r2b_00011759a62c6e5f599a16ed",
+            "locator": "第 7 頁 · block 31",
+            "block_sha256": "c3ba548924aef1acc68677db77ecd34c55b9598b58f39c883734116899443fef",
+            "start": 364,
+            "end": 437,
+            "quote": "set to begin rolling out to customers during the first half of \nthis year"
+          },
+          {
+            "anchor_id": "baseline_cd3c89008a30a385b76fe8af",
+            "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+            "block_id": "r2b_00011759a62c6e5f599a16ed",
+            "locator": "第 7 頁 · block 31",
+            "block_sha256": "c3ba548924aef1acc68677db77ecd34c55b9598b58f39c883734116899443fef",
+            "start": 309,
+            "end": 437,
+            "quote": "Fargo is currently live for eligible employees and is \nset to begin rolling out to customers during the first half of \nthis year"
+          },
+          {
+            "anchor_id": "baseline_0ea4e64ce46727e4b27049b5",
+            "file_sha256": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34",
+            "block_id": "r2b_00011759a62c6e5f599a16ed",
+            "locator": "第 7 頁 · block 31",
+            "block_sha256": "c3ba548924aef1acc68677db77ecd34c55b9598b58f39c883734116899443fef",
+            "start": 402,
+            "end": 437,
+            "quote": "during the first half of \nthis year"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_cd3c89008a30a385b76fe8af",
+            "scope_rationale": "Explicit employee availability followed by planned customer rollout; retain only if earliest commitment baseline adjudication confirms this source."
+          },
+          {
+            "anchor_id": "baseline_0ea4e64ce46727e4b27049b5",
+            "scope_rationale": "Bounded half-year relative wording; source date still needed for absolute interval."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 64,
+      "fact_id": "r2f_9af3f0cd527f7c14a5a7",
+      "issuer_id": "Wells_Fargo",
+      "origin_file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "disposition": "KEEP_ACTION_SCOPE_PENDING",
+      "rationale": "Branch extension of digital onboarding is an ongoing explicit action. Nearby branch construction target applies to a different action, not this one.",
+      "existing_commitment_id": null,
+      "suggested_field_reviews": [
+        {
+          "field": "specificity",
+          "prior_value": null,
+          "suggested_value": 2,
+          "suggested_status": "STATED",
+          "rationale": "Specified existing digital capability and new branch delivery scope. First code suggestion only.",
+          "supporting_review_anchor_id": "baseline_2be7e298913b9903aebe897d"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_9af3f0cd527f7c14a5a7",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_745b1277871419e7ee0d",
+            "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+            "block_id": "r2b_b1a2c03532988653595a45c3",
+            "locator": "第 7 頁 · block 12",
+            "block_sha256": "0df9e2357d5251796f39cfd98ac51f0850da8cedf813a11ba4f2d3c83763bc83",
+            "start": 3,
+            "end": 68,
+            "quote": "We are bringing our digital onboarding experience to our branches"
+          },
+          {
+            "anchor_id": "baseline_2be7e298913b9903aebe897d",
+            "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+            "block_id": "r2b_b1a2c03532988653595a45c3",
+            "locator": "第 7 頁 · block 12",
+            "block_sha256": "0df9e2357d5251796f39cfd98ac51f0850da8cedf813a11ba4f2d3c83763bc83",
+            "start": 3,
+            "end": 68,
+            "quote": "We are bringing our digital onboarding experience to our branches"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_2be7e298913b9903aebe897d",
+            "scope_rationale": "Specified existing digital capability and new branch delivery scope. First code suggestion only."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 66,
+      "fact_id": "r2f_b3667ecbf75e278e25f8",
+      "issuer_id": "Wells_Fargo",
+      "origin_file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "disposition": "KEEP_SCOPE_PENDING",
+      "rationale": "Specific lending origination and servicing platforms and client groups are named. Heading refers to examples of capabilities built over past years, but the bullet says continued work; prospective scope needs adjudication.",
+      "existing_commitment_id": "r2commit_cb1fc0f294298d98ed88",
+      "suggested_field_reviews": [],
+      "coding_context": {
+        "fact_id": "r2f_b3667ecbf75e278e25f8",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_49873c2664f6ea9ef13d",
+            "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+            "block_id": "r2b_774408a94f119c9d279d3edb",
+            "locator": "第 8 頁 · block 7",
+            "block_sha256": "a4577589354160558e4e761ad83721c40152a7bd0e86a8281ded22dd0a72881a",
+            "start": 0,
+            "end": 131,
+            "quote": "• \nContinued work to digitize lending origination and servicing platforms for Small Business, Commercial Banking, \nand CIB clients "
+          }
+        ],
+        "scope_suggestions": [],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 67,
+      "fact_id": "r2f_246b6420cb013e3b9d2d",
+      "issuer_id": "Wells_Fargo",
+      "origin_file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "disposition": "KEEP_SCOPE_PENDING",
+      "rationale": "Global payments modernization action is broad and may overlap other payments work. Operational efficiency is an expected benefit, not observed value or explicit quantified target.",
+      "existing_commitment_id": null,
+      "suggested_field_reviews": [
+        {
+          "field": "specificity",
+          "prior_value": null,
+          "suggested_value": 1,
+          "suggested_status": "STATED",
+          "rationale": "Identifiable action; not a defined bounded deliverable. First code suggestion only.",
+          "supporting_review_anchor_id": "baseline_c0f9fba477b0efd002ec3714"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_246b6420cb013e3b9d2d",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_027be9278a0ed9e83565",
+            "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+            "block_id": "r2b_937949a6a0537af67e93cabb",
+            "locator": "第 8 頁 · block 8",
+            "block_sha256": "009ff220d9dd40ec1d93ec76e10ad2df6e3a7505c6eee488b23b53c7b8f4d66f",
+            "start": 0,
+            "end": 221,
+            "quote": "• \nEnabling the modernization and advancement of the enterprise-wide, global payments capabilities creating \noptimized flow of payments, improving operational efficiency, and preparing for potential changes in the market "
+          },
+          {
+            "anchor_id": "baseline_c0f9fba477b0efd002ec3714",
+            "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+            "block_id": "r2b_937949a6a0537af67e93cabb",
+            "locator": "第 8 頁 · block 8",
+            "block_sha256": "009ff220d9dd40ec1d93ec76e10ad2df6e3a7505c6eee488b23b53c7b8f4d66f",
+            "start": 3,
+            "end": 98,
+            "quote": "Enabling the modernization and advancement of the enterprise-wide, global payments capabilities"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_c0f9fba477b0efd002ec3714",
+            "scope_rationale": "Identifiable action; not a defined bounded deliverable. First code suggestion only."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 68,
+      "fact_id": "r2f_36a2fad9f919456d1b60",
+      "issuer_id": "Wells_Fargo",
+      "origin_file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+      "disposition": "KEEP_ACTION_SCOPE_PENDING",
+      "rationale": "Vantage launch is explicitly in progress and names audiences and transaction capabilities; compare any earlier original Vantage disclosure.",
+      "existing_commitment_id": null,
+      "suggested_field_reviews": [
+        {
+          "field": "specificity",
+          "prior_value": null,
+          "suggested_value": 2,
+          "suggested_status": "STATED",
+          "rationale": "Explicit intended channel, audience and functionality. First code suggestion only.",
+          "supporting_review_anchor_id": "baseline_11bc06d9a553c6dd349b0d85"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_36a2fad9f919456d1b60",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_cf4cfa035674d461c1de",
+            "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+            "block_id": "r2b_59f4a35e56ef2e8d777f8899",
+            "locator": "第 8 頁 · block 9",
+            "block_sha256": "063106c02b0e078c673cafd692e72d4829414d52e1564b83b1d0b69638ef3d8c",
+            "start": 0,
+            "end": 192,
+            "quote": "• \nWorking to launch VantageSM, our new digital channel for Commercial Banking and CIB clients to perform real-\ntime payments, automated clearing house, lending servicing, and FX transactions "
+          },
+          {
+            "anchor_id": "baseline_11bc06d9a553c6dd349b0d85",
+            "file_sha256": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46",
+            "block_id": "r2b_59f4a35e56ef2e8d777f8899",
+            "locator": "第 8 頁 · block 9",
+            "block_sha256": "063106c02b0e078c673cafd692e72d4829414d52e1564b83b1d0b69638ef3d8c",
+            "start": 3,
+            "end": 191,
+            "quote": "Working to launch VantageSM, our new digital channel for Commercial Banking and CIB clients to perform real-\ntime payments, automated clearing house, lending servicing, and FX transactions"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_11bc06d9a553c6dd349b0d85",
+            "scope_rationale": "Explicit intended channel, audience and functionality. First code suggestion only."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 74,
+      "fact_id": "r2f_e20bf0ada6e0a1c61aec",
+      "issuer_id": "Wells_Fargo",
+      "origin_file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "disposition": "KEEP_ACTION_SCOPE_PENDING",
+      "rationale": "Planned blockchain-based payment pilot in Commercial Banking is explicit and bounded to disclosure year; not the same as stablecoin development or other payments initiatives.",
+      "existing_commitment_id": "r2commit_0a5fb0e6e45f720d3145",
+      "suggested_field_reviews": [
+        {
+          "field": "timeframe",
+          "prior_value": 1,
+          "suggested_value": 2,
+          "suggested_status": "STATED",
+          "rationale": "A specific disclosure-relative year can be tracked once publication date is resolved; not an absolute confirmed calendar date.",
+          "supporting_review_anchor_id": "baseline_49c60726ad2de9775c356f85"
+        },
+        {
+          "field": "rollout",
+          "prior_value": "PILOT_ONLY",
+          "suggested_value": "PILOT_ONLY",
+          "suggested_status": "STATED",
+          "rationale": "Pilot is the stated deliverable in this baseline passage, not a confirmed future full deployment.",
+          "supporting_review_anchor_id": "baseline_49c60726ad2de9775c356f85"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_e20bf0ada6e0a1c61aec",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_5c7ec70aec7cc733198b",
+            "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+            "block_id": "r2b_feabd59f122ad4b16aee6bfd",
+            "locator": "第 6 頁 · block 5",
+            "block_sha256": "7840b3d77c9f21bbec8590e5d3e8d46789a04c2b262614ee0facdda15aae9d35",
+            "start": 200,
+            "end": 250,
+            "quote": "pilot blockchain-based payment solutions this year"
+          },
+          {
+            "anchor_id": "baseline_49c60726ad2de9775c356f85",
+            "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+            "block_id": "r2b_feabd59f122ad4b16aee6bfd",
+            "locator": "第 6 頁 · block 5",
+            "block_sha256": "7840b3d77c9f21bbec8590e5d3e8d46789a04c2b262614ee0facdda15aae9d35",
+            "start": 200,
+            "end": 273,
+            "quote": "pilot blockchain-based payment solutions this year in \nCommercial Banking"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_49c60726ad2de9775c356f85",
+            "scope_rationale": "A specific disclosure-relative year can be tracked once publication date is resolved; not an absolute confirmed calendar date."
+          },
+          {
+            "anchor_id": "baseline_49c60726ad2de9775c356f85",
+            "scope_rationale": "Pilot is the stated deliverable in this baseline passage, not a confirmed future full deployment."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 75,
+      "fact_id": "r2f_fccc007c00ce308d8a18",
+      "issuer_id": "Wells_Fargo",
+      "origin_file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "disposition": "KEEP_SCOPE_PENDING",
+      "rationale": "Support for Paze rollout and expansion is an action but partner roles, distinct bank deliverable and rollout stages require clarification.",
+      "existing_commitment_id": "r2commit_92ba668daa89eb1ceb38",
+      "suggested_field_reviews": [
+        {
+          "field": "rollout",
+          "prior_value": "PHASED",
+          "suggested_value": null,
+          "suggested_status": "UNASSESSABLE",
+          "rationale": "Rollout and expansion do not by themselves specify distinct stages, targets or sequence. Defer rather than treat as PHASED.",
+          "supporting_review_anchor_id": "baseline_b5c20bb135ad545c6850b594"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_fccc007c00ce308d8a18",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_1ecc792b95731515d7d2",
+            "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+            "block_id": "r2b_fcbba01db5f7a050eea94cf9",
+            "locator": "第 8 頁 · block 10",
+            "block_sha256": "f0fbd5acb369a57cfbbb65a950dff142fabaa7613ba71b18937167df66886ea8",
+            "start": 60,
+            "end": 101,
+            "quote": "support the rollout and expansion of Paze"
+          },
+          {
+            "anchor_id": "baseline_b5c20bb135ad545c6850b594",
+            "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+            "block_id": "r2b_fcbba01db5f7a050eea94cf9",
+            "locator": "第 8 頁 · block 10",
+            "block_sha256": "f0fbd5acb369a57cfbbb65a950dff142fabaa7613ba71b18937167df66886ea8",
+            "start": 60,
+            "end": 101,
+            "quote": "support the rollout and expansion of Paze"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_b5c20bb135ad545c6850b594",
+            "scope_rationale": "Rollout and expansion do not by themselves specify distinct stages, targets or sequence. Defer rather than treat as PHASED."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 76,
+      "fact_id": "r2f_08a496ec9991d6e6dec2",
+      "issuer_id": "Wells_Fargo",
+      "origin_file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "disposition": "KEEP_ACTION_SCOPE_PENDING",
+      "rationale": "Development of reserve-backed interoperable stablecoin with EWS is an explicit action. No direct outcome follows from its expected low-cost payments objective.",
+      "existing_commitment_id": "r2commit_0ef95102f0342433f1ae",
+      "suggested_field_reviews": [],
+      "coding_context": {
+        "fact_id": "r2f_08a496ec9991d6e6dec2",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_dbaacb2e9e18243228c2",
+            "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+            "block_id": "r2b_83f955127330d07757febc6d",
+            "locator": "第 8 頁 · block 12",
+            "block_sha256": "2dc26a635eb8465687d1bcdc6604af0dca95c1b3fa01dbba8835731d7266a948",
+            "start": 167,
+            "end": 211,
+            "quote": "actively involved in developing a stablecoin"
+          }
+        ],
+        "scope_suggestions": [],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    },
+    {
+      "review_no": 77,
+      "fact_id": "r2f_cd2220ba6b47576c7a55",
+      "issuer_id": "Wells_Fargo",
+      "origin_file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+      "disposition": "KEEP_SCOPE_PENDING",
+      "rationale": "Adding internal platform users is a future action; distinguish it from Microsoft Copilot deployment, other GenAI agents, and engineering output metrics in adjacent blocks.",
+      "existing_commitment_id": "r2commit_145f61d1fbd159825c76",
+      "suggested_field_reviews": [
+        {
+          "field": "tracking",
+          "prior_value": 1,
+          "suggested_value": null,
+          "suggested_status": "UNASSESSABLE",
+          "rationale": "One current adoption count is not an explicit commitment-specific monitoring or reporting process.",
+          "supporting_review_anchor_id": "baseline_074a584d4d9d54da06136234"
+        },
+        {
+          "field": "governance",
+          "prior_value": 1,
+          "suggested_value": null,
+          "suggested_status": "UNASSESSABLE",
+          "rationale": "Controlled access describes platform capability; explicit ownership, approval or oversight mechanism for adding users needs review.",
+          "supporting_review_anchor_id": "baseline_e4470baf893decad096e2eff"
+        }
+      ],
+      "coding_context": {
+        "fact_id": "r2f_cd2220ba6b47576c7a55",
+        "review_status": "CANDIDATE_ONLY",
+        "source_review_pending": true,
+        "anchors": [
+          {
+            "anchor_id": "r2a_6ea8997ecf48b1e0b0f9",
+            "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+            "block_id": "r2b_dd73e9c82f2b7718c02a2904",
+            "locator": "第 9 頁 · block 7",
+            "block_sha256": "25864d57d3ad5bc0233d0dc24c39d1386a8ca2480a884657e589cea826fd9210",
+            "start": 385,
+            "end": 434,
+            "quote": "we will continue adding users throughout the year"
+          },
+          {
+            "anchor_id": "baseline_074a584d4d9d54da06136234",
+            "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+            "block_id": "r2b_dd73e9c82f2b7718c02a2904",
+            "locator": "第 9 頁 · block 7",
+            "block_sha256": "25864d57d3ad5bc0233d0dc24c39d1386a8ca2480a884657e589cea826fd9210",
+            "start": 343,
+            "end": 434,
+            "quote": "We currently have about \n25,000 users and we will continue adding users throughout the year"
+          },
+          {
+            "anchor_id": "baseline_e4470baf893decad096e2eff",
+            "file_sha256": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6",
+            "block_id": "r2b_dd73e9c82f2b7718c02a2904",
+            "locator": "第 9 頁 · block 7",
+            "block_sha256": "25864d57d3ad5bc0233d0dc24c39d1386a8ca2480a884657e589cea826fd9210",
+            "start": 219,
+            "end": 258,
+            "quote": "in a secure and controlled \nenvironment"
+          }
+        ],
+        "scope_suggestions": [
+          {
+            "anchor_id": "baseline_074a584d4d9d54da06136234",
+            "scope_rationale": "One current adoption count is not an explicit commitment-specific monitoring or reporting process."
+          },
+          {
+            "anchor_id": "baseline_e4470baf893decad096e2eff",
+            "scope_rationale": "Controlled access describes platform capability; explicit ownership, approval or oversight mechanism for adding users needs review."
+          }
+        ],
+        "instructions": "Code only the original prospective commitment. Do not infer monitoring from a historical KPI, governance from generic policy, or rollout from an unrelated product. Preserve UNASSESSABLE for incomplete or ambiguous evidence. No automatic approval."
+      },
+      "formal_review_status": "PENDING",
+      "review_method": "AI_ASSISTED_SOURCE_REVIEW_NOT_INDEPENDENT"
+    }
+  ],
+  "summary": {
+    "reviewed_priority_candidates": 23,
+    "field_review_suggestions": 19,
+    "different_from_prior_or_new": 13,
+    "new_coding_field_suggestions_for_previously_uncoded_facts": 4,
+    "formal_approvals": 0,
+    "api_calls": 0
+  }
+}

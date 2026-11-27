@@ -1,0 +1,113 @@
+{
+  "return_sha256": "d83f6fefa66e1ee447d17ea402f9b983b5b46b08487f4985bc5f6bfba6ee4e4d",
+  "archive_files": {
+    "analyze_en.png": "826f3a041b9afeec74b5f909dc75777e3caaaf9f928cbd359a157d809e8b623d",
+    "analyze_zh.png": "2d22a69c509e019b746815d48ad60a89308cd8b7cb5012654b98b75401e6eabf",
+    "archive_search_export_en.png": "dbeed0e203a4dbb11e20d4d70ff08a28bbfa90912421d55b680c60e112bb2b1e",
+    "archive_search_export_zh.png": "173b60f54f35d44dc0c23a81ae2e6a21607e818dee57bcef3eb373866d5159cf",
+    "browser_report.json": "4ac41c3fe3de3fcc9d85d32b2777021604cd774502c4bcaa3b8f80d859347d2a",
+    "diagnostics_en.png": "4e0a04df88a1a514c51885c90528424894d62f8ed3701034d6ea0d5719caaf27",
+    "diagnostics_zh.png": "cf318e941bdb4897ae78efcf01f2ff89b98ed0237408071612cade200b77975c",
+    "exploratory_en.csv": "c470c4f2f70b0d3ab82c1a898bc6f0789c616ddc27afc52d47216fdb6fb4a8d7",
+    "exploratory_zh.csv": "c470c4f2f70b0d3ab82c1a898bc6f0789c616ddc27afc52d47216fdb6fb4a8d7",
+    "failure.png": "8f535717cdc34826f35ee0c2f8ab0e0fca63fb7514ae3433112036a4a16716ae",
+    "failure_text.txt": "d3bdd204a929b883c12770cbb48b2716ecedda58bb4e29a2dce92f88296947b4",
+    "library_en.png": "f9a9b44e57849e865ee6f82d6ec1896125bfcce11936cfbef50f2f25d4c85207",
+    "library_zh.png": "07155d2754401715bee138617d6a0d12c1b11a2ee9a460ea000146868d1d2e30",
+    "overview_en.png": "1d710374c462cb2e2d8c92f0e72d51cf9f0203f9376b83ed539e10eb9f71db85",
+    "overview_zh.png": "692b94297bf4b0c4636850d5bc021d02700f07c8b8bf454f365a58eb1ef51121",
+    "results_en.png": "737699669542c5171dae12556f44ba398e20bc1d17a672fb8bd613ade4a07198",
+    "results_zh.png": "bbd9965540a4cac653667e217575a7b4ed77a01059814e0b165334b7beaf53f2",
+    "review_en.png": "46736eb736d0909ed3e1699ba056f0e3d081733abe5353fe6d202cb2910071fb",
+    "review_zh.png": "faa820c713a563c648c238117aa5030d9ef0042fa3709a67c13e180e9b67c887",
+    "streamlit.log": "eeefde38234abba74da5cc05ee0a064a0dcf7264b3d4173ef98aa5c7d4dbf13c"
+  },
+  "checks": [
+    {
+      "check": "overview",
+      "language": "en",
+      "passed": true
+    },
+    {
+      "check": "analyze",
+      "language": "en",
+      "passed": true
+    },
+    {
+      "check": "results",
+      "language": "en",
+      "passed": true
+    },
+    {
+      "check": "library",
+      "language": "en",
+      "passed": true
+    },
+    {
+      "check": "review",
+      "language": "en",
+      "passed": true
+    },
+    {
+      "check": "diagnostics",
+      "language": "en",
+      "passed": true
+    },
+    {
+      "check": "archive_search_export",
+      "language": "en",
+      "passed": true
+    },
+    {
+      "check": "overview",
+      "language": "zh",
+      "passed": true
+    },
+    {
+      "check": "analyze",
+      "language": "zh",
+      "passed": true
+    },
+    {
+      "check": "results",
+      "language": "zh",
+      "passed": true
+    },
+    {
+      "check": "library",
+      "language": "zh",
+      "passed": true
+    },
+    {
+      "check": "review",
+      "language": "zh",
+      "passed": true
+    },
+    {
+      "check": "diagnostics",
+      "language": "zh",
+      "passed": true
+    },
+    {
+      "check": "archive_search_export",
+      "language": "zh",
+      "passed": true
+    }
+  ],
+  "passed": false,
+  "copied_originals": 25,
+  "provider_attempts": 0,
+  "failure": "NameError: name 'sha256' is not defined in ui_pages._r51_documents (upload path)",
+  "not_reached": [
+    "upload_and_prepare",
+    "authorization_gate_en",
+    "authorization_gate_zh",
+    "injected_result_and_fresh_consent",
+    "new_candidate_export_en",
+    "new_candidate_export_zh"
+  ],
+  "csv_bytes_equal": true,
+  "offline_tests_after_fix": 28,
+  "browser_retest": "REQUIRED",
+  "scope": "UI imports, supplemental inventory label and route-specific test assertions. No paid provider, DB writes or study changes."
+}

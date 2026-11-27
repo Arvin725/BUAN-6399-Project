@@ -1,0 +1,22 @@
+{
+  "model": "gpt-6-luna",
+  "max_additional_calls": 300,
+  "documents": [
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2022_Annual_Report.pdf",
+      "sha256": "9914fd3f7d99863b1bc58db9601127748bbede2d67d0dedb2e740ce94cefc016"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2023_Annual_Report.pdf",
+      "sha256": "349cc1bdb6dec5c09a89f66f44b1b0c913e1e48df1f8ac9103077230688ebfe3"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2024_Annual_Report.pdf",
+      "sha256": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d"
+    },
+    {
+      "path": "data/US_Bancorp/US_Bancorp_2025_Annual_Report.pdf",
+      "sha256": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "archive": "BankAI_BofA_Annual_Results(1).zip",
+    "snapshot": "batch/document_04/candidate_snapshot.json",
+    "sha256": "d415d9f0fe2283920a42c3cf4dc37d2140646c410c419ef94448e3ab310d991a",
+    "coding_review_sha256": "13f875fea4fe8f169966dd0b6401934b5292592191b72e1efe5605a93e801df1"
+  },
+  {
+    "archive": "BankAI_US_Bancorp_Annual_Results(1).zip",
+    "snapshot": "batch/document_04/candidate_snapshot.json",
+    "sha256": "5252823093eba65f490749fb40783ac99087b510e8247da1251251d2e487ec9a",
+    "coding_review_sha256": "5022d1ce38047eca8f7f6600014e862abba5e1a6d4f66fa8f040e9f75e5febb6"
+  }
+]

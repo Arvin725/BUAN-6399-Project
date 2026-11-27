@@ -1,0 +1,847 @@
+{
+  "snapshot_sha256": "b8fa86935e620fd0d9ef55efd2400563c0a5f9b39e97c9f7a6f93d482161bb92",
+  "context_sha256": "5ea51f595b31db9ed1f83a5a229c1a8d91b92477db9b654ea0a7ebcdcbfd1089",
+  "qualification_sha256": "125cb5254b776441a8da113dd921c964b4696e8b0f71d3ba62f73724cb34281c",
+  "cutoff": "2026-11-25",
+  "selection_basis": "Reconstructed review from retained source contexts and historical narrative; not exact recovery or representative sample.",
+  "cases": [
+    {
+      "origin_fact_id": "r2f_93cde205030b3e190a20",
+      "scope": "Introduce digital account-opening features",
+      "reason": "The original paragraph explicitly distinguishes developing digital opening functionality from previously launched e-signature and wire capabilities.",
+      "selections": [
+        {
+          "block_ref": "0294cd51b1c0535116512f66a0be6239b2c8222685ea0d8e8eef626cdd465f3a:r2b_934697e037add8d9d6bf8bdb",
+          "start": 0,
+          "end": 708,
+          "quote": "Driving innovation \nWe continuously strive to serve our \nclients with greater speed, security and \nconvenience. In 2022, we launched new \nonline and mobile features, such as \nexpanded e-signature capabilities and \ndigital wire transfers, to help clients more \neasily transact and access a growing \nnumber of products and services online. \nToday, we’re proud to have a record 86% \nof clients digitally active at year-end 2022 \nand are working to introduce new features \nto help clients digitally open accounts \nand more seamlessly move money. We \nalso continue to invest in technology to \nmodernize our service platform as part \nof our commitment to deliver a fully \nintegrated and tailored client experience.",
+          "rationale": "Contemporaneous original disclosure context; assess only the selected prospective action, not adjacent historical metrics or other actions."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Specified intended customer-facing account-opening function.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "Money movement in the same sentence is a separately unresolved candidate. No specific delivery follow-up adjudicated."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_fa4cd73324d377a1087e",
+      "scope": "Enable credit inquiries in CashPro Chat",
+      "reason": "Upcoming enhancement names product and function.",
+      "selections": [
+        {
+          "block_ref": "43d9322b9e00e072547b43e6ad411a297c23c5adcbeb16db5e477f1b89abbca0:r2b_727f128aec75322ea4f6ed9a",
+          "start": 0,
+          "end": 327,
+          "quote": "Bank of America is actively expanding CashPro’s capabilities to meet evolving client needs. Upcoming enhancements include support for credit inquiries through CashPro Chat and streamlined workflows for routine treasury tasks – reinforcing the bank’s commitment to intelligent, scalable solutions for corporate clients worldwide",
+          "rationale": "Contemporaneous original disclosure context; assess only the selected prospective action, not adjacent historical metrics or other actions."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Explicit new function of named product.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [
+        {
+          "fact_id": "r2f_87c2e9a3aeb655e36423",
+          "assessment": "BASELINE_OR_EARLIER",
+          "reason": "Earlier Erica integration is not delivery of later credit inquiries."
+        },
+        {
+          "fact_id": "r2f_19c64aa34dab1a568f5f",
+          "assessment": "RELATED_NOT_ATTRIBUTABLE",
+          "reason": "Later generic CashPro use does not establish credit inquiry deployment or benefit."
+        }
+      ],
+      "limitations": [
+        "Supplementary origin; local dateline only."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_702b95e583a2411971bb",
+      "scope": "Integrate tokenized deposits and smart contracts for cash management and trade finance",
+      "reason": "Explicit prospective integration; do not treat the two pilot applications as two newly confirmed promises.",
+      "selections": [
+        {
+          "block_ref": "fa4877a3b2ce09d0f9e203475456e83949da0224a1a56269f4a479e5300022bd:r2b_c956d6ab3dc977bf1f554def",
+          "start": 0,
+          "end": 434,
+          "quote": "TORONTO - Citi Treasury and Trade Solutions (TTS) announces the creation and piloting of Citi Token Services for cash management and trade finance. The service uses blockchain and smart contract technologies to deliver digital asset solutions for institutional clients. Citi Token Services will integrate tokenized deposits and smart contracts into Citi’s global network, upgrading core cash management and trade finance capabilities.",
+          "rationale": "Contemporaneous original disclosure context; assess only the selected prospective action, not adjacent historical metrics or other actions."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Specified integration technologies, network, and functional scope.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [
+        {
+          "fact_id": "r2f_20144feae3c4d471a26c",
+          "assessment": "PROGRESS",
+          "reason": "Commercial Cash launch covers only part of the original scope."
+        },
+        {
+          "fact_id": "r2f_d21c2cb124be3eae2449",
+          "assessment": "PROGRESS",
+          "reason": "Annual report corroborates same Cash commercial launch; not an independent event."
+        },
+        {
+          "fact_id": "r2f_e2e219ea3d5a88084130",
+          "assessment": "PROGRESS",
+          "reason": "Trade pilot is not full delivery."
+        },
+        {
+          "fact_id": "r2f_e4159651a8f7fdb23580",
+          "assessment": "PARTIAL_REPORTED_VALUE",
+          "reason": "Customer-reported payment and liquidity functionality, not quantified realized value for Citi."
+        },
+        {
+          "fact_id": "r2f_9673a42b24a802752431",
+          "assessment": "PARTIAL_REPORTED_VALUE",
+          "reason": "Same testimonial describes reduced cutoff friction; combine as one customer-side qualitative signal, not separate value events."
+        }
+      ],
+      "limitations": [
+        "Supplementary origin; customer-side report and partial scope; event periods not verified."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_f627cbac0b0aabaa0c23",
+      "scope": "AI use in call-center operations",
+      "reason": "Listed as distinct intended AI implementation use case in shared paragraph; provisional sub-scope, not adjudicated independent commitment.",
+      "selections": [
+        {
+          "block_ref": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d:r2b_9211c92129d9f867c2456f6e",
+          "start": 0,
+          "end": 1174,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. ",
+          "rationale": "Contemporaneous original disclosure context; assess only the selected prospective action, not adjacent historical metrics or other actions."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 1,
+          "rationale": "Identifiable implementation action; bounded delivery scope or measurable target not established.",
+          "selection_indices": [
+            0
+          ]
+        },
+        "governance": {
+          "value": 1,
+          "rationale": "Provisional shared AI CoE governance, same disclosed paragraph; not independent mechanisms.",
+          "selection_indices": [
+            0
+          ]
+        },
+        "success_metric": {
+          "value": 1,
+          "rationale": "Explicit prospective directional time/speed indicator, not numeric target.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [
+        {
+          "fact_id": "r2f_9286445e91fe28fd8d84",
+          "assessment": "RELATED_NOT_ATTRIBUTABLE",
+          "reason": "Cost savings are bundled with wider digital and cloud investments, not call-center-specific value."
+        }
+      ],
+      "limitations": [
+        "Four shared-source AI use cases may be one parent programme; independence unresolved. AI CoE has enterprise AI oversight, but commitment-specific governance not established."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_f459dc6304cdf7515c25",
+      "scope": "AI-supported software development and testing",
+      "reason": "Listed as distinct intended AI implementation use case in shared paragraph; provisional sub-scope, not adjudicated independent commitment.",
+      "selections": [
+        {
+          "block_ref": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d:r2b_9211c92129d9f867c2456f6e",
+          "start": 0,
+          "end": 1174,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. ",
+          "rationale": "Contemporaneous original disclosure context; assess only the selected prospective action, not adjacent historical metrics or other actions."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 1,
+          "rationale": "Identifiable implementation action; bounded delivery scope or measurable target not established.",
+          "selection_indices": [
+            0
+          ]
+        },
+        "governance": {
+          "value": 1,
+          "rationale": "Provisional shared AI CoE governance, same disclosed paragraph; not independent mechanisms.",
+          "selection_indices": [
+            0
+          ]
+        },
+        "success_metric": {
+          "value": 1,
+          "rationale": "Explicit prospective directional time/speed indicator, not numeric target.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [
+        {
+          "fact_id": "r2f_9ea92674a000781f7db6",
+          "assessment": "PARTIAL_REPORTED_VALUE",
+          "reason": "Later report describes faster code writing/review, but no measured testing productivity or specific event chronology."
+        }
+      ],
+      "limitations": [
+        "Four shared-source AI use cases may be one parent programme; independence unresolved. AI CoE has enterprise AI oversight, but commitment-specific governance not established."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_7e4f91ad71007f98e37c",
+      "scope": "AI-supported marketing personalization",
+      "reason": "Listed as distinct intended AI implementation use case in shared paragraph; provisional sub-scope, not adjudicated independent commitment.",
+      "selections": [
+        {
+          "block_ref": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d:r2b_9211c92129d9f867c2456f6e",
+          "start": 0,
+          "end": 1174,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. ",
+          "rationale": "Contemporaneous original disclosure context; assess only the selected prospective action, not adjacent historical metrics or other actions."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 1,
+          "rationale": "Identifiable implementation action; bounded delivery scope or measurable target not established.",
+          "selection_indices": [
+            0
+          ]
+        },
+        "governance": {
+          "value": 1,
+          "rationale": "Provisional shared AI CoE governance, same disclosed paragraph; not independent mechanisms.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "Four shared-source AI use cases may be one parent programme; independence unresolved. AI CoE has enterprise AI oversight, but commitment-specific governance not established."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_878c915f067935e4b265",
+      "scope": "AI-supported fraud identification",
+      "reason": "Listed as distinct intended AI implementation use case in shared paragraph; provisional sub-scope, not adjudicated independent commitment.",
+      "selections": [
+        {
+          "block_ref": "b46956c96f31c5891febda60aa2596ce5419900d8f8f6ec60b7a3dc7ff76532d:r2b_9211c92129d9f867c2456f6e",
+          "start": 0,
+          "end": 1174,
+          "quote": "Artificial intelligence (AI) has become one of the hottest topics around \nthe world only recently, but use of AI has been common at U.S. Bank \nfor a while. We’ve actively invested in AI capabilities over the past \nfew years to help improve experiences for both our clients and team \nmembers. In 2024, we took it a step further and created an artificial \nintelligence Center of Excellence (CoE), which oversees all aspects  \nof AI strategy and execution at the bank. Central to the CoE is a team  \nof experts who research, develop, design, and implement use cases \nand governance in partnership with technology, product and risk  \nteams throughout the company. Although there is still a lot to learn \nabout AI and its promise for the future of banking, we’re proud of our \nefforts so far and are taking steps to enable growth and success. Right \nnow, we’re focused on implementing AI in the highest impact areas: \nusing artificial intelligence in operations to reduce call center times, \nincrease developer productivity with faster code development and \ntesting, improve marketing performance with scaled personalization \nand reduce fraud with enhanced fraud identification. ",
+          "rationale": "Contemporaneous original disclosure context; assess only the selected prospective action, not adjacent historical metrics or other actions."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 1,
+          "rationale": "Identifiable implementation action; bounded delivery scope or measurable target not established.",
+          "selection_indices": [
+            0
+          ]
+        },
+        "governance": {
+          "value": 1,
+          "rationale": "Provisional shared AI CoE governance, same disclosed paragraph; not independent mechanisms.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [
+        {
+          "fact_id": "r2f_5085876d267a194728ce",
+          "assessment": "BASELINE_OR_EARLIER",
+          "reason": "Same annual-report disclosure cannot constitute follow-up; establishes use, not realized fraud reduction."
+        }
+      ],
+      "limitations": [
+        "Four shared-source AI use cases may be one parent programme; independence unresolved. AI CoE has enterprise AI oversight, but commitment-specific governance not established."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_4c3321e4915cc592c052",
+      "scope": "Fargo customer rollout",
+      "reason": "Annual report explicitly plans customer rollout after employee access.",
+      "selections": [
+        {
+          "block_ref": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34:r2b_00011759a62c6e5f599a16ed",
+          "start": 0,
+          "end": 592,
+          "quote": "•  We rolled out our new consumer mobile app with a simpler, \nmore intuitive user experience which has improved customer \nsatisfaction. We also completed the development of Fargo, \nour new AI-powered virtual assistant, which provides a more \npersonalized, convenient, and simple consumer banking \nexperience. Fargo is currently live for eligible employees and is \nset to begin rolling out to customers during the first half of \nthis year. Providing such digitized services directly to our \ncustomers reduces operational complexity in our service \ncenters and increases customer satisfaction. ",
+          "rationale": "Contemporaneous original disclosure context; assess only the selected prospective action, not adjacent historical metrics or other actions."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Named virtual assistant and customer delivery scope.",
+          "selection_indices": [
+            0
+          ]
+        },
+        "timeframe": {
+          "value": 2,
+          "rationale": "First half of this year is a bounded delivery window; absolute year conditional on date proxy.",
+          "selection_indices": [
+            0
+          ]
+        },
+        "rollout": {
+          "value": "PHASED",
+          "rationale": "Explicit employee availability followed by customer rollout.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [
+        {
+          "fact_id": "r2f_314a1be78cd3bc3d5166",
+          "assessment": "PROGRESS",
+          "reason": "Later annual report describes April introduction; exact event-year and official source text pending."
+        },
+        {
+          "fact_id": "r2f_0dd9c8f1abe305643c56",
+          "assessment": "PROGRESS",
+          "reason": "Interactions are adoption, not positive realized value."
+        }
+      ],
+      "limitations": [
+        "Earlier 2022-10-24 product announcement has a planned rollout; earliest origin pending. Investor-only annual-report baseline shown provisionally. Follow-up 2023 annual report source version has unresolved quotes."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_e20bf0ada6e0a1c61aec",
+      "scope": "Commercial Banking blockchain payment pilot",
+      "reason": "Explicit future pilot for cross-border payments.",
+      "selections": [
+        {
+          "block_ref": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6:r2b_feabd59f122ad4b16aee6bfd",
+          "start": 0,
+          "end": 315,
+          "quote": "We are also investing in building new digital tools for faster loan approvals and payments and are upgrading our lending systems, \ndigital client experiences, and payment infrastructure. We will also pilot blockchain-based payment solutions this year in \nCommercial Banking to streamline cross-border transactions. ",
+          "rationale": "Contemporaneous original disclosure context; assess only the selected prospective action, not adjacent historical metrics or other actions."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Named use case, business segment and pilot deliverable.",
+          "selection_indices": [
+            0
+          ]
+        },
+        "timeframe": {
+          "value": 2,
+          "rationale": "This year is a bounded year-relative window, not a verified absolute delivery date.",
+          "selection_indices": [
+            0
+          ]
+        },
+        "rollout": {
+          "value": "PILOT_ONLY",
+          "rationale": "Pilot is the stated deliverable, no explicit later stages.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "2026 filing-date proxy; 12-month horizon not elapsed."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_08a496ec9991d6e6dec2",
+      "scope": "Develop reserve-backed interoperable stablecoin with EWS",
+      "reason": "Explicit ongoing development with named collaborator and intended asset characteristics.",
+      "selections": [
+        {
+          "block_ref": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6:r2b_83f955127330d07757febc6d",
+          "start": 0,
+          "end": 415,
+          "quote": "We are also working inside Wells Fargo and with others in the industry on stablecoins and tokenization. Through our collaboration \nwith Early Warning Services, we are actively involved in developing a stablecoin aimed at facilitating efficient, low-cost payments for \nretail and cross-border transactions. This stablecoin, backed by reserves and designed for interoperability, will leverage \nblockchain technology. ",
+          "rationale": "Contemporaneous original disclosure context; assess only the selected prospective action, not adjacent historical metrics or other actions."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Specific asset, intended capabilities and collaboration scope.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "Related blockchain payments pilot may share infrastructure; do not merge without evidence. 12-month horizon not elapsed."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_cd2220ba6b47576c7a55",
+      "scope": "Expand users of internal GenAI platform",
+      "reason": "Explicit future user expansion; existing 25,000 is a historical adoption count.",
+      "selections": [
+        {
+          "block_ref": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6:r2b_dd73e9c82f2b7718c02a2904",
+          "start": 0,
+          "end": 436,
+          "quote": "We have developed an internal platform which gives employees access to tools from other technology providers and multiple \nmodels or Large Language Models. This platform provides access to both public and private data, in a secure and controlled \nenvironment, where employees can build and eventually deploy custom GenAI solutions and agents. We currently have about \n25,000 users and we will continue adding users throughout the year. ",
+          "rationale": "Contemporaneous original disclosure context; assess only the selected prospective action, not adjacent historical metrics or other actions."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Specified internal platform and future expansion of users.",
+          "selection_indices": [
+            0
+          ]
+        },
+        "timeframe": {
+          "value": 2,
+          "rationale": "Throughout the year gives a bounded year-relative action window; no completion target.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "No tracking process inferred from historical user count; no commitment-specific oversight inferred from secure access. 12-month horizon not elapsed."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_8c0a9f3267fe0f8bd6f9",
+      "scope": "Scale Global Markets automation",
+      "reason": "Reconstructed exploratory review of the actual original disclosure; Scale Global Markets automation",
+      "selections": [
+        {
+          "block_ref": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d:r2b_31ac0f7e195cc8a4e5cffcb3",
+          "start": 0,
+          "end": 506,
+          "quote": "Driving innovation for client success\nInnovation remains central to our strategy. We’re leveraging artificial \nintelligence to help enhance capital efficiency and the client \nexperience, automating research, intelligence and workflows to \naccelerate decision-making. Ongoing investment in data and analytics \nhelps enable real-time insights and predictive capabilities. Looking \nahead, we will scale automation, expand algorithmic execution and \nexplore solutions to streamline settlement and reduce risk. ",
+          "rationale": "Original disclosure context; distinguish historical statements from prospective scope."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 1,
+          "rationale": "Identifiable action; bounded delivery not established.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "Reconstructed proposal, not independently verified; scope and prior origin remain pending."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_30b59511e0b43e31da4c",
+      "scope": "Expand algorithmic execution",
+      "reason": "Reconstructed exploratory review of the actual original disclosure; Expand algorithmic execution",
+      "selections": [
+        {
+          "block_ref": "fb5b60ac4e3a1c119dbd04fe6b9def5975dc50cea125ca038a2b52197119ea8d:r2b_31ac0f7e195cc8a4e5cffcb3",
+          "start": 0,
+          "end": 506,
+          "quote": "Driving innovation for client success\nInnovation remains central to our strategy. We’re leveraging artificial \nintelligence to help enhance capital efficiency and the client \nexperience, automating research, intelligence and workflows to \naccelerate decision-making. Ongoing investment in data and analytics \nhelps enable real-time insights and predictive capabilities. Looking \nahead, we will scale automation, expand algorithmic execution and \nexplore solutions to streamline settlement and reduce risk. ",
+          "rationale": "Original disclosure context; distinguish historical statements from prospective scope."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Identifiable action with specified functional scope.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "Reconstructed proposal, not independently verified; scope and prior origin remain pending."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_64a39a1a05f328f09c2e",
+      "scope": "CashPro Search investigation functionality",
+      "reason": "Reconstructed exploratory review of the actual original disclosure; CashPro Search investigation functionality",
+      "selections": [
+        {
+          "block_ref": "ff8375d5965f113b9a50e83e638b2309048a65bb2e14e6eb7e0e01b0fa5b285c:r2b_b9b26db81ae66528daf5a942",
+          "start": 0,
+          "end": 158,
+          "quote": "Further enhancements to CashPro Forecasting and more robust functionality added to CashPro Search, including the ability to initiate and track investigations.",
+          "rationale": "Original disclosure context; distinguish historical statements from prospective scope."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Identifiable action with specified functional scope.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "Reconstructed proposal, not independently verified; scope and prior origin remain pending."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_1d13a4ae921995ef94f3",
+      "scope": "Strengthen regulatory reporting and data remediation",
+      "reason": "Reconstructed exploratory review of the actual original disclosure; Strengthen regulatory reporting and data remediation",
+      "selections": [
+        {
+          "block_ref": "81593ae0397fe73e4a8c30e1e1e6abdd027a1214923a89f2169c4abceb310e89:r2b_25241cc52fa04c1191e7850f",
+          "start": 0,
+          "end": 424,
+          "quote": "This year’s priorities include accelerating our work to strengthen \nour regulatory reporting and data remediation. Those efforts will \nbuild on the progress we have made this year. Our controls are \nmore robust, exemplified by our new wholesale credit risk target \noperating model. By automating processes, they’re getting \nbetter and faster: booking or amending loans in North America \nnow takes half the time it once did. ",
+          "rationale": "Original disclosure context; distinguish historical statements from prospective scope."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Identifiable action with specified functional scope.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "Reconstructed proposal, not independently verified; scope and prior origin remain pending."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_a00d629844bae1775d5b",
+      "scope": "Continue AI and automation productivity programme into 2026",
+      "reason": "Reconstructed exploratory review of the actual original disclosure; Continue AI and automation productivity programme into 2026",
+      "selections": [
+        {
+          "block_ref": "34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1:r2b_f13a0582ee860827fce4bc15",
+          "start": 0,
+          "end": 836,
+          "quote": "During the past six years, we undertook an \nambitious effort to elevate our digital capabilities \nfrom customer experiences to production \nsystems across custody, loan underwriting, \nforeign exchange, mortgage, card, merchant \ngateways, broker dealer and more. These legacy \ninvestments – augmented by our cloud migration \nand rapid deployment of artificial intelligence (AI) \ncapabilities – helped us achieve meaningful cost \nsavings within our core operations and essentially \nmaintain flat expenses, even as we invested more \nthan $2.5 billion in 2025 to drive organic growth. \nEarly in 2025, we organized our efforts around \nfour signature productivity programs: AI and \nautomation, location optimization, real estate \nrationalization, and organizational simplicity. \nThese programs have further runway and will \ncontinue into 2026.",
+          "rationale": "Original disclosure context; distinguish historical statements from prospective scope."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 1,
+          "rationale": "Identifiable action; bounded delivery not established.",
+          "selection_indices": [
+            0
+          ]
+        },
+        "timeframe": {
+          "value": 2,
+          "rationale": "Explicit continuation into 2026, not a completion date.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "Reconstructed proposal, not independently verified; scope and prior origin remain pending."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_b695518b68466c35d2c8",
+      "scope": "Strengthen fraud prevention technology",
+      "reason": "Reconstructed exploratory review of the actual original disclosure; Strengthen fraud prevention technology",
+      "selections": [
+        {
+          "block_ref": "93c4142fe1a35eaa093a82ac6a1594b3b9f57dc662db0dc7b9cc5bf3a53d3c34:r2b_0398fe0c492dc991ca347191",
+          "start": 0,
+          "end": 69,
+          "quote": "•  Strengthening our technological capabilities in fraud \nprevention ",
+          "rationale": "Original disclosure context; distinguish historical statements from prospective scope."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 1,
+          "rationale": "Identifiable action; bounded delivery not established.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "Reconstructed proposal, not independently verified; scope and prior origin remain pending."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_01cda3ecf7c5787c0d15",
+      "scope": "Refresh auto-lending decisioning platform",
+      "reason": "Reconstructed exploratory review of the actual original disclosure; Refresh auto-lending decisioning platform",
+      "selections": [
+        {
+          "block_ref": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46:r2b_a1844c835bf8105e6929998a",
+          "start": 0,
+          "end": 52,
+          "quote": "• \nRefreshing our auto-lending decisioning platform ",
+          "rationale": "Original disclosure context; distinguish historical statements from prospective scope."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Identifiable action with specified functional scope.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "Reconstructed proposal, not independently verified; scope and prior origin remain pending."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_9af3f0cd527f7c14a5a7",
+      "scope": "Bring digital onboarding into branches",
+      "reason": "Reconstructed exploratory review of the actual original disclosure; Bring digital onboarding into branches",
+      "selections": [
+        {
+          "block_ref": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46:r2b_b1a2c03532988653595a45c3",
+          "start": 0,
+          "end": 126,
+          "quote": "• \nWe are bringing our digital onboarding experience to our branches, creating a fast and easy \nexperience for our customers. ",
+          "rationale": "Original disclosure context; distinguish historical statements from prospective scope."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Identifiable action with specified functional scope.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "Reconstructed proposal, not independently verified; scope and prior origin remain pending."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_36a2fad9f919456d1b60",
+      "scope": "Launch Vantage for commercial clients",
+      "reason": "Reconstructed exploratory review of the actual original disclosure; Launch Vantage for commercial clients",
+      "selections": [
+        {
+          "block_ref": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46:r2b_59f4a35e56ef2e8d777f8899",
+          "start": 0,
+          "end": 192,
+          "quote": "• \nWorking to launch VantageSM, our new digital channel for Commercial Banking and CIB clients to perform real-\ntime payments, automated clearing house, lending servicing, and FX transactions ",
+          "rationale": "Original disclosure context; distinguish historical statements from prospective scope."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Identifiable action with specified functional scope.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "Reconstructed proposal, not independently verified; scope and prior origin remain pending."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_fccc007c00ce308d8a18",
+      "scope": "Support Paze rollout and expansion",
+      "reason": "Reconstructed exploratory review of the actual original disclosure; Support Paze rollout and expansion",
+      "selections": [
+        {
+          "block_ref": "e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6:r2b_fcbba01db5f7a050eea94cf9",
+          "start": 0,
+          "end": 339,
+          "quote": "We are working closely with Early Warning Services (EWS) to support the rollout and expansion of Paze, an online checkout solution. \nPaze simplifies online shopping by allowing customers to use their eligible Wells Fargo credit and debit cards without entering card \ndetails, enhancing security and convenience at participating merchants. ",
+          "rationale": "Original disclosure context; distinguish historical statements from prospective scope."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Identifiable action with specified functional scope.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "Reconstructed proposal, not independently verified; scope and prior origin remain pending."
+      ]
+    },
+    {
+      "origin_fact_id": "r2f_b3667ecbf75e278e25f8",
+      "scope": "Digitize business lending origination and servicing",
+      "reason": "Reconstructed exploratory review of the actual original disclosure; Digitize business lending origination and servicing",
+      "selections": [
+        {
+          "block_ref": "ac487396730e3f902c07b8899640507be8b49f18ac52ab5f4319cdefbbcd7f46:r2b_774408a94f119c9d279d3edb",
+          "start": 0,
+          "end": 131,
+          "quote": "• \nContinued work to digitize lending origination and servicing platforms for Small Business, Commercial Banking, \nand CIB clients ",
+          "rationale": "Original disclosure context; distinguish historical statements from prospective scope."
+        }
+      ],
+      "codes": {
+        "specificity": {
+          "value": 2,
+          "rationale": "Identifiable action with specified functional scope.",
+          "selection_indices": [
+            0
+          ]
+        }
+      },
+      "followups": [],
+      "limitations": [
+        "Reconstructed proposal, not independently verified; scope and prior origin remain pending."
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "citi-transformation",
+      "fact_ids": [
+        "r2f_5c9d21454506b46b2f8c",
+        "r2f_e65981a5e4c2bf864a1d",
+        "r2f_c36d7362bede4dd4e7a3",
+        "r2f_83b0ac41dc323256439d",
+        "r2f_983a87cb0fae2c21fdc0",
+        "r2f_a2b85bdcdf5f9b9df5c4",
+        "r2f_63c7e0e634607dea9728"
+      ],
+      "reason": "Transformation investment, data quality and regulatory reporting recur. Distinguish programme funding, glossary, ongoing scope and renewed dated deliverables; not automatic equivalence."
+    },
+    {
+      "group_id": "wf-digital-channel",
+      "fact_ids": [
+        "r2f_2818d5a2359723492178",
+        "r2f_e120b3b111dcffb61644"
+      ],
+      "reason": "Repeated digital/mobile-channel strategy language; compare same underlying scope and reporting periods."
+    },
+    {
+      "group_id": "wf-remote-connectivity",
+      "fact_ids": [
+        "r2f_0a0854e1903926ca876e",
+        "r2f_f37b4e8fee2987797de6"
+      ],
+      "reason": "Repeated remote-connectivity development language; compare scope and substantive changes."
+    },
+    {
+      "group_id": "bofa-digital-capability",
+      "fact_ids": [
+        "r2f_a5e833cadfb95f8a0c98",
+        "r2f_bc1b27808dc6b00765c3",
+        "r2f_e347b131f8ec85e836e8",
+        "r2f_6a6ae6f5379fdd25a5d0",
+        "r2f_3d92fd40c18901022edb"
+      ],
+      "reason": "Broad recurring digital investments; distinct operational scopes and repeated passages need adjudication before counting."
+    }
+  ],
+  "reclassification": [
+    {
+      "fact_id": "r2f_19268bfb93637fbe920c",
+      "reason": "General employee operating responsibility; not itself a discrete future technology initiative.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_d7e59a4338434a8fff0e",
+      "reason": "Glossary definition of existing Transformation programme, not a new independent commitment.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_a0eb69a1f781c15f2020",
+      "reason": "Milestone and service vision, not itself a discrete future action.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_d8fb1054904f7448325e",
+      "reason": "Platform launch already announced; strategic investment purpose is not new prospective delivery.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_714852497f3e0a96f933",
+      "reason": "Expected cost reduction describes anticipated benefit; not an independent action or observed value.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_199643d7f30b9e3a2840",
+      "reason": "Partnership and service already announced; evidence is historical deployment/capability.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_19e398e15f30477f6867",
+      "reason": "Historical Microsoft collaboration with existing integrations; check for separate future action, do not count this as one automatically.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_3f2ce1c89ddd0e567520",
+      "reason": "Agreement already entered and solutions already available; deployment/capability evidence.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_13cd2a4c4d5af3c34a66",
+      "reason": "Risk disclosure of expenditure needed to adapt to technology, not a concrete prospective delivery commitment.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    },
+    {
+      "fact_id": "r2f_158c922f87974adeaf36",
+      "reason": "Competitive risk and generic expenditure requirement, no identifiable future delivery action.",
+      "basis": "PRIOR_AI_ASSISTED_TRIAGE_RETAINED_NOT_FORMAL"
+    }
+  ]
+}

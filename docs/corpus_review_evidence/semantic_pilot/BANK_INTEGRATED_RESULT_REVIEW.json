@@ -1,0 +1,67 @@
+{
+  "kind": "developer_offline_replay_review_not_new_model_call",
+  "source_zip": "BankAI_Bank_Integrated_Results.zip",
+  "sha256": "3eac564492faa7a1374a634abab2d9258c103e3e4811043cc81a71b7fe1b6d0a",
+  "status": "PARTIAL_PROPOSALS",
+  "current_attempts": 10,
+  "cumulative_attempts": 56,
+  "current_usage": {
+    "input_tokens": 108777,
+    "output_tokens": 39455
+  },
+  "current_seconds": 261.326,
+  "historical_estimate_usd": 0.0306052,
+  "raw_metrics": {
+    "AI": {
+      "imported_documents": 5,
+      "initiatives": 9,
+      "details": 28,
+      "followed_initiatives": 1,
+      "followed_details": 1
+    },
+    "DIGITAL": {
+      "imported_documents": 5,
+      "initiatives": 44,
+      "details": 59,
+      "followed_initiatives": 0,
+      "followed_details": 0
+    }
+  },
+  "independent_replay": {
+    "prior_calls_replayed": 13,
+    "current_calls_replayed": 10,
+    "wire_hashes_and_projection_metrics_and_followup_equal": true,
+    "new_provider_calls": 0
+  },
+  "retained_pair": {
+    "prior_request": "bb13597cfd5320ac9e5aafcb89ca04690b3e248229f465422272c6f2eee44ae7",
+    "prior_provider": "resp_0767a0f77a8b9db0016b087d73569c87d1bef267e26aa2ea09",
+    "prior_pair": [
+      "detail_693e69f8ecb5e908ac7e40d6405667ab",
+      "detail_a3e78ca4c18fd6578f4c1a57e09260df"
+    ],
+    "current_pair": [
+      "detail_34ea619f9ea08dd4b46489b1d5776635",
+      "detail_2a14204480f3da15584539a599705ffe"
+    ],
+    "kind": "FEATURE_PROGRESS",
+    "status": "REPLAYED_AGREEMENT",
+    "basis": "Both original provider outputs proposed the same link; same detail content and exact fact/anchor pairs; replayed prior accepted population quotes against current context and all add_followup constraints."
+  },
+  "reviewed_isolated_metrics_after_replay": {
+    "AI": {
+      "initiatives": 9,
+      "details": 28,
+      "followed_initiatives": 1,
+      "followed_details": 2
+    }
+  },
+  "limitations": [
+    "Nine AI groups are provisional; eight have retained evidence only from 2025, some possibly overlap.",
+    "Current accepted usage link explanation wrongly says April 2022. Endpoint original source and structured event interval support April 2023; review corrects interpretation, original response unchanged. No numeric growth claim.",
+    "Six rejected links remain unresolved, including digital alias/feature mismatch and incompatible metric chronology/definition.",
+    "Supplemental 16 cards include a stablecoin incorrectly proposed AI; mixed-scope group remained unresolved. One gap claim rejected, no full-document recall proof.",
+    "Cross-round replay helper tested on actual original receipts; not a general production merge or completed autonomous cross-bank integration.",
+    "New US bank fixture run completed 35 calls simulated; full two-test invocation timed out after first passed. Independently replayed both WF runs and accepted prior link; no complete regression claim."
+  ]
+}

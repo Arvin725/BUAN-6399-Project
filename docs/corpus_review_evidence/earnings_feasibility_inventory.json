@@ -1,0 +1,526 @@
+{
+  "version": "earnings-metadata-feasibility-1",
+  "study_sha256": "49097fb30c04fd6a8692a6d46b9d8b9fbec82c05d35faa58da0433bf4b900d7d",
+  "metadata_zip_sha256": "aa83b4147d41df805d5d0b282c801c6f126ae9edd5e14907ba8e819200314763",
+  "verified_metadata_files": 32,
+  "selection": "All 8-K / 8-K/A with explicit Item 2.02 in existing SEC metadata, within any mature 12-month disclosure-proxy window, independent of outcome. Not a calendar of all investor materials.",
+  "records": [
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-23-000131",
+      "form": "8-K",
+      "filing_date": "2023-04-18",
+      "report_date": "2023-04-18",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085823000131/bac-20230418.htm",
+      "case_ids": [
+        "r2f_93cde205030b3e190a20"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-23-000166",
+      "form": "8-K",
+      "filing_date": "2023-07-18",
+      "report_date": "2023-07-18",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085823000166/bac-20230718.htm",
+      "case_ids": [
+        "r2f_93cde205030b3e190a20"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-23-000264",
+      "form": "8-K",
+      "filing_date": "2023-10-17",
+      "report_date": "2023-10-17",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085823000264/bac-20231017.htm",
+      "case_ids": [
+        "r2f_64a39a1a05f328f09c2e",
+        "r2f_93cde205030b3e190a20"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-24-000006",
+      "form": "8-K",
+      "filing_date": "2024-01-08",
+      "report_date": "2024-01-08",
+      "items": "2.02,8.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000006/bac-20240108.htm",
+      "case_ids": [
+        "r2f_64a39a1a05f328f09c2e",
+        "r2f_93cde205030b3e190a20"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-24-000011",
+      "form": "8-K",
+      "filing_date": "2024-01-12",
+      "report_date": "2024-01-12",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000011/bac-20240112.htm",
+      "case_ids": [
+        "r2f_64a39a1a05f328f09c2e",
+        "r2f_93cde205030b3e190a20"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-24-000144",
+      "form": "8-K",
+      "filing_date": "2024-04-16",
+      "report_date": "2024-04-16",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000144/bac-20240416.htm",
+      "case_ids": [
+        "r2f_64a39a1a05f328f09c2e"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-24-000186",
+      "form": "8-K",
+      "filing_date": "2024-07-16",
+      "report_date": "2024-07-16",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000186/bac-20240716.htm",
+      "case_ids": [
+        "r2f_64a39a1a05f328f09c2e"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-26-000020",
+      "form": "8-K",
+      "filing_date": "2026-01-14",
+      "report_date": "2026-01-14",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000020/bac-20260114.htm",
+      "case_ids": [
+        "r2f_fa4cd73324d377a1087e"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-26-000222",
+      "form": "8-K",
+      "filing_date": "2026-04-15",
+      "report_date": "2026-04-15",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000222/bac-20260415.htm",
+      "case_ids": [
+        "r2f_fa4cd73324d377a1087e"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-26-000353",
+      "form": "8-K",
+      "filing_date": "2026-07-14",
+      "report_date": "2026-07-14",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000353/bac-20260714.htm",
+      "case_ids": [
+        "r2f_fa4cd73324d377a1087e"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Bank_of_America",
+      "accession": "0000070858-26-000481",
+      "form": "8-K",
+      "filing_date": "2026-10-14",
+      "report_date": "2026-10-14",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000481/bac-20261014.htm",
+      "case_ids": [
+        "r2f_fa4cd73324d377a1087e"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0001104659-23-108987",
+      "form": "8-K",
+      "filing_date": "2023-10-13",
+      "report_date": "2023-10-13",
+      "items": "2.02,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/831001/000110465923108987/c-20230714x8k.htm",
+      "case_ids": [
+        "r2f_702b95e583a2411971bb"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0001104659-24-002981",
+      "form": "8-K",
+      "filing_date": "2024-01-10",
+      "report_date": "2024-01-10",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/831001/000110465924002981/c-20220301x8k.htm",
+      "case_ids": [
+        "r2f_702b95e583a2411971bb"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0001104659-24-003564",
+      "form": "8-K",
+      "filing_date": "2024-01-12",
+      "report_date": "2024-01-12",
+      "items": "2.02,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/831001/000110465924003564/c-20240112x8k.htm",
+      "case_ids": [
+        "r2f_702b95e583a2411971bb"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0001104659-24-046583",
+      "form": "8-K",
+      "filing_date": "2024-04-12",
+      "report_date": "2024-04-12",
+      "items": "2.02,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/831001/000110465924046583/c-20240112x8k.htm",
+      "case_ids": [
+        "r2f_1d13a4ae921995ef94f3",
+        "r2f_702b95e583a2411971bb"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0001104659-24-108431",
+      "form": "8-K",
+      "filing_date": "2024-10-15",
+      "report_date": "2024-10-15",
+      "items": "2.02,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/831001/000110465924108431/c-20240712x8k.htm",
+      "case_ids": [
+        "r2f_1d13a4ae921995ef94f3"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Citi",
+      "accession": "0001104659-25-003638",
+      "form": "8-K",
+      "filing_date": "2025-01-15",
+      "report_date": "2025-01-15",
+      "items": "2.02,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/831001/000110465925003638/c-20240712x8k.htm",
+      "case_ids": [
+        "r2f_1d13a4ae921995ef94f3"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "US_Bancorp",
+      "accession": "0000036104-25-000025",
+      "form": "8-K",
+      "filing_date": "2025-04-16",
+      "report_date": "2025-04-16",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/36104/000003610425000025/usb-20250416.htm",
+      "case_ids": [
+        "r2f_7e4f91ad71007f98e37c",
+        "r2f_878c915f067935e4b265",
+        "r2f_f459dc6304cdf7515c25",
+        "r2f_f627cbac0b0aabaa0c23"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "US_Bancorp",
+      "accession": "0000036104-25-000044",
+      "form": "8-K",
+      "filing_date": "2025-07-17",
+      "report_date": "2025-07-17",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/36104/000003610425000044/usb-20250717.htm",
+      "case_ids": [
+        "r2f_7e4f91ad71007f98e37c",
+        "r2f_878c915f067935e4b265",
+        "r2f_f459dc6304cdf7515c25",
+        "r2f_f627cbac0b0aabaa0c23"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "US_Bancorp",
+      "accession": "0000036104-25-000060",
+      "form": "8-K",
+      "filing_date": "2025-10-16",
+      "report_date": "2025-10-16",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/36104/000003610425000060/usb-20251016.htm",
+      "case_ids": [
+        "r2f_7e4f91ad71007f98e37c",
+        "r2f_878c915f067935e4b265",
+        "r2f_f459dc6304cdf7515c25",
+        "r2f_f627cbac0b0aabaa0c23"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "US_Bancorp",
+      "accession": "0000036104-26-000005",
+      "form": "8-K",
+      "filing_date": "2026-01-20",
+      "report_date": "2026-01-20",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000005/usb-20260120.htm",
+      "case_ids": [
+        "r2f_7e4f91ad71007f98e37c",
+        "r2f_878c915f067935e4b265",
+        "r2f_f459dc6304cdf7515c25",
+        "r2f_f627cbac0b0aabaa0c23"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-23-000083",
+      "form": "8-K",
+      "filing_date": "2023-04-14",
+      "report_date": "2023-04-14",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297123000083/wfc-20230414.htm",
+      "case_ids": [
+        "r2f_4c3321e4915cc592c052",
+        "r2f_b695518b68466c35d2c8"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-23-000126",
+      "form": "8-K",
+      "filing_date": "2023-07-14",
+      "report_date": "2023-07-14",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297123000126/wfc-20230714.htm",
+      "case_ids": [
+        "r2f_4c3321e4915cc592c052",
+        "r2f_b695518b68466c35d2c8"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-23-000158",
+      "form": "8-K",
+      "filing_date": "2023-10-13",
+      "report_date": "2023-10-13",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297123000158/wfc-20231013.htm",
+      "case_ids": [
+        "r2f_4c3321e4915cc592c052",
+        "r2f_b695518b68466c35d2c8"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-24-000004",
+      "form": "8-K",
+      "filing_date": "2024-01-12",
+      "report_date": "2024-01-12",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000004/wfc-20240112.htm",
+      "case_ids": [
+        "r2f_4c3321e4915cc592c052",
+        "r2f_b695518b68466c35d2c8"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-24-000115",
+      "form": "8-K",
+      "filing_date": "2024-04-12",
+      "report_date": "2024-04-12",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000115/wfc-20240412.htm",
+      "case_ids": [
+        "r2f_01cda3ecf7c5787c0d15",
+        "r2f_36a2fad9f919456d1b60",
+        "r2f_9af3f0cd527f7c14a5a7",
+        "r2f_b3667ecbf75e278e25f8"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-24-000170",
+      "form": "8-K",
+      "filing_date": "2024-07-12",
+      "report_date": "2024-07-12",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000170/wfc-20240712.htm",
+      "case_ids": [
+        "r2f_01cda3ecf7c5787c0d15",
+        "r2f_36a2fad9f919456d1b60",
+        "r2f_9af3f0cd527f7c14a5a7",
+        "r2f_b3667ecbf75e278e25f8"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-24-000218",
+      "form": "8-K",
+      "filing_date": "2024-10-11",
+      "report_date": "2024-10-11",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000218/wfc-20241011.htm",
+      "case_ids": [
+        "r2f_01cda3ecf7c5787c0d15",
+        "r2f_36a2fad9f919456d1b60",
+        "r2f_9af3f0cd527f7c14a5a7",
+        "r2f_b3667ecbf75e278e25f8"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    },
+    {
+      "issuer_id": "Wells_Fargo",
+      "accession": "0000072971-25-000007",
+      "form": "8-K",
+      "filing_date": "2025-01-15",
+      "report_date": "2025-01-15",
+      "items": "2.02,7.01,9.01",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297125000007/wfc-20250115.htm",
+      "case_ids": [
+        "r2f_01cda3ecf7c5787c0d15",
+        "r2f_36a2fad9f919456d1b60",
+        "r2f_9af3f0cd527f7c14a5a7",
+        "r2f_b3667ecbf75e278e25f8"
+      ],
+      "status": "METADATA_ONLY_NOT_ACQUIRED"
+    }
+  ],
+  "case_links": {
+    "r2f_93cde205030b3e190a20": [
+      "0000070858-23-000131",
+      "0000070858-23-000166",
+      "0000070858-23-000264",
+      "0000070858-24-000006",
+      "0000070858-24-000011"
+    ],
+    "r2f_fa4cd73324d377a1087e": [
+      "0000070858-26-000020",
+      "0000070858-26-000222",
+      "0000070858-26-000353",
+      "0000070858-26-000481"
+    ],
+    "r2f_702b95e583a2411971bb": [
+      "0001104659-23-108987",
+      "0001104659-24-002981",
+      "0001104659-24-003564",
+      "0001104659-24-046583"
+    ],
+    "r2f_f627cbac0b0aabaa0c23": [
+      "0000036104-25-000025",
+      "0000036104-25-000044",
+      "0000036104-25-000060",
+      "0000036104-26-000005"
+    ],
+    "r2f_f459dc6304cdf7515c25": [
+      "0000036104-25-000025",
+      "0000036104-25-000044",
+      "0000036104-25-000060",
+      "0000036104-26-000005"
+    ],
+    "r2f_7e4f91ad71007f98e37c": [
+      "0000036104-25-000025",
+      "0000036104-25-000044",
+      "0000036104-25-000060",
+      "0000036104-26-000005"
+    ],
+    "r2f_878c915f067935e4b265": [
+      "0000036104-25-000025",
+      "0000036104-25-000044",
+      "0000036104-25-000060",
+      "0000036104-26-000005"
+    ],
+    "r2f_4c3321e4915cc592c052": [
+      "0000072971-23-000083",
+      "0000072971-23-000126",
+      "0000072971-23-000158",
+      "0000072971-24-000004"
+    ],
+    "r2f_64a39a1a05f328f09c2e": [
+      "0000070858-23-000264",
+      "0000070858-24-000006",
+      "0000070858-24-000011",
+      "0000070858-24-000144",
+      "0000070858-24-000186"
+    ],
+    "r2f_1d13a4ae921995ef94f3": [
+      "0001104659-24-046583",
+      "0001104659-24-108431",
+      "0001104659-25-003638"
+    ],
+    "r2f_b695518b68466c35d2c8": [
+      "0000072971-23-000083",
+      "0000072971-23-000126",
+      "0000072971-23-000158",
+      "0000072971-24-000004"
+    ],
+    "r2f_01cda3ecf7c5787c0d15": [
+      "0000072971-24-000115",
+      "0000072971-24-000170",
+      "0000072971-24-000218",
+      "0000072971-25-000007"
+    ],
+    "r2f_9af3f0cd527f7c14a5a7": [
+      "0000072971-24-000115",
+      "0000072971-24-000170",
+      "0000072971-24-000218",
+      "0000072971-25-000007"
+    ],
+    "r2f_36a2fad9f919456d1b60": [
+      "0000072971-24-000115",
+      "0000072971-24-000170",
+      "0000072971-24-000218",
+      "0000072971-25-000007"
+    ],
+    "r2f_b3667ecbf75e278e25f8": [
+      "0000072971-24-000115",
+      "0000072971-24-000170",
+      "0000072971-24-000218",
+      "0000072971-25-000007"
+    ]
+  },
+  "issuer_counts": {
+    "Bank_of_America": 11,
+    "Citi": 6,
+    "US_Bancorp": 4,
+    "Wells_Fargo": 8
+  },
+  "form_counts": {
+    "8-K": 29
+  },
+  "in_window_8k_missing_item_metadata": 0,
+  "limitations": [
+    "Metadata is not evidence of release or attachment content. Item 2.02 filing may contain results announcement and exhibits, not necessarily presentation or transcript. Missing items and other filing types could omit relevant sources.",
+    "No formal date/coverage/outcome approval or new acquisition."
+  ],
+  "model_calls": 0
+}
