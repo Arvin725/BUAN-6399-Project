@@ -162,3 +162,64 @@ button:focus-visible, summary:focus-visible, a:focus-visible {outline:3px solid 
     grid-template-columns:minmax(0,1fr);grid-template-areas:"documents" "initiatives" "followedInitiatives" "details" "followedDetails";
   }
 }
+
+/* BankAI presentation refresh — consistent surfaces, hierarchy, readable spacing. */
+[data-testid="stMainBlockContainer"],.block-container {max-width:1440px;}
+[data-testid="stMain"] [data-testid="stVerticalBlockBorderWrapper"] {box-shadow:0 2px 8px rgba(23,43,67,.035);}
+[data-testid="stMain"] [data-testid="stExpander"] details {background:#fff;border-radius:12px;}
+[data-testid="stMain"] [data-testid="stMetric"] {border-radius:12px;box-shadow:0 2px 8px rgba(23,43,67,.045);}
+[data-testid="stMain"] [data-testid="stCaptionContainer"], [data-testid="stMain"] [data-testid="stCaptionContainer"] p {color:#4A5F76!important;}
+[data-testid="stMain"] [data-testid="stTabs"] [role="tab"] {font-weight:650;min-height:44px;}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button {min-height:46px;}
+.bankai-page-heading {padding:0 0 .8rem;border-bottom:1px solid #D9E2EC;margin-bottom:.6rem;}
+@media(max-width:850px){[data-testid="stMainBlockContainer"],.block-container {padding-inline:1rem;}}
+
+/* Unslop-inspired restrained shell; Damir Sokolovsky (CC BY 4.0), https://github.com/heydamir/unslop */
+:root{--bk-ink:#1b2838;--bk-muted:#586475;--bk-border:#dbe0e6;--bk-radius:12px}
+.bankai-hero{background:#14243b;box-shadow:none;border-radius:16px;padding:24px 32px}
+.bankai-hero-title,.bankai-page-heading h1{font-weight:600!important;letter-spacing:-.02em}
+.bankai-eyebrow,.bankai-hero-kicker{font-weight:500;letter-spacing:0}
+.bankai-page-heading{padding:0 0 16px;margin-bottom:8px;border-bottom:1px solid #dbe0e6}
+.bankai-brand-name{font-weight:600}.bankai-brand-mark{font-weight:600;border-radius:12px}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button{min-height:40px;border-radius:8px;padding:8px 12px}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button p{font-weight:500}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="primary"],[data-testid="stSidebar"] [class*="st-key-nav_"] [data-testid="stBaseButton-primary"]{box-shadow:none;border-color:#4b6684!important;background:#29435e!important}
+[data-testid="stMain"] [data-testid="stVerticalBlockBorderWrapper"],[data-testid="stMain"] [data-testid="stMetric"]{box-shadow:none;border-radius:12px}
+[data-testid="stMain"] [data-testid="stMetricValue"],[data-testid="stMain"] [data-testid="stMetricValue"] > div,[data-testid="stMain"] [data-testid="stMetricValue"] p{font-weight:600!important}
+[data-testid="stMain"] [data-testid="stWidgetLabel"] p,[data-testid="stMain"] [data-testid="stExpander"] summary p,[data-testid="stMain"] [data-testid="stTabs"] [role="tab"]{font-weight:500}
+.bankai-kpi{box-shadow:none;border-top:1px solid var(--bk-border);border-radius:12px;padding:20px}.bankai-kpi-value{font-weight:600!important}.bankai-kpi-label{font-weight:500!important}
+.bankai-chip{border-radius:6px;font-weight:500}.bankai-role{border-radius:8px}.bankai-role-title{font-weight:600}
+
+/* Editorial workspace — Unslop-informed; Damir Sokolovsky, CC BY 4.0. */
+:root{--bk-ink:#19232d;--bk-muted:#53616e;--bk-border:#d6dce0;--bk-radius:8px;--bk-focus:#12566d}
+[data-testid="stMainBlockContainer"],.block-container{max-width:1440px;padding-inline:32px}
+.bankai-page-heading{border-bottom:1px solid #d6dce0;padding:0 0 12px;margin:0}.bankai-page-heading h1{font-weight:500!important;font-size:32px!important;letter-spacing:-.02em}.bankai-eyebrow{font-size:12px;font-weight:400;letter-spacing:0;color:#53616e}
+[data-testid="stSidebar"]{background:#162735}[data-testid="stSidebar"] [class*="st-key-nav_"] button{min-height:36px;border-radius:6px;padding:8px 12px}[data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="primary"],[data-testid="stSidebar"] [class*="st-key-nav_"] [data-testid="stBaseButton-primary"]{background:#29404e!important;border-color:transparent!important;box-shadow:inset 2px 0 #9ebdc9}
+.bankai-brand-mark{background:transparent;border:1px solid #8ca3b3;color:#edf4f6;border-radius:4px;width:36px;height:36px}.bankai-brand-mark span{color:#b4d0d9}.bankai-brand-name{font-weight:500;letter-spacing:0}
+[data-testid="stMain"] [data-testid="stWidgetLabel"] p{font-size:14px;font-weight:500}[data-testid="stMain"] [data-testid="stSelectbox"] [data-baseweb="select"]{min-height:40px}
+[data-testid="stMain"] [data-testid="stTabs"] [role="tab"]{font-weight:500}[data-testid="stMain"] [data-testid="stExpander"] summary{padding:12px}
+@media(max-width:850px){[data-testid="stMainBlockContainer"],.block-container{padding-inline:16px}}
+
+/* BankAI real-browser audit, 2026-11-27. Unslop by Damir Sokolovsky, CC BY 4.0.
+   https://github.com/heydamir/unslop. Preserve native controls, focus and sidebar collapse. */
+:root{--bk-ink:#19232d;--bk-muted:#53616e;--bk-border:#d6dce0;--bk-radius:8px}
+[data-testid="stMainBlockContainer"],.block-container{padding-top:64px;padding-inline:32px;max-width:1600px}
+[data-testid="stMain"] [data-testid="stVerticalBlock"]{gap:12px}
+.bankai-page-heading{padding-bottom:8px}.bankai-page-heading h1{font-size:32px!important;font-weight:500!important;margin-bottom:4px}.bankai-page-description{font-size:15px}.bankai-eyebrow{display:none}
+[data-testid="stMain"] [data-testid="stCaptionContainer"],[data-testid="stMain"] [data-testid="stCaptionContainer"] p{color:#53616e!important;font-size:13px!important}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"]{gap:8px}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button{min-height:40px!important;padding:8px 12px!important;justify-content:flex-start!important;border-radius:6px!important}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button p{font-weight:500!important;font-size:14px!important;text-align:left!important}
+[data-testid="stSidebar"] hr{margin:16px 0!important}.bankai-brand{margin:0 0 8px}.bankai-brand-name{font-weight:500!important}
+[data-testid="stMain"] [data-testid="stWidgetLabel"] p{font-weight:500!important;font-size:14px!important}
+[data-testid="stMain"] [data-testid="stExpander"] summary{padding:12px!important}
+[data-testid="stMain"] [data-testid="stFileUploaderDropzone"]{background:#fff;border:1px dashed #899ba6;border-radius:8px;padding:20px}
+[data-testid="stMain"] .stButton button,[data-testid="stMain"] .stDownloadButton button{min-height:40px;font-weight:500;border-radius:8px}
+.st-key-bk_evidence_nav{padding:12px 12px 8px;background:#fff;border-top:2px solid #253a4c;min-width:0}
+.st-key-bk_evidence_nav [role="radiogroup"]{gap:0!important;max-height:420px;overflow-y:auto;padding:4px}
+.st-key-bk_evidence_nav [role="radiogroup"] label{display:flex;align-items:flex-start;padding:12px 8px;border-bottom:1px solid #e2e6e8;min-width:0;cursor:pointer;border-radius:4px;transition:background 150ms ease-out}
+.st-key-bk_evidence_nav [role="radiogroup"] label:hover{background:#f0f3f5}
+.st-key-bk_evidence_nav [role="radiogroup"] label:has(input:checked){background:#eaf1f3}
+.st-key-bk_evidence_nav [role="radiogroup"] label p{font-size:13px!important;font-weight:400!important;line-height:1.45;overflow-wrap:anywhere}
+.st-key-bk_evidence_nav [role="radiogroup"] label:has(input:focus-visible){outline:2px solid #12566d;outline-offset:-2px}
+@media(max-width:850px){[data-testid="stMainBlockContainer"],.block-container{padding-inline:16px;padding-top:56px}.st-key-bk_evidence_nav [role="radiogroup"]{max-height:180px}}

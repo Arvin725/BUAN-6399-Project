@@ -1,5 +1,7 @@
 # Exploratory study workflow checkpoint — 2026-11-25
 
+The [current feasibility review and independent review packet](RESEARCH_FEASIBILITY_20261127.md) compares Fargo, U.S. Bancorp and Citi original evidence and screens the published 98 unassessable fields. The current protocol and frozen results remain authoritative. Both formal horizon samples are empty.
+
 ## 現行核心狀態｜跨文件計畫整合第一階段（2026-11-26 America/Chicago）
 - 使用者要求暫停UI微調，全面處理1,021筆資訊及252個原始計畫ID，重用既有資料、不得擅自付費或為增加數字降低標準。原始252個ID各連一筆資訊，769筆無原始計畫ID；同銀行正規化原始名稱154組（非獨立計畫數）。
 - 已建立可重跑、唯讀 `code/corpus_integration.py`：逐筆盤點原始fact/initiative ID，依銀行、具來源支持的名稱別名、特定人工判斷、同段落與時間順序產生候選群組和候選配對；不得跨銀行、同文件、未來規劃、父子功能或客群不符自動算後續。資料驅動的AI輔助來源查核決策存 `docs/corpus_review_evidence/corpus_integration_review.json`，完整結果存 `corpus_integration_result.json`，不覆寫原始ID或正式研究關聯。25個原始檔案雜湊與1,520個原文定位全部驗證。全量自動初篩已完成，不代表全量語意人工審查完成。

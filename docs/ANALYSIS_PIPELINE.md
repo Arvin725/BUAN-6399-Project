@@ -1,3 +1,61 @@
+## 2026-11-27 | Merged ChatGPT/Codex engine checkpoint
+
+Installed hash-guarded reader envelope validation, historical gap registration and final GROUP wire-capacity planning. Existing Codex changes preserved. Offline on exported code: 43 focused tests passed, 1 fixture-dependent skip; expanded suite 31 passed with pre-existing failures/missing fixtures. Windows targeted regression and live unfamiliar-source semantic acceptance remain open. No new provider authorization. Sponsor R6 paused. Explicit source reviews integrated: 41 initiatives, 135 details, 30 relations, 362 pending; 76 original journal rows preserved. Local evidence: `BankAI_Archive/chatgpt-merged-engine-20261127_211859_356993`. ChatGPT and Codex share implementation; independent work parallel by default, canonical writes serialized.
+
+## 2026-11-27 | Bounded grouping and quality context
+
+The versioned catalog is an overflow path for enumerated grouping with independent quality. It preserves all canonical identities, features, structured details, original anchor IDs and the full registry digest. Current-document evidence stays complete. Historical text is retrieved as exact source records for comparison, with original binding, freshness and review still required. Missing historical support is grounds to defer. Older frozen wire formats and the existing writer remain in use. See [execution checkpoint](PROJECT_STATE.md) for the actual BofA rehearsal and remaining release gates.
+
+## 2026-11-27 | Local saved FOLLOWUP inspection
+
+For a journaled request run `.venv\Scripts\python.exe code\semantic_product_decisions.py --inspect-followup REQUEST_ID`. Use its frozen wire and source diagnostics to select original-source review work. The command reports every planned pair, quarantines unplanned or invalid rows and does not apply any item or create dispatch authority. Historical provider decisions, explicit review and official write remain separate. See [current checkpoint](CODEX_LOCAL_RESUMPTION_20261127.md).
+
+## 2026-11-27 | BofA reviewed integration
+
+See [current checkpoint](CHATGPT_BOFA_REVIEWED_INTEGRATION_20261127.md). Live 74 details, 24 relations; 22 BofA candidates remain. All ten source trial receipts now in canonical journal. No new paid calls; no visual clearance or formal study approval.
+
+## 2026-11-27 | Candidate identifier contract and saved-response recovery
+
+See [CHATGPT_GROUP_CANDIDATE_BINDING_20261127.md](CHATGPT_GROUP_CANDIDATE_BINDING_20261127.md) for current engineering checkpoint.
+
+## 2026-11-27 | Event-group identity3 contract
+
+See [CHATGPT_GROUP_CONTRACT_20261127.md](CHATGPT_GROUP_CONTRACT_20261127.md) for current installed contract, evidence and next task.
+
+## 2026-11-27 | Product FOLLOWUP contract v2
+
+See [CHATGPT_FOLLOWUP_CONTRACT_20261127.md](CHATGPT_FOLLOWUP_CONTRACT_20261127.md) for installed contract, evidence, baseline and next task.
+
+## 2026-11-27 | Qualitative follow-up recovery
+
+See [CHATGPT_FOLLOWUP_RECOVERY_20261127.md](CHATGPT_FOLLOWUP_RECOVERY_20261127.md). Live 70 details, 24 relations if this recorded local result passed; actual provider response unchanged; browser pending.
+
+## 2026-11-27 | ChatGPT Citi saved-group recovery
+
+The explicit saved-group span-recovery path prepares a receipt-bound derivative on an isolated copy; quality review receives original proposal and the reviewed selection. Existing writer remains the single persistence path. See [recovery checkpoint](CHATGPT_CITI_SPAN_RECOVERY_20261127.md).
+
+## 2026-11-27 | Canonical source integration and Citi acceptance
+
+The canonical writer now enforces all required anchors for multi-block facts. File verification for review and download uses the same original-byte accessor for direct files and result ZIPs. The existing FOLLOWUP writer was tested on the separate Citi cross-document source reference; paid comparison remains pending. See [R2/R3 source integration and R4 Citi acceptance](R23_SOURCE_EVIDENCE_AND_R4_CITI_20261127.md).
+
+## 2026-11-27 | Controlled Analyze original-source review
+
+Analyze uses the canonical worker lock, receipt journal, quality validator and writer. Exact recoverable parent binding creates a verified derivative. Original-source approval preserves held claims. Atomization yields a free frozen source window, one distinct supplemental slot, and the existing group-plus-quality limit. Spending stays behind a separately owner-approved exact request.
+
+See [the current development checkpoint](ANALYZE_SOURCE_REVIEW_20261127.md). Earlier operational steps are historical.
+
+## 2026-11-27 | Development resumed
+
+Analyze can recover a committed receipt and authorize the next exact group after explicit review. Group and quality use the same journal. Unknown dispatch, unresolved supplemental reading and unsupported evidence remain controls.
+
+The [previous development checkpoint](RESUMED_DEVELOPMENT_20261127.md) records the prior stage. The latest checkpoint governs current operations.
+
+## 2026-11-27 | Local Codex takeover and development pause
+
+The controlled Analyze route uses the existing reader, request ledger, validation, quality review and canonical product writer. Free planning was exercised through the real browser. Multi-group continuation, full paid path and large annual coverage remain separate gates.
+
+The [local takeover record](CODEX_LOCAL_MIGRATION_20261127.md) and [project instructions](../AGENTS.md) govern current operations in the C: workspace. The sections below are preserved as historical records. Their prior G: paths, installation and return steps, and execution or payment instructions are superseded.
+
 ## 2026-11-27 | Controlled Analyze and historical intake (CURRENT)
 
 See `docs/APP_CONTROLLED_ANALYZE_HISTORICAL_INTAKE_20261127.md` for full decision, tests, limits and next steps. User supplied four actual browser screenshots and canonical audit; formal primary read path Windows UAT confirmed (29 imports, 7/44/14, followed 5/7, 22 links, 17 receipts). Stage 5 source cutover complete. New Analyze adapter uses existing reader and journal, explicit initial plan+2 cap, one action 1–10 read attempts or one group/quality attempt; stale confirmation, unknown dispatch, issues, stage change and caps stop; prior diagnostic jobs remain backend-managed. No paid activation by installation, no auto approval or top-up, later groups pending. Fix accepted+pending wording; optional free record export. Four historical original-source reviewed facts (CashPro credit inquiries; Wells Fargo internal GenAI platform/counted users/future expansion) use existing writer; isolated seven real receipts replay 7/44→8/48, sources14, followed5/7, links22 unchanged, accepted research crosswalk2→4; not formal eligibility. 17/17 focused tests passed, live new Windows/App/provider, large file performance and autonomy unverified. Formal n=0, Sponsor0/5, no new API; 728 undecided KEEP/PROPOSED local candidates, 52 origin leads for targeted review not sample. 

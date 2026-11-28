@@ -397,17 +397,19 @@ def render_integration(st,lang,root,snapshot):
 
 def render(st,lang,db,root,cutoff,page,formal):
     t=lambda z,e:e if lang=='en' else z
-    # The four primary pages use only the canonical registry. The historical
+    # The three primary pages use only the canonical registry. The historical
     # archive remains available to the separate research review workflow.
     if page in ('overview','results','library'):
-        from ui_pages import _r5_header
-        from semantic_product_preview import render as render_product, render_dashboard
+        if page=='overview':page='results'  # compatibility with saved navigation
+        from semantic_product_preview import render as render_product
         from semantic_document_ui import render_library
-        headings={'overview':('研究總覽','Research overview'),'results':('研究結果','Research results'),'library':('文件庫','Document library')}
-        _r5_header(st,lang,*headings[page],'查看共用產品資料及原始證據。','Explore shared product data and original evidence.')
+        headings={'results':('研究洞察','Research Insights'),'library':('文件庫','Document library')}
+        from ui_components import page_heading
+        descriptions={'results':('探索銀行 AI 進展、比較前後揭露及查閱原始證據。','Explore bank AI progress, compare disclosures, and inspect original evidence.'),'library':('查找已匯入文件、分析狀態及原始來源。','Find imported documents, analysis status and original sources.')}
+        if page=='library':page_heading(st,t(*headings[page]),t(*descriptions[page]),'BANKAI')
         try:
             if page=='library':return render_library(st,lang,root)
-            return (render_dashboard if page=='overview' else render_product)(st,lang,root,canonical=True)
+            return render_product(st,lang,root,canonical=True)
         except (ValueError,OSError,KeyError,TypeError,sqlite3.Error):
             st.error(t('統一產品資料暫時無法驗證，未回退至歷史展示資料。','Canonical product data could not be verified; no historical fallback.'));return
     return render_historical(st,lang,db,root,cutoff,page,formal)

@@ -105,10 +105,16 @@ def apply_read(db,q,response):
     h=q['binding']['document'];rid=q['request_id'];source=_source(db,h)
     saved_q,saved_response,origin=decisions._response(decisions._get(db,rid))
     if (saved_q,saved_response)!=(q,response):raise ValueError('Reading differs from original journaled response')
+    # The legacy evaluator ignores non-object rows and noninteger slots. They
+    # are not a valid positive out-of-range slot eligible for explicit review.
+    # Fail before creating candidates; the original journal receipt stays intact.
+    if (not isinstance(response,dict) or set(response)!={'blocks'} or
+            not isinstance(response['blocks'],list) or
+            any(not isinstance(x,dict) or type(x.get('slot')) is not int for x in response['blocks'])):
+        raise ValueError('Malformed READ envelope or unbound block slot')
     cards,dispositions=reader.evaluate_read(source,q,response)
-    # Detect unexpected slots that the legacy evaluator deliberately ignored.
-    slots=[x.get('slot') for x in response.get('blocks',[]) if isinstance(x,dict)] if isinstance(response,dict) and isinstance(response.get('blocks'),list) else []
-    extra=any(type(n) is not int or not 1<=n<=len(q['binding']['blocks']) for n in slots)
+    slots=[x['slot'] for x in response['blocks']]
+    extra=any(not 1<=n<=len(q['binding']['blocks']) for n in slots)
     issues=extra or any(d['status'] in ('PARTIAL','UNRESOLVED','UNCERTAIN') for d in dispositions)
     aid=digest(['product_read',h,digest(source)])
     with p.store.transaction(db):
@@ -131,16 +137,91 @@ def apply_read(db,q,response):
         db.execute('UPDATE semantic_proposal SET status=?,error=? WHERE request_id=?',('READ_WITH_ISSUES' if issues else 'READ_APPLIED','Reading issues require source review' if issues else None,rid))
     return decisions._get(db,rid)
 
-def status(db,h):
+def review_extra_read_slots(db,root,rid,*,reviewer):
+    """Acknowledge out-of-range slots without changing the provider receipt."""
+    if not reviewer.strip():raise ValueError('Explicit original-source reviewer required')
+    decisions._idle(db)
+    with p.store.transaction(db):
+        row=decisions._get(db,rid)
+        q,response,origin=decisions._response(row)
+        if q['stage']!='NEW_DOCUMENT_READ' or origin!='PROVIDER' or row['status']!='READ_WITH_ISSUES':
+            raise ValueError('A completed provider READ with issues is required')
+        h=q['binding']['document']
+        _original(root,db,h)
+        verify_packet(db,q)
+        n=len(q['binding']['blocks'])
+        slots=[entry.get('slot') for entry in response['blocks']]
+        if any(type(slot) is not int or slot<1 for slot in slots):
+            raise ValueError('Only explicit positive out-of-range slots qualify')
+        extra=[slot for slot in slots if slot>n]
+        if not extra or sorted(slot for slot in slots if slot<=n)!=list(range(1,n+1)):
+            raise ValueError('Every in-range slot must have exactly one decision')
+        _,dispositions=reader.evaluate_read(_source(db,h),q,response)
+        saved={x[0]:json.loads(x[1]) for x in db.execute(
+            'SELECT block_id,payload FROM product_read_disposition WHERE request_id=?',(rid,))}
+        if saved!={d['block_id']:d for d in dispositions} or any(
+            d['status'] not in ('KEEP','EXCLUDE') or d['errors'] for d in dispositions
+        ):
+            raise ValueError('In-range evidence still requires adjudication')
+        p.store._put(db,'semantic_review',dict(request_id=rid,stage='READ_EXTRA_SLOT_REVIEW',
+            target=h,request=canonical(q),response=canonical(dict(excluded_slots=extra,receipt_sha=digest(row['receipt']))),
+            reviewer=reviewer))
+        db.execute("UPDATE semantic_proposal SET status='READ_APPLIED',error=NULL WHERE request_id=?",(rid,))
+        return extra
+
+
+def review_partial_read_holds(db,root,rid,*,reviewer,reasons):
+    """Preserve explicitly reviewed partial slots without promoting their invalid claims."""
+    if not reviewer.strip():raise ValueError('Explicit original-source reviewer required')
+    decisions._idle(db)
+    with p.store.transaction(db):
+        row=decisions._get(db,rid)
+        q,response,origin=decisions._response(row)
+        if q['stage']!='NEW_DOCUMENT_READ' or origin!='PROVIDER' or row['status']!='READ_WITH_ISSUES':
+            raise ValueError('A completed provider READ with issues is required')
+        h=q['binding']['document']
+        _original(root,db,h)
+        verify_packet(db,q)
+        n=len(q['binding']['blocks'])
+        if sorted(x['slot'] for x in response['blocks'])!=list(range(1,n+1)):
+            raise ValueError('Every frozen slot must have exactly one decision')
+        _,found=reader.evaluate_read(_source(db,h),q,response)
+        saved={x[0]:json.loads(x[1]) for x in db.execute(
+            'SELECT block_id,payload FROM product_read_disposition WHERE request_id=?',(rid,))}
+        partial={d['block_id']:d['errors'] for d in found if d['status']=='PARTIAL'}
+        if saved!={d['block_id']:d for d in found} or not partial or set(reasons)!=set(partial) or any(
+            d['status'] not in ('KEEP','EXCLUDE','PARTIAL') for d in found
+        ) or any(not isinstance(reason,str) or not reason.strip() for reason in reasons.values()):
+            raise ValueError('Every partial slot requires a source-review hold reason')
+        p.store._put(db,'semantic_review',dict(request_id=rid,stage='READ_PARTIAL_SOURCE_HOLD',
+            target=h,request=canonical(q),response=canonical(dict(held_errors=partial,reasons=reasons,
+            receipt_sha=digest(row['receipt']))),reviewer=reviewer))
+        db.execute("UPDATE semantic_proposal SET status='READ_APPLIED',error=NULL WHERE request_id=?",(rid,))
+        return partial
+
+
+def status(db,h,*,include_page_diagnostics=False):
     qs=_plan(db,h);source=_source(db,h)
     reads=dict(db.execute('SELECT a.status,COUNT(*) FROM semantic_proposal a JOIN product_read_packet b ON b.request_id=a.request_id WHERE b.document_id=? GROUP BY a.status',(h,)))
     dispositions={}
     for row in db.execute('SELECT payload FROM product_read_disposition WHERE document_id=?',(h,)):
         k=json.loads(row[0])['status'];dispositions[k]=dispositions.get(k,0)+1
     n=sum(dispositions.values());complete=sum(reads.get(k,0) for k in READ_OK)==len(qs) and n==len(source['blocks'])
-    return dict(document_sha=h,planned_read_calls=len(qs),read_status=reads,source_units=len(source['blocks']),disposed_units=n,dispositions=dispositions,reading_complete=complete,reading_has_issues=bool(reads.get('READ_WITH_ISSUES') or source['visual_review_pages'] or source['layout_fallback_pages']),visual_review_pages=source['visual_review_pages'],layout_fallback_pages=source['layout_fallback_pages'],decision_status=dict(db.execute('''SELECT j.status,COUNT(DISTINCT j.request_id) FROM semantic_proposal j JOIN semantic_proposal_fact f ON f.request_id=j.request_id JOIN fact_anchor a ON a.fact_id=f.fact_id JOIN anchor x ON x.id=a.anchor_id WHERE x.document_id=? GROUP BY j.status''',(h,))))
+    decision_status=dict(db.execute('''SELECT j.status,COUNT(DISTINCT j.request_id)
+        FROM semantic_proposal j
+        JOIN semantic_proposal_fact f ON f.request_id=j.request_id
+        JOIN fact_anchor a ON a.fact_id=f.fact_id
+        JOIN anchor x ON x.id=a.anchor_id
+        WHERE x.document_id=? GROUP BY j.status''',(h,)))
+    result=dict(document_sha=h,planned_read_calls=len(qs),read_status=reads,source_units=len(source['blocks']),disposed_units=n,dispositions=dispositions,reading_complete=complete,reading_has_issues=bool(reads.get('READ_WITH_ISSUES') or source['visual_review_pages'] or source['layout_fallback_pages']),visual_review_pages=source['visual_review_pages'],layout_fallback_pages=source['layout_fallback_pages'],decision_status=decision_status)
+    if include_page_diagnostics:
+        result['pages_requiring_visual_check']=[page['page'] for page in source.get('pages',())
+                                                if page['status'] in ('IMAGE_WITHOUT_TEXT','NO_TEXT_UNCERTAIN')]
+        result['reviewed_partial_slots']=sum(len(json.loads(row[0])['held_errors']) for row in db.execute(
+            "SELECT response FROM semantic_review WHERE target=? AND stage='READ_PARTIAL_SOURCE_HOLD'",(h,)))
+    return result
 
-def advance(db,root,h,run_id,cap,*,send=None,stop_at=None):
+def advance(db,root,h,run_id,cap,*,send=None,stop_at=None,expected_request_id=None,expected_wire_sha=None):
     """Explicit cumulative authorization per tranche. Resume same ID without
     topping up; new ID is a separate explicit authorization. Never resend.
     """
@@ -148,9 +229,16 @@ def advance(db,root,h,run_id,cap,*,send=None,stop_at=None):
     if stop_at is not None and (type(stop_at) is not int or type(cap) is not int or not 1<=stop_at<=cap):raise ValueError('Invalid diagnostic cumulative stop limit')
     if send is None and not os.getenv('OPENAI_API_KEY'):raise ValueError('Local API key unavailable; no requests sent')
     quality_pilot=db.execute('SELECT 1 FROM product_quality_pilot WHERE document_id=?',(h,)).fetchone() is not None
+    reviewed_resume=False
     if quality_pilot:
         prior=db.execute('SELECT run_id FROM product_document_run WHERE document_id=?',(h,)).fetchall()
-        if prior and {x[0] for x in prior}!={run_id}:raise ValueError('Quality pilot bound to original run; no new authorization')
+        if prior and {x[0] for x in prior}!={run_id}:
+            resumed=decisions.reviewed_resume_run(db,h)
+            used=db.execute('SELECT COUNT(*) FROM semantic_proposal WHERE run_id=?',(run_id,)).fetchone()[0]
+            grant=db.execute('SELECT * FROM product_continuation_grant WHERE run_id=? AND prior_cap<=? AND prior_cap+extra_calls>?',(run_id,used,used)).fetchone()
+            if resumed!=run_id or not grant or grant['document_id']!=h or expected_request_id is None or stop_at!=used+1:
+                raise ValueError('Quality pilot bound to original or explicitly reviewed continuation; no new authorization')
+            reviewed_resume=True
     revision=db.execute('SELECT * FROM product_identity_revision WHERE document_id=?',(h,)).fetchone()
     if revision:
         if revision['run_id']!=run_id:raise ValueError('Diagnostic bound to original run; no new authorization')
@@ -168,6 +256,12 @@ def advance(db,root,h,run_id,cap,*,send=None,stop_at=None):
         if remaining()<=0:return 'PAUSED_BUDGET'
         if stop_at is not None and cap-remaining()>=stop_at:return 'PAUSED_PILOT_LIMIT'
         return None
+    def submit(q):
+        if expected_request_id is not None and q['request_id']!=expected_request_id:
+            raise ValueError('The confirmed request changed; no dispatch')
+        if expected_wire_sha is not None and digest(decisions.wire_for(q,job['model']))!=expected_wire_sha:
+            raise ValueError('The confirmed wire changed; no dispatch')
+        return decisions.submit(db,run_id,q,send=send)
     atomization_unplanned=[]
     def finish(state):
         out=dict(status=state,run_id=run_id,attempts_used=cap-remaining(),remaining_authorization=remaining(),**status(db,h))
@@ -185,17 +279,30 @@ def advance(db,root,h,run_id,cap,*,send=None,stop_at=None):
     # supplement or unrelated proposal into the extra two slots.
     if cap>p.store._row(db,'semantic_run',run_id)['cap'] and not blocked():
         used=cap-remaining()
+        supplemental=decisions.supplement_at(db,run_id,used)
+        if supplemental:
+            packet=db.execute('SELECT request FROM product_supplement_packet WHERE request_id=? AND document_id=?',
+                              (supplemental['request_id'],h)).fetchone()
+            if packet is None:raise ValueError('Frozen supplement is missing')
+            result=submit(json.loads(packet[0]))
+            return finish('SUPPLEMENT_SAVED_NOT_APPROVED' if result['status']=='SUPPLEMENT_APPLIED'
+                          else 'SUPPLEMENT_REVIEW_REQUIRED')
         grant=db.execute('SELECT * FROM product_continuation_grant WHERE run_id=? AND prior_cap<=? AND prior_cap+extra_calls>?',(run_id,used,used)).fetchone()
         if grant:
             if used==grant['prior_cap']:
-                q=json.loads(grant['group_payload']);decisions.fresh_request(db,q)
+                q=json.loads(grant['group_payload']);fresh=decisions.fresh_request(db,q)
+                # Canonical grant JSON sorts nested schema fields. For newly
+                # reviewed multi-run continuations, use the freshly rebuilt
+                # equal request so preflight and provider wire order match.
+                # Do not change the historical single-run wire contract.
+                if reviewed_resume:q=fresh
             else:
                 parent=decisions._get(db,grant['group_request'])
                 if parent['status']=='RECEIVED':parent=decisions.check_proposal(db,parent['request_id'])
                 if parent['status']!='PENDING_REVIEW':return finish('DECISION_REVIEW_REQUIRED')
                 from semantic_product_quality import prepare
                 q=prepare(db,parent['request_id'])
-            decisions.submit(db,run_id,q,send=send)
+            submit(q)
             return finish('DECISION_REVIEW_REQUIRED' if q['stage']=='EVENT_GROUP' else 'QUALITY_REVIEW_REQUIRED')
 
     for q in qs:
@@ -204,7 +311,7 @@ def advance(db,root,h,run_id,cap,*,send=None,stop_at=None):
         if row and row[0]=='RECEIVED':r=decisions.check_proposal(db,q['request_id'])
         elif row:return finish('READ_REVIEW_REQUIRED')
         elif blocked():return finish(blocked())
-        else:r=decisions.submit(db,run_id,q,send=send)
+        else:r=submit(q)
         if r['status'] not in READ_OK:return finish('READ_REVIEW_REQUIRED')
     # Only after all packets have a durable disposition. Partial/uncertain
     # reading is visible; valid candidates may still be proposed, never approved.
@@ -222,7 +329,7 @@ def advance(db,root,h,run_id,cap,*,send=None,stop_at=None):
             if old['status']=='RECEIVED':decisions.check_proposal(db,old['request_id'])
             return finish('QUALITY_REVIEW_REQUIRED')
         if blocked():return finish(blocked())
-        decisions.submit(db,run_id,prepare(db,parent),send=send)
+        submit(prepare(db,parent))
         return finish('QUALITY_REVIEW_REQUIRED')
     # Supplemental reads share the same allowance and run binding, without
     # changing the original plan or its coverage. One bounded request per
@@ -239,7 +346,7 @@ def advance(db,root,h,run_id,cap,*,send=None,stop_at=None):
             if old and old[0]=='RECEIVED':r=decisions.check_proposal(db,q['request_id'])
             elif old:return finish('SUPPLEMENT_REVIEW_REQUIRED')
             elif blocked():return finish(blocked())
-            else:r=decisions.submit(db,run_id,q,send=send)
+            else:r=submit(q)
             return finish('SUPPLEMENT_SAVED_NOT_APPROVED' if r['status']=='SUPPLEMENT_APPLIED' else 'SUPPLEMENT_REVIEW_REQUIRED')
 
     groups=decisions.plan_document(db,h)
@@ -248,11 +355,12 @@ def advance(db,root,h,run_id,cap,*,send=None,stop_at=None):
         # potentially conflicting batch before the prior one has been resolved.
         if current.get('PENDING_REVIEW'):return finish('DECISION_REVIEW_REQUIRED')
         if blocked():return finish(blocked())
-        q=p.prepare_batch(db,groups[0])
+        prepare=p.prepare_group_batch if decisions.catalog_group(db,h) else p.prepare_batch
+        q=prepare(db,groups[0])
         if group_mode:
-            from semantic_group_plan import journal_request,V1,V2
-            q=journal_request(q,V2 if revision or quality_pilot else V1)
-        r=decisions.submit(db,run_id,q,send=send)
+            from semantic_group_plan import journal_request,V1,V2,V4
+            q=journal_request(q,V2 if revision else V4 if quality_pilot else V1)
+        r=submit(q)
         if r['status']!='PENDING_REVIEW' or len(groups)>1:return finish('DECISION_REVIEW_REQUIRED')
     return finish('PROPOSALS_SAVED_NOT_APPROVED')
 
@@ -272,6 +380,14 @@ def export(db,root,h,target):
     reviews=[dict(v) for d in derivatives for v in db.execute('SELECT * FROM semantic_review WHERE request_id=?',(d['batch_id'],))]
     with zipfile.ZipFile(target,'x',zipfile.ZIP_DEFLATED) as z:
         z.write(original,original.name)
+        extra=[dict(g) for g in decisions.supplement_grants(db,document_id=h)]
+        if extra:z.writestr('supplement_grants.json',json.dumps(extra,ensure_ascii=False,indent=2))
+        source_reviews=[dict(x) for x in db.execute("""SELECT * FROM semantic_review WHERE target=?
+            AND stage IN ('READ_EXTRA_SLOT_REVIEW','READ_PARTIAL_SOURCE_HOLD','SUPPLEMENT_OVERLAP_HOLD') ORDER BY request_id""",(h,))]
+        if source_reviews:z.writestr('read_source_reviews.json',json.dumps(source_reviews,ensure_ascii=False,indent=2))
+        from semantic_group_span_review import audit_for
+        span_reviews=[a for d in derivatives if (a:=audit_for(db,d['request_id'])) is not None]
+        if span_reviews:z.writestr('group_span_reviews.json',json.dumps(span_reviews,ensure_ascii=False,indent=2))
         # Aggregate only, not a full database export or a formal research sample.
         z.writestr('product_metrics.json',json.dumps(dict(scope='AI',population='ACCEPTED_PRODUCT_REGISTRY',all=p.product_metrics(db),by_bank={b:p.product_metrics(db,b) for b in ('Bank_of_America','Citi','US_Bancorp','Wells_Fargo')}),ensure_ascii=False,indent=2))
         for name,value in [('source_index',source),('read_plan',qs),('status',status(db,h)),('journal',rows),('cards',cards),('dispositions',dispositions),('authorizations',runs),('continuation_grants',[dict(x) for x in db.execute('SELECT * FROM product_continuation_grant WHERE document_id=? ORDER BY prior_cap',(h,))]),('supplements',supplements),('group_derivatives',derivatives),('group_reference_audits',[dict(x) for d in derivatives for x in db.execute('SELECT * FROM product_group_reference_audit WHERE request_id=?',(d['request_id'],))]),('group_reviews',reviews),('identity_revision',[dict(x) for x in db.execute('SELECT * FROM product_identity_revision WHERE document_id=?',(h,))]),('quality_links',[dict(x) for x in db.execute('SELECT * FROM product_quality_link WHERE document_id=?',(h,))]),('quality_binding_audits',[dict(x) for x in db.execute('SELECT a.* FROM product_quality_binding_audit a JOIN product_quality_link l ON l.request_id=a.request_id WHERE l.document_id=?',(h,))]),('quality_pilot',bool(quality_rows or db.execute('SELECT 1 FROM product_quality_pilot WHERE document_id=?',(h,)).fetchone()))]:z.writestr(name+'.json',json.dumps(value,ensure_ascii=False,indent=2))

@@ -1,0 +1,11 @@
+# Event-group identity3 and exact claim spans — 2026-11-27
+
+New native quality-pilot groups use v3 (legacy diagnostic v2 and existing frozen grants unchanged). Each accepted member proposes a counted exact substring of its own supported original anchor, including duplicate disclosures. Original context and multi-anchor requirements remain. New identity declarations require an explicit closest-registry comparison; semantic equivalence is independently reviewed, not inferred by Python. Native quality v4 reviews the model spans and identity. Old raw receipts remain immutable; fixture tests are not autonomous model evidence.
+
+Windows offline tests: 8; eight exact BofA receipts, original overlap failure and 6 originals verified. Live baseline {'metrics': {'imported_documents': 30, 'initiatives': 18, 'details': 70, 'followed_initiatives': 6, 'followed_details': 8, 'source_documents': 18}, 'relations': 24}; isolated trial {'metrics': {'imported_documents': 31, 'initiatives': 18, 'details': 70, 'followed_initiatives': 6, 'followed_details': 8, 'source_documents': 18}, 'relations': 24}. No DB writes, no new paid calls, no visual clearance, no study approval. See `BankAI_Archive/chatgpt-group-contract-20261127_165037_630212/RESULT.json`.
+
+Next: compare one new v3 model response on the same four failed candidates, only after explicit scoped predecessor revision and fresh spending authorization. The old failed group remains journaled and blocked. The preflight is not a grant; do not use the old remaining call. Continue remaining candidate batches, then native cross-document links and browser acceptance.
+
+## Scoped V3 diagnostic continuation
+
+Owner explicitly approved the frozen V3 group and its own conditional quality review in a separate diagnostic copy: `BankAI_Archive/chatgpt-group-contract-20261127_165037_630212/v3-scoped-diagnostic/approval.json`. Original trial and old remaining authorization are frozen; no live product change or visual clearance. Native receipt journal: `BankAI_Archive/chatgpt-group-contract-20261127_165037_630212/v3-scoped-diagnostic/diagnostic.sqlite3`; `BankAI_Archive/chatgpt-group-contract-20261127_165037_630212/v3-scoped-diagnostic/RESULT.json` is written after execution if available. Check the actual journal before resuming; no automatic retries. The separate diagnostic run is not an App continuation grant.

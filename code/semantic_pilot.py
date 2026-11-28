@@ -74,19 +74,21 @@ def worker_lock(out):
             finally: fcntl.flock(f.fileno(),fcntl.LOCK_UN)
 
 def wire_for(req,model,*,structured=True):
+    if req.get('version','').endswith('-integration3-local-review'):
+        raise ValueError('Local explicit review packet cannot be dispatched to provider')
     payload={k:v for k,v in req.items() if k!='instructions'}
     wire=dict(model=model,instructions=req['instructions'],input=json.dumps(payload,ensure_ascii=False,separators=(',',':')),max_output_tokens=MAX_OUTPUT_TOKENS,store=False)
-    if req.get('version','').endswith('-integration3'):
+    if req.get('version','').endswith(('-integration3','-integration4-compact')):
         # Schema is already sent in text.format; retain it in the frozen request,
         # not twice in the provider input. Old wires remain byte-equivalent.
         payload.pop('response_contract',None)
         wire['input']=json.dumps(payload,ensure_ascii=False,separators=(',',':'))
         if not structured:raise ValueError('Integration3 requires structured output')
         fmt=provider_format(req['stage'],bounded_arrays=True)
-        fmt['name']='bankai_resolve_batch_integration3'
+        fmt['name']='bankai_resolve_batch_integration4_compact' if req.get('version','').endswith('-integration4-compact') else 'bankai_resolve_batch_integration3'
         fmt['schema']['properties']['decisions'].update(minItems=len(req['fact_ids']),maxItems=len(req['fact_ids']))
         wire['text']={'format':fmt}
-    elif structured:wire['text']={'format':provider_format(req['stage'])}
+    elif structured:wire['text']={'format':provider_format(req['stage'],version=req.get('version'))}
     return wire
 
 def structured_provider(model,prompt,payload,max_tokens):

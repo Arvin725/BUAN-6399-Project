@@ -101,11 +101,40 @@ PairDecision=Annotated[Union[Link,Reject],Field(discriminator='action')]
 class Followups(Strict):
     request_id:Text
     decisions:list[PairDecision]
+
+# Keep the legacy adapters/schema byte-compatible with existing paid receipts.
+PRODUCT_FOLLOWUP_V2='semantic-resolution-2-followup-product2'
+class RelativeProgress(Strict):
+    earlier_scope:Evidence
+    later_scope:Evidence
+    sequence:Evidence
+    scope_reason:Text
+    sequence_reason:Text
+class ProductLink(Link):
+    time_basis:Literal['EVENT_INTERVAL','REPORTED_SEQUENCE','PRIOR_DISCLOSURE','OBSERVATION_INTERVAL','EVENT_TO_MEASUREMENT','DISCLOSED_PROGRESS']
+    relative_progress:RelativeProgress|None=None
+    @model_validator(mode='after')
+    def check_relative(self):
+        if (self.time_basis=='DISCLOSED_PROGRESS')!=(self.relative_progress is not None):
+            raise ValueError('Explicit relative progress support required only for DISCLOSED_PROGRESS')
+        if self.relative_progress and self.kind not in {'OBSERVED_USAGE','REPORTED_BENEFIT','ADVERSE_PROGRESS'}:
+            raise ValueError('Relative progress is qualitative observed status only')
+        return self
+ProductPairDecision=Annotated[Union[ProductLink,Reject],Field(discriminator='action')]
+class ProductFollowups(Strict):
+    request_id:Text
+    decisions:list[ProductPairDecision]
+
+def pair_adapter(version=None):
+    return TypeAdapter(ProductPairDecision if version==PRODUCT_FOLLOWUP_V2 else PairDecision)
+
+def adapter_for(stage,version=None):
+    return TypeAdapter(ProductFollowups) if stage=='FOLLOWUP' and version==PRODUCT_FOLLOWUP_V2 else ADAPTERS[stage]
 ADAPTERS={'RESOLVE':TypeAdapter(Single),'RESOLVE_BATCH':TypeAdapter(Batch),'FOLLOWUP':TypeAdapter(Followups)}
 FACT=TypeAdapter(Fact)
 RULES='''Use the exact response JSON Schema, including uppercase enum codes, no additional fields, and JSON null for unknown optional fields. Scope is AI or DIGITAL, not a description. Dates are YYYY-MM-DD only: event_start/end bound uncertainty in when a specific event occurred; a known year/quarter may be bounded by its first/last day, never assert an exact date. measurement_start/end describe actual metric coverage (one or both can be unknown); observation_start/end bound the actual as-of/cutoff date, NOT the document year or publication date. Do not substitute publication date or fiscal year for a cutoff. For cumulative metrics state measurement_origin (e.g. since launch, if explicit); for period metrics state measurement_grain and actual period bounds where supported. Use CUMULATIVE, not an event interval from launch to reporting year. Population is people/entities measured, not the metric name. Metric definition includes numerator, denominator or counted phenomenon, scope and comparison basis where known; use consistent registry terminology only when the source supports equivalence. Keep quantities and qualifiers as strings. For follow-ups, OBSERVATION_INTERVAL requires source-supported ordered cutoff bounds, not publication order. EVENT_TO_MEASUREMENT links a dated earlier event to a later actual measured period or observation, not to a document date. For series require same measurement basis, metric definition, unit and population, same cumulative origin or comparable nonoverlapping periods; unknown is not a match. Reject or defer uncertain attribution. For shared R references, type=anchor requires the entire exact quote; type=block permits an exact unique substring. SPLIT claim is the exception: unique substring of original anchor. Do not invent evidence.'''
-def schema(stage):
-    s=ADAPTERS[stage].json_schema()
+def schema(stage, *, version=None):
+    s=adapter_for(stage,version).json_schema()
     if stage=='RESOLVE':
         # Single response has request_id at root in addition to action-specific fields.
         for v in s.get('$defs',{}).values():
@@ -113,14 +142,14 @@ def schema(stage):
                 v['properties']['request_id']={'type':'string'};v['required'].append('request_id')
     return s
 
-def validate(stage,response):
+def validate(stage,response, *, version=None):
     if stage=='RESOLVE':
         if not isinstance(response,dict) or not isinstance(response.get('request_id'),str): raise ValueError('Missing request_id')
         ADAPTERS[stage].validate_python({k:v for k,v in response.items() if k!='request_id'})
-    else: ADAPTERS[stage].validate_python(response)
+    else: adapter_for(stage,version).validate_python(response)
 
 
-def provider_format(stage, *, bounded_arrays=False):
+def provider_format(stage, *, bounded_arrays=False, version=None):
     """Responses API strict object schema. Local validation retains all constraints.
 
     Convert Pydantic tagged unions to nested anyOf, and require all fields
@@ -146,4 +175,4 @@ def provider_format(stage, *, bounded_arrays=False):
             result['additionalProperties']=False
             result['required']=list(result.get('properties',{}))
         return result
-    return {'type':'json_schema','name':'bankai_'+stage.lower(),'strict':True,'schema':visit(schema(stage))}
+    return {'type':'json_schema','name':'bankai_'+stage.lower()+('_product2' if stage=='FOLLOWUP' and version==PRODUCT_FOLLOWUP_V2 else ''),'strict':True,'schema':visit(schema(stage,version=version))}

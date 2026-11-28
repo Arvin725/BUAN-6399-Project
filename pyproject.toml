@@ -15,5 +15,6 @@ dependencies = [
 [dependency-groups]
 dev = [
     "playwright>=1.65.2",
+    "pytest>=9.2.0",
     "sentence-transformers>=6.3.0",
 ]

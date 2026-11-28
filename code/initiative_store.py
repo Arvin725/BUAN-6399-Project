@@ -227,11 +227,15 @@ def add_feature(db, ident, initiative_id, name, *, actor, reason, evidence):
         _put(db,'feature',dict(id=ident,initiative_id=initiative_id,name=_required(name),name_key=_key(name),decision_id=d))
 
 
-def _claim_spans(db, fact_id, evidence, explicit=None, detail_id=None):
+def _claim_spans(db, fact_id, evidence, explicit=None, detail_id=None, *, require_all=False):
     original = [dict(_row(db, 'anchor', a)) for a in raw_anchors(db, fact_id)]
     if explicit is None:
         explicit = set(evidence) & {a['id'] for a in original}
+        if require_all and len(explicit)!=len(original):
+            raise ValueError('All original cross-block claim anchors required')
         if not explicit: return set()
+    elif require_all and not {a['id'] for a in original}<=set(explicit):
+        raise ValueError('All original cross-block claim anchors required')
     if not explicit or not set(explicit) <= set(evidence):
         raise ValueError('Missing explicit claim spans')
     for aid in explicit:
@@ -271,7 +275,8 @@ def add_detail(db, ident, initiative_id, kind, modality, statement, fact_ids, *,
                 if not isinstance(classification_correction,str) or not classification_correction.strip():
                     raise ValueError('Raw classification differs; review correction before promotion')
             # Require a supporting original claim span, not only a heading.
-            anchors=_claim_spans(db,fid,evidence,claim_spans.get(fid) if claim_spans is not None else None,ident)
+            anchors=_claim_spans(db,fid,evidence,claim_spans.get(fid) if claim_spans is not None else None,ident,
+                                 require_all=payload.get('claim_requires_all_anchors',False))
             if not anchors: raise ValueError('Missing original claim evidence')
             for a in anchors:
                 refs.append((fid,a)); docs.add(_row(db,'anchor',a)['document_id'])
@@ -284,7 +289,7 @@ def add_detail(db, ident, initiative_id, kind, modality, statement, fact_ids, *,
         for fid,a in refs: _put(db,'detail_evidence',dict(detail_id=ident,fact_id=fid,anchor_id=a))
 
 
-def attach_duplicate_disclosure(db, detail_id, fact_id, *, actor, reason, evidence, classification_correction=None):
+def attach_duplicate_disclosure(db, detail_id, fact_id, *, actor, reason, evidence, classification_correction=None,claim_spans=None):
     """Attach another disclosure of the SAME event, never increment detail count.
     Semantic equivalence must be explicitly reviewed. Original decision remains intact.
     """
@@ -295,7 +300,8 @@ def attach_duplicate_disclosure(db, detail_id, fact_id, *, actor, reason, eviden
             raise ValueError('Cross-bank duplicate disclosure')
         if (payload['kind'],payload['modality'])!=(d['kind'],d['modality']) and not classification_correction:
             raise ValueError('Raw classification differs; review correction before promotion')
-        e=set(evidence); anchors=_claim_spans(db,fact_id,e,detail_id=detail_id)
+        e=set(evidence); anchors=_claim_spans(db,fact_id,e,explicit=claim_spans,detail_id=detail_id,
+                                              require_all=payload.get('claim_requires_all_anchors',False))
         if not anchors: raise ValueError('Missing original claim evidence')
         docs={_row(db,'anchor',a)['document_id'] for a in anchors}
         if any(_row(db,'anchor',a)['document_id'] not in docs for a in e):
@@ -329,7 +335,7 @@ def _annual_year(db,document_id):
     return next(iter(years)) if len(years)==1 else None
 
 
-def add_followup(db, earlier_id,later_id,kind,*,actor,reason,evidence,time_basis='EVENT_INTERVAL',population_relation=None,population_reason=None,population_verified=False,scope_verified=False,scope_reason=None):
+def add_followup(db, earlier_id,later_id,kind,*,actor,reason,evidence,time_basis='EVENT_INTERVAL',population_relation=None,population_reason=None,population_verified=False,scope_verified=False,scope_reason=None,relative_sequence=None):
     """Both ends concrete and resolved. Require actual event chronology, not
     a later report that repeats an older event. Dates may be bounded intervals.
     A metric series needs matching metric, unit and population; whether values
@@ -341,6 +347,8 @@ def add_followup(db, earlier_id,later_id,kind,*,actor,reason,evidence,time_basis
             raise ValueError('Unmatched initiative or feature scope')
         if b['modality']!='OBSERVED':
             raise ValueError('No demonstrated later observed event')
+        if relative_sequence is not None and time_basis!='DISCLOSED_PROGRESS':
+            raise ValueError('Relative sequence requires qualitative disclosed progress')
         if time_basis=='OBSERVATION_INTERVAL':
             if kind!='REPORTED_METRIC_SERIES' or not a['observation_end'] or not b['observation_start'] or a['observation_end']>=b['observation_start']:
                 raise ValueError('No ordered source-supported observation cutoffs')
@@ -437,6 +445,30 @@ def add_followup(db, earlier_id,later_id,kind,*,actor,reason,evidence,time_basis
                 ya=[_annual_year(db,_row(db,'anchor',x)['document_id']) for x in e&aa]
                 yb=[_annual_year(db,_row(db,'anchor',x)['document_id']) for x in e&bb]
                 ordered=bool(a['event_end'] and any(x and y and x<y and int(a['event_end'][:4])<=x for x in ya for y in yb))
+            if relative_sequence is not None:
+                # An explicit, source-reviewed relative statement can show use
+                # after a known launch without an exact measurement cutoff or
+                # a publication date for the earlier document. It is NOT a
+                # metric series, event-date inference, or automated approval.
+                # The later dated publication alone is insufficient: require
+                # the exact later claim and a semantic review of its sequence.
+                if (not isinstance(relative_sequence,dict) or set(relative_sequence)!={'anchor_id','quote','reason'}
+                    or not scope_verified or not isinstance(scope_reason,str) or not scope_reason.strip()
+                    or not a['event_end'] or relative_sequence['anchor_id'] not in e&bb
+                    or not isinstance(relative_sequence['reason'],str) or not relative_sequence['reason'].strip()):
+                    raise ValueError('Explicit relative sequence review required')
+                anchor=_row(db,'anchor',relative_sequence['anchor_id'])
+                original=db.execute('SELECT text FROM source_block WHERE document_id=? AND block_id=? AND block_sha=?',
+                    (anchor['document_id'],anchor['block_id'],anchor['block_sha'])).fetchone()
+                if not original or original[0][anchor['start']:anchor['end']]!=anchor['quote'] or relative_sequence['quote']!=anchor['quote']:
+                    raise ValueError('Relative sequence quote differs from source')
+                window=_publication_window(db,anchor['document_id'])
+                if not window or a['event_end']>=window[0]:
+                    raise ValueError('Relative sequence requires dated later disclosure after known deployment')
+                if any(b[k] and b[k]<=a['event_end'] for k in ('event_end','measurement_end','observation_end')):
+                    raise ValueError('Relative sequence conflicts with later status bounds')
+                ordered=True
+                reason+=' | Explicit relative source sequence: '+relative_sequence['reason'].strip()+' | Common use scope: '+scope_reason.strip()+' | Publication is not a measurement cutoff; no comparable metric change or causality established.'
             if not ordered:raise ValueError('No supported disclosure/report sequence')
         if db.execute('''WITH RECURSIVE reachable(id) AS (SELECT later_id FROM followup WHERE earlier_id=? UNION SELECT f.later_id FROM followup f JOIN reachable r ON f.earlier_id=r.id) SELECT 1 FROM reachable WHERE id=?''',(later_id,earlier_id)).fetchone() or earlier_id==later_id:
             raise ValueError('Follow-up cycle')

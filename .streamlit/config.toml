@@ -1,10 +1,10 @@
 # BankAI v5: native Streamlit theme (no remote fonts or UI dependency).
 [theme]
 base = "light"
-primaryColor = "#245E97"
-backgroundColor = "#F4F7FB"
-secondaryBackgroundColor = "#FFFFFF"
-textColor = "#172B43"
+primaryColor = "#193F34"
+backgroundColor = "#F6F1E8"
+secondaryBackgroundColor = "#FFFCF5"
+textColor = "#222B26"
 font = "'Segoe UI', 'Microsoft JhengHei', 'Noto Sans CJK TC', sans-serif"
 baseFontSize = 18
 baseFontWeight = 400
@@ -12,12 +12,12 @@ headingFontSizes = ["2.25rem", "1.65rem", "1.28rem", "1.15rem", "1.05rem", "1rem
 headingFontWeights = [700, 700, 650, 650, 600, 600]
 metricValueFontSize = "2.5rem"
 metricValueFontWeight = 700
-baseRadius = "14px"
-buttonRadius = "10px"
-borderColor = "#D9E2EC"
+baseRadius = "4px"
+buttonRadius = "4px"
+borderColor = "#CFC6B6"
 showWidgetBorder = true
 showSidebarBorder = false
-chartCategoricalColors = ["#245E97", "#087766", "#A15C00", "#6946A1", "#52677F", "#A83737"]
+chartCategoricalColors = ["#193F34", "#087766", "#A15C00", "#6946A1", "#52677F", "#A83737"]
 [theme.sidebar]
 backgroundColor = "#14243B"
 secondaryBackgroundColor = "#213955"

@@ -21,9 +21,10 @@ def endpoint(db, detail):
                          (a['document_id'],a['block_id'],a['block_sha'])).fetchone()
         if not block or block[0][a['start']:a['end']]!=a['quote']:
             raise ValueError('Canonical endpoint source span differs')
+        window=p.store._publication_window(db,a['document_id'])
         evidence.append(dict(anchor_id=a['id'],document_id=a['document_id'],locator=a['locator'],quote=a['quote'],
                              context=block[0],report_fiscal_year=p.store._annual_year(db,a['document_id']),
-                             source_publication_window=p.store._publication_window(db,a['document_id'])))
+                             source_publication_window=list(window) if window else None))
     return dict(id=detail['id'],initiative_id=detail['initiative_id'],kind=detail['kind'],modality=detail['modality'],
                 statement=detail['statement'],timing={k:detail[k] for k in ('event_start','event_end','measurement_start','measurement_end','observation_start','observation_end')},
                 measure={k:detail[k] for k in ('measurement_basis','measurement_grain','measurement_origin','metric','metric_definition','unit','value','population')},evidence=evidence)
@@ -125,8 +126,7 @@ def apply_source_review(db, root, packet, *, reviewer):
         for e in current['evidence']:
             h=e['document_id']
             if h not in hashes:
-                path=p.relative_artifact(Path(root).resolve(),p.store._row(db,'document',h)['path'])
-                if p.sha_file(path)!=h:raise ValueError('Original document hash differs')
+                p.original_bytes(root,p.store._row(db,'document',h)['path'],h)
                 hashes.add(h)
     before=p.product_metrics(db); added=0; amended=0
     with p.store.transaction(db):
@@ -151,13 +151,14 @@ def apply_source_review(db, root, packet, *, reviewer):
             cols=sorted(patch);db.execute('UPDATE detail SET '+','.join(k+'=?' for k in cols)+' WHERE id=?',[patch[k] for k in cols]+[ident])
             db.execute('INSERT INTO product_detail_enrichment VALUES(?,?,?,?)',(ident,key,did,canonical(payload)));amended+=1
         for item in links:
-            if set(item)!={'earlier_id','later_id','kind','time_basis','reason','scope_reason','population_reason'}:raise ValueError('Unknown link review fields')
+            required={'earlier_id','later_id','kind','time_basis','reason','scope_reason','population_reason'}
+            if not required<=set(item) or set(item)-required-{'relative_sequence'}:raise ValueError('Unknown link review fields')
             a,b=item['earlier_id'],item['later_id']; evidence=[e['anchor_id'] for k in (a,b) for e in reviewed[k]['evidence']]
             old=db.execute('SELECT origin FROM product_relation WHERE earlier_id=? AND later_id=?',(a,b)).fetchone()
             if old and old[0]!='STRICT_FOLLOWUP':raise ValueError('Do not replace migrated relation without revision')
             if db.execute('SELECT 1 FROM product_relation WHERE earlier_id=? AND later_id=?',(b,a)).fetchone():raise ValueError('Reverse relation already exists')
             p.store.add_followup(db,a,b,item['kind'],actor=reviewer,reason=item['reason'],evidence=evidence,time_basis=item['time_basis'],
-                scope_verified=True,scope_reason=item['scope_reason'],population_verified=True,population_relation='SAME',population_reason=item['population_reason'])
+                scope_verified=True,scope_reason=item['scope_reason'],population_verified=True,population_relation='SAME',population_reason=item['population_reason'],relative_sequence=item.get('relative_sequence'))
             added+=not bool(old)
         if db.execute('PRAGMA foreign_key_check').fetchall():raise ValueError('Foreign key violation')
     return dict(status='EXPLICIT_PRODUCT_REVIEW_NOT_FORMAL_RESEARCH',metadata_added=amended,relations_added=added,source_hashes_verified=len(hashes),before=before,after=p.product_metrics(db),paid_calls=0)

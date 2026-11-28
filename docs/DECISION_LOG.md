@@ -1,3 +1,53 @@
+## 2026-11-27 | Merged ChatGPT/Codex engine checkpoint
+
+Installed hash-guarded reader envelope validation, historical gap registration and final GROUP wire-capacity planning. Existing Codex changes preserved. Offline on exported code: 43 focused tests passed, 1 fixture-dependent skip; expanded suite 31 passed with pre-existing failures/missing fixtures. Windows targeted regression and live unfamiliar-source semantic acceptance remain open. No new provider authorization. Sponsor R6 paused. Explicit source reviews integrated: 41 initiatives, 135 details, 30 relations, 362 pending; 76 original journal rows preserved. Local evidence: `BankAI_Archive/chatgpt-merged-engine-20261127_211859_356993`. ChatGPT and Codex share implementation; independent work parallel by default, canonical writes serialized.
+
+## 2026-11-27 | Reuse native FOLLOWUP receipts per frozen pair
+
+Record independent pair diagnostics before seeking new spend or changing the canonical relationship writer. Frozen-pair source binding makes valid portions of a problematic receipt inspectable and preserves every original status and byte. Structural matches require independent source chronology, scope and authority checks. The observed broken/omitted proposals and four Erica held relationships show why a diagnostic is insufficient to publish a relation. See [current local checkpoint](CODEX_LOCAL_RESUMPTION_20261127.md).
+
+## 2026-11-27 | BofA reviewed integration
+
+See [current checkpoint](CHATGPT_BOFA_REVIEWED_INTEGRATION_20261127.md). Live 74 details, 24 relations; 22 BofA candidates remain. All ten source trial receipts now in canonical journal. No new paid calls; no visual clearance or formal study approval.
+
+## 2026-11-27 | Candidate identifier contract and saved-response recovery
+
+See [CHATGPT_GROUP_CANDIDATE_BINDING_20261127.md](CHATGPT_GROUP_CANDIDATE_BINDING_20261127.md) for current engineering checkpoint.
+
+## 2026-11-27 | Event-group identity3 contract
+
+See [CHATGPT_GROUP_CONTRACT_20261127.md](CHATGPT_GROUP_CONTRACT_20261127.md) for current installed contract, evidence and next task.
+
+## 2026-11-27 | Product FOLLOWUP contract v2
+
+See [CHATGPT_FOLLOWUP_CONTRACT_20261127.md](CHATGPT_FOLLOWUP_CONTRACT_20261127.md) for installed contract, evidence, baseline and next task.
+
+## 2026-11-27 | Qualitative follow-up recovery
+
+See [CHATGPT_FOLLOWUP_RECOVERY_20261127.md](CHATGPT_FOLLOWUP_RECOVERY_20261127.md). Live 70 details, 24 relations if this recorded local result passed; actual provider response unchanged; browser pending.
+
+## 2026-11-27 | ChatGPT Citi saved-group recovery
+
+Allow an explicit reviewed selection of exact subquotes for already atomic facts, not an automatic semantic repair. Preserve the original receipt and full evidence, keep source holds, require independent quality review and maintain original provider contracts. See [recovery checkpoint](CHATGPT_CITI_SPAN_RECOVERY_20261127.md).
+
+## 2026-11-27 | Controlled Analyze original-source review
+
+Technical Lead accepted parser drift, reverse relation, previous receipt replay and scoped Skills. Use the core writer for original-source review and isolate supplemental planning from group-limit rejection. Keep R1/R4 and both frozen windows. The Sponsor permits related trends separately from the chosen direct-value endpoint. The research amendment threshold remains prior Technical Lead and owner review.
+
+See [the current development checkpoint](ANALYZE_SOURCE_REVIEW_20261127.md). Earlier operational steps are historical.
+
+## 2026-11-27 | Development resumed
+
+The PDF plan regression measures content and frozen-plan integrity across parser versions. Analyze reuses the shared writer and adds exact next-group authorization plus offline receipt recovery. UI/UX polish remains later in scope.
+
+The [previous development checkpoint](RESUMED_DEVELOPMENT_20261127.md) records the prior stage. The latest checkpoint governs current operations.
+
+## 2026-11-27 | Local Codex takeover and development pause
+
+The owner chose the local Windows checkout and a feature pause. The handoff keeps the canonical path and data, uses SQLite online backup for five databases and a Git bundle for the original main reference, and adopts scoped skills with pinned upstream provenance. The real browser uses the locked Python Playwright package.
+
+The [local takeover record](CODEX_LOCAL_MIGRATION_20261127.md) and [project instructions](../AGENTS.md) govern current operations in the C: workspace. The sections below are preserved as historical records. Their prior G: paths, installation and return steps, and execution or payment instructions are superseded.
+
 ## 2026-11-27 | Controlled Analyze and historical intake (CURRENT)
 
 See `docs/APP_CONTROLLED_ANALYZE_HISTORICAL_INTAKE_20261127.md` for full decision, tests, limits and next steps. User supplied four actual browser screenshots and canonical audit; formal primary read path Windows UAT confirmed (29 imports, 7/44/14, followed 5/7, 22 links, 17 receipts). Stage 5 source cutover complete. New Analyze adapter uses existing reader and journal, explicit initial plan+2 cap, one action 1–10 read attempts or one group/quality attempt; stale confirmation, unknown dispatch, issues, stage change and caps stop; prior diagnostic jobs remain backend-managed. No paid activation by installation, no auto approval or top-up, later groups pending. Fix accepted+pending wording; optional free record export. Four historical original-source reviewed facts (CashPro credit inquiries; Wells Fargo internal GenAI platform/counted users/future expansion) use existing writer; isolated seven real receipts replay 7/44→8/48, sources14, followed5/7, links22 unchanged, accepted research crosswalk2→4; not formal eligibility. 17/17 focused tests passed, live new Windows/App/provider, large file performance and autonomy unverified. Formal n=0, Sponsor0/5, no new API; 728 undecided KEEP/PROPOSED local candidates, 52 origin leads for targeted review not sample. 

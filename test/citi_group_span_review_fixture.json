@@ -1,0 +1,26 @@
+{
+  "request_id": "e16c18573ec916e3216e5aa8ee47cc8795c864a82355be785a90e4c667de8e23",
+  "document_sha": "5191ed9af2677df2fc54eb385690cc92105b0292ecdf8e3606f649feee0d4f96",
+  "receipt_sha": "59b42032715b4e2aac4a1351930114718a824e56f0b70c1dd127004018630a42",
+  "review": {
+    "reviewer": "ChatGPT AI-assisted source review, not independent human approval",
+    "reason": "Two distinct enterprise-wide metrics share one sentence. Preserve whole original context; withhold unsupported mixed identity group.",
+    "claims": {
+      "F1": [
+        {
+          "ref": "R75f09906db1857667bdb6c813e4b81eb",
+          "quote": "with a total adoption rate of more than 87%."
+        }
+      ],
+      "F2": [
+        {
+          "ref": "R75f09906db1857667bdb6c813e4b81eb",
+          "quote": "In fact, employees have interacted with the firm’s AI tools more than 65 million times since the internal AI rollout began in December 2024,"
+        }
+      ]
+    },
+    "defer_groups": {
+      "AI tools delivered across more than 87 countries and jurisdictions": "The 180,000-person Stylus rollout member is not the enterprise geographic reach measure. Withhold this whole mixed group; F4 may be reconsidered separately. Do not infer a new identity or accept a link."
+    }
+  }
+}

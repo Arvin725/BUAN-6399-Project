@@ -1,3 +1,71 @@
+## 2026-11-27 | Merged ChatGPT/Codex engine checkpoint
+
+Installed hash-guarded reader envelope validation, historical gap registration and final GROUP wire-capacity planning. Existing Codex changes preserved. Offline on exported code: 43 focused tests passed, 1 fixture-dependent skip; expanded suite 31 passed with pre-existing failures/missing fixtures. Windows targeted regression and live unfamiliar-source semantic acceptance remain open. No new provider authorization. Sponsor R6 paused. Explicit source reviews integrated: 41 initiatives, 135 details, 30 relations, 362 pending; 76 original journal rows preserved. Local evidence: `BankAI_Archive/chatgpt-merged-engine-20261127_211859_356993`. ChatGPT and Codex share implementation; independent work parallel by default, canonical writes serialized.
+
+## 2026-11-27 | Product-only execution checkpoint
+
+Resume from [the current execution checkpoint](PROJECT_STATE.md). Both reviewed exclusion batches are committed and verified. Do not rerun their adapters. Sponsor R6 is paused. Continue the product roadmap with the remaining historical candidate review owned by ChatGPT and local engineering/acceptance owned by Codex.
+
+## 2026-11-27 | Codex local resumption and permanent parallel development
+
+Resume Codex locally with parallel execution by default. Verify the latest local state before writing. The historical 38-call portfolio is exhausted, the 118-scope installer was already applied, and both new source review transactions are committed. Preserve the current working changes and native journal. Use the documented code bundle, consistent database backups and exact results in the checkpoint below.
+
+[Current local checkpoint](CODEX_LOCAL_RESUMPTION_20261127.md)
+
+## 2026-11-27 | BofA reviewed integration
+
+See [current checkpoint](CHATGPT_BOFA_REVIEWED_INTEGRATION_20261127.md). Live 74 details, 24 relations; 22 BofA candidates remain. All ten source trial receipts now in canonical journal. No new paid calls; no visual clearance or formal study approval.
+
+## 2026-11-27 | Candidate identifier contract and saved-response recovery
+
+See [CHATGPT_GROUP_CANDIDATE_BINDING_20261127.md](CHATGPT_GROUP_CANDIDATE_BINDING_20261127.md) for current engineering checkpoint.
+
+## 2026-11-27 | Event-group identity3 contract
+
+See [CHATGPT_GROUP_CONTRACT_20261127.md](CHATGPT_GROUP_CONTRACT_20261127.md) for current installed contract, evidence and next task.
+
+## 2026-11-27 | Product FOLLOWUP contract v2
+
+See [CHATGPT_FOLLOWUP_CONTRACT_20261127.md](CHATGPT_FOLLOWUP_CONTRACT_20261127.md) for installed contract, evidence, baseline and next task.
+
+## 2026-11-27 | Qualitative follow-up recovery
+
+See [CHATGPT_FOLLOWUP_RECOVERY_20261127.md](CHATGPT_FOLLOWUP_RECOVERY_20261127.md). Live 70 details, 24 relations if this recorded local result passed; actual provider response unchanged; browser pending.
+
+## 2026-11-27 | ChatGPT Citi saved-group recovery
+
+Resume the latest actual local state using [the ChatGPT Citi recovery checkpoint](CHATGPT_CITI_SPAN_RECOVERY_20261127.md) and the isolated QA report. Do not repeat the seven paid calls or assume quality/identity/relationship approval.
+
+## 2026-11-27 | Citi R4 blind acceptance
+
+Resume from [the Citi blind acceptance checkpoint](CITI_R4_BLIND_ACCEPTANCE_20261127.md). Read the isolated Citi request journal before any provider action. A received request must not be dispatched again. The December transcript stays outside the frozen blind scope.
+
+## 2026-11-27 | Canonical source integration and Citi acceptance
+
+Resume from [R2/R3 source integration and R4 Citi acceptance](R23_SOURCE_EVIDENCE_AND_R4_CITI_20261127.md). The stable live SQLite backup is product-r23-final.sqlite3 in the local r23-citi archive. Citi and 55ip have no new attempts. The local reference was exercised in memory only. Do not redispatch historical balances.
+
+## 2026-11-27 | Internal delivery milestone
+
+Resume from the [November 29 delivery checkpoint](DELIVERY_CHECKPOINT_20261129.md) and its day-one evidence. The previous Analyze checkpoint remains valid for engineering and receipts. The live product database has since received an explicit historical source-review batch.
+
+## 2026-11-27 | Controlled Analyze original-source review
+
+Start with the new checkpoint, Git worktree and archive evidence. The unfamiliar JPMorganChase PDF free preflight is saved and usable. Continue Fargo source/inventory adjudication and Sponsor pre-demo preparation. Keep unknown-dispatch locks and prior fee freezes. The accepted 43-test record remains historical evidence.
+
+See [the current development checkpoint](ANALYZE_SOURCE_REVIEW_20261127.md). Earlier operational steps are historical.
+
+## 2026-11-27 | Development resumed
+
+The owner accepted takeover and resumed work. The current checkpoint has reproducible evidence and remaining work. The takeover pause below is historical.
+
+The [previous development checkpoint](RESUMED_DEVELOPMENT_20261127.md) records the prior stage. The latest checkpoint governs current operations.
+
+## 2026-11-27 | Local Codex takeover and development pause
+
+The active takeover record, root AGENTS.md, and the scoped skill lock are the handoff entry points. Archived issuer documents and paid receipts stay on the local filesystem.
+
+The [local takeover record](CODEX_LOCAL_MIGRATION_20261127.md) and [project instructions](../AGENTS.md) govern current operations in the C: workspace. The sections below are preserved as historical records. Their prior G: paths, installation and return steps, and execution or payment instructions are superseded.
+
 ## 2026-11-27 | Controlled Analyze and historical intake (CURRENT)
 
 See `docs/APP_CONTROLLED_ANALYZE_HISTORICAL_INTAKE_20261127.md` for full decision, tests, limits and next steps. User supplied four actual browser screenshots and canonical audit; formal primary read path Windows UAT confirmed (29 imports, 7/44/14, followed 5/7, 22 links, 17 receipts). Stage 5 source cutover complete. New Analyze adapter uses existing reader and journal, explicit initial plan+2 cap, one action 1–10 read attempts or one group/quality attempt; stale confirmation, unknown dispatch, issues, stage change and caps stop; prior diagnostic jobs remain backend-managed. No paid activation by installation, no auto approval or top-up, later groups pending. Fix accepted+pending wording; optional free record export. Four historical original-source reviewed facts (CashPro credit inquiries; Wells Fargo internal GenAI platform/counted users/future expansion) use existing writer; isolated seven real receipts replay 7/44→8/48, sources14, followed5/7, links22 unchanged, accepted research crosswalk2→4; not formal eligibility. 17/17 focused tests passed, live new Windows/App/provider, large file performance and autonomy unverified. Formal n=0, Sponsor0/5, no new API; 728 undecided KEEP/PROPOSED local candidates, 52 origin leads for targeted review not sample. 
@@ -511,3 +579,21 @@ Windows建置/遷移/真實閱讀已越過前次硬連結阻礙。使用者回�
 
 ## 2026-11-26 最新接續 — AI Teammate 免費規劃已核對
 實際3頁PDF、61單位（55閱讀、6列印資訊排除）、3批22/24/9，無API派送。已重新解析比對原始計畫，5次工程fixture續跑及禁止核准通過。現行操作、來源參考、驗證限制、固定run與5次新授權上限、封存及回傳要求詳見 `docs/AI_TEAMMATE_FREE_PLAN_AND_QUALITY_PILOT_20261126.md`。舊Design Assistant維持10/12停派；不得挪用。新真實實驗需使用者同意，三閱讀+第一批事件群組+品質，非完整端到端驗收。無新增付費，正式成果不變。Windows新腳本尚未執行驗證。
+
+
+<!-- BANKAI-SOURCE-VERIFICATION-20261128 -->
+## 2026-11-28 — Desktop coverage and independent source verification
+
+- Baseline: actual post-Codex Unslop export at 10:09 Central. Preserve its existing design.
+- Coverage details retain their open state through render/filter changes and resize the component frame; ALL lists all tracked-bank groups and individual filters use their selected bank. The desktop capture script now exercises this behavior.
+- Separate original-source verification from analysis state. The dated, per-document receipt in `docs/BANKAI_SOURCE_VERIFICATION_20261128.json` records byte identity, exact stored anchors and accepted quote matching; it is invalidated if source identity, evidence fingerprint or local file stat changes. It never changes candidate decisions, engine diagnostics, analysis progress or cost gates.
+- 31/31 original hashes match; 2,384/2,384 saved quote spans match; 147/147 accepted excerpts found in original text, including 130/130 accepted PDF excerpts at their recorded page. 2,329/2,384 all stored excerpts matched the independent normalized text; 55 unaccepted excerpts did not, so no whole-corpus extraction completeness claim. Eleven flagged visual pages independently inspected; limitations recorded per document. Four documents have active reading records; incomplete reading/held candidates remain visible in analysis details.
+- The previous yellow visual-scope banner is a neutral, collapsed disclosure. The source audit does not approve pending semantic proposals or claim all files have been read in full. No DB writes, no provider calls, no Codex.
+- Install only against hash-matching files and matching per-document evidence. Stop the app for updates. Backup under BankAI_Archive; run desktop capture for local acceptance.
+
+
+## 2026-11-28 — Source-review eligibility correction
+
+- The identity audit receipt is internal evidence, not a document analysis completion badge. The UI checks current reading state before source review: planned/zero processed = current analysis not started; incomplete current reading = analysis incomplete. Neither is eligible for the source verification label or fingerprint verification in the UI.
+- Completed reading or historical imported accepted results can display **accepted excerpts verified** only with an eligible matching receipt and nonzero accepted excerpts. Historical full-reading uncertainty remains explicit. Documents without accepted excerpts do not display a completion badge.
+- Actual snapshot: Citi Stylus HTML has 0/62 current reading units but 4 migrated accepted details; preserve them and their prior provenance, never infer that the new reading is complete. No candidate approvals, DB changes or paid dispatch. This supersedes the previous all-documents display rule; original audit receipts remain intact.

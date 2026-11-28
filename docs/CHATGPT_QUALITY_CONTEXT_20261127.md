@@ -1,0 +1,5 @@
+# BofA V4 quality contextual-anchor recovery — 2026-11-27
+
+The actual V4 group passed; 3 NEW_DETAIL and 1 SAME_EVENT. Quality supplied all mandatory member anchors but added same-document contextual references to the opening Erica paragraph. The model-span quality validator now accepts only supplementary anchors from the frozen same-document target set; they are not product claim evidence. Prior failure, exact raw/wire and audit remain. Explicit AI-assisted source review of PDF text pp. 1–2 supports all four decisions. Not independent human research signoff or full visual clearance.
+
+Current live result after verified installation: 31 documents, 18 initiatives, 77 details, 19 accepted source documents, 24 relations, 18 BofA candidates pending. 12 BofA provider receipts retained, cap unchanged, zero new calls for recovery. All nine visual pages pending. Read actual journal for any subsequent authorized pair. Continue using semantic_reviewed_pair.py with fresh exact authorization and current registry; do not repeat old READ or V4 group. Prior failed receipt may only be recovered with recorded audit.

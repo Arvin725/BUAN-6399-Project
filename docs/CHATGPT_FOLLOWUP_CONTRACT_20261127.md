@@ -1,0 +1,7 @@
+# Versioned product FOLLOWUP contract — 2026-11-27
+
+Installed product2 contract for new native FOLLOWUP planning. Legacy product1 and non-product followup2 request/wire schemas remain unchanged. Three actual previously paid native journals verified exactly. The existing writer now receives explicit endpoint-bound scope quotations and a complete later claim supporting relative chronology. DISCLOSED_PROGRESS is qualitative status after known observed deployment; not a metric series, exact cutoff or causal outcome. Model output remains PENDING_REVIEW until explicit source review. No new provider calls, no SQLite writes, no research approval.
+
+Actual baseline: {'imported_documents': 30, 'initiatives': 18, 'details': 70, 'followed_initiatives': 6, 'followed_details': 8, 'source_documents': 18}; 24 relationships. Native offline tests: 5 (including negative subtests); Windows fixture replay and old receipt verification passed. See `BankAI_Archive/chatgpt-followup-contract-20261127_160156_188520/RESULT.json`. New real model validation on previously untested sources remains open. Browser reopen remains pending.
+
+Next: choose a new representative four-bank unfamiliar source and independently freeze its reference; use native reading/grouping/identity/follow-up and explicit quality review; avoid re-dispatch of journaled pairs. Planning inventory is diagnostic only, not authorization. Cross-initiative identity and large-document coverage remain open.

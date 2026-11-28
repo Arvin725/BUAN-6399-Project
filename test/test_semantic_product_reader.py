@@ -1,5 +1,6 @@
 """Real source bytes, explicitly injected engineering fixtures; never paid model tests."""
-import json, tempfile, unittest
+import json, re, tempfile, unittest
+from collections import defaultdict
 from pathlib import Path
 from contextlib import closing
 from unittest.mock import Mock,patch
@@ -7,6 +8,7 @@ import semantic_incremental as i
 import semantic_product_store as p
 import semantic_product_reader as r
 import semantic_product_decisions as d
+import pymupdf
 from semantic_resolution import canonical
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -35,13 +37,35 @@ class CommonReader(unittest.TestCase):
     def reopen(self):self.db.close();self.db=p.open_product(self.dbpath)
     def test_large_plan_and_budget_resume(self):
         h=r.register(self.db,self.root,ANNUAL,BANK,MODEL);s=r.status(self.db,h)
-        self.assertEqual(s['source_units'],5490);self.assertEqual(s['planned_read_calls'],270)
-        # No omission, no duplicate slot; the six-block legacy plan would need 915 calls.
+        self.assertEqual(h,'e6d20cbcb280b77f4628ee400b3c9e8c9eb818fb0ed8ce5ddefe3f5bf659aad6')
         source=r._source(self.db,h);qs=r._plan(self.db,h)
-        self.assertEqual([b for q in qs for b in q['binding']['blocks']],[b['id'] for b in source['blocks'] if b['id'] not in source['print_metadata']])
+        # MuPDF releases regroup the same native lines. Check conservative
+        # content coverage and capacity, then require exact frozen-plan reuse.
+        self.assertFalse(source['print_metadata'])
+        self.assertFalse(source['layout_fallback_pages'])
+        planned_ids=[block for q in qs for block in q['binding']['blocks']]
+        self.assertEqual(planned_ids,[block['id'] for block in source['blocks']])
+        self.assertEqual(s['source_units'],len(set(planned_ids)))
+        self.assertEqual(s['planned_read_calls'],len(qs))
+        self.assertLess(len(qs),(len(planned_ids)+5)//6)
+        text_by_page=defaultdict(list)
+        for q in qs:
+            self.assertLessEqual(len(q['payload']['blocks']),24)
+            self.assertLessEqual(len(canonical(q['payload']['blocks'])),24_000)
+            for block in q['payload']['blocks']:
+                match=re.match(r'第 (\d+) 頁',block['locator'])
+                self.assertIsNotNone(match)
+                text_by_page[int(match[1])].append(block['text'])
+        with pymupdf.open(ANNUAL) as pdf:
+            self.assertEqual(len(pdf),200)
+            for number,page in enumerate(pdf,1):
+                native=page.get_text('text',flags=pymupdf.TEXTFLAGS_TEXT,sort=False)
+                self.assertEqual(re.sub(r'\s+','',native),re.sub(r'\s+','',''.join(text_by_page[number])),
+                                 f'Primary plan differs on PDF page {number}')
         sender=Mock(side_effect=lambda w:provider(w,read_response(w)))
         a=r.advance(self.db,self.root,h,'tranche1',2,send=sender);self.assertEqual(a['status'],'PAUSED_BUDGET');self.assertEqual(sender.call_count,2)
-        self.reopen();a=r.advance(self.db,self.root,h,'tranche1',2,send=sender);self.assertEqual(sender.call_count,2)
+        self.reopen();self.assertEqual(r._plan(self.db,h),qs)
+        a=r.advance(self.db,self.root,h,'tranche1',2,send=sender);self.assertEqual(sender.call_count,2)
         a=r.advance(self.db,self.root,h,'tranche2',1,send=sender);self.assertEqual(sender.call_count,3);self.assertEqual(a['read_status'],{'READ_WITH_ISSUES':3});self.assertEqual(a['disposed_units'],sum(len(q['binding']['blocks']) for q in qs[:3])+len(source['print_metadata']))
         self.assertEqual(self.db.execute('PRAGMA foreign_key_check').fetchall(),[])
     def test_real_pdf_to_common_decision_and_export(self):

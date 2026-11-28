@@ -95,6 +95,31 @@ class ProductStoreRealCases(unittest.TestCase):
         self.link('promise','spanish-live','FEATURE_PROGRESS',f1,f2)
         self.assertEqual(metrics(self.db)['followed_details'],1)
 
+    def test_multi_block_claim_requires_all_original_evidence(self):
+        from initiative_store import _put
+        facts=self.db.execute(
+            "SELECT block_id,document_id FROM source_block WHERE page=13 AND locator IN (?,?)",
+            ('第 13 頁 · block 11','第 13 頁 · block 12')
+        ).fetchall()
+        h='34fe9e54663250f008bfcc9369e1d60840b8a2aca5d3ea18aa9261c20ab5d7a1'
+        anchors=[context_anchor(self.db,h,r['block_id']) for r in facts if r['document_id']==h]
+        self.assertEqual(len(anchors),2)
+        payload=dict(kind='OPERATIONAL_VALUE',modality='OBSERVED',claim_requires_all_anchors=True)
+        _put(self.db,'raw_fact',dict(id='multiblock-test',issuer='US_Bancorp',payload=json.dumps(payload),raw_identity_id=None))
+        for anchor in anchors:
+            _put(self.db,'fact_anchor',dict(fact_id='multiblock-test',anchor_id=anchor))
+        add_initiative(self.db,'writing','US_Bancorp','Source review specimen','AI',actor=ACTOR,
+                       reason='A structural fixture using original source fragments.',evidence=anchors)
+        def write(evidence):
+            add_detail(self.db,'multiblock','writing','OPERATIONAL_VALUE','OBSERVED',
+                       'Engineering test detail',['multiblock-test'],actor=ACTOR,
+                       reason='Check original span completeness.',evidence=evidence)
+        with self.assertRaisesRegex(ValueError,'All original cross-block'):
+            write(anchors[:1])
+        self.assertIsNone(self.db.execute("SELECT 1 FROM detail WHERE id='multiblock'").fetchone())
+        write(anchors)
+        self.assertEqual(self.db.execute("SELECT COUNT(*) FROM detail_evidence WHERE detail_id='multiblock'").fetchone()[0],2)
+
     def test_product_usage_not_feature_result(self):
         f1,f2,usage=self.fargo()
         with self.assertRaisesRegex(ValueError,'scope'):
@@ -134,8 +159,14 @@ class ProductStoreRealCases(unittest.TestCase):
         self.assertIsNone(self.db.execute("SELECT event_start FROM detail WHERE id='live'").fetchone()[0])
         self.assertEqual(metrics(self.db,scope='DIGITAL')['followed_details'],1)
         self.assertEqual(metrics(self.db)['followed_details'],0)
-        with self.assertRaisesRegex(ValueError,'disclosure order'):
+        decisions_before=self.db.execute('SELECT COUNT(*) FROM decision').fetchone()[0]
+        with self.assertRaises(ValueError):
             add_followup(self.db,'live','pilot','DEPLOYMENT_PROGRESS',actor=ACTOR,reason='Wrong ordering.',evidence=self.ev(first)+self.ev(second),time_basis='REPORTED_SEQUENCE')
+        self.assertEqual([tuple(row) for row in self.db.execute(
+            'SELECT earlier_id,later_id,kind,time_basis FROM followup'
+        )],[('pilot','live','DEPLOYMENT_PROGRESS','REPORTED_SEQUENCE')])
+        self.assertEqual(self.db.execute('SELECT COUNT(*) FROM decision').fetchone()[0],decisions_before)
+        self.assertIsNone(self.db.execute("SELECT event_start FROM detail WHERE id='live'").fetchone()[0])
 
     def test_background_and_duplicate_source_spans_excluded(self):
         f1,f2,usage=self.fargo()

@@ -1,3 +1,67 @@
+## 2026-11-27 | Merged ChatGPT/Codex engine checkpoint
+
+Installed hash-guarded reader envelope validation, historical gap registration and final GROUP wire-capacity planning. Existing Codex changes preserved. Offline on exported code: 43 focused tests passed, 1 fixture-dependent skip; expanded suite 31 passed with pre-existing failures/missing fixtures. Windows targeted regression and live unfamiliar-source semantic acceptance remain open. No new provider authorization. Sponsor R6 paused. Explicit source reviews integrated: 41 initiatives, 135 details, 30 relations, 362 pending; 76 original journal rows preserved. Local evidence: `BankAI_Archive/chatgpt-merged-engine-20261127_211859_356993`. ChatGPT and Codex share implementation; independent work parallel by default, canonical writes serialized.
+
+## 2026-11-27 | Current product execution
+
+The two reviewed scope batches are applied. R3 remains open with 414 pending KEEP/PROPOSED candidates; ChatGPT owns the remaining bulk semantic review. Shared grouping/quality capacity passed the blocked BofA offline case. Ordinary and local-operator App modes passed browser acceptance. Fresh semantic acceptance and final release gates remain open. R6 is paused with existing research retained. All seven stages remain in scope. See [current execution checkpoint](PROJECT_STATE.md).
+
+## 2026-11-27 | Codex local resumption and permanent parallel development
+
+The full seven stages and quality criteria continue. R2/R3 advances with six original-source details, 566 open KEEP/PROPOSED candidates and four independently held Erica relation proposals. R4 can inspect exact frozen saved pairs offline and still needs representative unfamiliar-source acceptance. R5 passed targeted Chrome use, R6 advanced file identity and coverage screening (formal n=0), and R7 passed local readiness and restore checks, with external-role and final acceptance open. The Nov 29 internal target and Dec 8 final demo serve distinct milestones.
+
+[Current local checkpoint](CODEX_LOCAL_RESUMPTION_20261127.md)
+
+## 2026-11-27 | BofA reviewed integration
+
+See [current checkpoint](CHATGPT_BOFA_REVIEWED_INTEGRATION_20261127.md). Live 74 details, 24 relations; 22 BofA candidates remain. All ten source trial receipts now in canonical journal. No new paid calls; no visual clearance or formal study approval.
+
+## 2026-11-27 | Candidate identifier contract and saved-response recovery
+
+See [CHATGPT_GROUP_CANDIDATE_BINDING_20261127.md](CHATGPT_GROUP_CANDIDATE_BINDING_20261127.md) for current engineering checkpoint.
+
+## 2026-11-27 | Event-group identity3 contract
+
+See [CHATGPT_GROUP_CONTRACT_20261127.md](CHATGPT_GROUP_CONTRACT_20261127.md) for current installed contract, evidence and next task.
+
+## 2026-11-27 | Product FOLLOWUP contract v2
+
+See [CHATGPT_FOLLOWUP_CONTRACT_20261127.md](CHATGPT_FOLLOWUP_CONTRACT_20261127.md) for installed contract, evidence, baseline and next task.
+
+## 2026-11-27 | Qualitative follow-up recovery
+
+See [CHATGPT_FOLLOWUP_RECOVERY_20261127.md](CHATGPT_FOLLOWUP_RECOVERY_20261127.md). Live 70 details, 24 relations if this recorded local result passed; actual provider response unchanged; browser pending.
+
+## 2026-11-27 | ChatGPT Citi saved-group recovery
+
+R2/R4: recover the saved overlapping-claim group through the shared writer and independent quality boundary; preserve the incorrect identity group as held. Do not mark autonomous cross-file matching complete. See [current recovery checkpoint](CHATGPT_CITI_SPAN_RECOVERY_20261127.md).
+
+## 2026-11-27 | Canonical source integration and Citi acceptance
+
+Keep all seven stages and their acceptance criteria. R2/R3 now have four new reviewed details and source/anchor integrity improvements. R4 prioritizes the four-bank Citi source trial over 55ip. R5/R6/R7 continue in parallel where supported by actual outputs. See [R2/R3 source integration and R4 Citi acceptance](R23_SOURCE_EVIDENCE_AND_R4_CITI_20261127.md).
+
+## 2026-11-27 | Internal delivery milestone
+
+The Owner moved the internal development cutoff to approximately November 29. Preserve the existing seven stages. Prioritize the [working demo and release acceptance](DELIVERY_CHECKPOINT_20261129.md) over deferred work.
+
+## 2026-11-27 | Controlled Analyze original-source review
+
+R1 remains established. R2/R3 continue targeted historical extraction and cross-document attribution. R4/R5 have an isolated browser-verified original-review to next-group and supplemental path using real saved receipts. An unfamiliar out-of-cohort PDF passed free planning with a visible image-page warning. Unfamiliar live semantic acceptance, disputed review and final release roles remain open. R6 has a method feasibility review and Fargo reviewer packet with no eligible observations. R7 must still finalize acceptance, Phase 2 and the Sponsor pre-demo before December 8.
+
+See [the current development checkpoint](ANALYZE_SOURCE_REVIEW_20261127.md). Earlier operational steps are historical.
+
+## 2026-11-27 | Development resumed
+
+R4/R5 bounded continuation and free receipt recovery are implemented. Prioritize supplemental/source-review integration, unfamiliar evidence and controlled end-to-end validation. R2/R3 historical source review and R6 Sponsor eligibility proceed from the existing corpus.
+
+The [previous development checkpoint](RESUMED_DEVELOPMENT_20261127.md) records the prior stage. The latest checkpoint governs current operations.
+
+## 2026-11-27 | Local Codex takeover and development pause
+
+R1 foundation is in place. R2 semantics and relations, R3 historical intake, and R4 new-document analysis remain partial. R5 canonical App routes and the free Analyze flow were exercised locally, with full paid and role acceptance pending. R6 formal study and R7 final release remain open. After resumption, prioritize robust bounded continuation, high-value historical source review, formal eligibility, and final delivery.
+
+The [local takeover record](CODEX_LOCAL_MIGRATION_20261127.md) and [project instructions](../AGENTS.md) govern current operations in the C: workspace. The sections below are preserved as historical records. Their prior G: paths, installation and return steps, and execution or payment instructions are superseded.
+
 ## 2026-11-27 | Controlled Analyze and historical intake (CURRENT)
 
 See `docs/APP_CONTROLLED_ANALYZE_HISTORICAL_INTAKE_20261127.md` for full decision, tests, limits and next steps. User supplied four actual browser screenshots and canonical audit; formal primary read path Windows UAT confirmed (29 imports, 7/44/14, followed 5/7, 22 links, 17 receipts). Stage 5 source cutover complete. New Analyze adapter uses existing reader and journal, explicit initial plan+2 cap, one action 1–10 read attempts or one group/quality attempt; stale confirmation, unknown dispatch, issues, stage change and caps stop; prior diagnostic jobs remain backend-managed. No paid activation by installation, no auto approval or top-up, later groups pending. Fix accepted+pending wording; optional free record export. Four historical original-source reviewed facts (CashPro credit inquiries; Wells Fargo internal GenAI platform/counted users/future expansion) use existing writer; isolated seven real receipts replay 7/44→8/48, sources14, followed5/7, links22 unchanged, accepted research crosswalk2→4; not formal eligibility. 17/17 focused tests passed, live new Windows/App/provider, large file performance and autonomy unverified. Formal n=0, Sponsor0/5, no new API; 728 undecided KEEP/PROPOSED local candidates, 52 origin leads for targeted review not sample. 

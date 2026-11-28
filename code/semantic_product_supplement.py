@@ -178,25 +178,95 @@ def apply_read(db,q,response):
     return decisions._get(db,rid)
 
 
-def queue_reviewed_parents(db,h):
-    """Queue bounded original windows for reviewed atomization holds, not paid calls.
-    Oversized or unavailable windows remain explicitly deferred; no repeated reread.
-    """
+def review_overlapping_claims(db,root,rid,*,reviewer,reason):
+    """Hold the quarantined overlaps after checking the original source."""
+    from semantic_product_reader import _original
+    import semantic_product_decisions as decisions
+    if not reviewer.strip() or not reason.strip():
+        raise ValueError('Explicit source review required')
+    decisions._idle(db)
+    with p.store.transaction(db):
+        row=decisions._get(db,rid)
+        q,_,origin=decisions._response(row)
+        if q['stage']!='SUPPLEMENT_READ' or origin!='PROVIDER' or row['status']!='SUPPLEMENT_WITH_ISSUES':
+            raise ValueError('No provider supplement awaiting source review')
+        h=q['binding']['document']
+        _original(root,db,h)
+        verify_packet(db,q)
+        result=db.execute('SELECT payload FROM product_supplement_result WHERE request_id=?',(rid,)).fetchone()
+        if not result:
+            raise ValueError('Missing evaluated supplement')
+        saved=json.loads(result[0])
+        disputed=[d for d in saved['dispositions'] if d['status']=='PARTIAL']
+        if not disputed or any(d['errors']!=['Overlapping supplemental claims require source review'] for d in disputed) or any(
+            d['status'] not in ('KEEP','EXCLUDE','PARTIAL') for d in saved['dispositions']
+        ):
+            raise ValueError('Supplement contains other unresolved issues')
+        p.store._put(db,'semantic_review',dict(request_id=rid,stage='SUPPLEMENT_OVERLAP_HOLD',
+            target=h,request=canonical(q),response=canonical(dict(disputed=disputed,reason=reason,
+            receipt_sha=digest(row['receipt']))),reviewer=reviewer))
+        db.execute("UPDATE semantic_proposal SET status='SUPPLEMENT_APPLIED',error=NULL WHERE request_id=?",(rid,))
+
+
+def reviewed_windows(db,h):
+    """Read-only preview of original windows needed by reviewed atomization holds."""
     from semantic_product_reader import _source
     source=_source(db,h);skip=set(source.get('print_metadata',[]));ids=[x['id'] for x in source['blocks'] if x['id'] not in skip];positions={b:i for i,b in enumerate(ids)}
     pending=[]
     for row in db.execute("SELECT v.response FROM product_group_derivative d JOIN semantic_proposal j ON j.request_id=d.request_id JOIN semantic_review v ON v.request_id=d.batch_id WHERE j.status='APPLIED'"):
         for decision in json.loads(row[0])['decisions']:
             if decision['action']=='DEFER' and decision['reason'].startswith('NEEDS_ATOMIZATION:'):pending.append(decision['fact_id'])
-    skipped=[]
+    plans=[];skipped=[]
     for fid in sorted(set(pending)):
+        # A later explicit original-source split/review can resolve an old hold.
+        # Its earlier immutable model review remains historical evidence.
+        current=db.execute('SELECT status FROM integration_decision WHERE fact_id=?',(fid,)).fetchone()
+        if current and current[0] in ('ACCEPTED','EXCLUDED'):continue
         if db.execute('SELECT 1 FROM product_supplement_packet WHERE parent_fact=?',(fid,)).fetchone():continue
         anchors={r[0] for r in db.execute('SELECT a.block_id FROM fact_anchor f JOIN anchor a ON a.id=f.anchor_id WHERE f.fact_id=? AND a.document_id=?',(fid,h))}
         if not anchors:continue
         if not anchors<=positions.keys():skipped.append(dict(fact_id=fid,reason='Original anchor window unavailable'));continue
         lo=min(positions[x] for x in anchors);hi=max(positions[x] for x in anchors)
-        try:prepare(db,h,ids[lo:hi+1],fid)
+        try:plans.append(_build(db,h,ids[lo:hi+1],fid))
         except ValueError as exc:skipped.append(dict(fact_id=fid,reason=str(exc)))
+    return plans,skipped
+
+
+def continuation_work(db,h,*,reviewed_resume=False):
+    """One read-only scheduling decision for App, grants and local operators.
+
+    A previously reviewed atomization hold may stay pending while unrelated
+    original candidates are grouped on a verified multi-run lineage. A saved
+    supplemental packet is different: it must be resolved under its own
+    authorization. Never turn a hold into approval, clear source/visual issues,
+    or give a supplemental read permission to spend a group/quality slot.
+    """
+    import semantic_product_decisions as decisions
+    saved=db.execute("""SELECT p.request_id,j.status FROM product_supplement_packet p
+        LEFT JOIN semantic_proposal j ON j.request_id=p.request_id
+        WHERE p.document_id=? AND COALESCE(j.status,'PLANNED')!='SUPPLEMENT_APPLIED'
+        ORDER BY j.status IS NULL,p.rowid LIMIT 1""",(h,)).fetchone()
+    plans,unplanned=reviewed_windows(db,h)
+    parent_ids=sorted({q['binding']['parent_fact'] for q in plans}|
+                      {x['fact_id'] for x in unplanned})
+    group=None if saved or (parent_ids and not reviewed_resume) else decisions.next_quality_group(db,h)
+    # A queued/failed supplemental request is not an unscheduled hold.
+    # Only the already-reviewed multi-run text path may defer unscheduled
+    # windows. A group must not reintroduce a held parent as a fresh fact.
+    independent=bool(group and parent_ids and not set(parent_ids)&set(group['fact_ids']))
+    deferred=bool(reviewed_resume and saved is None and independent)
+    return dict(saved=dict(saved) if saved else None, plans=plans,unplanned=unplanned,
+                parent_ids=parent_ids,group=group,deferred=deferred,
+                blocks_group=bool(saved or (parent_ids and not deferred)))
+
+
+def queue_reviewed_parents(db,h):
+    """Persist reviewed source windows without consuming authorization."""
+    plans,skipped=reviewed_windows(db,h)
+    for q in plans:
+        binding=q['binding']
+        try:prepare(db,h,binding['original_blocks'],binding['parent_fact'])
+        except ValueError as exc:skipped.append(dict(fact_id=binding['parent_fact'],reason=str(exc)))
     return skipped
 
 

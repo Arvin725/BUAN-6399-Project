@@ -26,10 +26,10 @@ def _valid_sec_contact(value):
 
 PAGES={
  'overview':('研究總覽','Dashboard'), 'analyze':('分析文件','Analyze Documents'),
- 'results':('研究結果','Research Results'), 'library':('文件庫','Document Library'),
+ 'results':('研究洞察','Research Insights'), 'library':('文件庫','Document Library'),
  'review':('研究審核','Research Review'), 'diagnostics':('設定與診斷','Settings & Diagnostics')}
 
-MAIN_PAGES=('overview','analyze','results','library')
+MAIN_PAGES=('results','analyze','library')
 
 ADVANCED_PAGES=('review','diagnostics')
 
@@ -60,7 +60,7 @@ def anchors(st,items):
         if a.get('source_flags'):st.warning(str(a['source_flags']))
 
 def go(st,page,**state):
-    st.session_state['m4_nav']=page
+    st.session_state['m4_nav']='results' if page=='overview' else page
     for k,v in state.items():st.session_state[k]=v
 
 def action(st,label,page,key,*,primary=False,**state):
@@ -631,7 +631,13 @@ R5_ROUTES={'overview':_r5_overview,'analyze':_compact_analyze,'results':_r5_resu
 
 
 def render_page(st,lang,db,root,cutoff,page):
-    """Single production dispatcher shared by the application and acceptance tests."""
+    """Single production dispatcher; legacy overview routes to insights."""
+    if page=='overview':page='results'
+    if page in ADVANCED_PAGES:
+        from semantic_app_run import local_reviewer
+        if not local_reviewer():
+            st.warning(tr(lang,'此工具需要本機審查者模式。','This tool requires local operator mode.'))
+            return
     route=R5_ROUTES[page]
     if page in {'overview','results','library'}:
         from research_archive import render

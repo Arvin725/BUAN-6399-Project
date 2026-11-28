@@ -1,3 +1,33 @@
+## 2026-11-27 | Read-only frozen-pair receipt projection
+
+FOLLOWUP receipt inspection shares the frozen packet and source binding with explicit recovery. It provides per-pair diagnostics even when the atomic write boundary rejects the response as a whole. The native journal, review authority and transactional registry remain canonical. No parallel semantic engine, relation writer or provider is used. See [current local checkpoint](CODEX_LOCAL_RESUMPTION_20261127.md).
+
+## 2026-11-27 | Qualitative follow-up recovery
+
+See [CHATGPT_FOLLOWUP_RECOVERY_20261127.md](CHATGPT_FOLLOWUP_RECOVERY_20261127.md). Live 70 details, 24 relations if this recorded local result passed; actual provider response unchanged; browser pending.
+
+## 2026-11-27 | ChatGPT Citi saved-group recovery
+
+Additive product_group_span_review audit records explicit receipt-bound reviewer selections; recovered group quality requests use a separate version. Existing read/group/writer path is preserved. See [recovery checkpoint](CHATGPT_CITI_SPAN_RECOVERY_20261127.md).
+
+## 2026-11-27 | Controlled Analyze original-source review
+
+The App adapter exposes the canonical writer only in opt-in local operator mode. Its review ticket binds the document and receipt. The additive supplement grant reserves one request on the existing run. Group limits and actual independent spending approval remain separate. The ordinary product runtime remains loopback-only.
+
+See [the current development checkpoint](ANALYZE_SOURCE_REVIEW_20261127.md). Earlier operational steps are historical.
+
+## 2026-11-27 | Development resumed
+
+The single reader, journal, source review and writer continue to own processing. Analyze uses the existing continuation grant and stored receipts. There is no schema or runtime lock change.
+
+The [previous development checkpoint](RESUMED_DEVELOPMENT_20261127.md) records the prior stage. The latest checkpoint governs current operations.
+
+## 2026-11-27 | Local Codex takeover and development pause
+
+The canonical App uses output/semantic_review/product.sqlite3 and the shared semantic path. Runtime stays on the existing Windows dependencies, including Python Playwright for acceptance. Study eligibility and delivery use their own documented contracts and source evidence.
+
+The [local takeover record](CODEX_LOCAL_MIGRATION_20261127.md) and [project instructions](../AGENTS.md) govern current operations in the C: workspace. The sections below are preserved as historical records. Their prior G: paths, installation and return steps, and execution or payment instructions are superseded.
+
 ## 2026-11-27 | Controlled Analyze and historical intake (CURRENT)
 
 See `docs/APP_CONTROLLED_ANALYZE_HISTORICAL_INTAKE_20261127.md` for full decision, tests, limits and next steps. User supplied four actual browser screenshots and canonical audit; formal primary read path Windows UAT confirmed (29 imports, 7/44/14, followed 5/7, 22 links, 17 receipts). Stage 5 source cutover complete. New Analyze adapter uses existing reader and journal, explicit initial plan+2 cap, one action 1–10 read attempts or one group/quality attempt; stale confirmation, unknown dispatch, issues, stage change and caps stop; prior diagnostic jobs remain backend-managed. No paid activation by installation, no auto approval or top-up, later groups pending. Fix accepted+pending wording; optional free record export. Four historical original-source reviewed facts (CashPro credit inquiries; Wells Fargo internal GenAI platform/counted users/future expansion) use existing writer; isolated seven real receipts replay 7/44→8/48, sources14, followed5/7, links22 unchanged, accepted research crosswalk2→4; not formal eligibility. 17/17 focused tests passed, live new Windows/App/provider, large file performance and autonomy unverified. Formal n=0, Sponsor0/5, no new API; 728 undecided KEEP/PROPOSED local candidates, 52 origin leads for targeted review not sample. 

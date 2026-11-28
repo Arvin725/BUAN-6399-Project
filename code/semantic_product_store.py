@@ -7,6 +7,7 @@ It never promotes a model proposal merely because it was source-bound.
 from __future__ import annotations
 import argparse
 from contextlib import closing
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -68,8 +69,10 @@ CREATE TABLE IF NOT EXISTS product_continuation_grant(id TEXT PRIMARY KEY, run_i
 CREATE TABLE IF NOT EXISTS product_quality_link(request_id TEXT PRIMARY KEY REFERENCES semantic_proposal(request_id), parent_id TEXT NOT NULL UNIQUE REFERENCES semantic_proposal(request_id), document_id TEXT NOT NULL REFERENCES product_read_job(document_id));
 CREATE TABLE IF NOT EXISTS product_quality_binding_audit(request_id TEXT PRIMARY KEY REFERENCES semantic_proposal(request_id), raw_sha TEXT NOT NULL, payload TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS product_group_derivative(request_id TEXT PRIMARY KEY REFERENCES semantic_proposal(request_id), batch_id TEXT NOT NULL, raw_sha TEXT NOT NULL, compiled TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS product_group_span_review(request_id TEXT PRIMARY KEY REFERENCES semantic_proposal(request_id), payload TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS product_group_reference_audit(request_id TEXT PRIMARY KEY REFERENCES semantic_proposal(request_id), raw_sha TEXT NOT NULL, payload TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS product_supplement_packet(request_id TEXT PRIMARY KEY, document_id TEXT NOT NULL REFERENCES product_read_job(document_id), parent_fact TEXT REFERENCES raw_fact(id), request TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS product_supplement_grant(id TEXT PRIMARY KEY, run_id TEXT NOT NULL REFERENCES semantic_run(id), document_id TEXT NOT NULL REFERENCES product_read_job(document_id), prior_cap INTEGER NOT NULL CHECK(prior_cap>0), request_id TEXT NOT NULL UNIQUE REFERENCES product_supplement_packet(request_id), UNIQUE(run_id,prior_cap));
 CREATE TABLE IF NOT EXISTS product_supplement_result(request_id TEXT PRIMARY KEY REFERENCES semantic_proposal(request_id), payload TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS integration_decision(fact_id TEXT PRIMARY KEY REFERENCES raw_fact(id), request_id TEXT NOT NULL REFERENCES semantic_review(request_id), status TEXT NOT NULL CHECK(status IN ('ACCEPTED','EXCLUDED','PENDING')), origin TEXT NOT NULL);
 '''
@@ -99,6 +102,29 @@ def relative_artifact(root, value):
     if not p.is_relative_to(root) or not p.is_file():
         raise ValueError('Missing or unsafe artifact path')
     return p
+
+
+def original_bytes(root, relative_path, document_sha):
+    """Verify the original byte stream whether stored directly or in a result archive."""
+    try:
+        path=relative_artifact(Path(root).resolve(),relative_path)
+    except ValueError as exc:
+        raise ValueError('Original source file unavailable') from exc
+    limit=300*1024*1024
+    if path.suffix.lower()=='.zip':
+        with zipfile.ZipFile(path) as z:
+            names={'original.pdf','original.html','original.htm','original.mhtml','original.mht','original.txt'}
+            members=[entry for entry in z.infolist() if entry.filename in names]
+            if len(members)!=1 or members[0].file_size>limit:
+                raise ValueError('Original archive member unavailable or oversized')
+            raw=z.read(members[0])
+    else:
+        if path.stat().st_size>limit:
+            raise ValueError('Original exceeds download limit')
+        raw=path.read_bytes()
+    if hashlib.sha256(raw).hexdigest()!=document_sha:
+        raise ValueError('Original source hash differs')
+    return raw
 
 
 def import_history(db,root):
@@ -213,23 +239,34 @@ def pending_facts(db,issuer=None):
 
 
 def prepare_batch(db,fact_ids,window=8):
-    return batch.batch_request(db,fact_ids,window,policy='integration3')
+    return batch.batch_request(db,fact_ids,window,policy='integration-auto')
 
 
-def apply_reviewed_batch(db,request,response,*,reviewer,origin='EXPLICIT_REVIEW'):
+def prepare_group_batch(db,fact_ids,window=8):
+    return batch.batch_request(db,fact_ids,window,policy='group-auto')
+
+
+def prepare_local_review_batch(db,fact_ids,window=8):
+    """Full source and registry for explicit offline review only; not a provider request."""
+    return batch.batch_request(db,fact_ids,window,policy='integration3-local-review')
+
+
+def apply_reviewed_batch(db,request,response,*,reviewer,origin='EXPLICIT_REVIEW',model_claims=False):
     """Explicit reviewed decision only. No new model dispatch or self-approval.
 
     The same original transaction writes detail evidence, identity, and status.
     Historical extraction state is retained separately from current disposition.
     """
     if origin not in ('EXPLICIT_REVIEW','MODEL_PROPOSAL_REVIEW','ENGINEERING_FIXTURE_REVIEW'):raise ValueError('Invalid review origin')
-    if not request.get('version','').endswith(('-integration1','-integration2','-integration3')):raise ValueError('Use the shared integration packet')
+    local_review=request.get('version','').endswith('-integration3-local-review')
+    if local_review and (origin!='EXPLICIT_REVIEW' or model_claims):raise ValueError('Local packet requires explicit source review')
+    if not request.get('version','').endswith(('-integration1','-integration2','-integration3','-integration3-local-review','-integration4-compact','-integration5-catalog')):raise ValueError('Use the shared integration packet')
     with store.transaction(db):
         for fid in request['fact_ids']:
             if not db.execute('SELECT 1 FROM candidate_input WHERE fact_id=?',(fid,)).fetchone():raise ValueError('Candidate input not registered')
             old=db.execute('SELECT request_id,status FROM integration_decision WHERE fact_id=?',(fid,)).fetchone()
             if old and old['request_id']!=request['request_id'] and old['status']!='PENDING':raise ValueError('Final decision already recorded; revision required')
-        result=batch.apply_batch(db,request,response,reviewer=reviewer)
+        result=batch.apply_batch(db,request,response,reviewer=reviewer,allow_reviewed_claims=origin in ('EXPLICIT_REVIEW','ENGINEERING_FIXTURE_REVIEW') or (origin=='MODEL_PROPOSAL_REVIEW' and model_claims),allow_duplicate_claims=model_claims)
         if result=='ALREADY_APPLIED':return result
         for d in response['decisions']:
             status={'NEW_DETAIL':'ACCEPTED','SAME_EVENT':'ACCEPTED','SPLIT':'ACCEPTED','DEFER':'PENDING','OUT_OF_SCOPE':'EXCLUDED'}[d['action']]
@@ -237,9 +274,9 @@ def apply_reviewed_batch(db,request,response,*,reviewer,origin='EXPLICIT_REVIEW'
         return result
 
 
-def prepare_followups(db,initiative_id,earlier_id=None,*,touched_id=None):
+def prepare_followups(db,initiative_id,earlier_id=None,*,touched_id=None,version=None,selected_pairs=None):
     from semantic_resolution import followup_request
-    return followup_request(db,initiative_id,earlier_id,product=True,touched_id=touched_id)
+    return followup_request(db,initiative_id,earlier_id,product=True,touched_id=touched_id,version=version,selected_pairs=selected_pairs)
 
 
 def apply_reviewed_followups(db,request,response,*,reviewer):

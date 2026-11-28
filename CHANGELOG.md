@@ -1,3 +1,41 @@
+## 2026-11-27 | Source-reviewed relative chronology recovery
+
+See `docs/CHATGPT_FOLLOWUP_RECOVERY_20261127.md`.
+
+## 2026-11-27 | Shared Analyze context and local operator access
+
+Added a bounded historical citation catalog for grouping and quality, preserved the native journal and exact legacy replay, and verified the five previously blocked BofA candidates offline. Separated standard App access from raw-journal export and local operator controls. Applied the two authorized historical exclusion batches through the canonical writer. See [the execution checkpoint](docs/PROJECT_STATE.md).
+
+## 2026-11-27 | Local follow-up inspection and four-bank evidence
+
+Integrated six source-reviewed historical facts, added read-only inspection of frozen FOLLOWUP pairs, and clarified bilingual Analyze request and Owner fee status. Verified all six newly published facts in native Chrome, checked Fargo's local SEC source inventory, and validated local SQLite restoration. See [the current checkpoint](docs/CODEX_LOCAL_RESUMPTION_20261127.md).
+
+## 2026-11-27 | ChatGPT Citi saved-group recovery
+
+Prepared a receipt-bound exact-span recovery path and source-hold quality safeguard, with local isolated replay as installation gate. See [recovery checkpoint](docs/CHATGPT_CITI_SPAN_RECOVERY_20261127.md).
+
+## 2026-11-27 | Canonical source integration and Citi acceptance
+
+Added three source-reviewed Citi annual disclosures and the three-anchor U.S. Bancorp code-writing metric. Enforced explicit multi-block evidence at the shared writer and unified original ZIP-member verification across product review and downloads. See [the checkpoint](docs/R23_SOURCE_EVIDENCE_AND_R4_CITI_20261127.md).
+
+## 2026-11-27 | Controlled Analyze original-source review
+
+Connect Analyze original-source approval to exact continuation. Validate and recover compatible saved quality receipts offline. Keep supplement preparation, exact supplement limit and fee permissions separate. Record research feasibility and interruption-recovery procedures.
+
+See [the current development checkpoint](docs/ANALYZE_SOURCE_REVIEW_20261127.md). Earlier operational steps are historical.
+
+## 2026-11-27 | Development resumed
+
+Restored the Analyze path for a committed receipt and enabled bounded next-group authorization after explicit source review. Verified PDF parser version drift, updated the relationship regression to check durable behavior, and installed scoped Unslop.
+
+The [previous development checkpoint](docs/RESUMED_DEVELOPMENT_20261127.md) records the prior stage. The latest checkpoint governs current operations.
+
+## 2026-11-27 | Local Codex takeover and development pause
+
+Local Codex takeover. Added scoped collaboration rules, pinned and checked project skills, and a verified recovery point. Reconciled 107 release files, repeated the read-only product audit, verified 29 originals, and exercised the four-page App offline in Chrome.
+
+The [local takeover record](docs/CODEX_LOCAL_MIGRATION_20261127.md) and [project instructions](AGENTS.md) govern current operations in the C: workspace. The sections below are preserved as historical records. Their prior G: paths, installation and return steps, and execution or payment instructions are superseded.
+
 ## 2026-11-27 | Controlled Analyze and historical intake (CURRENT)
 
 See `docs/APP_CONTROLLED_ANALYZE_HISTORICAL_INTAKE_20261127.md` for full decision, tests, limits and next steps. User supplied four actual browser screenshots and canonical audit; formal primary read path Windows UAT confirmed (29 imports, 7/44/14, followed 5/7, 22 links, 17 receipts). Stage 5 source cutover complete. New Analyze adapter uses existing reader and journal, explicit initial plan+2 cap, one action 1–10 read attempts or one group/quality attempt; stale confirmation, unknown dispatch, issues, stage change and caps stop; prior diagnostic jobs remain backend-managed. No paid activation by installation, no auto approval or top-up, later groups pending. Fix accepted+pending wording; optional free record export. Four historical original-source reviewed facts (CashPro credit inquiries; Wells Fargo internal GenAI platform/counted users/future expansion) use existing writer; isolated seven real receipts replay 7/44→8/48, sources14, followed5/7, links22 unchanged, accepted research crosswalk2→4; not formal eligibility. 17/17 focused tests passed, live new Windows/App/provider, large file performance and autonomy unverified. Formal n=0, Sponsor0/5, no new API; 728 undecided KEEP/PROPOSED local candidates, 52 origin leads for targeted review not sample. 

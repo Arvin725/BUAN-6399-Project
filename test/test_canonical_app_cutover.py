@@ -17,7 +17,12 @@ def test_primary_routes_ignore_stale_preview_or_legacy_state(tmp_path):
     from ui_pages import render_page
     with patch('ui_pages._r5_header'),patch.object(archive,'load',side_effect=AssertionError('No archive fallback')),patch.object(view,'project',side_effect=AssertionError('No preview fallback')),patch.object(view,'render_dashboard') as dash,patch.object(view,'render') as result,patch.object(ui,'render_library') as library,patch.object(ui,'render_common') as analyze:
         for page in ('overview','results','library','analyze'):render_page(st,'en',None,tmp_path,None,page)
-        dash.assert_called_once_with(st,'en',tmp_path,canonical=True);result.assert_called_once_with(st,'en',tmp_path,canonical=True);library.assert_called_once_with(st,'en',tmp_path);analyze.assert_called_once_with(st,'en',tmp_path)
+        dash.assert_not_called();assert result.call_count==2
+        result.assert_called_with(st,'en',tmp_path,canonical=True);library.assert_called_once_with(st,'en',tmp_path);analyze.assert_called_once_with(st,'en',tmp_path)
+    from ui_pages import MAIN_PAGES, PAGES, go
+    assert MAIN_PAGES==('results','analyze','library')
+    assert PAGES['results']==('研究洞察','Research Insights')
+    go(st,'overview');assert st.session_state['m4_nav']=='results'
 
 
 def test_no_registry_no_paid_fallback(tmp_path):
@@ -41,6 +46,9 @@ def test_registration_uses_shared_reader_and_preserves_actual_baseline(tmp_path)
             orig=relative_artifact(base,artifact);target=root/artifact.replace(chr(92),'/')
             if not target.exists():target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(orig,target)
     before=view.registry_project(root)
+    with closing(sqlite3.connect(path)) as db:
+        prior_counts=[db.execute('SELECT COUNT(*) FROM '+table).fetchone()[0]
+                      for table in ('semantic_run','semantic_proposal','product_quality_pilot')]
     raw=b'Example engineering test only. A bank is evaluating a new assistant. This is not evidence of a real bank initiative.'
     with patch.object(reader,'advance',side_effect=AssertionError('No dispatch')):
         out=ui.register_common(root,'intake_test.txt',raw,'Citi');assert out['status']=='PLAN_SAVED' and out['paid_calls']==0
@@ -51,9 +59,9 @@ def test_registration_uses_shared_reader_and_preserves_actual_baseline(tmp_path)
     assert view.counts(after)==dict(view.counts(before),analyzed=view.counts(before)['analyzed']+1)
     row=next(x for x in after['catalog'] if x['document']==out['document_sha']);assert row['accepted_details']==0 and not row['reading']['reading_complete']
     with closing(sqlite3.connect(path)) as db:
-        assert db.execute('SELECT COUNT(*) FROM semantic_run').fetchone()[0]==0
-        assert db.execute('SELECT COUNT(*) FROM semantic_proposal').fetchone()[0]==0
-        assert db.execute('SELECT COUNT(*) FROM product_quality_pilot').fetchone()[0]==1
+        assert db.execute('SELECT COUNT(*) FROM semantic_run').fetchone()[0]==prior_counts[0]
+        assert db.execute('SELECT COUNT(*) FROM semantic_proposal').fetchone()[0]==prior_counts[1]
+        assert db.execute('SELECT COUNT(*) FROM product_quality_pilot').fetchone()[0]==prior_counts[2]+1
         assert not db.execute('PRAGMA foreign_key_check').fetchall()
 
 

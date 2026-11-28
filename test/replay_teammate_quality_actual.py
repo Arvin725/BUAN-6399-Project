@@ -10,7 +10,7 @@ import semantic_product_decisions as d
 import semantic_product_quality as quality
 
 
-def verify(result, baseline, continuation_check=None, *, replay_reviewer=None):
+def verify(result, baseline, continuation_check=None, *, replay_reviewer=None, app_preview=None):
     with tempfile.TemporaryDirectory() as tmp, zipfile.ZipFile(result) as z:
         assert z.testzip() is None
         root=Path(tmp); source=json.loads(z.read('source_index.json')); journal=json.loads(z.read('journal.json')); auth=json.loads(z.read('authorizations.json'))[0]
@@ -24,6 +24,11 @@ def verify(result, baseline, continuation_check=None, *, replay_reviewer=None):
             h=r.register(db,root,original,source['bank'],auth['model'],source['publication']['earliest'],source['source_url'],quality_pilot=True)
             assert hashlib.sha256(original.read_bytes()).hexdigest()==h
             assert r._source(db,h)==source and r._plan(db,h)==json.loads(z.read('read_plan.json'))
+            if app_preview is not None:
+                # Only local run ownership changes in the disposable replay.
+                # The requests, wire and provider receipt bytes remain exact.
+                auth=dict(auth,id='app-common-'+h)
+                journal=[dict(j,run_id=auth['id']) for j in journal]
             with p.store.transaction(db):
                 p.store._put(db,'semantic_run',auth);p.store._put(db,'product_document_run',dict(run_id=auth['id'],document_id=h))
             for j in journal[:3]:
@@ -50,10 +55,14 @@ def verify(result, baseline, continuation_check=None, *, replay_reviewer=None):
             replay=root/'replay.zip';r.export(db,root,h,replay)
             with zipfile.ZipFile(replay) as zz:
                 for name in ('cards.json','dispositions.json','journal.json','quality_links.json','group_reference_audits.json','group_derivatives.json'):
-                    assert json.loads(zz.read(name))==json.loads(z.read(name)),name
+                    expected=journal if app_preview is not None and name=='journal.json' else json.loads(z.read(name))
+                    assert json.loads(zz.read(name))==expected,name
             _,raw,origin=d._response(d._get(db,qid));assert origin=='PROVIDER'
             projection=quality.validate_review(qr,raw)
             assert set(projection['withhold'])=={'ai_teammate_claimed_operational_value'} and not projection['reconsider']
+            if app_preview is not None:
+                app_preview(db,root,h)
+                return
             # Explicitly calibrated against original PDF: release and future channel commitment.
             # This is a source-reviewed experiment in a disposable DB, NOT auto-approval.
             if continuation_check:

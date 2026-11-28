@@ -1,3 +1,25 @@
+## 2026-11-27 | Codex local resumption and permanent parallel development
+
+平行處理是永久預設。先辨識關鍵路徑、並行工作線與檔案所有權，再實際使用可用代理、平行工具或隔離程序。以具實質價值的大型批次集中驗證，一線受阻時繼續其他獨立工作。正式 SQLite writer、共用檔案、身分相依決策、費用、不可變收據及未知派送維持必要序列化。Native dispatcher 只允許一個未結案請求。不得為並行放寬證據、驗收或授權。接續按本機證據及七階段 ROADMAP 執行，約 11 月 29 日為內部目標，12 月 8 日為正式展示。R3 是前一階段最低交接目標，仍開放。ChatGPT 擔任 Technical Lead／獨立品質審查者。Codex 持續自主執行可逆本機工作。
+
+[Current local checkpoint](CODEX_LOCAL_RESUMPTION_20261127.md)
+
+## 2026-11-27 | Technical Lead acceptance and resumption
+
+The Technical Lead accepted the previous phase. At independently useful milestones record verified progress, receipts, used authorization, open work and the next reproducible step in the existing project documents and local recovery points. On resumption reconcile Git/worktree, database, tests, receipts and authorization with that checkpoint, preserving valid edits and continuing the accepted roadmap. Codex quota recovery and product UI confirmation do not authorize provider spend. Explicit local source review requires the actual original and exact receipt. UI planning grants only reserve request limits. Research adjudication remains independent and human. See the [current checkpoint](ANALYZE_SOURCE_REVIEW_20261127.md).
+
+## 2026-11-27 | Development resumed
+
+The owner resumed reversible local development. Paid authority remains explicit and prior unused balances stay frozen. Use Unslop with Playwright and bankai-quality-gate during in-scope UI/UX work.
+
+The [previous development checkpoint](RESUMED_DEVELOPMENT_20261127.md) records the prior phase.
+
+## 2026-11-27 | Local Codex takeover and development pause
+
+Root AGENTS.md carries the active collaboration rules, seven development stages, evidence standards and authorization boundaries. All historical spending grants remain scoped to their original immutable requests. This takeover authorizes zero paid requests.
+
+The [local takeover record](CODEX_LOCAL_MIGRATION_20261127.md) and [project instructions](../AGENTS.md) govern current operations in the C: workspace. The sections below are preserved as historical records. Their prior G: paths, installation and return steps, and execution or payment instructions are superseded.
+
 ## 2026-11-27 | Controlled Analyze and historical intake (CURRENT)
 
 See `docs/APP_CONTROLLED_ANALYZE_HISTORICAL_INTAKE_20261127.md` for full decision, tests, limits and next steps. User supplied four actual browser screenshots and canonical audit; formal primary read path Windows UAT confirmed (29 imports, 7/44/14, followed 5/7, 22 links, 17 receipts). Stage 5 source cutover complete. New Analyze adapter uses existing reader and journal, explicit initial plan+2 cap, one action 1–10 read attempts or one group/quality attempt; stale confirmation, unknown dispatch, issues, stage change and caps stop; prior diagnostic jobs remain backend-managed. No paid activation by installation, no auto approval or top-up, later groups pending. Fix accepted+pending wording; optional free record export. Four historical original-source reviewed facts (CashPro credit inquiries; Wells Fargo internal GenAI platform/counted users/future expansion) use existing writer; isolated seven real receipts replay 7/44→8/48, sources14, followed5/7, links22 unchanged, accepted research crosswalk2→4; not formal eligibility. 17/17 focused tests passed, live new Windows/App/provider, large file performance and autonomy unverified. Formal n=0, Sponsor0/5, no new API; 728 undecided KEEP/PROPOSED local candidates, 52 origin leads for targeted review not sample. 

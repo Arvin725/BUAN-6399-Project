@@ -145,6 +145,7 @@ def registry_project(root):
             WHERE s.status='PENDING' OR (s.status IS NULL AND c.input_status<>'EXCLUDE')""")})
         # Document Library uses the same read snapshot and evidence population.
         from semantic_product_reader import status as read_status
+        from semantic_release_readiness import document_queue
         used=collections.defaultdict(set)
         for program in programs:
             for detail in program['details']:
@@ -152,10 +153,11 @@ def registry_project(root):
         jobs={r[0] for r in db.execute('SELECT document_id FROM product_read_job')}
         catalog=[]
         for row in db.execute('SELECT id,issuer,path FROM document ORDER BY issuer,path,id'):
-            h=row['id']; reading=read_status(db,h) if h in jobs else None
+            h=row['id']; reading=read_status(db,h,include_page_diagnostics=True) if h in jobs else None
             catalog.append(dict(document=h,bank=row['issuer'],name=one(h,'source_name') or Path(row['path'].replace('\\','/')).name, path=row['path'],
                 publication=one(h,'publication'),fiscal_year=product.store._annual_year(db,h),source_url=one(h,'source_url'),
-                accepted_details=len(used[h]),pending=h in pending,reading=reading))
+                accepted_details=len(used[h]),pending=h in pending,reading=reading,
+                candidate_queue=document_queue(db,h) if reading is not None else None))
         v=dict(programs=programs,analyzed_documents=inventory,unreviewed_new_documents=pending,catalog=catalog,status='ACCEPTED_PRODUCT_REGISTRY')
         for bank in ['ALL',*sorted(set(inventory.values()))]:
             m=product.product_metrics(db,None if bank=='ALL' else bank)
@@ -197,7 +199,8 @@ def bank_filter(st,lang,v):
     from research_archive import localized_select
     banks=sorted(set(v['analyzed_documents'].values()))
     t=lambda zh,en:zh if lang=='zh' else en
-    return localized_select(st,t('銀行','Bank'),['ALL',*banks],lang=lang,key='reviewed_product_bank',format_func=lambda k:t('全部銀行','All banks') if k=='ALL' else BANK_LABELS.get(k,k))
+    from prism_zh_tw import bank_label
+    return localized_select(st,t('銀行','Bank'),['ALL',*banks],lang=lang,key='reviewed_product_bank',format_func=lambda k:t('全部銀行','All banks') if k=='ALL' else bank_label(k,BANK_LABELS.get(k,k),lang))
 
 
 def scope_caption(st,lang,v,bank):
@@ -209,19 +212,70 @@ def scope_caption(st,lang,v,bank):
         st.caption(t(f"已處理 {n['analyzed']} 份文件（含部分完成）；以下僅統計已核對的 AI 資料子集，並非完整研究結果。",f"{n['analyzed']} documents processed (including partial analyses). Figures below cover only the reviewed AI subset, not the full study."))
 
 
+def followup_showcase(v, bank='ALL'):
+    """Verified relationships only; not a coverage denominator or new approval."""
+    counts(v, bank)  # Keep canonical evidence and endpoint checks.
+    cases=[]; earlier=set(); later=set(); direct_count=0; progress_count=0
+    for p in v['programs']:
+        if bank!='ALL' and p['bank']!=bank: continue
+        links=[l for l in p['links'] if l['relation'] in ('DETAIL_FOLLOWUP','PROGRAM_PROGRESS')]
+        if not links: continue
+        cases.append(dict(program=p,links=links))
+        for l in links:
+            if l['relation']=='DETAIL_FOLLOWUP':
+                earlier.add(l['earlier_id']); later.add(l['later_id']); direct_count+=1
+            else: progress_count+=1
+    return dict(cases=cases, earlier=len(earlier), later=len(later), direct=direct_count, progress=progress_count)
+
+
+def render_followup_showcase(st,lang,v,bank):
+    t=lambda zh,en:zh if lang=='zh' else en
+    n=counts(v,bank); f=followup_showcase(v,bank)
+    from bankai_results_view import CSS, evidence_atlas_html
+    st.html(CSS)
+    if not f['cases']:
+        st.info(t('此銀行目前沒有已核准的後續關係。','No approved follow-up relationships for this bank.'));return
+    st.subheader(t('追蹤案例','Evidence spotlight'))
+    # Sort by available verified links, not invented performance scores.
+    cases=sorted(f['cases'],key=lambda c:(-len(c['links']),c['program']['bank'],c['program']['program']))
+    labels=[BANK_LABELS.get(c['program']['bank'],c['program']['bank'])+' · '+c['program']['program'] for c in cases]
+    from research_archive import localized_select
+    choose_case,choose_pair=st.columns([1,2],gap='medium')
+    with choose_case:
+        index=localized_select(st,t('選擇已追蹤計畫','Select a tracked initiative'),list(range(len(cases))),key='verified_showcase_case_'+bank,lang=lang,format_func=lambda k:labels[k])
+    if index is None:return
+    case=cases[index]; by={d['id']:d for d in case['program']['details']}
+    from bankai_results_view import render_evidence_pair, _statement
+    links=case['links']
+    with choose_pair:
+        ix=localized_select(st,t('選擇後續關係','Choose an evidence pair'),list(range(len(links))),key='dashboard_pair_'+bank+'_'+str(index),lang=lang,format_func=lambda i:f'{i+1:02d} · '+_statement(by[links[i]['later_id']],lang)[:100])
+    l=links[ix]
+    render_evidence_pair(st,lang,by[l['earlier_id']],by[l['later_id']],l,program=case['program']['program'],bank=BANK_LABELS.get(case['program']['bank'],case['program']['bank']))
+
+    st.subheader(t('已驗證的追蹤成果','Verified follow-up evidence'))
+    st.caption(t('僅展示已有核准後續關係的案例，不代表整體追蹤率。','Cases with approved follow-up relationships only; not an overall coverage rate.'))
+    st.html(evidence_atlas_html(f['cases'],BANK_LABELS,lang))
+    with st.expander(t('完整資料清冊與統計口徑','Full inventory & counting notes')):
+        st.caption(t(f"直接後續關係涉及 {f['earlier']} 項較早細節及 {f['later']} 項較後細節（各自去重）。完整清冊：{n['programs']} 個 AI 計畫、{n['details']} 項已核對細節；其中 {n['followed_programs']} 個計畫及 {n['followed_details']} 項較早細節具有後續證據。",f"Direct links connect {f['earlier']} distinct earlier details with {f['later']} distinct later details. Full inventory: {n['programs']} AI initiatives and {n['details']} reviewed details; {n['followed_programs']} initiatives and {n['followed_details']} earlier details have follow-up evidence."))
+
+
 def render_dashboard(st,lang,root,*,canonical=False):
     from research_archive import render_dashboard_metrics
     from ui_pages import action
     t=lambda zh,en:zh if lang=='zh' else en
-    v=registry_project(root) if canonical else project(root);b=bank_filter(st,lang,v);scope_caption(st,lang,v,b)
+    v=registry_project(root) if canonical else project(root);b=bank_filter(st,lang,v)
+    if not canonical:scope_caption(st,lang,v,b)
     names=[t('已核對來源文件','Reviewed source documents'),t('已核對 AI 計畫','Reviewed AI initiatives'),t('具有後續證據的計畫','Initiatives with follow-up evidence'),t('已核對計畫細節','Reviewed initiative details'),t('具有後續證據的細節','Details with follow-up evidence')]
     fields=['documents','programs','followed_programs','details','followed_details']
     help_texts=[t('此檢視中至少一項已核對細節的不同原始文件。','Distinct documents supporting at least one displayed reviewed detail.'),t('此檢視中的不同 AI 計畫或具體用途。','Distinct AI programs or specific uses in this view.'),t('具有已核對的直接後續或計畫層級實際進展。','Programs with a reviewed direct follow-up or actual program-level progress.'),t('此檢視中的不重複已核對細節。','Distinct reviewed details in this view.'),t('具有已核對直接後續的較早細節，每項僅計一次。','Distinct earlier details with reviewed direct follow-up, counted once.')]
-    n=counts(v,b);render_dashboard_metrics(st,names,[n[k] for k in fields],help_texts)
+    n=counts(v,b)
+    if canonical:
+        render_followup_showcase(st,lang,v,b)
+    else:
+        render_dashboard_metrics(st,names,[n[k] for k in fields],help_texts)
     left,right=st.columns(2)
     with left:action(st,t('分析新文件','Analyze new documents'),'analyze','reviewed_dashboard_analyze',primary=True)
     with right:action(st,t('查看研究結果','Explore research results'),'results','reviewed_dashboard_results',**({} if canonical else {'research_lane_product_results' if (Path(root)/'output/semantic_review/product.sqlite3').is_file() else 'research_lane_v5_results':'reviewed_timeline'}))
-    st.subheader(t('各銀行資料涵蓋','Coverage by bank'))
     rows=[]
     for bank in sorted(set(v['analyzed_documents'].values())):
         if b!='ALL' and b!=bank:continue
@@ -230,6 +284,9 @@ def render_dashboard(st,lang,root,*,canonical=False):
 
 
 def render(st,lang,root,*,canonical=False):
+    if canonical:
+        from bankai_prism import render_insights
+        return render_insights(st,lang,root)
     t=lambda zh,en:zh if lang=='zh' else en
     v=registry_project(root) if canonical else project(root);st.subheader(t('已核對的計畫歷程','Reviewed program timelines'))
     b=bank_filter(st,lang,v);scope_caption(st,lang,v,b)

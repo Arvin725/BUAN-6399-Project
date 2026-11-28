@@ -1,3 +1,25 @@
+## 2026-11-27 | Resume from the current local checkpoint
+
+Use the Windows workspace and read [local resumption](docs/CODEX_LOCAL_RESUMPTION_20261127.md) and the root `AGENTS.md`. Follow the actual local Git, SQLite, receipt and authorization state. Historical installer instructions and spent portfolio grants are closed.
+
+## 2026-11-27 | Controlled Analyze original-source review
+
+Read the current checkpoint and use the existing Windows workspace. Review and planning are available locally. Fee authority requires the exact separate owner approval.
+
+See [the current development checkpoint](docs/ANALYZE_SOURCE_REVIEW_20261127.md). Earlier operational steps are historical.
+
+## 2026-11-27 | Development resumed
+
+BankAI development has resumed from the local Windows workspace. Start with the root project instructions and the current development checkpoint.
+
+The [previous development checkpoint](docs/RESUMED_DEVELOPMENT_20261127.md) records the prior stage. The latest checkpoint governs current operations.
+
+## 2026-11-27 | Local Codex takeover and development pause
+
+Start with the root AGENTS.md and the local takeover record. Use the existing Python 3.12 environment and canonical C: root. Resume product work only after the owner requests it.
+
+The [local takeover record](docs/CODEX_LOCAL_MIGRATION_20261127.md) and [project instructions](AGENTS.md) govern current operations in the C: workspace. The sections below are preserved as historical records. Their prior G: paths, installation and return steps, and execution or payment instructions are superseded.
+
 ## 2026-11-27 | Controlled Analyze and historical intake (CURRENT)
 
 See `docs/APP_CONTROLLED_ANALYZE_HISTORICAL_INTAKE_20261127.md` for full decision, tests, limits and next steps. User supplied four actual browser screenshots and canonical audit; formal primary read path Windows UAT confirmed (29 imports, 7/44/14, followed 5/7, 22 links, 17 receipts). Stage 5 source cutover complete. New Analyze adapter uses existing reader and journal, explicit initial plan+2 cap, one action 1–10 read attempts or one group/quality attempt; stale confirmation, unknown dispatch, issues, stage change and caps stop; prior diagnostic jobs remain backend-managed. No paid activation by installation, no auto approval or top-up, later groups pending. Fix accepted+pending wording; optional free record export. Four historical original-source reviewed facts (CashPro credit inquiries; Wells Fargo internal GenAI platform/counted users/future expansion) use existing writer; isolated seven real receipts replay 7/44→8/48, sources14, followed5/7, links22 unchanged, accepted research crosswalk2→4; not formal eligibility. 17/17 focused tests passed, live new Windows/App/provider, large file performance and autonomy unverified. Formal n=0, Sponsor0/5, no new API; 728 undecided KEEP/PROPOSED local candidates, 52 origin leads for targeted review not sample. 
@@ -506,3 +528,21 @@ Windows建置/遷移/真實閱讀已越過前次硬連結阻礙。使用者回�
 
 ## 2026-11-26 最新接續 — AI Teammate 免費規劃已核對
 實際3頁PDF、61單位（55閱讀、6列印資訊排除）、3批22/24/9，無API派送。已重新解析比對原始計畫，5次工程fixture續跑及禁止核准通過。現行操作、來源參考、驗證限制、固定run與5次新授權上限、封存及回傳要求詳見 `docs/AI_TEAMMATE_FREE_PLAN_AND_QUALITY_PILOT_20261126.md`。舊Design Assistant維持10/12停派；不得挪用。新真實實驗需使用者同意，三閱讀+第一批事件群組+品質，非完整端到端驗收。無新增付費，正式成果不變。Windows新腳本尚未執行驗證。
+
+
+<!-- BANKAI-SOURCE-VERIFICATION-20261128 -->
+## 2026-11-28 — Desktop coverage and independent source verification
+
+- Baseline: actual post-Codex Unslop export at 10:09 Central. Preserve its existing design.
+- Coverage details retain their open state through render/filter changes and resize the component frame; ALL lists all tracked-bank groups and individual filters use their selected bank. The desktop capture script now exercises this behavior.
+- Separate original-source verification from analysis state. The dated, per-document receipt in `docs/BANKAI_SOURCE_VERIFICATION_20261128.json` records byte identity, exact stored anchors and accepted quote matching; it is invalidated if source identity, evidence fingerprint or local file stat changes. It never changes candidate decisions, engine diagnostics, analysis progress or cost gates.
+- 31/31 original hashes match; 2,384/2,384 saved quote spans match; 147/147 accepted excerpts found in original text, including 130/130 accepted PDF excerpts at their recorded page. 2,329/2,384 all stored excerpts matched the independent normalized text; 55 unaccepted excerpts did not, so no whole-corpus extraction completeness claim. Eleven flagged visual pages independently inspected; limitations recorded per document. Four documents have active reading records; incomplete reading/held candidates remain visible in analysis details.
+- The previous yellow visual-scope banner is a neutral, collapsed disclosure. The source audit does not approve pending semantic proposals or claim all files have been read in full. No DB writes, no provider calls, no Codex.
+- Install only against hash-matching files and matching per-document evidence. Stop the app for updates. Backup under BankAI_Archive; run desktop capture for local acceptance.
+
+
+## 2026-11-28 — Source-review eligibility correction
+
+- The identity audit receipt is internal evidence, not a document analysis completion badge. The UI checks current reading state before source review: planned/zero processed = current analysis not started; incomplete current reading = analysis incomplete. Neither is eligible for the source verification label or fingerprint verification in the UI.
+- Completed reading or historical imported accepted results can display **accepted excerpts verified** only with an eligible matching receipt and nonzero accepted excerpts. Historical full-reading uncertainty remains explicit. Documents without accepted excerpts do not display a completion badge.
+- Actual snapshot: Citi Stylus HTML has 0/62 current reading units but 4 migrated accepted details; preserve them and their prior provenance, never infer that the new reading is complete. No candidate approvals, DB changes or paid dispatch. This supersedes the previous all-documents display rule; original audit receipts remain intact.

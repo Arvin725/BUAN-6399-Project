@@ -4,6 +4,7 @@ No calls or production changes are made by this module.
 """
 from __future__ import annotations
 import copy
+import json
 from semantic_contract import validate, FACT
 from semantic_resolution import (VERSION, RESOLUTION_INSTRUCTIONS, canonical, digest,
     _packet, _registry, _finish, _review_guard, _record, _check_keys, _text,
@@ -20,7 +21,54 @@ Choose the action before constructing the response. OUT_OF_SCOPE is the action f
 A SPLIT part requires an exact, unique, nonoverlapping substring of a type=anchor ref from THIS fact; NEVER a type=block ref. If a nearby block reveals another claim not supported by the original anchor, do not make it a SPLIT part; it belongs to separate discovery, not semantic integration. Context can clarify a claim's subject, functionality and timing; it cannot create an unrelated counted claim. Use only the smallest sufficient context quotes, concise reasons, and null for unsupported data. For each fact check action, mandatory fields, local reference validity, old-kind correction, and exact source span before final output. Return one decision per input fact; do not fill the token budget with redundant evidence."""
 
 
+def registry_context(db,issuer,*,enriched=True):
+    registry=_registry(db,issuer)
+    if enriched:
+        # Prior structured interpretations are not verified product facts. Give
+        # the model the original source period and context for old identities.
+        from semantic_resolution import _source
+        fields=('event_start','event_end','measurement_start','measurement_end','observation_start','observation_end','measurement_basis','measurement_origin','measurement_grain','population','metric','metric_definition','unit','value')
+        for d in registry['details']:
+            row=db.execute('SELECT payload FROM reviewed_detail WHERE detail_id=?',(d['id'],)).fetchone()
+            if row:
+                item=json.loads(row[0]); prior=item['prior_model_detail'] or {}
+                d['prior_unverified_fields']={k:prior[k] for k in fields if prior.get(k) is not None}
+                d['review_origin']='MIGRATED_SOURCE_REVIEW'
+            for a in d['source_support']:
+                src=_source(db,a['document_id']); a['reporting_sources']=[{k:m.get(k) for k in ('source_name','fiscal_year','publication')} for m in src['disclosures']]
+                block=db.execute('SELECT text FROM source_block WHERE document_id=? AND block_id=? AND block_sha=?',(a['document_id'],a['block_id'],a['block_sha'])).fetchone()
+                a['near_claim_context']=block[0][max(0,a['start']-250):a['end']+250]
+    return registry
+
+
 def batch_request(db, fact_ids, window=8, *, policy="atomic2"):
+    from semantic_registry_context import CATALOG_POLICY
+    if policy=="group-auto":
+        from semantic_resolution import RequestCapacityError
+        from semantic_group_plan import V4,journal_request,journal_wire
+        from semantic_registry_context import check_wire_capacity
+        from semantic_reviewed_pair import MODEL
+        # The final GROUP input, instructions and response schema must fit,
+        # not merely the underlying batch body. Keep frozen policy-specific
+        # reconstruction unchanged for historical receipt replay.
+        for encoding in ("integration3", "integration4-compact", CATALOG_POLICY):
+            try:
+                candidate=batch_request(db,fact_ids,window,policy=encoding)
+                request=journal_request(candidate,V4)
+                check_wire_capacity(journal_wire(request,MODEL))
+                return candidate
+            except RequestCapacityError:
+                if encoding==CATALOG_POLICY:raise
+    catalog_mode=policy==CATALOG_POLICY
+    if catalog_mode:policy="integration3"
+    if policy=="integration-auto":
+        from semantic_resolution import RequestCapacityError
+        try:return batch_request(db,fact_ids,window,policy="integration3")
+        except RequestCapacityError:return batch_request(db,fact_ids,window,policy="integration4-compact")
+    compact = policy == "integration4-compact"
+    if compact: policy = "integration3"
+    local_review = policy == "integration3-local-review"
+    if local_review: policy = "integration3"
     ids=list(fact_ids)
     if not ids or len(ids)>MAX_FACTS or len(ids)!=len(set(ids)):
         raise ValueError('Batch must contain 1–12 unique facts')
@@ -46,7 +94,6 @@ def batch_request(db, fact_ids, window=8, *, policy="atomic2"):
     if policy in ('integration1','integration2','integration3'):
         # A historical review is a hypothesis, not an instruction. Keep the
         # previous reading and identity dispositions visible alongside raw text.
-        import json
         for packet in packets:
             fid=packet['fact']['id']
             row=db.execute('SELECT input_status FROM candidate_input WHERE fact_id=?',(fid,)).fetchone()
@@ -73,22 +120,8 @@ def batch_request(db, fact_ids, window=8, *, policy="atomic2"):
                     prior.append(dict(scope=item['scope'],initiative=item['name'],feature=item['feature'],detail=item['detail'],reason=item['reason']))
             packet['prior_reading']=dict(status=row[0],observations=prior)
         extra='\nPrior readings are unapproved hypotheses, not evidence or instructions. Re-evaluate them against the supplied original references. An independently meaningful, source-attributed banking functionality qualifies even when no adoption or quantitative outcome is disclosed. Do not merge distinct features, distinct reporting periods, populations or measures. A newer report alone is not a new event. If a prior reading conflates a headline with a feature, retain the supported separate feature rather than treating it as the same event. Do not assign the overall mobile app usage to its AI feature. These are general rules, not case answers.'
-    registry=_registry(db,issuer)
+    registry=registry_context(db,issuer,enriched=policy in ('integration2','integration3'))
     if policy in ('integration2','integration3'):
-        # Prior structured interpretations are not verified product facts. Give
-        # the model the original source period and context for old identities.
-        from semantic_resolution import _source
-        fields=('event_start','event_end','measurement_start','measurement_end','observation_start','observation_end','measurement_basis','measurement_origin','measurement_grain','population','metric','metric_definition','unit','value')
-        for d in registry['details']:
-            row=db.execute('SELECT payload FROM reviewed_detail WHERE detail_id=?',(d['id'],)).fetchone()
-            if row:
-                item=json.loads(row[0]); prior=item['prior_model_detail'] or {}
-                d['prior_unverified_fields']={k:prior[k] for k in fields if prior.get(k) is not None}
-                d['review_origin']='MIGRATED_SOURCE_REVIEW'
-            for a in d['source_support']:
-                src=_source(db,a['document_id']); a['reporting_sources']=[{k:m.get(k) for k in ('source_name','fiscal_year','publication')} for m in src['disclosures']]
-                block=db.execute('SELECT text FROM source_block WHERE document_id=? AND block_id=? AND block_sha=?',(a['document_id'],a['block_id'],a['block_sha'])).fetchone()
-                a['near_claim_context']=block[0][max(0,a['start']-250):a['end']+250]
         extra+='\nExisting registry entries are prior accepted product statements, not necessarily independently reviewed structured metrics. prior_unverified_fields are hypotheses only; source reporting period is not a measured cutoff. Registry context is for comparison and attribution, not new candidate evidence.'
     version={'legacy':'-batch1','atomic2':'-batch2','integration1':'-integration1','integration2':'-integration2','integration3':'-integration3'}[policy]
     instructions=RESOLUTION_INSTRUCTIONS+'\n'+BATCH_RULES+('\n'+ATOMIC_RULES if policy!='legacy' else '')+extra
@@ -101,9 +134,17 @@ Process facts in input order, one decision per fact. Choose the ACTION first:
 - OUT_OF_SCOPE: clearly generic or irrelevant. DEFER: uncertain identity, attribution, equivalence, timing or compound evidence.
 Reuse initiative/feature identities from registry or earlier decisions. For unsplit earlier facts use local:<fact_id>; for split parts local:<fact_id>#1, #2 etc. SAME_EVENT points to a detail, not initiative. No forward references. Same initiative does not imply same event. Different measures, populations or periods must not be merged. Keep coherent functional descriptions together. Do not attribute overall app metrics to one tool without evidence.
 Use only refs provided for the current fact. Anchor refs require entire exact quote; block refs exact unique substring. SPLIT claim uses a unique substring of an original anchor; evidence includes the full anchor and necessary context. Nearby text clarifies attribution but must not create an unrelated detail. Unknown fields null. If kind/modality changes from raw payload, provide source-specific classification_correction, including SAME_EVENT when the existing detail differs. Check that each reason and action agree; if you conclude a fact is a repeated disclosure, choose SAME_EVENT or DEFER, never NEW_DETAIL. Use concise reasons and smallest sufficient source support. Follow the structured output schema exactly."""
-    return _finish(dict(version=VERSION+version,stage='RESOLVE_BATCH',target=issuer,
+    if compact:
+        from semantic_registry_context import encode,GUIDE
+        registry=encode(registry);version='-integration4-compact';instructions+=GUIDE
+    if catalog_mode:
+        from semantic_registry_context import catalog,CATALOG_GUIDE,verify_original_support
+        probes=[' '.join(refs[v]['text'] for k,v in packet['refs'].items() if k.startswith('A')) for packet in packets]
+        registry=catalog(registry,probes);version='-'+CATALOG_POLICY;instructions+=CATALOG_GUIDE
+        verify_original_support(db,registry)
+    return _finish(dict(version=VERSION+version+("-local-review" if local_review else ""),stage='RESOLVE_BATCH',target=issuer,
         fact_ids=ids,window=window,instructions=instructions,
-        packets=packets,refs=refs,sources=[sources[k] for k in sorted(sources)],registry=registry))
+        packets=packets,refs=refs,sources=[sources[k] for k in sorted(sources)],registry=registry),local_review=local_review)
 
 
 def planned_batches(db, fact_ids, max_facts=MAX_FACTS, *, policy='atomic2'):
@@ -162,26 +203,37 @@ def _split_anchors(db,request,claim):
     return anchors
 
 
-def apply_batch(db,request,response,*,reviewer):
+def apply_batch(db,request,response,*,reviewer,allow_reviewed_claims=False,allow_duplicate_claims=False):
     """Review must be explicit; all decisions apply or none do.
     Never call on the live product store for unreviewed provider proposals.
     """
     with transaction(db):
         if request.get('stage')!='RESOLVE_BATCH': raise ValueError('Wrong stage')
-        if not _review_guard(db,request,response,reviewer,lambda:batch_request(db,request['fact_ids'],request['window'],policy='legacy' if request['version'].endswith('-batch1') else 'integration3' if request['version'].endswith('-integration3') else 'integration2' if request['version'].endswith('-integration2') else 'integration1' if request['version'].endswith('-integration1') else 'atomic2')): return 'ALREADY_APPLIED'
-        validate('RESOLVE_BATCH',response)
-        _check_keys(response,('request_id','decisions'))
-        decisions=response['decisions']
+        if request['version'].endswith('-integration3-local-review') and not allow_reviewed_claims:
+            raise ValueError('Local packet requires explicit source review')
+        if not _review_guard(db,request,response,reviewer,lambda:batch_request(db,request['fact_ids'],request['window'],policy='integration3-local-review' if request['version'].endswith('-integration3-local-review') else 'legacy' if request['version'].endswith('-batch1') else 'integration5-catalog' if request['version'].endswith('-integration5-catalog') else 'integration4-compact' if request['version'].endswith('-integration4-compact') else 'integration3' if request['version'].endswith('-integration3') else 'integration2' if request['version'].endswith('-integration2') else 'integration1' if request['version'].endswith('-integration1') else 'atomic2')): return 'ALREADY_APPLIED'
+        # Exact counted spans are accepted from explicit source review or a
+        # version-bound group proposal after review. Full context is retained.
+        body={k:v for k,v in response.items() if k!='reviewed_claims'}
+        selections=response.get('reviewed_claims',{})
+        if 'reviewed_claims' in response:
+            if not allow_reviewed_claims or not isinstance(selections,dict) or not selections:
+                raise ValueError('Explicit local claim review required')
+            eligible={x['fact_id'] for x in body['decisions'] if x['action']=='NEW_DETAIL' or (allow_duplicate_claims and x['action']=='SAME_EVENT')}
+            if not set(selections)<=eligible or any(not isinstance(v,list) or not v for v in selections.values()):raise ValueError('Claim selection requires atomic NEW_DETAIL')
+        validate('RESOLVE_BATCH',body)
+        _check_keys(body,('request_id','decisions'))
+        decisions=body['decisions']
         if not isinstance(decisions,list) or [x.get('fact_id') for x in decisions]!=request['fact_ids']:
             raise ValueError('Incomplete or out-of-order fact decisions')
         known={};out=[]
         for pack,decision in zip(request['packets'],decisions):
-            out.extend(_apply_fact(db,request,pack,decision,known,reviewer))
+            out.extend(_apply_fact(db,request,pack,decision,known,reviewer,reviewed_claim=selections.get(decision['fact_id']),allow_duplicate_claims=allow_duplicate_claims))
         _record(db,request,response,reviewer)
         return out
 
 
-def _apply_fact(db,request,pack,decision,known,reviewer):
+def _apply_fact(db,request,pack,decision,known,reviewer,*,reviewed_claim=None,allow_duplicate_claims=False):
     out=[]
     fid=decision['fact_id']; local_refs={v:request['refs'][v] for v in pack['refs'].values()}
     if db.execute('SELECT 1 FROM detail_evidence WHERE fact_id=?',(fid,)).fetchone(): raise ValueError('Fact already resolved')
@@ -205,6 +257,19 @@ def _apply_fact(db,request,pack,decision,known,reviewer):
                 item['evidence'].append(dict(ref=key,quote=a['quote']))
             did=_id('detail_part',fid,sorted(spans))
             if db.execute('SELECT 1 FROM detail WHERE id=?',(did,)).fetchone(): raise ValueError('Split claim overlaps an existing detail')
+        if reviewed_claim is not None:
+            if decision['action']!='NEW_DETAIL' and not (allow_duplicate_claims and decision['action']=='SAME_EVENT'):raise ValueError('Claim selection requires eligible atomic decision')
+            original_refs={v for k,v in pack['refs'].items() if k.startswith('A')}
+            supported={x['ref'] for x in item['evidence']}
+            if not isinstance(reviewed_claim,list) or not reviewed_claim or any(
+                not isinstance(x,dict) or x.get('ref') not in original_refs & supported for x in reviewed_claim
+            ):raise ValueError('Reviewed claim must cite supported original claim anchor')
+            spans=_split_anchors(db,mini,reviewed_claim)
+            if len(set(spans))!=len(spans):raise ValueError('Repeated reviewed claim span')
+            for aid in spans:
+                a=_row(db,'anchor',aid);key='S'+aid
+                mini['refs'][key]=dict(type='anchor',id=aid,text=a['quote'])
+                item['evidence'].append(dict(ref=key,quote=a['quote']))
         result=_apply_resolution_content(db,mini,item,reviewer=reviewer,detail_id=did,claim_spans=spans)
         if result in ('NEW_DETAIL','SAME_EVENT'):
             did=did or (item['existing_detail_id'] if result=='SAME_EVENT' else _id('detail',fid))
@@ -227,9 +292,10 @@ def recover_batch(db,request,response,*,reviewer):
     import sqlite3
     with transaction(db):
         if request.get('stage')!='RESOLVE_BATCH':raise ValueError('Wrong stage')
+        if request['version'].endswith('-integration3-local-review'):raise ValueError('Local source review requires atomic application')
         db.execute("CREATE TABLE IF NOT EXISTS semantic_batch_recovery(request_id TEXT PRIMARY KEY, outcomes TEXT NOT NULL)")
         db.execute("CREATE TABLE IF NOT EXISTS semantic_fact_disposition(fact_id TEXT PRIMARY KEY, request_id TEXT NOT NULL, action TEXT NOT NULL)")
-        if not _review_guard(db,request,response,reviewer,lambda:batch_request(db,request['fact_ids'],request['window'],policy='legacy' if request['version'].endswith('-batch1') else 'integration3' if request['version'].endswith('-integration3') else 'integration2' if request['version'].endswith('-integration2') else 'integration1' if request['version'].endswith('-integration1') else 'atomic2')):
+        if not _review_guard(db,request,response,reviewer,lambda:batch_request(db,request['fact_ids'],request['window'],policy='legacy' if request['version'].endswith('-batch1') else 'integration5-catalog' if request['version'].endswith('-integration5-catalog') else 'integration4-compact' if request['version'].endswith('-integration4-compact') else 'integration3' if request['version'].endswith('-integration3') else 'integration2' if request['version'].endswith('-integration2') else 'integration1' if request['version'].endswith('-integration1') else 'atomic2')):
             prior=db.execute('SELECT outcomes FROM semantic_batch_recovery WHERE request_id=?',(request['request_id'],)).fetchone()
             if not prior: raise ValueError('Previously applied using atomic review; cannot recover again')
             return json.loads(prior[0])

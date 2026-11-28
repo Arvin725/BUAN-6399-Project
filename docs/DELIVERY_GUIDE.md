@@ -1,3 +1,25 @@
+## 2026-11-27 | Internal delivery milestone
+
+Work toward the approximate November 29 internal delivery cutoff. The December 8 course demo is a separate presentation milestone. The Owner reported Sponsor alignment on the current approach. Follow the [demo and delivery checklist](DELIVERY_CHECKPOINT_20261129.md) and use the [current local checkpoint](CODEX_LOCAL_RESUMPTION_20261127.md) for verified product, research and release scope.
+
+## 2026-11-27 | Controlled Analyze original-source review
+
+Verified product workflow evidence is available for offline demonstration. Formal Sponsor status is 0/5, with drafts and a feasibility packet available. Prepare an anonymized insufficient-evidence account as needed. Keep the course Phase 2 deck, Sponsor pre-demo and December 8 demo separate from study acceptance.
+
+See [the current development checkpoint](ANALYZE_SOURCE_REVIEW_20261127.md). Earlier operational steps are historical.
+
+## 2026-11-27 | Development resumed
+
+December 8 and the prior Sponsor demonstration remain the last documented schedule. Current work advances source qualification and Analyze operation. The Sponsor dataset offers exploratory evidence and formal n=0.
+
+The [previous development checkpoint](RESUMED_DEVELOPMENT_20261127.md) records the prior stage. The latest checkpoint governs current operations.
+
+## 2026-11-27 | Local Codex takeover and development pause
+
+The local syllabus confirms the December 8, 2026 final demo with Q&A and a prior Sponsor demonstration. Current report and 13-slide deck are review drafts. The Sponsor brief’s original wider scope, explicit acceptance of the current four-bank scope, and recipient access remain delivery checks.
+
+The [local takeover record](CODEX_LOCAL_MIGRATION_20261127.md) and [project instructions](../AGENTS.md) govern current operations in the C: workspace. The sections below are preserved as historical records. Their prior G: paths, installation and return steps, and execution or payment instructions are superseded.
+
 ## 2026-11-27 | Controlled Analyze and historical intake (CURRENT)
 
 See `docs/APP_CONTROLLED_ANALYZE_HISTORICAL_INTAKE_20261127.md` for full decision, tests, limits and next steps. User supplied four actual browser screenshots and canonical audit; formal primary read path Windows UAT confirmed (29 imports, 7/44/14, followed 5/7, 22 links, 17 receipts). Stage 5 source cutover complete. New Analyze adapter uses existing reader and journal, explicit initial plan+2 cap, one action 1–10 read attempts or one group/quality attempt; stale confirmation, unknown dispatch, issues, stage change and caps stop; prior diagnostic jobs remain backend-managed. No paid activation by installation, no auto approval or top-up, later groups pending. Fix accepted+pending wording; optional free record export. Four historical original-source reviewed facts (CashPro credit inquiries; Wells Fargo internal GenAI platform/counted users/future expansion) use existing writer; isolated seven real receipts replay 7/44→8/48, sources14, followed5/7, links22 unchanged, accepted research crosswalk2→4; not formal eligibility. 17/17 focused tests passed, live new Windows/App/provider, large file performance and autonomy unverified. Formal n=0, Sponsor0/5, no new API; 728 undecided KEEP/PROPOSED local candidates, 52 origin leads for targeted review not sample. 
