@@ -79,3 +79,5 @@ Desktop.ini
 # and AGENTS.md / reviewed project-scoped skills after Codex handoff.
 # .gitignore does not remove files already tracked or stored in Git history.
 # Review staged files and release assets separately before publishing.
+/docs/BankAI_Final_Report.docx
+/docs/BankAI_Final_Presentation.pptx
